@@ -1,0 +1,2054 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset788018">
+<md:author id="dataset.author22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>(Table T1) Diatom biostratigraphy of ODP Core 172-1063D-1H</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.788018</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.788022</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref37051" relationType="Related to" relationTypeId="12">
+<md:author id="ref37051.author22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>Data report: Diatom biostratigraphic data and plates from ODP Leg 172, Hole 1063D, with brief discussion of present ecological affinities of taxa</md:title>
+<md:type id="ref37051.reftype15">book chapter</md:type>
+<md:source>In: Keigwin, LD; Rio, D; Acton, GD; Arnold, E (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>172</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.172.202.2001</md:URI>
+<md:pages>1-49</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-57.61511</md:westBoundLongitude>
+<md:eastBoundLongitude>-57.61511</md:eastBoundLongitude>
+<md:southBoundLatitude>33.68619</md:southBoundLatitude>
+<md:northBoundLatitude>33.68619</md:northBoundLatitude>
+<md:meanLongitude>-57.61511</md:meanLongitude>
+<md:meanLatitude>33.68619</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-04-01T06:20:00</md:minDateTime>
+<md:maxDateTime>1997-04-01T06:20:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.03</md:min>
+<md:max>2.03</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event82502" typeName="Generic Event">
+<md:label>172-1063D</md:label>
+<md:latitude>33.68619</md:latitude>
+<md:longitude>-57.61511</md:longitude>
+<md:location id="event82502.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4584.3</md:elevation>
+<md:dateTime>1997-04-01T06:20:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event82502.campaign3375725" legacyId="event82502.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82502.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82502.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82502.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82502.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">173.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">176.54 m</md:attribute>
+<md:comment>19 cores; 173.1 m cored; 0 m drilled; 102 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1887</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Sediment depth is given in mbsf. Abundance estimate as follows: A = abundant, C = common, F = frequent, R = rare, X = scarce, B = barren, - = not found.</md:comment>
+<md:matrixColumn col="0" id="col0.ds11830860" source="data" type="string">
+<md:parameter id="col0.ds11830860.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11830860.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11830860.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="#0.00" id="col1.ds1439270" source="geocode" type="numeric">
+<md:parameter id="col1.ds1439270.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1439270.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1439270.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1439270.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1439270.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds11830862" source="data" type="string">
+<md:parameter id="col2.ds11830862.param21274">
+<md:name>Diatom abundance</md:name>
+<md:shortName>Diatom abund</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds11830862.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:comment>total abundance</md:comment>
+<md:caption>Diatom abund</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds11830863" source="data" type="string">
+<md:parameter id="col3.ds11830863.param15500">
+<md:name>Diatom preservation</md:name>
+<md:shortName>Diatom preserv</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds11830863.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:comment>M = moderate, P = poor, F = fragments</md:comment>
+<md:caption>Diatom preserv</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11830864" source="data" type="string">
+<md:parameter id="col4.ds11830864.param13151">
+<md:name>Actinocyclus curvatulus</md:name>
+<md:shortName>A. curvatulus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345847</md:URI>
+<md:term endOffset="23" fragment="1" id="col4.ds11830864.param13151.term1049912" semanticURI="urn:lsid:marinespecies.org:taxname:345847" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus curvatulus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345847</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11830864.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col4.ds11830864.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. curvatulus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds11830865" source="data" type="string">
+<md:parameter id="col5.ds11830865.param35855">
+<md:name>Actinocyclus ellipticus elongatus</md:name>
+<md:shortName>A. ellipticus elongatus</md:shortName>
+</md:parameter>
+<md:method id="col5.ds11830865.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col5.ds11830865.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. ellipticus elongatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds11830866" source="data" type="string">
+<md:parameter id="col6.ds11830866.param13160">
+<md:name>Actinocyclus ingens</md:name>
+<md:shortName>A. ingens</md:shortName>
+<md:term endOffset="19" fragment="1" id="col6.ds11830866.param13160.term1050043" semanticURI="urn:lsid:marinespecies.org:taxname:577848" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus ingens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=577848</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11830866.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col6.ds11830866.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. ingens</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds11830867" source="data" type="string">
+<md:parameter id="col7.ds11830867.param13168">
+<md:name>Actinocyclus octonarius</md:name>
+<md:shortName>A. octonarius</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149164</md:URI>
+<md:term endOffset="23" fragment="1" id="col7.ds11830867.param13168.term1049405" semanticURI="urn:lsid:marinespecies.org:taxname:149164" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus octonarius</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149164</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11830867.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col7.ds11830867.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. octonarius</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds11830868" source="data" type="string">
+<md:parameter id="col8.ds11830868.param46559">
+<md:name>Actinocyclus octonarius var. tenellus</md:name>
+<md:shortName>A. octonarius var. tenellus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=160650</md:URI>
+<md:term endOffset="37" fragment="1" id="col8.ds11830868.param46559.term1051409" semanticURI="urn:lsid:marinespecies.org:taxname:160650" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus octonarius var. tenellus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=160650</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11830868.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col8.ds11830868.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. octonarius var. tenellus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds11830869" source="data" type="string">
+<md:parameter id="col9.ds11830869.param13175">
+<md:name>Actinoptychus senarius</md:name>
+<md:shortName>A. senarius</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148948</md:URI>
+<md:term endOffset="22" fragment="1" id="col9.ds11830869.param13175.term1050265" semanticURI="urn:lsid:marinespecies.org:taxname:148948" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinoptychus senarius</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148948</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11830869.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col9.ds11830869.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. senarius</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds11830870" source="data" type="string">
+<md:parameter id="col10.ds11830870.param46564">
+<md:name>Actinoptychus spp.</md:name>
+<md:shortName>Actinoptychus spp.</md:shortName>
+<md:term endOffset="13" fragment="1" id="col10.ds11830870.param46564.term1049355" semanticURI="urn:lsid:marinespecies.org:taxname:148947" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinoptychus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148947</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11830870.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col10.ds11830870.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Actinoptychus spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds11830871" source="data" type="string">
+<md:parameter id="col11.ds11830871.param119453">
+<md:name>Amphora cf. robusta</md:name>
+<md:shortName>A. cf. robusta</md:shortName>
+<md:term endOffset="19" fragment="1" id="col11.ds11830871.param119453.term1051547" semanticURI="urn:lsid:marinespecies.org:taxname:160725" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Amphora robusta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=160725</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11830871.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col11.ds11830871.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. cf. robusta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds11830872" source="data" type="string">
+<md:parameter id="col12.ds11830872.param35915">
+<md:name>Asterolampra grevillei</md:name>
+<md:shortName>A. grevillei</md:shortName>
+<md:term endOffset="22" fragment="1" id="col12.ds11830872.param35915.term1051032" semanticURI="urn:lsid:marinespecies.org:taxname:418466" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asterolampra grevillei</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418466</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11830872.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col12.ds11830872.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. grevillei</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds11830873" source="data" type="string">
+<md:parameter id="col13.ds11830873.param13180">
+<md:name>Asterolampra marylandica</md:name>
+<md:shortName>A. marylandica</md:shortName>
+<md:term endOffset="24" fragment="1" id="col13.ds11830873.param13180.term1049852" semanticURI="urn:lsid:marinespecies.org:taxname:248070" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asterolampra marylandica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=248070</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11830873.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col13.ds11830873.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. marylandica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds11830874" source="data" type="string">
+<md:parameter id="col14.ds11830874.param13182">
+<md:name>Asteromphalus arachne</md:name>
+<md:shortName>A. arachne</md:shortName>
+<md:term endOffset="21" fragment="1" id="col14.ds11830874.param13182.term1050224" semanticURI="urn:lsid:marinespecies.org:taxname:162262" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus arachne</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162262</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11830874.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col14.ds11830874.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. arachne</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds11830875" source="data" type="string">
+<md:parameter id="col15.ds11830875.param13183">
+<md:name>Asteromphalus elegans</md:name>
+<md:shortName>A. elegans</md:shortName>
+<md:term endOffset="21" fragment="1" id="col15.ds11830875.param13183.term1050340" semanticURI="urn:lsid:marinespecies.org:taxname:464442" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus elegans</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=464442</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds11830875.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col15.ds11830875.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. elegans</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds11830876" source="data" type="string">
+<md:parameter id="col16.ds11830876.param35934">
+<md:name>Asteromphalus heptactis</md:name>
+<md:shortName>A. heptactis</md:shortName>
+<md:term endOffset="23" fragment="1" id="col16.ds11830876.param35934.term1050267" semanticURI="urn:lsid:marinespecies.org:taxname:162258" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus heptactis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162258</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds11830876.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col16.ds11830876.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. heptactis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds11830877" source="data" type="string">
+<md:parameter id="col17.ds11830877.param29268">
+<md:name>Asteromphalus sp.</md:name>
+<md:shortName>Asteromphalus sp.</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+<md:term endOffset="13" fragment="1" id="col17.ds11830877.param29268.term1050270" semanticURI="urn:lsid:marinespecies.org:taxname:162254" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds11830877.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col17.ds11830877.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:comment>sp. A</md:comment>
+<md:caption>Asteromphalus sp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds11830878" source="data" type="string">
+<md:parameter id="col18.ds11830878.param28424">
+<md:name>Asteromphalus spp.</md:name>
+<md:shortName>Asteromphalus spp.</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+<md:term endOffset="13" fragment="1" id="col18.ds11830878.param28424.term1050270" semanticURI="urn:lsid:marinespecies.org:taxname:162254" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds11830878.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col18.ds11830878.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Asteromphalus spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds11830879" source="data" type="string">
+<md:parameter id="col19.ds11830879.param119454">
+<md:name>Auliscus spp.</md:name>
+<md:shortName>Auliscus spp.</md:shortName>
+<md:term endOffset="8" fragment="1" id="col19.ds11830879.param119454.term1049422" semanticURI="urn:lsid:marinespecies.org:taxname:149281" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Auliscus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149281</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds11830879.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col19.ds11830879.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Auliscus spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" id="col20.ds11830880" source="data" type="string">
+<md:parameter id="col20.ds11830880.param13190">
+<md:name>Azpeitia africana</md:name>
+<md:shortName>A. africana</md:shortName>
+<md:term endOffset="17" fragment="1" id="col20.ds11830880.param13190.term1049944" semanticURI="urn:lsid:marinespecies.org:taxname:418543" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Azpeitia africana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418543</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds11830880.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col20.ds11830880.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. africana</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds11830881" source="data" type="string">
+<md:parameter id="col21.ds11830881.param13195">
+<md:name>Azpeitia neocrenulata</md:name>
+<md:shortName>A. neocrenulata</md:shortName>
+<md:term endOffset="21" fragment="1" id="col21.ds11830881.param13195.term1049503" semanticURI="urn:lsid:marinespecies.org:taxname:418544" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Azpeitia neocrenulata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418544</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds11830881.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col21.ds11830881.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. neocrenulata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds11830882" source="data" type="string">
+<md:parameter id="col22.ds11830882.param46587">
+<md:name>Azpeitia nodulifer</md:name>
+<md:shortName>A. nodulifer</md:shortName>
+</md:parameter>
+<md:method id="col22.ds11830882.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col22.ds11830882.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>A. nodulifer</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" id="col23.ds11830883" source="data" type="string">
+<md:parameter id="col23.ds11830883.param35959">
+<md:name>Bacteriastrum hyalinum</md:name>
+<md:shortName>B. hyalinum</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149119</md:URI>
+<md:term endOffset="22" fragment="1" id="col23.ds11830883.param35959.term1050272" semanticURI="urn:lsid:marinespecies.org:taxname:149119" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Bacteriastrum hyalinum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149119</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds11830883.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col23.ds11830883.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>B. hyalinum</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds11830884" source="data" type="string">
+<md:parameter id="col24.ds11830884.param35966">
+<md:name>Biddulphia alternans</md:name>
+<md:shortName>B. alternans</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149655</md:URI>
+<md:term endOffset="20" fragment="1" id="col24.ds11830884.param35966.term1049433" semanticURI="urn:lsid:marinespecies.org:taxname:149655" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Biddulphia alternans</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149655</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds11830884.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col24.ds11830884.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>B. alternans</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds11830885" source="data" type="string">
+<md:parameter id="col25.ds11830885.param46591">
+<md:name>Biddulphia spp.</md:name>
+<md:shortName>Biddulphia spp.</md:shortName>
+<md:term endOffset="10" fragment="1" id="col25.ds11830885.param46591.term1049445" semanticURI="urn:lsid:marinespecies.org:taxname:148967" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Biddulphia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148967</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds11830885.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col25.ds11830885.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:comment>including Odontella spp.</md:comment>
+<md:caption>Biddulphia spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" id="col26.ds11830886" source="data" type="string">
+<md:parameter id="col26.ds11830886.param119455">
+<md:name>Chaetoceros diadema</md:name>
+<md:shortName>C. diadema</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149128</md:URI>
+<md:term endOffset="19" fragment="1" id="col26.ds11830886.param119455.term1050235" semanticURI="urn:lsid:marinespecies.org:taxname:149128" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chaetoceros diadema</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149128</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds11830886.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col26.ds11830886.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. diadema</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" id="col27.ds11830887" source="data" type="string">
+<md:parameter id="col27.ds11830887.param48985">
+<md:name>Chaetoceros laciniosus</md:name>
+<md:shortName>C. laciniosus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149228</md:URI>
+<md:term endOffset="22" fragment="1" id="col27.ds11830887.param48985.term1049478" semanticURI="urn:lsid:marinespecies.org:taxname:149228" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chaetoceros laciniosus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149228</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds11830887.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col27.ds11830887.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. laciniosus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" id="col28.ds11830888" source="data" type="string">
+<md:parameter id="col28.ds11830888.param46595">
+<md:name>Chaetoceros messanensis</md:name>
+<md:shortName>C. messanensis</md:shortName>
+<md:term endOffset="23" fragment="1" id="col28.ds11830888.param46595.term1049480" semanticURI="urn:lsid:marinespecies.org:taxname:178217" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chaetoceros messanensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=178217</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds11830888.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col28.ds11830888.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. messanensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" id="col29.ds11830889" source="data" type="string">
+<md:parameter id="col29.ds11830889.param84808">
+<md:name>Chaetoceros mitra</md:name>
+<md:shortName>C. mitra</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148986</md:URI>
+<md:term endOffset="17" fragment="1" id="col29.ds11830889.param84808.term1050496" semanticURI="urn:lsid:marinespecies.org:taxname:148986" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chaetoceros mitra</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148986</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds11830889.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col29.ds11830889.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. mitra</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" id="col30.ds11830890" source="data" type="string">
+<md:parameter id="col30.ds11830890.param15492">
+<md:name>Chaetoceros spp.</md:name>
+<md:shortName>Chaetoceros spp.</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148985</md:URI>
+<md:term endOffset="11" fragment="1" id="col30.ds11830890.param15492.term1049364" semanticURI="urn:lsid:marinespecies.org:taxname:148985" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chaetoceros</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148985</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds11830890.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col30.ds11830890.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Chaetoceros spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" id="col31.ds11830891" source="data" type="string">
+<md:parameter id="col31.ds11830891.param36041">
+<md:name>Cocconeis disculoides</md:name>
+<md:shortName>C. disculoides</md:shortName>
+<md:term endOffset="21" fragment="1" id="col31.ds11830891.param36041.term1049788" semanticURI="urn:lsid:marinespecies.org:taxname:179551" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cocconeis disculoides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=179551</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds11830891.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col31.ds11830891.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. disculoides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" id="col32.ds11830892" source="data" type="string">
+<md:parameter id="col32.ds11830892.param28427">
+<md:name>Cocconeis pinnata</md:name>
+<md:shortName>C. pinnata</md:shortName>
+<md:term endOffset="17" fragment="1" id="col32.ds11830892.param28427.term1129849" semanticURI="urn:lsid:marinespecies.org:taxname:163872" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cocconeis pinnata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=163872</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds11830892.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col32.ds11830892.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. pinnata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" id="col33.ds11830893" source="data" type="string">
+<md:parameter id="col33.ds11830893.param15493">
+<md:name>Cocconeis spp.</md:name>
+<md:shortName>Cocconeis spp.</md:shortName>
+<md:term endOffset="9" fragment="1" id="col33.ds11830893.param15493.term1050410" semanticURI="urn:lsid:marinespecies.org:taxname:148989" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cocconeis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148989</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds11830893.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col33.ds11830893.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Cocconeis spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" id="col34.ds11830894" source="data" type="string">
+<md:parameter id="col34.ds11830894.param13245">
+<md:name>Coscinodiscus marginatus</md:name>
+<md:shortName>C. marginatus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156629</md:URI>
+<md:term endOffset="24" fragment="1" id="col34.ds11830894.param13245.term1050874" semanticURI="urn:lsid:marinespecies.org:taxname:156629" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus marginatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156629</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds11830894.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col34.ds11830894.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. marginatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" id="col35.ds11830895" source="data" type="string">
+<md:parameter id="col35.ds11830895.param36130">
+<md:name>Coscinodiscus nitidus</md:name>
+<md:shortName>C. nitidus</md:shortName>
+<md:term endOffset="21" fragment="1" id="col35.ds11830895.param36130.term1049854" semanticURI="urn:lsid:marinespecies.org:taxname:149268" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus nitidus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149268</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds11830895.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col35.ds11830895.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. nitidus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" id="col36.ds11830896" source="data" type="string">
+<md:parameter id="col36.ds11830896.param15497">
+<md:name>Coscinodiscus oculus-iridis</md:name>
+<md:shortName>C. oculus-iridis</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341484</md:URI>
+<md:term endOffset="27" fragment="1" id="col36.ds11830896.param15497.term1051203" semanticURI="urn:lsid:marinespecies.org:taxname:341484" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus oculus-iridis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341484</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds11830896.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col36.ds11830896.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. oculus-iridis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" id="col37.ds11830897" source="data" type="string">
+<md:parameter id="col37.ds11830897.param13247">
+<md:name>Coscinodiscus radiatus</md:name>
+<md:shortName>C. radiatus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149158</md:URI>
+<md:term endOffset="22" fragment="1" id="col37.ds11830897.param13247.term1129857" semanticURI="urn:lsid:marinespecies.org:taxname:149158" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus radiatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149158</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds11830897.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col37.ds11830897.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. radiatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" id="col38.ds11830898" source="data" type="string">
+<md:parameter id="col38.ds11830898.param36153">
+<md:name>Coscinodiscus reniformis</md:name>
+<md:shortName>C. reniformis</md:shortName>
+<md:term endOffset="24" fragment="1" id="col38.ds11830898.param36153.term1049948" semanticURI="urn:lsid:marinespecies.org:taxname:649543" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus reniformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=649543</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds11830898.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col38.ds11830898.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. reniformis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" id="col39.ds11830899" source="data" type="string">
+<md:parameter id="col39.ds11830899.param36223">
+<md:name>Cymatosira lorenziana</md:name>
+<md:shortName>C. lorenziana</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=179688</md:URI>
+<md:term endOffset="21" fragment="1" id="col39.ds11830899.param36223.term1049507" semanticURI="urn:lsid:marinespecies.org:taxname:179688" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cymatosira lorenziana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=179688</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds11830899.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col39.ds11830899.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>C. lorenziana</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" id="col40.ds11830900" source="data" type="string">
+<md:parameter id="col40.ds11830900.param13270">
+<md:name>Delphineis surirella</md:name>
+<md:shortName>D. surirella</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149180</md:URI>
+<md:term endOffset="20" fragment="1" id="col40.ds11830900.param13270.term1049939" semanticURI="urn:lsid:marinespecies.org:taxname:149180" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Delphineis surirella</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149180</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds11830900.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col40.ds11830900.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>D. surirella</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" id="col41.ds11830901" source="data" type="string">
+<md:parameter id="col41.ds11830901.param28430">
+<md:name>Denticulopsis spp.</md:name>
+<md:shortName>Denticulopsis spp.</md:shortName>
+<md:term endOffset="13" fragment="1" id="col41.ds11830901.param28430.term1049509" semanticURI="urn:lsid:marinespecies.org:taxname:573454" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Denticulopsis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=573454</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds11830901.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col41.ds11830901.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Denticulopsis spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" id="col42.ds11830902" source="data" type="string">
+<md:parameter id="col42.ds11830902.param32109">
+<md:name>Diploneis bombus</md:name>
+<md:shortName>D. bombus</md:shortName>
+<md:term endOffset="16" fragment="1" id="col42.ds11830902.param32109.term1049952" semanticURI="urn:lsid:marinespecies.org:taxname:149194" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Diploneis bombus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149194</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds11830902.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col42.ds11830902.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>D. bombus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" id="col43.ds11830903" source="data" type="string">
+<md:parameter id="col43.ds11830903.param32110">
+<md:name>Diploneis crabro</md:name>
+<md:shortName>D. crabro</md:shortName>
+<md:term endOffset="16" fragment="1" id="col43.ds11830903.param32110.term1049797" semanticURI="urn:lsid:marinespecies.org:taxname:149396" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Diploneis crabro</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149396</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds11830903.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col43.ds11830903.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>D. crabro</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" id="col44.ds11830904" source="data" type="string">
+<md:parameter id="col44.ds11830904.param36305">
+<md:name>Diploneis subovalis</md:name>
+<md:shortName>D. subovalis</md:shortName>
+<md:term endOffset="19" fragment="1" id="col44.ds11830904.param36305.term1051857" semanticURI="urn:lsid:marinespecies.org:taxname:179980" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Diploneis subovalis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=179980</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds11830904.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col44.ds11830904.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>D. subovalis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" id="col45.ds11830905" source="data" type="string">
+<md:parameter id="col45.ds11830905.param15502">
+<md:name>Diploneis spp.</md:name>
+<md:shortName>Diploneis spp.</md:shortName>
+<md:term endOffset="9" fragment="1" id="col45.ds11830905.param15502.term1049340" semanticURI="urn:lsid:marinespecies.org:taxname:149018" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Diploneis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149018</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds11830905.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col45.ds11830905.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Diploneis spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" id="col46.ds11830906" source="data" type="string">
+<md:parameter id="col46.ds11830906.param48898">
+<md:name>Ditylum brightwellii</md:name>
+<md:shortName>D. brightwellii</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149023</md:URI>
+<md:term endOffset="20" fragment="1" id="col46.ds11830906.param48898.term1049574" semanticURI="urn:lsid:marinespecies.org:taxname:149023" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ditylum brightwellii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149023</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds11830906.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col46.ds11830906.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>D. brightwellii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" id="col47.ds11830907" source="data" type="string">
+<md:parameter id="col47.ds11830907.param13286">
+<md:name>Ethmodiscus rex</md:name>
+<md:shortName>E. rex</md:shortName>
+<md:term endOffset="15" fragment="1" id="col47.ds11830907.param13286.term1051724" semanticURI="urn:lsid:marinespecies.org:taxname:573463" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ethmodiscus rex</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=573463</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds11830907.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col47.ds11830907.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:comment>frags.</md:comment>
+<md:caption>E. rex</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" id="col48.ds11830908" source="data" type="string">
+<md:parameter id="col48.ds11830908.param13292">
+<md:name>Fragilariopsis doliolus</md:name>
+<md:shortName>F. doliolus</md:shortName>
+<md:term endOffset="23" fragment="1" id="col48.ds11830908.param13292.term1050085" semanticURI="urn:lsid:marinespecies.org:taxname:366281" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fragilariopsis doliolus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=366281</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds11830908.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col48.ds11830908.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>F. doliolus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" id="col49.ds11830909" source="data" type="string">
+<md:parameter id="col49.ds11830909.param46647">
+<md:name>Grammatophora spp.</md:name>
+<md:shortName>Grammatophora spp.</md:shortName>
+<md:term endOffset="13" fragment="1" id="col49.ds11830909.param46647.term1049381" semanticURI="urn:lsid:marinespecies.org:taxname:149335" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Grammatophora</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149335</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds11830909.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col49.ds11830909.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Grammatophora spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" id="col50.ds11830910" source="data" type="string">
+<md:parameter id="col50.ds11830910.param36404">
+<md:name>Hemiaulus hauckii</md:name>
+<md:shortName>H. hauckii</md:shortName>
+<md:term endOffset="17" fragment="1" id="col50.ds11830910.param36404.term1049598" semanticURI="urn:lsid:marinespecies.org:taxname:163249" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Hemiaulus hauckii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=163249</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds11830910.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col50.ds11830910.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>H. hauckii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" id="col51.ds11830911" source="data" type="string">
+<md:parameter id="col51.ds11830911.param13329">
+<md:name>Hemidiscus cuneiformis</md:name>
+<md:shortName>H. cuneiformis</md:shortName>
+<md:term endOffset="22" fragment="1" id="col51.ds11830911.param13329.term1050293" semanticURI="urn:lsid:marinespecies.org:taxname:180367" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Hemidiscus cuneiformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=180367</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col51.ds11830911.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col51.ds11830911.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>H. cuneiformis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" id="col52.ds11830912" source="data" type="string">
+<md:parameter id="col52.ds11830912.param119456">
+<md:name>Navicula lyroides</md:name>
+<md:shortName>N. lyroides</md:shortName>
+<md:term endOffset="17" fragment="1" id="col52.ds11830912.param119456.term1051718" semanticURI="urn:lsid:marinespecies.org:taxname:180648" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Navicula lyroides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=180648</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds11830912.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col52.ds11830912.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>N. lyroides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" id="col53.ds11830913" source="data" type="string">
+<md:parameter id="col53.ds11830913.param15525">
+<md:name>Navicula spp.</md:name>
+<md:shortName>Navicula spp.</md:shortName>
+<md:term endOffset="8" fragment="1" id="col53.ds11830913.param15525.term1049198" semanticURI="urn:lsid:marinespecies.org:taxname:149142" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Navicula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149142</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds11830913.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col53.ds11830913.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Navicula spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" id="col54.ds11830914" source="data" type="string">
+<md:parameter id="col54.ds11830914.param13379">
+<md:name>Nitzschia panduriformis</md:name>
+<md:shortName>N. panduriformis</md:shortName>
+<md:term endOffset="23" fragment="1" id="col54.ds11830914.param13379.term1049640" semanticURI="urn:lsid:marinespecies.org:taxname:149582" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia panduriformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149582</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds11830914.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col54.ds11830914.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>N. panduriformis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" id="col55.ds11830915" source="data" type="string">
+<md:parameter id="col55.ds11830915.param36584">
+<md:name>Nitzschia sicula</md:name>
+<md:shortName>N. sicula</md:shortName>
+<md:term endOffset="16" fragment="1" id="col55.ds11830915.param36584.term1049331" semanticURI="urn:lsid:marinespecies.org:taxname:341379" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia sicula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341379</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds11830915.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col55.ds11830915.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:comment>var.</md:comment>
+<md:caption>N. sicula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" id="col56.ds11830916" source="data" type="string">
+<md:parameter id="col56.ds11830916.param13365">
+<md:name>Nitzschia fossilis</md:name>
+<md:shortName>N. fossilis</md:shortName>
+<md:term endOffset="18" fragment="1" id="col56.ds11830916.param13365.term1050429" semanticURI="urn:lsid:marinespecies.org:taxname:626684" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia fossilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=626684</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds11830916.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col56.ds11830916.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>N. fossilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" id="col57.ds11830917" source="data" type="string">
+<md:parameter id="col57.ds11830917.param13375">
+<md:name>Nitzschia marina</md:name>
+<md:shortName>N. marina</md:shortName>
+<md:term endOffset="16" fragment="1" id="col57.ds11830917.param13375.term1050071" semanticURI="urn:lsid:marinespecies.org:taxname:418205" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia marina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418205</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col57.ds11830917.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col57.ds11830917.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>N. marina</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" id="col58.ds11830918" source="data" type="string">
+<md:parameter id="col58.ds11830918.param13387">
+<md:name>Nitzschia reinholdii</md:name>
+<md:shortName>N. reinholdii</md:shortName>
+</md:parameter>
+<md:method id="col58.ds11830918.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col58.ds11830918.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>N. reinholdii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" id="col59.ds11830919" source="data" type="string">
+<md:parameter id="col59.ds11830919.param13394">
+<md:name>Odontella aurita</md:name>
+<md:shortName>O. aurita</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149050</md:URI>
+<md:term endOffset="16" fragment="1" id="col59.ds11830919.param13394.term1049436" semanticURI="urn:lsid:marinespecies.org:taxname:149050" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Odontella aurita</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149050</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col59.ds11830919.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col59.ds11830919.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>O. aurita</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" id="col60.ds11830920" source="data" type="string">
+<md:parameter id="col60.ds11830920.param119457">
+<md:name>Opephora spp.</md:name>
+<md:shortName>Opephora spp.</md:shortName>
+<md:term endOffset="8" fragment="1" id="col60.ds11830920.param119457.term1049813" semanticURI="urn:lsid:marinespecies.org:taxname:149358" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Opephora</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149358</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col60.ds11830920.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col60.ds11830920.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Opephora spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" id="col61.ds11830921" source="data" type="string">
+<md:parameter id="col61.ds11830921.param13396">
+<md:name>Paralia sulcata</md:name>
+<md:shortName>P. sulcata</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149055</md:URI>
+<md:term endOffset="15" fragment="1" id="col61.ds11830921.param13396.term1049390" semanticURI="urn:lsid:marinespecies.org:taxname:149055" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Paralia sulcata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149055</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col61.ds11830921.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col61.ds11830921.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>P. sulcata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" id="col62.ds11830922" source="data" type="string">
+<md:parameter id="col62.ds11830922.param113652">
+<md:name>Pinnularia spp.</md:name>
+<md:shortName>Pinnularia spp.</md:shortName>
+<md:term endOffset="10" fragment="1" id="col62.ds11830922.param113652.term1049265" semanticURI="urn:lsid:marinespecies.org:taxname:149208" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pinnularia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149208</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col62.ds11830922.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col62.ds11830922.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Pinnularia spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" id="col63.ds11830923" source="data" type="string">
+<md:parameter id="col63.ds11830923.param119458">
+<md:name>Plagiogramma spp.</md:name>
+<md:shortName>Plagiogramma spp.</md:shortName>
+<md:term endOffset="12" fragment="1" id="col63.ds11830923.param119458.term1049524" semanticURI="urn:lsid:marinespecies.org:taxname:149314" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Plagiogramma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149314</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col63.ds11830923.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col63.ds11830923.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Plagiogramma spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" id="col64.ds11830924" source="data" type="string">
+<md:parameter id="col64.ds11830924.param15533">
+<md:name>Pleurosigma spp.</md:name>
+<md:shortName>Pleurosigma spp.</md:shortName>
+<md:term endOffset="11" fragment="1" id="col64.ds11830924.param15533.term1049897" semanticURI="urn:lsid:marinespecies.org:taxname:149181" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurosigma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149181</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col64.ds11830924.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col64.ds11830924.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Pleurosigma spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" id="col65.ds11830925" source="data" type="string">
+<md:parameter id="col65.ds11830925.param32134">
+<md:name>Podosira stelliger</md:name>
+<md:shortName>P. stelliger</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149060</md:URI>
+<md:term endOffset="18" fragment="1" id="col65.ds11830925.param32134.term1050083" semanticURI="urn:lsid:marinespecies.org:taxname:345506" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Podosira stelliger</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345506</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col65.ds11830925.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col65.ds11830925.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>P. stelliger</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" id="col66.ds11830926" source="data" type="string">
+<md:parameter id="col66.ds11830926.param46696">
+<md:name>Porosira denticulata</md:name>
+<md:shortName>P. denticulata</md:shortName>
+</md:parameter>
+<md:method id="col66.ds11830926.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col66.ds11830926.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>P. denticulata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" id="col67.ds11830927" source="data" type="string">
+<md:parameter id="col67.ds11830927.param100312">
+<md:name>Pseudo-nitzschia spp.</md:name>
+<md:shortName>Pseudo-nitzschia spp.</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149151</md:URI>
+<md:term endOffset="16" fragment="1" id="col67.ds11830927.param100312.term1049332" semanticURI="urn:lsid:marinespecies.org:taxname:149151" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pseudo-nitzschia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149151</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col67.ds11830927.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col67.ds11830927.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Pseudo-nitzschia spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" id="col68.ds11830928" source="data" type="string">
+<md:parameter id="col68.ds11830928.param46702">
+<md:name>Pseudosolenia calcar-avis</md:name>
+<md:shortName>P. calcar-avis</md:shortName>
+<md:term endOffset="25" fragment="1" id="col68.ds11830928.param46702.term1049345" semanticURI="urn:lsid:marinespecies.org:taxname:163344" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pseudosolenia calcar-avis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=163344</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col68.ds11830928.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col68.ds11830928.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>P. calcar-avis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" id="col69.ds11830929" source="data" type="string">
+<md:parameter id="col69.ds11830929.param119459">
+<md:name>Pyxidicula spp.</md:name>
+<md:shortName>Pyxidicula spp.</md:shortName>
+<md:term endOffset="10" fragment="1" id="col69.ds11830929.param119459.term1049684" semanticURI="urn:lsid:marinespecies.org:taxname:136754" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pyxidicula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=136754</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col69.ds11830929.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col69.ds11830929.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:comment>frags.</md:comment>
+<md:caption>Pyxidicula spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" id="col70.ds11830930" source="data" type="string">
+<md:parameter id="col70.ds11830930.param36702">
+<md:name>Rhaphoneis amphiceros</md:name>
+<md:shortName>R. amphiceros</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149066</md:URI>
+<md:term endOffset="21" fragment="1" id="col70.ds11830930.param36702.term1049882" semanticURI="urn:lsid:marinespecies.org:taxname:149066" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhaphoneis amphiceros</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149066</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col70.ds11830930.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col70.ds11830930.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>R. amphiceros</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" id="col71.ds11830931" source="data" type="string">
+<md:parameter id="col71.ds11830931.param36737">
+<md:name>Rhizosolenia curvirostris</md:name>
+<md:shortName>R. curvirostris</md:shortName>
+<md:term endOffset="25" fragment="1" id="col71.ds11830931.param36737.term1050657" semanticURI="urn:lsid:marinespecies.org:taxname:657985" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia curvirostris</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=657985</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col71.ds11830931.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col71.ds11830931.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>R. curvirostris</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" id="col72.ds11830932" source="data" type="string">
+<md:parameter id="col72.ds11830932.param28438">
+<md:name>Rhizosolenia spp.</md:name>
+<md:shortName>Rhizosolenia spp.</md:shortName>
+<md:term endOffset="12" fragment="1" id="col72.ds11830932.param28438.term1049348" semanticURI="urn:lsid:marinespecies.org:taxname:707645" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=707645</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col72.ds11830932.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col72.ds11830932.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Rhizosolenia spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="73" id="col73.ds11830933" source="data" type="string">
+<md:parameter id="col73.ds11830933.param36775">
+<md:name>Roperia tesselata</md:name>
+<md:shortName>R. tesselata</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149105</md:URI>
+<md:term endOffset="17" fragment="1" id="col73.ds11830933.param36775.term1049827" semanticURI="urn:lsid:marinespecies.org:taxname:149105" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Roperia tesselata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149105</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col73.ds11830933.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col73.ds11830933.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>R. tesselata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="74" id="col74.ds11830934" source="data" type="string">
+<md:parameter id="col74.ds11830934.param13480">
+<md:name>Stellarima stellaris</md:name>
+<md:shortName>S. stellaris</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149653</md:URI>
+<md:term endOffset="20" fragment="1" id="col74.ds11830934.param13480.term1050324" semanticURI="urn:lsid:marinespecies.org:taxname:149653" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stellarima stellaris</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149653</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col74.ds11830934.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col74.ds11830934.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>S. stellaris</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="75" id="col75.ds11830935" source="data" type="string">
+<md:parameter id="col75.ds11830935.param28441">
+<md:name>Stephanopyxis turris</md:name>
+<md:shortName>S. turris</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149631</md:URI>
+<md:term endOffset="20" fragment="1" id="col75.ds11830935.param28441.term1049727" semanticURI="urn:lsid:marinespecies.org:taxname:149631" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stephanopyxis turris</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149631</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col75.ds11830935.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col75.ds11830935.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>S. turris</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="76" id="col76.ds11830936" source="data" type="string">
+<md:parameter id="col76.ds11830936.param20618">
+<md:name>Stephanopyxis spp.</md:name>
+<md:shortName>Stephanopyxis spp.</md:shortName>
+<md:term endOffset="13" fragment="1" id="col76.ds11830936.param20618.term1050464" semanticURI="urn:lsid:marinespecies.org:taxname:149630" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stephanopyxis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149630</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col76.ds11830936.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col76.ds11830936.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Stephanopyxis spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="77" id="col77.ds11830937" source="data" type="string">
+<md:parameter id="col77.ds11830937.param88501">
+<md:name>Surirella spp.</md:name>
+<md:shortName>Surirella spp.</md:shortName>
+<md:term endOffset="9" fragment="1" id="col77.ds11830937.param88501.term1049314" semanticURI="urn:lsid:marinespecies.org:taxname:149084" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Surirella</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149084</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col77.ds11830937.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col77.ds11830937.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Surirella spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="78" id="col78.ds11830938" source="data" type="string">
+<md:parameter id="col78.ds11830938.param13488">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:shortName>T. nitzschioides</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+<md:term endOffset="27" fragment="1" id="col78.ds11830938.param13488.term1049933" semanticURI="urn:lsid:marinespecies.org:taxname:149093" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col78.ds11830938.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col78.ds11830938.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. nitzschioides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="79" id="col79.ds11830939" source="data" type="string">
+<md:parameter id="col79.ds11830939.param46764">
+<md:name>Thalassiosira anguste-lineata</md:name>
+<md:shortName>T. anguste-lineata</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148914</md:URI>
+<md:term endOffset="29" fragment="1" id="col79.ds11830939.param46764.term1049746" semanticURI="urn:lsid:marinespecies.org:taxname:148914" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira anguste-lineata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148914</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col79.ds11830939.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col79.ds11830939.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. anguste-lineata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="80" id="col80.ds11830940" source="data" type="string">
+<md:parameter id="col80.ds11830940.param13498">
+<md:name>Thalassiosira convexa</md:name>
+<md:shortName>T. convexa</md:shortName>
+<md:term endOffset="21" fragment="1" id="col80.ds11830940.param13498.term1049894" semanticURI="urn:lsid:marinespecies.org:taxname:704850" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira convexa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=704850</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col80.ds11830940.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col80.ds11830940.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. convexa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="81" id="col81.ds11830941" source="data" type="string">
+<md:parameter id="col81.ds11830941.param15566">
+<md:name>Thalassiosira eccentrica</md:name>
+<md:shortName>T. eccentrica</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148922</md:URI>
+<md:term endOffset="24" fragment="1" id="col81.ds11830941.param15566.term1049615" semanticURI="urn:lsid:marinespecies.org:taxname:148922" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira eccentrica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148922</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col81.ds11830941.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col81.ds11830941.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. eccentrica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="82" id="col82.ds11830942" source="data" type="string">
+<md:parameter id="col82.ds11830942.param119460">
+<md:name>Thalassiosira cf. ferelineata</md:name>
+<md:shortName>T. cf. ferelineata</md:shortName>
+<md:term endOffset="29" fragment="1" id="col82.ds11830942.param119460.term1050227" semanticURI="urn:lsid:marinespecies.org:taxname:341511" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira ferelineata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341511</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col82.ds11830942.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col82.ds11830942.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. cf. ferelineata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="83" id="col83.ds11830943" source="data" type="string">
+<md:parameter id="col83.ds11830943.param13518">
+<md:name>Thalassiosira leptopus</md:name>
+<md:shortName>T. leptopus</md:shortName>
+<md:term endOffset="22" fragment="1" id="col83.ds11830943.param13518.term1050880" semanticURI="urn:lsid:marinespecies.org:taxname:149103" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira leptopus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149103</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col83.ds11830943.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col83.ds11830943.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. leptopus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="84" id="col84.ds11830944" source="data" type="string">
+<md:parameter id="col84.ds11830944.param13519">
+<md:name>Thalassiosira lineata</md:name>
+<md:shortName>T. lineata</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345546</md:URI>
+<md:term endOffset="21" fragment="1" id="col84.ds11830944.param13519.term1050881" semanticURI="urn:lsid:marinespecies.org:taxname:345546" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira lineata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345546</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col84.ds11830944.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col84.ds11830944.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. lineata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="85" id="col85.ds11830945" source="data" type="string">
+<md:parameter id="col85.ds11830945.param13531">
+<md:name>Thalassiosira nordenskioeldii</md:name>
+<md:shortName>T. nordenskioeldii</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148931</md:URI>
+<md:term endOffset="29" fragment="1" id="col85.ds11830945.param13531.term1049402" semanticURI="urn:lsid:marinespecies.org:taxname:148931" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira nordenskioeldii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148931</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col85.ds11830945.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col85.ds11830945.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. nordenskioeldii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="86" id="col86.ds11830946" source="data" type="string">
+<md:parameter id="col86.ds11830946.param13532">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:shortName>T. oestrupii</md:shortName>
+<md:term endOffset="23" fragment="1" id="col86.ds11830946.param13532.term1050098" semanticURI="urn:lsid:marinespecies.org:taxname:156691" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156691</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col86.ds11830946.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col86.ds11830946.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. oestrupii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="87" id="col87.ds11830947" source="data" type="string">
+<md:parameter id="col87.ds11830947.param13535">
+<md:name>Thalassiosira pacifica</md:name>
+<md:shortName>T. pacifica</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148932</md:URI>
+<md:term endOffset="22" fragment="1" id="col87.ds11830947.param13535.term1049898" semanticURI="urn:lsid:marinespecies.org:taxname:148932" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira pacifica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148932</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col87.ds11830947.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col87.ds11830947.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. pacifica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="88" id="col88.ds11830948" source="data" type="string">
+<md:parameter id="col88.ds11830948.param13536">
+<md:name>Thalassiosira plicata</md:name>
+<md:shortName>T. plicata</md:shortName>
+<md:term endOffset="21" fragment="1" id="col88.ds11830948.param13536.term1049529" semanticURI="urn:lsid:marinespecies.org:taxname:658246" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira plicata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=658246</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col88.ds11830948.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col88.ds11830948.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>T. plicata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="89" id="col89.ds11830949" source="data" type="string">
+<md:parameter id="col89.ds11830949.param119461">
+<md:name>Trachyneis spp.</md:name>
+<md:shortName>Trachyneis spp.</md:shortName>
+<md:term endOffset="10" fragment="1" id="col89.ds11830949.param119461.term1050398" semanticURI="urn:lsid:marinespecies.org:taxname:149146" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Trachyneis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149146</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col89.ds11830949.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col89.ds11830949.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Trachyneis spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="90" id="col90.ds11830950" source="data" type="string">
+<md:parameter id="col90.ds11830950.param15583">
+<md:name>Triceratium spp.</md:name>
+<md:shortName>Triceratium spp.</md:shortName>
+<md:term endOffset="11" fragment="1" id="col90.ds11830950.param15583.term1049840" semanticURI="urn:lsid:marinespecies.org:taxname:149154" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Triceratium</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149154</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col90.ds11830950.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col90.ds11830950.pi22443">
+<md:lastName>Winter</md:lastName>
+<md:firstName>Diane M</md:firstName>
+<md:eMail>dwinter1@juno.com</md:eMail>
+</md:PI>
+<md:caption>Triceratium spp.</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22443</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10403</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375725</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82502</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method565</md:techKeyword>
+<md:techKeyword type="autoGenerated">param100312</md:techKeyword>
+<md:techKeyword type="autoGenerated">param113652</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119453</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119454</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119455</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119456</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119457</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119458</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119459</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119460</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119461</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13151</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13160</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13168</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13175</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13180</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13182</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13183</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13190</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13195</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13245</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13247</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13270</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13286</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13292</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13329</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13365</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13375</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13387</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13394</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13396</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13480</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13488</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13498</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13518</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13519</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13531</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13532</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13535</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13536</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15492</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15493</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15497</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15500</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15502</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15525</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15533</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15566</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15583</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20618</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21274</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28424</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28427</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28430</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28438</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28441</md:techKeyword>
+<md:techKeyword type="autoGenerated">param29268</md:techKeyword>
+<md:techKeyword type="autoGenerated">param32109</md:techKeyword>
+<md:techKeyword type="autoGenerated">param32110</md:techKeyword>
+<md:techKeyword type="autoGenerated">param32134</md:techKeyword>
+<md:techKeyword type="autoGenerated">param35855</md:techKeyword>
+<md:techKeyword type="autoGenerated">param35915</md:techKeyword>
+<md:techKeyword type="autoGenerated">param35934</md:techKeyword>
+<md:techKeyword type="autoGenerated">param35959</md:techKeyword>
+<md:techKeyword type="autoGenerated">param35966</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36041</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36130</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36153</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36223</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36305</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36404</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36584</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36702</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36737</md:techKeyword>
+<md:techKeyword type="autoGenerated">param36775</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46559</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46564</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46587</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46591</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46595</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46647</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46696</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46702</md:techKeyword>
+<md:techKeyword type="autoGenerated">param46764</md:techKeyword>
+<md:techKeyword type="autoGenerated">param48898</md:techKeyword>
+<md:techKeyword type="autoGenerated">param48985</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84808</md:techKeyword>
+<md:techKeyword type="autoGenerated">param88501</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi22443</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref37051</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049198</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049265</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049314</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049331</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049332</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049340</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049345</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049348</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049355</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049364</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049381</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049390</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049402</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049405</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049422</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049433</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049436</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049445</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049478</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049480</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049503</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049507</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049509</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049524</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049529</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049574</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049598</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049615</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049640</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049684</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049727</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049746</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049788</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049813</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049827</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049840</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049852</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049854</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049882</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049894</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049897</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049898</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049912</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049933</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049939</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049944</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049948</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049952</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050043</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050071</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050083</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050085</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050098</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050224</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050227</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050235</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050265</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050267</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050270</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050272</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050293</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050324</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050340</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050410</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050429</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050464</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050657</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050874</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050880</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050881</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051032</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051203</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051409</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051547</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051718</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051724</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051857</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1129849</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1129857</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:17:58Z"/>
+<md:entry key="lastModified" value="2016-07-08T18:57:59"/>
+<md:entry key="filename" value="172-1063D-1H_diatoms"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-09-26T03:07:44"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

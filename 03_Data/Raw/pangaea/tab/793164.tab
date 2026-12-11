@@ -1,0 +1,39 @@
+/* DATA DESCRIPTION:
+Citation:	Murphy, Margaret G; Kennett, James P (1986): (Table 2) Age profiles at DSDP Site 90-593 and Holes 12-111, 29-277 and 90-592 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.793164, 
+	In supplement to: Murphy, MG; Kennett, JP (1986): Development of latitudinal thermal gradients during the Oligocene: Oxygen-isotope evidence from the Southwest Pacific. In: Kennett, JP; von der Borch, CC; et al. (eds.), Initial Reports of the Deep Sea Drilling Project, Washington (U.S. Govt. Printing Office), 90, 1347-1360, https://doi.org/10.2973/dsdp.proc.90.140.1986
+Project(s):	Deep Sea Drilling Project (DSDP) (URI: https://www.deepseadrilling.org/)
+Coverage:	MEDIAN LATITUDE: -23.857300 * MEDIAN LONGITUDE: -163.877000 * SOUTH-BOUND LATITUDE: -52.223800 * WEST-BOUND LONGITUDE: 165.442200 * NORTH-BOUND LATITUDE: 50.426200 * EAST-BOUND LONGITUDE: -46.367500
+	DATE/TIME START: 1970-06-25T00:00:00 * DATE/TIME END: 1982-12-28T00:00:00
+	MINIMUM DEPTH, sediment/rock: 4.50 m * MAXIMUM DEPTH, sediment/rock: 542.01 m
+Event(s):	12-111 * LATITUDE: 50.426200 * LONGITUDE: -46.367500 * DATE/TIME: 1970-06-25T00:00:00 * ELEVATION: -1797.0 m * PENETRATION: 250 m * RECOVERY: 15.9 m * LOCATION: North Atlantic/KNOLL * CAMPAIGN: Leg12 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 7 cores; 48 m cored; 0 m drilled; 33.2 % recovery
+	29-277 * LATITUDE: -52.223800 * LONGITUDE: 166.191300 * DATE/TIME: 1973-03-11T00:00:00 * ELEVATION: -1214.0 m * PENETRATION: 472.5 m * RECOVERY: 253.4 m * LOCATION: Antarctic Ocean/PLATEAU * CAMPAIGN: Leg29 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 45 cores; 425 m cored; 0 m drilled; 59.6 % recovery
+	90-592 * LATITUDE: -36.473300 * LONGITUDE: 165.442200 * DATE/TIME: 1982-12-25T00:00:00 * ELEVATION: -1088.0 m * PENETRATION: 388.5 m * RECOVERY: 342.8 m * LOCATION: South Pacific/Tasman Sea/CONT RISE * CAMPAIGN: Leg90 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 40 cores; 378.9 m cored; 9.6 m drilled; 90.5 % recovery
+	90-593 * LATITUDE: -40.507800 * LONGITUDE: 167.674500 * DATE/TIME: 1982-12-28T00:00:00 * ELEVATION: -1068.0 m * PENETRATION: 571.5 m * RECOVERY: 469.5 m * LOCATION: South Pacific/Tasman Sea/PLATEAU * CAMPAIGN: Leg90 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery
+	90-593A * LATITUDE: -40.507800 * LONGITUDE: 167.674500 * DATE/TIME: 1982-12-28T00:00:00 * ELEVATION: -1068.0 m * PENETRATION: 496.8 m * RECOVERY: 227.7 m * LOCATION: South Pacific/Tasman Sea/PLATEAU * CAMPAIGN: Leg90 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 27 cores; 257.3 m cored; 0 m drilled; 88.5 % recovery
+Parameter(s):	Event label (Event)
+	Latitude of event (Latitude)
+	Longitude of event (Longitude)
+	Elevation of event [m] (Elevation)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * COMMENT: mbsf
+	AGE [ka BP] (Age) * GEOCODE
+	Boundary description (Bound descr) * PI: Murphy, Margaret G
+	Ageprofile Datum Description (Ageprof dat des) * PI: Murphy, Margaret G * COMMENT: LAD = last appearance datum, B = bottom
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	17 data points
+*/
+Event	Latitude	Longitude	Elevation [m]	Depth sed [m]	Age [ka BP]	Bound descr	Ageprof dat des
+90-593	-40.5078	167.6745	-1068	471.70	23700	Oligocene/Miocene boundary	NN1/NP23/25
+90-593A	-40.5078	167.6745	-1068	460.00	23700		NN1/NP23/25
+12-111	50.4262	-46.3675	-1797	4.50	30000		LAD Chiloguembelina cubensis
+90-593	-40.5078	167.6745	-1068	475.00	30000		LAD Chiloguembelina cubensis
+90-593A	-40.5078	167.6745	-1068	463.20	30000		LAD Chiloguembelina cubensis
+29-277	-52.2238	166.1913	-1214	82.05	32000		LAD Globigerina angiporoides ss
+90-593	-40.5078	167.6745	-1068	489.90	32000		LAD Globigerina angiporoides ss
+29-277	-52.2238	166.1913	-1214	171.00			End of oxygen isotope shift in benthic foraminiferal records following the Eocene/Oligocene Boundary
+90-593	-40.5078	167.6745	-1068	539.90			End of oxygen isotope shift in benthic foraminiferal records following the Eocene/Oligocene Boundary
+90-592	-36.4733	165.4422	-1088	321.60			End of oxygen isotope shift in benthic foraminiferal records following the Eocene/Oligocene Boundary
+29-277	-52.2238	166.1913	-1214	189.60	37000		LAD Globigerinatheka index
+90-593	-40.5078	167.6745	-1068	542.01	37000	Eocene/Oligocene boundary	LAD Globigerinatheka index
+90-592	-36.4733	165.4422	-1088	333.05	37000		LAD Globigerinatheka index
+12-111	50.4262	-46.3675	-1797	264.00	39800		B. Chiasmolithus oamaruensis
+90-592	-36.4733	165.4422	-1088	347.60	39800		B. Chiasmolithus oamaruensis

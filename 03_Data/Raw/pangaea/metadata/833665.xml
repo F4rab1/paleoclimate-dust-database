@@ -1,0 +1,201 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset833665">
+<md:author id="dataset.author52091">
+<md:lastName>Kloster</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.kloster@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/michael-kloster.html</md:URI>
+<md:orcid>0000-0001-9244-4925</md:orcid>
+</md:author>
+<md:author id="dataset.author52092">
+<md:lastName>Kauer</md:lastName>
+<md:firstName>Gerhard</md:firstName>
+</md:author>
+<md:author id="dataset.author52090">
+<md:lastName>Beszteri</md:lastName>
+<md:firstName>Bánk</md:firstName>
+<md:eMail>bank.beszteri@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/bank-beszteri.html</md:URI>
+<md:orcid>0000-0002-6852-1588</md:orcid>
+</md:author>
+<md:year>2014</md:year>
+<md:title>Fragilariopsis kerguelensis images from sediment core PS1768-8</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst32" semanticURI="https://ror.org/032e6b942" type="institution">Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.833665</md:URI>
+<md:dateTime>2014-06-26T20:01:04</md:dateTime>
+<md:supplementTo id="ref64467">
+<md:author id="ref64467.author52091">
+<md:lastName>Kloster</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.kloster@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/michael-kloster.html</md:URI>
+<md:orcid>0000-0001-9244-4925</md:orcid>
+</md:author>
+<md:author id="ref64467.author52092">
+<md:lastName>Kauer</md:lastName>
+<md:firstName>Gerhard</md:firstName>
+</md:author>
+<md:author id="ref64467.author52090">
+<md:lastName>Beszteri</md:lastName>
+<md:firstName>Bánk</md:firstName>
+<md:eMail>bank.beszteri@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/bank-beszteri.html</md:URI>
+<md:orcid>0000-0002-6852-1588</md:orcid>
+</md:author>
+<md:year>2014</md:year>
+<md:title>SHERPA: an image segmentation and outline feature extraction tool for diatoms and other objects</md:title>
+<md:type id="ref64467.reftype1">journal article</md:type>
+<md:source id="ref64467.journal2356" relatedTermIds="33913,33918,33996" type="journal">BMC Bioinformatics</md:source>
+<md:volume>15(1)</md:volume>
+<md:URI>https://doi.org/10.1186/1471-2105-15-218</md:URI>
+<md:pages>218</md:pages>
+</md:supplementTo>
+</md:citation>
+<md:abstract>Background: Light microscopic analysis of diatom frustules is widely used both in basic and applied research, notably taxonomy, morphometrics, water quality monitoring and paleo-environmental studies. In these applications, usually large numbers of frustules need to be identified and / or measured. Although there is a need for automation in these applications, and image processing and analysis methods supporting these tasks have previously been developed, they did not become widespread in diatom analysis. While methodological reports for a wide variety of methods for image segmentation, diatom identification and feature extraction are available, no single implementation combining a subset of these into a readily applicable workflow accessible to diatomists exists.
+Results: The newly developed tool SHERPA offers a versatile image processing workflow focused on the identification and measurement of object outlines, handling all steps from image segmentation over object identification to feature extraction, and providing interactive functions for reviewing and revising results. Special attention was given to ease of use, applicability to a broad range of data and problems, and supporting high throughput analyses with minimal manual intervention.
+Conclusions: Tested with several diatom datasets from different sources and of various compositions, SHERPA proved its ability to successfully analyze large amounts of diatom micrographs depicting a broad range of species. SHERPA is unique in combining the following features: application of multiple segmentation methods and selection of the one giving the best result for each individual object; identification of shapes of interest based on outline matching against a template library; quality scoring and ranking of resulting outlines supporting quick quality checking; extraction of a wide range of outline shape descriptors widely used in diatom studies and elsewhere; minimizing the need for, but enabling manual quality control and corrections. Although primarily developed for analyzing images of diatom valves originating from automated microscopy, SHERPA can also be useful for other object detection, segmentation and outline-based identification problems.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>4.476</md:westBoundLongitude>
+<md:eastBoundLongitude>4.476</md:eastBoundLongitude>
+<md:southBoundLatitude>-52.593</md:southBoundLatitude>
+<md:northBoundLatitude>-52.593</md:northBoundLatitude>
+<md:meanLongitude>4.476</md:meanLongitude>
+<md:meanLatitude>-52.593</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1989-11-11T21:40:00</md:minDateTime>
+<md:maxDateTime>1989-11-11T21:40:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-3299.0</md:min>
+<md:max>-3299.0</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4201" type="National DFG">
+<md:label>SPP1158</md:label>
+<md:name>Priority Programme 1158 Antarctic Research with Comparable Investigations in Arctic Sea Ice Areas</md:name>
+<md:URI>https://gepris.dfg.de/project/5472008</md:URI>
+<md:institution id="project4201.inst480">
+<md:name>Fachbereich Biologie, Universität Rostock</md:name>
+<md:URI>http://www.uni-rostock.de</md:URI>
+<md:ROR>https://ror.org/03zdwsf69</md:ROR>
+</md:institution>
+</md:project>
+<md:award id="award5">
+<md:funder id="award5.funder20472" semanticURI="https://doi.org/10.13039/501100001659">
+<md:name>German Research Foundation</md:name>
+<md:optionalName>DFG</md:optionalName>
+<md:URI>http://www.dfg.de/en/</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100001659</md:crossrefFunderId>
+</md:funder>
+<md:number>5472008</md:number>
+<md:title>Priority Programme 1158 Antarctic Research with Comparable Investigations in Arctic Sea Ice Areas</md:title>
+<md:URI>https://gepris.dfg.de/project/5472008</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event1907" typeName="Generic Event">
+<md:label>PS1768-8</md:label>
+<md:optionalLabel>PS16/311</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS1768-stationcard.pdf</md:URI>
+<md:latitude>-52.593</md:latitude>
+<md:longitude>4.476</md:longitude>
+<md:location id="event1907.loc1.term20396">
+<md:name>Shona Ridge</md:name>
+</md:location>
+<md:elevation>-3299.0</md:elevation>
+<md:dateTime>1989-11-11T21:40:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event1907.campaign3383149" legacyId="event1907.campaign14" typeName="Generic Campaign">
+<md:label>ANT-VIII/3</md:label>
+<md:optionalLabel>PS16</md:optionalLabel>
+<md:location id="event1907.campaign3383149.loc1.term30188">
+<md:name>Cape Town, South Africa</md:name>
+</md:location>
+<md:dateTime>1989-11-02T00:00:00</md:dateTime>
+<md:location2 id="event1907.campaign3383149.loc2.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location2>
+<md:dateTime2>1989-11-30T00:00:00</md:dateTime2>
+<md:basis id="event1907.campaign3383149.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0074_1990</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19900002</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37200.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.2bd82f23-2ac6-4d76-8833-d735777b080c</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855917</md:attribute>
+<md:comment>Parasound journal of Polarstern Leg ANT-VIII/3  hdl:10013/epic.35737.d001</md:comment>
+</md:campaign>
+<md:basis id="event1907.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event1907.method11108">
+<md:name>Gravity corer (Kiel type)</md:name>
+<md:optionalName>SL</md:optionalName>
+<md:term id="event1907.method11108.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">8.96 m</md:attribute>
+<md:comment>10 core sections: 0-0.44, 0.44-1.06, 1.06-2.06, 2.06-3.06, 3.06-4.06, 4.06-5.04, 5.04-6.04, 6.04-7.04, 7.04-8.04, 8.04-8.96 m</md:comment>
+</md:event>
+<md:size unit="MBytes">98.3</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Extended focus depth light microscopic images of valves of the diatom Fragilariopsis kerguelensis from sediment core PS1768-8 at 20 cm depth. These images were used as a test data set for the diatom image analysis tool SHERPA (SHape Recognition, Processing and Analysis, http://www.awi.de/en/science/biosciences/polar-biological-oceanography/main-research-focus/hustedt-diatom-study-centre/sherpa.html).</md:comment>
+<md:keywords>
+<md:techKeyword type="autoGenerated">supplement</md:techKeyword>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author52090</md:techKeyword>
+<md:techKeyword type="autoGenerated">author52091</md:techKeyword>
+<md:techKeyword type="autoGenerated">author52092</md:techKeyword>
+<md:techKeyword type="autoGenerated">award5</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign14</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383149</md:techKeyword>
+<md:techKeyword type="autoGenerated">event1907</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20472</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst480</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal2356</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11108</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4201</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref64467</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20396</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term30188</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-06T14:32:43Z"/>
+<md:entry key="lastModified" value="2021-12-01T16:25:57"/>
+<md:entry key="mimeType" value="application/zip"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2014-07-25T03:02:25"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+<md:entry key="staticURL" value="https://hs.pangaea.de/Images/Cores/PS/PS16/PS1768-8_Fragilariopsis_kerguelensis/Images.zip"/>
+</md:technicalInfo>
+</md:MetaData>

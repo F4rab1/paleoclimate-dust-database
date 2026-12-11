@@ -1,0 +1,238 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset787341">
+<md:author id="dataset.author434">
+<md:lastName>Kyte</md:lastName>
+<md:firstName>Frank T</md:firstName>
+<md:eMail>kyte@igpp.ucla.edu</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>(Table T1) Iridium concentration in ODP Site 177-1090 sediments</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.787341</md:URI>
+<md:supplementTo id="ref22470">
+<md:author id="ref22470.author434">
+<md:lastName>Kyte</md:lastName>
+<md:firstName>Frank T</md:firstName>
+<md:eMail>kyte@igpp.ucla.edu</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>Identification of late Eocene impact deposits at ODP Site 1090</md:title>
+<md:type id="ref22470.reftype15">book chapter</md:type>
+<md:source>In: Gersonde, R; Hodell, DA; Blum, P (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>177</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.177.110.2001</md:URI>
+<md:pages>1-9</md:pages>
+</md:supplementTo>
+</md:citation>
+<md:abstract>Anomalous concentrations of Ir have been found in upper Eocene sediments from Ocean Drilling Program (ODP) Hole 1090B. Clear and dark-colored spherules that are believed to be microtektites and clinopyroxene-bearing microkrystites, respectively, were found in the samples with highest Ir. The peak Ir concentration in Sample 177-1090B-30X-5,105-106 (954 pg/g) and the net Ir fluence (14 ng/cm**2) at this site are higher than at most other localities except for Caribbean site RC9-58. The Ir anomaly and impact debris are probably correlative with similar deposits found at ODP Site 689 on the Maude Rise and at other localities around the world.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>8.8997</md:westBoundLongitude>
+<md:eastBoundLongitude>8.8997</md:eastBoundLongitude>
+<md:southBoundLatitude>-42.9137</md:southBoundLatitude>
+<md:northBoundLatitude>-42.9137</md:northBoundLatitude>
+<md:meanLongitude>8.8997</md:meanLongitude>
+<md:meanLatitude>-42.9137</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-12-26T15:22:00</md:minDateTime>
+<md:maxDateTime>1997-12-28T14:55:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>284.05</md:min>
+<md:max>292.94</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event89567" typeName="Generic Event">
+<md:label>177-1090B</md:label>
+<md:latitude>-42.9137</md:latitude>
+<md:longitude>8.8997</md:longitude>
+<md:location id="event89567.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3699.4</md:elevation>
+<md:dateTime>1997-12-26T15:22:00</md:dateTime>
+<md:dateTime2>1997-12-28T14:55:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event89567.campaign3383443" legacyId="event89567.campaign10578" typeName="Generic Campaign">
+<md:label>Leg177</md:label>
+<md:dateTime>1997-12-09T00:00:00</md:dateTime>
+<md:dateTime2>1998-02-07T00:00:00</md:dateTime2>
+<md:basis id="event89567.campaign3383443.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:responsible>Hodell, David A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.177.1999</md:attribute>
+</md:campaign>
+<md:basis id="event89567.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event89567.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event89567.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">397.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">373.23 m</md:attribute>
+<md:comment>43 cores; 397.5 m cored; 0 m drilled; 93.9 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">146</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Sediment depth is given in mcd.</md:comment>
+<md:matrixColumn col="0" id="col0.ds11822341" source="data" type="string">
+<md:parameter id="col0.ds11822341.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11822341.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11822341.pi434">
+<md:lastName>Kyte</md:lastName>
+<md:firstName>Frank T</md:firstName>
+<md:eMail>kyte@igpp.ucla.edu</md:eMail>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds1438571" source="geocode" type="numeric">
+<md:parameter id="col1.ds1438571.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1438571.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1438571.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1438571.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1438571.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0" id="col2.ds11822343" source="data" type="numeric">
+<md:parameter id="col2.ds11822343.param2204">
+<md:name>Iridium</md:name>
+<md:shortName>Ir</md:shortName>
+<md:unit>ng/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds11822343.param2204.term44258" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>iridium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds11822343.method190">
+<md:name>Element analysis, neutron activation (NAA)</md:name>
+<md:term id="col2.ds11822343.method190.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col2.ds11822343.method190.term2299468" semanticURI="SDN:L05::LAB01" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>elemental analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB01/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col2.ds11822343.pi434">
+<md:lastName>Kyte</md:lastName>
+<md:firstName>Frank T</md:firstName>
+<md:eMail>kyte@igpp.ucla.edu</md:eMail>
+</md:PI>
+<md:caption>Ir [ng/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds11822344" source="data" type="numeric">
+<md:parameter id="col3.ds11822344.param104835">
+<md:name>Iridium</md:name>
+<md:shortName>Ir</md:shortName>
+<md:unit>ng/cm**2</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds11822344.param104835.term44258" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>iridium</md:name>
+</md:term>
+<md:term id="col3.ds11822344.param104835.term43895" semanticURI="http://qudt.org/1.1/vocab/quantity#MassPerArea" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass per Area</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11822344.pi434">
+<md:lastName>Kyte</md:lastName>
+<md:firstName>Frank T</md:firstName>
+<md:eMail>kyte@igpp.ucla.edu</md:eMail>
+</md:PI>
+<md:comment>calculated only in peak region, assuming that background Ir is 50 pg/g and dry density is 0.46 g/cm**3</md:comment>
+<md:caption>Ir [ng/cm**2]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">supplement</md:techKeyword>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term33871" type="fromDatabase">deNBIchemical</md:techKeyword>
+<md:techKeyword type="autoGenerated">author434</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10578</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383443</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89567</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method190</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104835</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2204</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi434</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref22470</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term33871</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43895</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44258</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67625</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:37:58Z"/>
+<md:entry key="lastModified" value="2016-10-07T15:49:45"/>
+<md:entry key="filename" value="Kyte_2001"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-09-10T03:09:14"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

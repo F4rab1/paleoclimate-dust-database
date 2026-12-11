@@ -1,0 +1,135 @@
+/* DATA DESCRIPTION:
+Citation:	Geibert, Walter; Matthiessen, Jens; Stimac, Ingrid; Wollenburg, Jutta Erika; Stein, Ruediger (2020): Thorium and Uranium in sediment core PS1533-3 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.923054, 
+	In: Geibert, W et al. (2020): 230Th excess, U isotopes, elemental data together with microfossil data and their stable isotopes [dataset publication series]. PANGAEA, https://doi.org/10.1594/PANGAEA.914629
+Keyword(s):	230Th excess; Arctic Ocean; freshwater
+Related to:	Frank, Martin; Eisenhauer, Anton (1996): Radionuclides analysed on sediment core PS1533-3 from the Arctic Ocean [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.50830
+	Geibert, Walter; Matthiessen, Jens; Stimac, Ingrid; Wollenburg, Jutta Erika; Stein, Ruediger (2021): Glacial episodes of a freshwater Arctic Ocean covered by a thick ice shelf. Nature, https://doi.org/10.1038/s41586-021-03186-y
+	Spielhagen, Robert F; Baumann, Karl-Heinz; Erlenkeuser, Helmut; Nowaczyk, Norbert R; Nørgaard-Pedersen, Niels; Vogt, Christoph; Weiel, Dominik (2004): Arctic Ocean deep-sea record of Northern Eurasian ice sheet history. Quaternary Science Reviews, 23(11-13), 1455-1483, https://doi.org/10.1016/j.quascirev.2003.12.015
+	Spielhagen, Robert F; Baumann, Karl-Heinz; Erlenkeuser, Helmut; Nowaczyk, Norbert R; Nørgaard-Pedersen, Niels; Vogt, Christoph; Weiel, Dominik (2004): Sedimentology and age control parameter of core PS1533-3 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.206402
+Coverage:	LATITUDE: 82.031660 * LONGITUDE: 15.190830
+	DATE/TIME START: 1987-08-16T00:00:00 * DATE/TIME END: 1987-08-16T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.025 m * MAXIMUM DEPTH, sediment/rock: 4.825 m
+Event(s):	PS1533-3 (GIK21533-3 PS11/412) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1533-stationcard.pdf) * LATITUDE: 82.031660 * LONGITUDE: 15.190830 * DATE/TIME: 1987-08-16T00:00:00 * ELEVATION: -2026.0 m * PENETRATION: 7.5 m * RECOVERY: 4.87 m * LOCATION: Antarctic Ocean * CAMPAIGN: ARK-IV/3 (PS11) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 5 core sections: 0-1, 1-2, 2-3, 3-4, 4-4.87 m
+Comment:	This dataset merges information from five sources and adds newly calculated data. Original radionuclide data and sand content are taken from Frank and Eisenhauer 1996. The age scale and stable isotopes were taken from Spielhagen et al. 2004, with AGE [ka BP] being based on calibrated 14C ages and "Age dated [ka]" being a radiocarbon age with 402 years reservoir correction. From these data, 230Thex recalculated (230Th-234U), authigenic uranium (assuming 238U/232Th of 0.6), ingrowth of 230Th from authgenic uranium (using the Spielhagen et al. 2004 ages) and 230Thex noauth (corrected for ingrowth from authigenic uranium but not decay) were calculated.
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	AGE [ka BP] (Age) * GEOCODE * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: Spielhagen 2004 interpolated to mean depth for radionuclides
+	Depth, top/min [m] (Depth top) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Depth, bottom/max [m] (Depth bot) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Thorium-230 [dpm/g] (230Th) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Thorium-230, standard deviation [±] (230Th std dev) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 1 sigma uncertainty
+	Thorium-230 excess [dpm/g] (230Th xs) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: original 230Thxs data
+	Thorium-230 excess, standard deviation [±] (230Th xs std dev) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 1 sigma uncertainty
+	Thorium-232 [mg/kg] (232Th) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Thorium-232, standard deviation [±] (232Th std dev) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 1 sigma uncertainty
+	Uranium-234 [dpm/g] (234U) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Uranium-234, standard deviation [±] (234U std dev) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 1 sigma uncertainty
+	Uranium-234/Uranium-238 activity ratio ((234U/238U)) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Uranium-234/Uranium-238 activity ratio, standard deviation [±] ((234U/238U) std dev) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 1 sigma uncertainty
+	Sand [%] (Sand) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Uranium, authigenic [dpm/g] (U auth) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html)
+	Thorium-230 excess [dpm/g] (230Th xs) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 230Thxs calculated as 230Th-234U
+	Thorium-230 excess, standard deviation [±] (230Th xs std dev) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 1 sigma uncertainty
+	Thorium-230 [dpm/g] (230Th) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 230Th ingrowth from authigenic U
+	Thorium-230 excess [dpm/g] (230Th xs) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 230Thxs as column 17, but corrected for the contribution from 234U
+	Thorium-230 excess, standard deviation [±] (230Th xs std dev) * PI: Geibert, Walter (https://orcid.org/0000-0001-8646-2334, walter.geibert@awi.de, http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html) * COMMENT: 1 sigma uncertainty
+License:	Creative Commons Attribution 4.0 International (CC-BY-4.0) (URI: https://creativecommons.org/licenses/by/4.0/)
+Size:	1843 data points
+*/
+Depth sed [m]	Age [ka BP] (Spielhagen 2004 interpolated ...)	Depth top [m]	Depth bot [m]	230Th [dpm/g]	230Th std dev [±] (1 sigma uncertainty)	230Th xs [dpm/g] (original 230Thxs data)	230Th xs std dev [±] (1 sigma uncertainty)	232Th [mg/kg]	232Th std dev [±] (1 sigma uncertainty)	234U [dpm/g]	234U std dev [±] (1 sigma uncertainty)	(234U/238U)	(234U/238U) std dev [±] (1 sigma uncertainty)	Sand [%]	U auth [dpm/g]	230Th xs [dpm/g] (230Thxs calculated as 230Th-234U)	230Th xs std dev [±] (1 sigma uncertainty)	230Th [dpm/g] (230Th ingrowth from authigenic U)	230Th xs [dpm/g] (230Thxs as column 17, but cor...)	230Th xs std dev [±] (1 sigma uncertainty)
+0.025	1.65	0.00	0.05	7.31	0.19	5.66	0.30	9.37	0.44	1.64	0.12	0.84	0.06	3.0	0.3	5.67	0.22	0.00	5.67	0.23
+0.075	3.91	0.05	0.10	6.65	0.16	5.00	0.28	7.94	0.35	1.99	0.04	1.10	0.01	4.8	0.8	4.66	0.16	0.03	4.69	0.17
+0.125	5.96	0.10	0.15	6.19	0.18	4.54	0.29	10.20	0.45	1.62	0.13	0.81	0.06	4.6	0.1	4.57	0.22	0.01	4.58	0.22
+0.175	7.87	0.15	0.20	5.95	0.17	4.30	0.29	10.10	0.47	1.95	0.22	0.94	0.10	4.2	0.5	4.00	0.28	0.03	4.03	0.28
+0.225	9.82	0.20	0.25	6.70	0.14	5.05	0.27	12.70	0.39	1.87	0.12	0.99	0.06	3.8	0.0	4.83	0.18	0.00	4.83	0.18
+0.275	11.90	0.25	0.30	5.53	0.08	3.88	0.24	11.80	0.24	2.00	0.08	1.00	0.04	1.9	0.3	3.53	0.11	0.03	3.56	0.12
+0.325	13.75	0.30	0.35	5.73	0.10	4.08	0.25	31.10	0.45	1.77	0.07	0.92	0.03	17.8	-2.8	3.96	0.12	0.00	3.96	0.12
+0.375	14.89	0.35	0.40	2.36	0.10	0.71	0.25	9.66	0.40	1.87	0.13	0.97	0.07	17.7	0.5	0.49	0.16	0.06	0.55	0.18
+0.425	15.17	0.40	0.45	2.38	0.09	0.73	0.25	9.51	0.38	2.06	0.12	0.99	0.06	3.2	0.7	0.32	0.15	0.09	0.41	0.17
+0.475	16.31	0.45	0.50	2.65	0.10	1.00	0.25	10.10	0.38	2.35	0.20	0.87	0.07	2.9	0.9	0.30	0.22	0.12	0.42	0.25
+0.525	16.66	0.50	0.55	2.51	0.10	0.86	0.25	10.10	0.42	2.22	0.21	0.97	0.09	3.4	0.7	0.29	0.23	0.11	0.40	0.25
+0.575	17.55	0.55	0.60	2.53	0.07	0.88	0.24	10.80	0.30	2.38	0.21	0.91	0.08	3.0	0.8	0.15	0.22	0.12	0.27	0.25
+0.625	17.70	0.60	0.65	3.18	0.20	1.53	0.30	10.90	0.75	2.06	0.21	0.99	0.10	4.6	0.5	1.12	0.29	0.07	1.19	0.30
+0.675	19.12	0.65	0.70	5.63	0.29	3.98	0.37	11.20	0.74	1.36	0.17	0.81	0.10	22.4	-0.3	4.27	0.34	0.00	4.27	0.34
+0.725	19.58	0.70	0.75	3.09	0.13	1.44	0.26	9.17	0.44	1.31	0.12	0.77	0.07	31.9	0.0	1.78	0.18	0.00	1.78	0.18
+0.775	20.04	0.75	0.80	3.10	0.15	1.45	0.27	9.05	0.50	1.45	0.13	0.93	0.08	25.0	0.1	1.65	0.20	0.02	1.67	0.20
+0.825	20.99	0.80	0.85	2.81	0.17	1.16	0.29	11.80	0.72	1.95	0.18	1.03	0.09	19.6	0.2	0.86	0.25	0.04	0.90	0.26
+0.875	20.46	0.85	0.90	3.00	0.17	1.35	0.28	13.00	0.69	1.92	0.17	0.81	0.07	10.0	0.0	1.08	0.24	0.00	1.08	0.24
+0.925	21.63	0.90	0.95	2.98	0.18	1.33	0.29	14.20	0.79	1.63	0.16	0.97	0.09	0.7	-0.5	1.35	0.24	0.00	1.35	0.24
+0.975	23.34	0.95	1.00	3.94	0.14	2.29	0.27	12.40	0.51	1.63	0.13	0.89	0.07	1.3	-0.2	2.31	0.19	0.00	2.31	0.19
+1.025	25.03	1.00	1.05	4.32	0.11	2.67	0.25	10.90	0.37	1.64	0.09	0.94	0.05	3.8	0.0	2.68	0.14	0.01	2.69	0.14
+1.075	26.51	1.05	1.10	3.49	0.16	1.84	0.28	12.30	0.61	1.45	0.31	0.69	0.15	6.5	-0.4	2.04	0.35	0.00	2.04	0.35
+1.125	28.30	1.10	1.15	3.21	0.14	1.56	0.27	13.90	0.58	2.23	0.32	1.09	0.15	1.7	0.2	0.98	0.35	0.04	1.02	0.36
+1.175	29.89	1.15	1.20	5.01	0.20	3.36	0.30	14.00	0.67	2.08	0.26	1.00	0.12	2.2	0.0	2.93	0.33	0.01	2.94	0.33
+1.225	31.89	1.20	1.25	3.15	0.13	1.50	0.26	13.90	0.55	1.91	0.25	0.92	0.12	0.3	-0.1	1.24	0.28	0.00	1.24	0.28
+1.275	33.49	1.25	1.30	3.59	0.18	1.94	0.29	16.30	0.79	2.26	0.40	1.01	0.17	0.4	-0.1	1.33	0.44	0.00	1.33	0.44
+1.325	35.48	1.30	1.35	3.05	0.15	1.40	0.27	12.40	0.59	1.98	0.35	1.12	0.19	0.2	0.2	1.07	0.38	0.05	1.12	0.39
+1.375	37.10	1.35	1.40	3.74	0.16	2.09	0.28	12.10	0.56	1.54	0.14	0.82	0.07	0.2	-0.2	2.20	0.21	0.00	2.20	0.21
+1.425	39.06	1.40	1.45	3.61	0.12	1.96	0.26	12.90	0.46	1.62	0.13	0.91	0.07	0.4	-0.3	1.99	0.18	0.00	1.99	0.18
+1.475	40.69	1.45	1.50	4.38	0.12	2.73	0.26	11.30	0.38	1.71	0.13	1.01	0.08	3.8	0.1	2.67	0.18	0.02	2.69	0.18
+1.525	42.82	1.50	1.55	3.58	0.15	1.93	0.27	12.80	0.58	1.68	0.16	1.02	0.09	1.2	-0.2	1.90	0.22	0.00	1.90	0.22
+1.575	44.61	1.55	1.60	3.54	0.13	1.89	0.26	13.80	0.53	1.58	0.19	0.83	0.10	0.2	-0.4	1.96	0.23	0.00	1.96	0.23
+1.625	46.40	1.60	1.65	3.15	0.11	1.50	0.25	14.60	0.45	1.67	0.11	0.94	0.06	0.3	-0.5	1.48	0.16	0.00	1.48	0.16
+1.675	48.33	1.65	1.70	3.91	0.17	2.26	0.28	13.30	0.63	1.79	0.15	1.06	0.09	1.0	-0.2	2.12	0.23	0.00	2.12	0.23
+1.725	49.78	1.70	1.75	4.22	0.21	2.57	0.31	13.00	0.73	1.57	0.22	1.14	0.16	0.8	-0.3	2.65	0.30	0.00	2.65	0.30
+1.775	50.60	1.75	1.80	3.90	0.07	2.25	0.24	10.90	0.24	1.67	0.08	0.95	0.04	1.1	0.1	2.23	0.11	0.03	2.26	0.11
+1.825	51.82	1.80	1.85	4.34	0.11	2.69	0.25	11.10	0.37	1.65	0.18	0.87	0.09	1.4	0.0	2.69	0.21	0.01	2.70	0.21
+1.875	52.45	1.85	1.90	3.38	0.07	1.73	0.24	12.20	0.29	1.85	0.10	1.07	0.06	0.9	0.1	1.53	0.12	0.02	1.55	0.13
+1.925	53.38	1.90	1.95	3.37	0.11	1.72	0.25	13.60	0.45	2.02	0.27	1.23	0.16	0.7	0.0	1.35	0.29	0.01	1.36	0.29
+1.975	54.40	1.95	2.00	3.70	0.17	2.05	0.28	11.80	0.60	1.64	0.11	0.87	0.05	7.8	-0.1	2.06	0.20	0.00	2.06	0.20
+2.025	55.45	2.00	2.05	4.42	0.19	2.77	0.29	11.80	0.62	1.93	0.16	1.05	0.09	4.2	0.2	2.49	0.25	0.08	2.57	0.26
+2.075	57.15	2.05	2.10	7.20	0.36	5.55	0.42	15.30	1.06	1.69	0.11	0.83	0.05	1.5	-0.6	5.51	0.38	0.00	5.51	0.38
+2.125	56.40	2.10	2.15	3.28	0.19	1.63	0.29	12.10	0.73	1.94	0.20	0.98	0.10	5.5	0.2	1.34	0.28	0.07	1.41	0.29
+2.175	57.05	2.15	2.20	3.28	0.20	1.63	0.23	11.10	0.48	1.57	0.12	0.88	0.07	9.9	-0.1	1.71	0.23	0.00	1.71	0.23
+2.225	57.57	2.20	2.25	3.46	0.14	1.81	0.27	12.50	0.52	1.71	0.15	0.85	0.07	3.5	-0.1	1.75	0.21	0.00	1.75	0.21
+2.275	58.36	2.25	2.30	2.70	0.14	1.05	0.27	10.30	0.56	1.82	0.17	1.11	0.10	3.6	0.3	0.88	0.22	0.13	1.01	0.25
+2.325	60.08	2.30	2.35	2.63	0.14	0.98	0.27	11.00	0.58	1.85	0.26	1.01	0.14	6.8	0.2	0.78	0.30	0.10	0.88	0.32
+2.375	61.90	2.35	2.40	2.81	0.12	1.01	0.26	11.20	0.50	2.53	0.25	0.97	0.09	5.5	0.9	0.28	0.28	0.39	0.67	0.35
+2.425	63.62	2.40	2.45	3.27	0.15	1.17	0.27	12.60	0.58	4.36	0.70	1.02	0.16	0.2	2.5	-1.09	0.72	1.11	0.02	0.94
+2.475	65.36	2.45	2.50	2.95	0.14	0.95	0.23	13.70	0.61	3.72	0.24	0.99	0.06	0.0	1.7	-0.77	0.28	0.77	0.00	0.43
+2.525	67.08	2.50	2.55	2.43	0.13	0.53	0.26	12.80	0.61	3.09	0.34	0.94	0.10	0.1	1.2	-0.66	0.36	0.56	-0.10	0.48
+2.575	69.87	2.55	2.60	2.27	0.14	0.39	0.26	13.30	0.61	2.92	0.20	0.99	0.06	0.0	1.0	-0.65	0.24	0.46	-0.19	0.34
+2.625	72.10	2.60	2.65	3.17	0.10	1.36	0.25	13.20	0.42	2.51	0.14	0.97	0.05	0.4	0.6	0.66	0.17	0.28	0.94	0.23
+2.675	75.45	2.65	2.70	2.22	0.11	0.49	0.25	10.20	0.48	2.05	0.19	0.96	0.08	0.3	0.6	0.17	0.22	0.28	0.45	0.28
+2.725	77.70	2.70	2.75	3.37	0.13	1.43	0.26	10.90	0.46	3.16	0.20	1.02	0.06	0.4	1.6	0.21	0.24	0.80	1.01	0.40
+2.775	80.41	2.75	2.80	4.40	0.17	2.59	0.28	13.80	0.61	2.44	0.25	0.93	0.09	1.2	0.4	1.96	0.30	0.22	2.18	0.35
+2.825	84.70	2.80	2.85	2.61	0.15	0.88	0.27	12.60	0.65	2.03	0.20	1.13	0.11	0.1	0.2	0.58	0.25	0.10	0.68	0.27
+2.875	87.93	2.85	2.90	3.51	0.20	1.86	0.30	15.60	0.84	1.51	0.17	0.90	0.10	0.2	-0.8	2.00	0.26	0.00	2.00	0.26
+2.925	90.49	2.90	2.95	4.69	0.18	3.04	0.29	11.50	0.58	1.24	0.15	0.71	0.08	4.2	-0.4	3.45	0.23	0.00	3.45	0.23
+2.975	90.99	2.95	3.00	3.67	0.19	2.02	0.29	10.80	0.65	1.43	0.29	0.98	0.19	2.3	-0.2	2.24	0.35	0.00	2.24	0.35
+3.025	94.31	3.00	3.05	3.15	0.10	1.50	0.25	10.40	0.35	1.50	0.11	0.93	0.07	0.6	0.0	1.65	0.15	0.00	1.65	0.15
+3.075	96.36	3.05	3.10	3.11	0.11	1.46	0.25	11.90	0.42	1.36	0.10	0.85	0.06	0.4	-0.4	1.75	0.15	0.00	1.75	0.15
+3.125	98.14	3.10	3.15	3.09	0.10	1.44	0.25	11.00	0.37	1.47	0.14	0.94	0.09	0.3	-0.1	1.62	0.17	0.00	1.62	0.17
+3.175	99.84	3.15	3.20	3.91	0.16	2.26	0.28	11.30	0.54	1.56	0.19	1.01	0.12	1.0	-0.1	2.35	0.25	0.00	2.35	0.25
+3.225	101.41	3.20	3.25	3.59	0.13	1.82	0.26	11.60	0.48	2.16	0.24	1.24	0.13	0.2	0.5	1.43	0.27	0.28	1.71	0.33
+3.275	102.97	3.25	3.30	4.00	0.17	2.18	0.28	11.20	0.57	2.37	0.23	1.16	0.11	0.2	0.7	1.63	0.29	0.45	2.08	0.38
+3.325	104.54	3.30	3.35	3.87	0.14	1.93	0.27	10.70	0.47	2.87	0.20	0.95	0.06	0.2	1.3	1.00	0.24	0.80	1.80	0.41
+3.375	106.10	3.35	3.40	3.41	0.15	1.36	0.27	11.40	0.56	3.29	0.38	1.11	0.12	0.1	1.6	0.12	0.41	1.01	1.13	0.61
+3.425	107.66	3.40	3.45	4.81	0.17	2.83	0.29	12.40	0.56	2.99	0.20	1.02	0.07	0.5	1.2	1.82	0.26	0.74	2.56	0.41
+3.475	109.22	3.45	3.50	5.04	0.15	3.06	0.27	11.40	0.45	2.96	0.20	1.02	0.06	1.4	1.3	2.08	0.25	0.82	2.90	0.41
+3.525	110.79	3.50	3.55	3.57	0.13	1.92	0.26	10.60	0.46	1.75	0.26	0.93	0.13	2.0	0.2	1.82	0.29	0.13	1.95	0.32
+3.575	112.99	3.55	3.60	4.99	0.14	3.34	0.26	10.60	0.40	1.95	0.15	0.98	0.07	8.8	0.4	3.04	0.21	0.26	3.30	0.26
+3.625	114.93	3.60	3.65	3.37	0.12	1.72	0.26	12.00	0.43	1.56	0.12	0.81	0.06	1.6	-0.2	1.81	0.17	0.00	1.81	0.17
+3.675	116.88	3.65	3.70	3.53	0.12	1.88	0.26	11.00	0.42	2.14	0.17	1.18	0.09	5.0	0.5	1.39	0.21	0.35	1.74	0.28
+3.725	118.67	3.70	3.75	3.99	0.17	2.34	0.28	12.10	0.59	1.78	0.23	0.94	0.12	2.0	0.0	2.21	0.29	0.01	2.22	0.29
+3.775	120.76	3.75	3.80	3.49	0.16	1.84	0.28	11.10	0.59	1.73	0.20	0.80	0.09	1.6	0.1	1.76	0.26	0.07	1.83	0.27
+3.825	122.56	3.80	3.85	3.50	0.18	1.85	0.29	11.90	0.66	1.69	0.17	0.87	0.08	0.6	-0.1	1.81	0.25	0.00	1.81	0.25
+3.875	124.42	3.85	3.90	3.86	0.16	2.21	0.28	12.40	0.59	1.50	0.20	0.98	0.13	0.3	-0.3	2.36	0.26	0.00	2.36	0.26
+3.925	126.09	3.90	3.95	2.96	0.13	1.31	0.26	10.10	0.48	1.42	0.24	0.68	0.11	0.3	-0.1	1.54	0.27	0.00	1.54	0.27
+3.975	127.78	3.95	4.00	3.66	0.15	2.01	0.27	11.70	0.53	1.94	0.19	1.29	0.12	0.6	0.2	1.72	0.24	0.16	1.88	0.27
+4.025	129.52	4.00	4.05	2.53	0.13	0.88	0.26	9.99	0.53	1.41	0.16	0.86	0.09	22.6	-0.1	1.12	0.21	0.00	1.12	0.21
+4.075	130.27	4.05	4.10	1.80	0.10	0.15	0.25	11.00	0.49	1.51	0.15	0.93	0.09	11.2	-0.1	0.29	0.18	0.00	0.29	0.18
+4.125	131.02	4.10	4.15	1.64	0.11	0.00	0.25	8.66	0.58	1.16	0.20	0.72	0.12	18.7	-0.1	0.48	0.23	0.00	0.48	0.23
+4.175	131.94	4.15	4.20	2.31	0.14	0.66	0.27	11.00	0.60	1.88	0.18	0.94	0.08	12.6	0.3	0.43	0.23	0.19	0.62	0.27
+4.225	132.04	4.20	4.25	3.14	0.14	1.49	0.27	13.20	0.58	2.18	0.19	0.89	0.07	7.2	0.2	0.96	0.24	0.17	1.13	0.27
+4.275	133.61	4.25	4.30	1.97	0.16	0.32	0.28	11.30	0.75	1.58	0.14	0.87	0.08	2.5	-0.1	0.39	0.21	0.00	0.39	0.21
+4.325	134.04	4.30	4.35	2.15	0.11	0.50	0.25	10.20	0.49	1.62	0.26	1.01	0.16	7.6	0.1	0.53	0.28	0.09	0.62	0.30
+4.375	134.95	4.35	4.40	1.97	0.12	0.32	0.26	10.10	0.55	1.68	0.24	0.92	0.13	11.3	0.2	0.29	0.27	0.14	0.43	0.30
+4.425	138.32	4.40	4.45	1.56	0.12	0.00	0.26	8.55	0.58	1.26	0.38	1.00	0.29	20.5	0.0	0.30	0.40	0.01	0.31	0.40
+4.475	141.70	4.45	4.50	2.98	0.12	1.33	0.26	10.80	0.47	2.44	0.39	1.17	0.18	11.5	0.9	0.54	0.41	0.62	1.16	0.53
+4.525	145.08	4.50	4.55	1.76	0.12	0.11	0.25	8.75	0.52	1.28	0.18	0.82	0.12	25.7	0.0	0.48	0.22	0.00	0.48	0.22
+4.575	148.46	4.55	4.60	1.65	0.08	0.00	0.24	7.96	0.36	1.30	0.13	0.92	0.09	23.2	0.1	0.35	0.15	0.10	0.45	0.17
+4.625	151.84	4.60	4.65	1.42	0.18	0.00	0.29	12.20	1.07	1.50	0.26	0.96	0.16	8.4	-0.3	-0.08	0.32	0.00	-0.08	0.32
+4.675	156.24	4.65	4.70	2.07	0.13	0.42	0.26	10.60	0.60	1.46	0.18	0.83	0.10	17.1	-0.1	0.61	0.22	0.00	0.61	0.22
+4.725	158.59	4.70	4.75	2.97	0.16	1.32	0.28	14.20	0.70	2.09	0.35	0.90	0.15	0.2	0.0	0.88	0.38	0.01	0.89	0.39
+4.775	161.64	4.75	4.80	3.01	0.14	1.36	0.27	13.10	0.59	2.34	0.29	1.10	0.13	2.8	0.4	0.67	0.32	0.33	1.00	0.39
+4.825	165.02	4.80	4.85	2.74	0.17	1.09	0.28	13.80	0.75	2.03	0.44	1.24	0.26	2.1	0.0	0.71	0.47	0.01	0.72	0.47

@@ -1,0 +1,393 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset977836">
+<md:author id="dataset.author72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+<md:affiliation id="dataset.author72627.inst628">
+<md:name>Geological Survey of Denmark and Greenland</md:name>
+<md:optionalName>GEUS</md:optionalName>
+<md:ROR>https://ror.org/01b40r146</md:ROR>
+</md:affiliation>
+</md:author>
+<md:author id="dataset.author110078">
+<md:lastName>Van der Veeke</md:lastName>
+<md:firstName>Steven</md:firstName>
+<md:eMail>steven@medusa-online.com</md:eMail>
+<md:affiliation id="dataset.author110078.inst22011">
+<md:name>Medusa Radiometrics, Groningen</md:name>
+</md:affiliation>
+</md:author>
+<md:author id="dataset.author110079">
+<md:lastName>Limburg</md:lastName>
+<md:firstName>Han</md:firstName>
+<md:eMail>han@medusa-online.com</md:eMail>
+<md:affiliation id="dataset.author110079.inst22011">
+<md:name>Medusa Radiometrics, Groningen</md:name>
+</md:affiliation>
+</md:author>
+<md:author id="dataset.author110080">
+<md:lastName>Koomans</md:lastName>
+<md:firstName>Ronald</md:firstName>
+<md:eMail>ronald@medusa-online.com</md:eMail>
+<md:affiliation id="dataset.author110080.inst22011">
+<md:name>Medusa Radiometrics, Groningen</md:name>
+</md:affiliation>
+</md:author>
+<md:author id="dataset.author73033">
+<md:lastName>Looms</md:lastName>
+<md:firstName>Majken Caroline</md:firstName>
+<md:eMail>mcl@ign.ku.dk</md:eMail>
+<md:orcid>0000-0002-3831-6305</md:orcid>
+<md:affiliation id="dataset.author73033.inst22012">
+<md:name>Department of Geosciences and Natural Resource Management, University of Copenhagen</md:name>
+</md:affiliation>
+</md:author>
+<md:year>2025</md:year>
+<md:title>Radionuclide concentrations obtained from gamma-ray spectrometry for soil moisture estimation from agricultural field measurements in Hesbjerg, Denmark</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.977836</md:URI>
+<md:dateTime>2025-06-17T05:15:56</md:dateTime>
+</md:citation>
+<md:abstract>The field site is located on clayey soil in Northern Zealand, Denmark. The data is compiled into one text file and include estimated radionuclide concentrations, cosmic-ray neutron intensities, point-scale soil moisture (both time series and campaigns), as well as precipitation. Gamma radiation was measured using the MS1000 detector (Medusa Radiometrics BV) and post-processed using the GAMMAN software (Medusa Radiometrics BV) to obtain the radionuclide concentrations (K-40, U-238, Th-232, Cs-137). The K-40, U-238, Th-232 concentrations are estimated using the Window analysis post-processing method, while the Full-Spectrum analysis post-processing method was used for Cs-137 concentrations. The concentrations were corrected for the effect of biomass water using the method presented in Baldoncini et al. (2019) assuming 70% water content and a linear correlation of biomass yield to vegetation height.  Cosmic-ray neutron intensities were obtained using the CR2000/B system (Hydroinnova LLC, Albuquerque, NM, USA) and were corrected for temporal changes in barometric pressure, incoming cosmic radiation and atmospheric water vapor following standard procedures. The point-scale soil moisture time series were obtained using four multi-depth soil moisture sensors (Onset Computer Corporation). The point-scale soil moisture campaigns consist of an average of 34 measurements obtained using a handheld time domain reflectometry (TDR) sensor (Fieldscout TDR 300 Soil Moisture Meter, Spectrum Technologies, Inc.) equipped with 20 cm long rods.  More details of the site characteristics, instrumentation and data processing are provided in the paper. The files contain hourly data  for the period from May 23rd, 2023, to October 26th, 2023.</md:abstract>
+<md:reference dataciteRelType="IsSupplementTo" group="200" id="ref132859" relationType="Supplement to" relationTypeId="5">
+<md:author id="ref132859.author72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:author>
+<md:author id="ref132859.author110078">
+<md:lastName>Van der Veeke</md:lastName>
+<md:firstName>Steven</md:firstName>
+<md:eMail>steven@medusa-online.com</md:eMail>
+</md:author>
+<md:author id="ref132859.author110079">
+<md:lastName>Limburg</md:lastName>
+<md:firstName>Han</md:firstName>
+<md:eMail>han@medusa-online.com</md:eMail>
+</md:author>
+<md:author id="ref132859.author110080">
+<md:lastName>Koomans</md:lastName>
+<md:firstName>Ronald</md:firstName>
+<md:eMail>ronald@medusa-online.com</md:eMail>
+</md:author>
+<md:author id="ref132859.author73033">
+<md:lastName>Looms</md:lastName>
+<md:firstName>Majken Caroline</md:firstName>
+<md:eMail>mcl@ign.ku.dk</md:eMail>
+<md:orcid>0000-0002-3831-6305</md:orcid>
+</md:author>
+<md:year>2025</md:year>
+<md:title>Soil Moisture Time Series Using Gamma-Ray Spectrometry Detection Representing a Scale of Tens-of-Meters</md:title>
+<md:type id="ref132859.reftype1">journal article</md:type>
+<md:source id="ref132859.journal16188" relatedTermIds="33964,33985,34073" type="journal">Water Resources Research</md:source>
+<md:volume>61(6)</md:volume>
+<md:URI>https://doi.org/10.1029/2024WR039534</md:URI>
+<md:pages>e2024WR039534</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>12.3536</md:westBoundLongitude>
+<md:eastBoundLongitude>12.3536</md:eastBoundLongitude>
+<md:southBoundLatitude>56.1064</md:southBoundLatitude>
+<md:northBoundLatitude>56.1064</md:northBoundLatitude>
+<md:meanLongitude>12.3536</md:meanLongitude>
+<md:meanLatitude>56.1064</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2023-05-23T16:00:00</md:minDateTime>
+<md:maxDateTime>2023-10-26T14:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>45.0</md:min>
+<md:max>45.0</md:max>
+</md:elevation>
+<md:topoType id="topotype2">point</md:topoType>
+</md:extent>
+<md:award id="award3671">
+<md:funder id="award3671.funder20833" semanticURI="http://doi.org/10.13039/501100002808">
+<md:name>Carlsberg Foundation</md:name>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002808</md:crossrefFunderId>
+</md:funder>
+<md:number>CF19-0599</md:number>
+<md:title>Gamma-ray spectroscopy for unique 100-m-scale estimation of the precipitation captured by the forest canopy – interception loss</md:title>
+</md:award>
+<md:award id="award3741">
+<md:funder id="award3741.funder21473" semanticURI="doi:10.13039/100008398">
+<md:name>Villum Fonden</md:name>
+<md:URI>https://veluxfoundations.dk</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/100008398</md:crossrefFunderId>
+</md:funder>
+<md:number>VIL50303</md:number>
+<md:title>Vegetation interception of rainfall using nature's gamma radiation</md:title>
+</md:award>
+<md:event displayTypeName="Event" id="event3226203" typeName="Generic Event">
+<md:label>Agricultural_Field</md:label>
+<md:latitude>56.1064</md:latitude>
+<md:longitude>12.3536</md:longitude>
+<md:location id="event3226203.term75852">
+<md:name>Hesbjerg, Denmark</md:name>
+</md:location>
+<md:elevation>45.0</md:elevation>
+<md:dateTime>2023-05-23T16:00:00</md:dateTime>
+<md:dateTime2>2023-10-26T14:00:00</md:dateTime2>
+</md:event>
+<md:size unit="data points">24341</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="4" col="0" format="yyyy-MM-dd'T'HH:mm" id="col0.ds15711181" source="geocode" type="datetime">
+<md:parameter id="col0.ds15711181.geocode1599">
+<md:name>DATE/TIME</md:name>
+<md:shortName>Date/Time</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+<md:term endOffset="9" fragment="2" id="col0.ds15711181.geocode1599.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col0.ds15711181.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:comment>UTC</md:comment>
+<md:caption>Date/Time (UTC)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="0.0000000" id="col1.ds15711182" source="data" type="numeric">
+<md:parameter id="col1.ds15711182.param8198">
+<md:name>Potassium-40</md:name>
+<md:shortName>40K</md:shortName>
+<md:unit>Bq/kg</md:unit>
+</md:parameter>
+<md:method id="col1.ds15711182.method17808">
+<md:name>Gamma-ray sensor, Medusa Radiometrics BV, MS1000</md:name>
+</md:method>
+<md:PI id="col1.ds15711182.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:caption>40K [Bq/kg] (Gamma-ray sensor, Medusa Radi...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="0.00000000" id="col2.ds15711183" source="data" type="numeric">
+<md:parameter id="col2.ds15711183.param541070">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>Bq/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col2.ds15711183.param541070.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds15711183.method17808">
+<md:name>Gamma-ray sensor, Medusa Radiometrics BV, MS1000</md:name>
+</md:method>
+<md:PI id="col2.ds15711183.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:caption>238U [Bq/kg] (Gamma-ray sensor, Medusa Radi...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="0.00000000" id="col3.ds15711184" source="data" type="numeric">
+<md:parameter id="col3.ds15711184.param538895">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>Bq/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col3.ds15711184.param538895.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds15711184.method17808">
+<md:name>Gamma-ray sensor, Medusa Radiometrics BV, MS1000</md:name>
+</md:method>
+<md:PI id="col3.ds15711184.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:caption>232Th [Bq/kg] (Gamma-ray sensor, Medusa Radi...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="0.000000000" id="col4.ds15711185" source="data" type="numeric">
+<md:parameter id="col4.ds15711185.param146226">
+<md:name>Caesium-137</md:name>
+<md:shortName>137Cs</md:shortName>
+<md:unit>Bq/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col4.ds15711185.param146226.term40019" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>caesium-137</md:name>
+<md:optionalName>137Cs</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Caesium-137</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds15711185.method17808">
+<md:name>Gamma-ray sensor, Medusa Radiometrics BV, MS1000</md:name>
+</md:method>
+<md:PI id="col4.ds15711185.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:caption>137Cs [Bq/kg] (Gamma-ray sensor, Medusa Radi...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="0.0" id="col5.ds15711186" source="data" type="numeric">
+<md:parameter id="col5.ds15711186.param104253">
+<md:name>Precipitation</md:name>
+<md:shortName>Precip</md:shortName>
+<md:unit>mm/h</md:unit>
+<md:term id="col5.ds15711186.param104253.term43876" semanticURI="http://qudt.org/1.1/vocab/quantity#LinearVelocity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Linear Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds15711186.method17809">
+<md:name>Rain Gauge, HOBOnet, RXW-RGF-868</md:name>
+</md:method>
+<md:PI id="col5.ds15711186.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:caption>Precip [mm/h] (Rain Gauge, HOBOnet, RXW-RGF-868)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0.000000" id="col6.ds15711187" source="data" type="numeric">
+<md:parameter id="col6.ds15711187.param538896">
+<md:name>Epithermal neutron intensity</md:name>
+<md:shortName>ENI</md:shortName>
+<md:unit>#/h</md:unit>
+<md:term id="col6.ds15711187.param538896.term43838" semanticURI="http://qudt.org/1.1/vocab/quantity#Frequency" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Frequency</md:name>
+<md:URI>http://dbpedia.org/resource/Frequency</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds15711187.method17810">
+<md:name>Cosmic-ray moderated detector, Hydroinnova LLC, CR2000/B</md:name>
+</md:method>
+<md:PI id="col6.ds15711187.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:caption>ENI [#/h] (Cosmic-ray moderated detector...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="0.000000000" id="col7.ds15711188" source="data" type="numeric">
+<md:parameter id="col7.ds15711188.param175065">
+<md:name>Soil moisture, volumetric</md:name>
+<md:shortName>Soil moisture vol</md:shortName>
+</md:parameter>
+<md:method id="col7.ds15711188.method17811">
+<md:name>Multi-depth soil moisture sensors, Onset Computer Corporation, RXW-GP3-868</md:name>
+</md:method>
+<md:PI id="col7.ds15711188.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:comment>Point-scale, timeseries</md:comment>
+<md:caption>Soil moisture vol (Point-scale, timeseries, Mult...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="0.000" id="col8.ds15711189" source="data" type="numeric">
+<md:parameter id="col8.ds15711189.param175065">
+<md:name>Soil moisture, volumetric</md:name>
+<md:shortName>Soil moisture vol</md:shortName>
+</md:parameter>
+<md:method id="col8.ds15711189.method17812">
+<md:name>Soil Moisture Meter, Spectrum Technologies, Inc., Fieldscout TDR 300</md:name>
+</md:method>
+<md:PI id="col8.ds15711189.pi72627">
+<md:lastName>Andreasen</md:lastName>
+<md:firstName>Mie</md:firstName>
+<md:eMail>ma@geus.dk</md:eMail>
+<md:orcid>0000-0002-5661-1359</md:orcid>
+</md:PI>
+<md:comment>Point-scale, campaign</md:comment>
+<md:caption>Soil moisture vol (Point-scale, campaign, Soil M...)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term75856" type="fromDatabase">cosmic-ray neutrons</md:keyword>
+<md:keyword id="keywords.term51971" type="fromDatabase">Gamma-ray spectrometry</md:keyword>
+<md:keyword id="keywords.term75855" type="fromDatabase">tens-of-meters scale soil moisture time series</md:keyword>
+<md:techKeyword type="autoGenerated">author110078</md:techKeyword>
+<md:techKeyword type="autoGenerated">author110079</md:techKeyword>
+<md:techKeyword type="autoGenerated">author110080</md:techKeyword>
+<md:techKeyword type="autoGenerated">author72627</md:techKeyword>
+<md:techKeyword type="autoGenerated">author73033</md:techKeyword>
+<md:techKeyword type="autoGenerated">award3671</md:techKeyword>
+<md:techKeyword type="autoGenerated">award3741</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3226203</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20833</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder21473</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst22011</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst22012</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst628</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal16188</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17808</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17809</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17810</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17811</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17812</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104253</md:techKeyword>
+<md:techKeyword type="autoGenerated">param146226</md:techKeyword>
+<md:techKeyword type="autoGenerated">param175065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param538895</md:techKeyword>
+<md:techKeyword type="autoGenerated">param538896</md:techKeyword>
+<md:techKeyword type="autoGenerated">param541070</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8198</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi72627</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref132859</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40019</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43876</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51971</md:techKeyword>
+<md:techKeyword type="autoGenerated">term75852</md:techKeyword>
+<md:techKeyword type="autoGenerated">term75855</md:techKeyword>
+<md:techKeyword type="autoGenerated">term75856</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype2</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T20:59:31Z"/>
+<md:entry key="lastModified" value="2025-06-17T05:15:56"/>
+<md:entry key="filename" value="Andreasen-etal_AgriculturalField"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2025-06-17T05:16:28"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

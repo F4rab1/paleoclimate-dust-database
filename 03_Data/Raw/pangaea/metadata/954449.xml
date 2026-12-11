@@ -1,0 +1,453 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset954449">
+<md:author id="dataset.author60458">
+<md:lastName>Miramontes</md:lastName>
+<md:firstName>Elda</md:firstName>
+<md:eMail>emiramon@uni-bremen.de</md:eMail>
+<md:orcid>0000-0001-5968-9277</md:orcid>
+</md:author>
+<md:author id="dataset.author31135">
+<md:lastName>Kockisch</md:lastName>
+<md:firstName>Brit</md:firstName>
+<md:eMail>kockisch@uni-bremen.de</md:eMail>
+</md:author>
+<md:author id="dataset.author66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:author>
+<md:year>2026</md:year>
+<md:title>Baseline total organic carbon and calcium carbonate contents for sediment core SO268/1_19-1 (MUC-05) during RV SONNE cruise SO268/1 in the CCZ, Pacific Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.954449</md:URI>
+<md:dateTime>2026-02-28T00:03:13</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.954870</md:parentURI>
+</md:citation>
+<md:abstract>This baseline dataset comprises downcore measurements of total carbon (TC) and total organic carbon (TOC) for a sediment core (MUC) retrieved in the framework of the European collaborative JPI Oceans MiningImpact project onboard R/V SONNE cruise SO268 in 2019. The scientific work during cruise SO268 was part of the second phase of the MiningImpact project (Environmental impacts and risks of deep-sea mining) and is designed to assess the environmental impacts of deep-sea mining of polymetallic nodules in the Clarion-Clipperton Zone (CCZ) in the Pacific Ocean. The analysis was performed on freeze-dried, homogenized sediments using a CS744 LECO instrument (Bruker, Billerica, MA, USA) at the University of Bremen, Germany. In order to obtain TOC contents, samples were pre-treated with 3.4 M HCl and calcium carbonate (CaCO3) contents were calculated.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-117.01365</md:westBoundLongitude>
+<md:eastBoundLongitude>-117.01365</md:eastBoundLongitude>
+<md:southBoundLatitude>11.92148333</md:southBoundLatitude>
+<md:northBoundLatitude>11.92148333</md:northBoundLatitude>
+<md:meanLongitude>-117.01365</md:meanLongitude>
+<md:meanLatitude>11.92148333</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2019-03-03T12:45:30</md:minDateTime>
+<md:maxDateTime>2019-03-03T12:45:30</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0625</md:min>
+<md:max>0.225</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:award id="award352">
+<md:funder id="award352.funder20473" semanticURI="https://doi.org/10.13039/501100002347">
+<md:name>Federal Ministry of Education and Research</md:name>
+<md:optionalName>BMBF</md:optionalName>
+<md:URI>https://www.bmftr.bund.de</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002347</md:crossrefFunderId>
+</md:funder>
+<md:number>03F0812F</md:number>
+<md:title>JPI-O MiningImpact: Auswirkungen von Manganknollenbergbau auf biogeochemische Prozesse und die Ausbreitung von Stoffen in der Tiefsee</md:title>
+<md:URI>https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=03F0812F</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event2913149" typeName="Generic Event">
+<md:label>SO268/1_19-1</md:label>
+<md:optionalLabel>MUC-05</md:optionalLabel>
+<md:latitude>11.92148333</md:latitude>
+<md:longitude>-117.01365</md:longitude>
+<md:location id="event2913149.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4106.9</md:elevation>
+<md:dateTime>2019-03-03T12:45:30</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913149.campaign3390155" legacyId="event2913149.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:name warning="deprecated">SO268/1</md:name>
+<md:location id="event2913149.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-02-17</md:start>
+<md:location2 id="event2913149.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-03-27</md:end>
+<md:basis id="event2913149.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:chiefScientist warning="deprecated">Linke, Peter</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913149.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913149.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Trial; Position USBL</md:comment>
+</md:event>
+<md:size unit="data points">81</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14813480" source="data" type="string">
+<md:parameter id="col0.ds14813480.param102005">
+<md:name>Station label</md:name>
+<md:shortName>Station</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14813480.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Station</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds14813481" source="data" type="string">
+<md:parameter id="col1.ds14813481.param15373">
+<md:name>Area/locality</md:name>
+<md:shortName>Area</md:shortName>
+<md:term endOffset="4" fragment="1" id="col1.ds14813481.param15373.term43770" semanticURI="http://qudt.org/1.1/vocab/quantity#Area" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Area</md:name>
+<md:URI>http://dbpedia.org/resource/Area</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds14813481.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Area</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds14813482" source="data" type="string">
+<md:parameter id="col2.ds14813482.param48492">
+<md:name>Core</md:name>
+<md:shortName>Core</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds14813482.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Core</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="#0.0000" id="col3.ds14813483" source="geocode" type="numeric">
+<md:parameter id="col3.ds14813483.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds14813483.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col3.ds14813483.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col3.ds14813483.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col3.ds14813483.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds14813483.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.000" id="col4.ds14813484" source="data" type="numeric">
+<md:parameter id="col4.ds14813484.param67">
+<md:name>Carbon, organic, total</md:name>
+<md:shortName>TOC</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col4.ds14813484.param67.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds14813484.param67.term44419" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term endOffset="22" fragment="3" id="col4.ds14813484.param67.term38253" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col4.ds14813484.param67.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14813484.method14705">
+<md:name>Elemental analyzer, LECO, CS744</md:name>
+</md:method>
+<md:PI id="col4.ds14813484.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>TOC [%] (%wt, Elemental analyzer, LECO...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds14813485" source="data" type="numeric">
+<md:parameter id="col5.ds14813485.param735">
+<md:name>Carbon, total</md:name>
+<md:shortName>TC</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col5.ds14813485.param735.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col5.ds14813485.param735.term38253" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col5.ds14813485.param735.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds14813485.method14705">
+<md:name>Elemental analyzer, LECO, CS744</md:name>
+</md:method>
+<md:PI id="col5.ds14813485.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>TC [%] (%wt, Elemental analyzer, LECO...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0000" id="col6.ds14813486" source="data" type="numeric">
+<md:parameter id="col6.ds14813486.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col6.ds14813486.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col6.ds14813486.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14813486.method14705">
+<md:name>Elemental analyzer, LECO, CS744</md:name>
+</md:method>
+<md:PI id="col6.ds14813486.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>CaCO3 [%] (%wt, Elemental analyzer, LECO...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds14813487" source="data" type="numeric">
+<md:parameter id="col7.ds14813487.param67">
+<md:name>Carbon, organic, total</md:name>
+<md:shortName>TOC</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col7.ds14813487.param67.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col7.ds14813487.param67.term44419" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term endOffset="22" fragment="3" id="col7.ds14813487.param67.term38253" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col7.ds14813487.param67.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14813487.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col7.ds14813487.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>TOC [%] (%wt, Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds14813488" source="data" type="numeric">
+<md:parameter id="col8.ds14813488.param735">
+<md:name>Carbon, total</md:name>
+<md:shortName>TC</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col8.ds14813488.param735.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col8.ds14813488.param735.term38253" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col8.ds14813488.param735.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14813488.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col8.ds14813488.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>TC [%] (%wt, Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds14813489" source="data" type="numeric">
+<md:parameter id="col9.ds14813489.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col9.ds14813489.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col9.ds14813489.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14813489.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col9.ds14813489.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>CaCO3 [%] (%wt, Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term47571" type="fromDatabase">CaCO₃</md:keyword>
+<md:keyword id="keywords.term49772" type="fromDatabase">Clarion Clipperton Fracture Zone</md:keyword>
+<md:keyword id="keywords.term67507" type="fromDatabase">deep sea mining</md:keyword>
+<md:keyword id="keywords.term68077" type="fromDatabase">deep-sea sediments</md:keyword>
+<md:keyword id="keywords.term47631" type="fromDatabase">TOC</md:keyword>
+<md:techKeyword type="autoGenerated">author31135</md:techKeyword>
+<md:techKeyword type="autoGenerated">author60458</md:techKeyword>
+<md:techKeyword type="autoGenerated">author66739</md:techKeyword>
+<md:techKeyword type="autoGenerated">award352</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390155</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46191</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913149</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20473</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10668</md:techKeyword>
+<md:techKeyword type="autoGenerated">method14705</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8564</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102005</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15373</md:techKeyword>
+<md:techKeyword type="autoGenerated">param48492</md:techKeyword>
+<md:techKeyword type="autoGenerated">param67</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param735</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi66739</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44419</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47571</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47631</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49772</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67507</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68077</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T13:46:10Z"/>
+<md:entry key="lastModified" value="2026-02-28T00:03:13"/>
+<md:entry key="filename" value="SO268_1_19-1_TOC"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2026-03-28T03:53:01"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

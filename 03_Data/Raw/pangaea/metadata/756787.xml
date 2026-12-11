@@ -1,0 +1,995 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset756787">
+<md:author id="dataset.author876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:author>
+<md:author id="dataset.author37772">
+<md:lastName>Steens</md:lastName>
+<md:firstName>Tineke N F</md:firstName>
+</md:author>
+<md:author id="dataset.author10791">
+<md:lastName>Troelstra</md:lastName>
+<md:firstName>Simon</md:firstName>
+<md:eMail>tros@geo.vu.nl</md:eMail>
+</md:author>
+<md:year>1991</md:year>
+<md:title>(Table 3) Relative abundances of selected planktonic foraminifera of ODP Site 117-722</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.756787</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.756788</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref33638" relationType="Related to" relationTypeId="12">
+<md:author id="ref33638.author876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:author>
+<md:author id="ref33638.author37772">
+<md:lastName>Steens</md:lastName>
+<md:firstName>Tineke N F</md:firstName>
+</md:author>
+<md:author id="ref33638.author10791">
+<md:lastName>Troelstra</md:lastName>
+<md:firstName>Simon</md:firstName>
+<md:eMail>tros@geo.vu.nl</md:eMail>
+</md:author>
+<md:year>1991</md:year>
+<md:title>Onset of monsoonal related upwelling in the western Arabian Sea as revealed by planktonic foraminifers</md:title>
+<md:type id="ref33638.reftype15">book chapter</md:type>
+<md:source>In: Prell, WL; Niitsuma, N; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>117</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.117.126.1991</md:URI>
+<md:pages>257-263</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>59.7953</md:westBoundLongitude>
+<md:eastBoundLongitude>59.7953</md:eastBoundLongitude>
+<md:southBoundLatitude>16.6218</md:southBoundLatitude>
+<md:northBoundLatitude>16.6218</md:northBoundLatitude>
+<md:meanLongitude>59.7953</md:meanLongitude>
+<md:meanLatitude>16.6218</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1987-09-07T02:30:00</md:minDateTime>
+<md:maxDateTime>1987-09-13T10:15:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>2.15</md:min>
+<md:max>391.8</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13467" typeName="Generic Event">
+<md:label>117-722A</md:label>
+<md:latitude>16.6218</md:latitude>
+<md:longitude>59.7953</md:longitude>
+<md:location id="event13467.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2034.0</md:elevation>
+<md:dateTime>1987-09-07T02:30:00</md:dateTime>
+<md:dateTime2>1987-09-08T12:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13467.campaign3397806" legacyId="event13467.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13467.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13467.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13467.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13467.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">280 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">225.98 m</md:attribute>
+<md:comment>29 cores; 280 m cored; 0 m drilled; 80.7 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13468" typeName="Generic Event">
+<md:label>117-722B</md:label>
+<md:latitude>16.6218</md:latitude>
+<md:longitude>59.7953</md:longitude>
+<md:location id="event13468.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2033.0</md:elevation>
+<md:dateTime>1987-09-08T12:00:00</md:dateTime>
+<md:dateTime2>1987-09-13T10:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13468.campaign3397806" legacyId="event13468.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13468.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13468.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13468.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13468.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">565.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">385.8 m</md:attribute>
+<md:comment>59 cores; 565.1 m cored; 0 m drilled; 68.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1508</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1413771" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds1413770" source="geocode" type="numeric">
+<md:parameter id="col1.ds1413770.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1413770.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1413770.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1413770.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1413770.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="2" format="####0" id="col2.ds1413769" source="geocode" type="numeric">
+<md:parameter id="col2.ds1413769.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col2.ds1413769.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col2.ds1413769.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.0" id="col3.ds11402030" source="data" type="numeric">
+<md:parameter id="col3.ds11402030.param623">
+<md:name>Globorotalia crassaformis</md:name>
+<md:shortName>G. crassaformis</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418113</md:URI>
+<md:term endOffset="25" fragment="1" id="col3.ds11402030.param623.term1047673" semanticURI="urn:lsid:marinespecies.org:taxname:418113" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia crassaformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418113</md:URI>
+</md:term>
+<md:term id="col3.ds11402030.param623.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds11402030.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col3.ds11402030.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. crassaformis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds11402031" source="data" type="numeric">
+<md:parameter id="col4.ds11402031.param607">
+<md:name>Globigerina quinqueloba</md:name>
+<md:shortName>G. quinqueloba</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col4.ds11402031.param607.term1047697" semanticURI="urn:lsid:marinespecies.org:taxname:221248" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina quinqueloba</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221248</md:URI>
+</md:term>
+<md:term id="col4.ds11402031.param607.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11402031.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col4.ds11402031.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. quinqueloba [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds11402032" source="data" type="numeric">
+<md:parameter id="col5.ds11402032.param605">
+<md:name>Globigerina rubescens</md:name>
+<md:shortName>G. rubescens</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="21" fragment="1" id="col5.ds11402032.param605.term1047669" semanticURI="urn:lsid:marinespecies.org:taxname:418105" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina rubescens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418105</md:URI>
+</md:term>
+<md:term id="col5.ds11402032.param605.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11402032.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col5.ds11402032.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. rubescens [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0" id="col6.ds11402033" source="data" type="numeric">
+<md:parameter id="col6.ds11402033.param652">
+<md:name>Neogloboquadrina dutertrei</md:name>
+<md:shortName>N. dutertrei</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113473</md:URI>
+<md:term endOffset="26" fragment="1" id="col6.ds11402033.param652.term1047609" semanticURI="urn:lsid:marinespecies.org:taxname:113473" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina dutertrei</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113473</md:URI>
+</md:term>
+<md:term id="col6.ds11402033.param652.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11402033.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col6.ds11402033.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>N. dutertrei [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0" id="col7.ds11402034" source="data" type="numeric">
+<md:parameter id="col7.ds11402034.param601">
+<md:name>Globigerinoides conglobatus</md:name>
+<md:shortName>G. conglobatus</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113441</md:URI>
+<md:term endOffset="27" fragment="1" id="col7.ds11402034.param601.term1047598" semanticURI="urn:lsid:marinespecies.org:taxname:113441" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides conglobatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113441</md:URI>
+</md:term>
+<md:term id="col7.ds11402034.param601.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11402034.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col7.ds11402034.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. conglobatus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0" id="col8.ds11402035" source="data" type="numeric">
+<md:parameter id="col8.ds11402035.param620">
+<md:name>Pulleniatina obliquiloculata</md:name>
+<md:shortName>P. obliquiloculata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221331</md:URI>
+<md:term endOffset="28" fragment="1" id="col8.ds11402035.param620.term1047611" semanticURI="urn:lsid:marinespecies.org:taxname:221331" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pulleniatina obliquiloculata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221331</md:URI>
+</md:term>
+<md:term id="col8.ds11402035.param620.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11402035.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col8.ds11402035.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>P. obliquiloculata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.0" id="col9.ds11402036" source="data" type="numeric">
+<md:parameter id="col9.ds11402036.param627">
+<md:name>Globorotalia tumida</md:name>
+<md:shortName>G. tumida</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418114</md:URI>
+<md:term endOffset="19" fragment="1" id="col9.ds11402036.param627.term1047583" semanticURI="urn:lsid:marinespecies.org:taxname:418114" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia tumida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418114</md:URI>
+</md:term>
+<md:term id="col9.ds11402036.param627.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11402036.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col9.ds11402036.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. tumida [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.0" id="col10.ds11402037" source="data" type="numeric">
+<md:parameter id="col10.ds11402037.param97231">
+<md:name>Neogloboquadrina nigriniae</md:name>
+<md:shortName>N. nigriniae</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col10.ds11402037.param97231.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11402037.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col10.ds11402037.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>N. nigriniae [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.0" id="col11.ds11402038" source="data" type="numeric">
+<md:parameter id="col11.ds11402038.param603">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:shortName>G. sacculifer</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="26" fragment="1" id="col11.ds11402038.param603.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term id="col11.ds11402038.param603.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11402038.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col11.ds11402038.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. sacculifer [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.0" id="col12.ds11402039" source="data" type="numeric">
+<md:parameter id="col12.ds11402039.param57637">
+<md:name>Globorotalia margaritae</md:name>
+<md:shortName>G. margaritae</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col12.ds11402039.param57637.term1047582" semanticURI="urn:lsid:marinespecies.org:taxname:735191" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia margaritae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735191</md:URI>
+</md:term>
+<md:term id="col12.ds11402039.param57637.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11402039.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col12.ds11402039.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. margaritae [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.0" id="col13.ds11402040" source="data" type="numeric">
+<md:parameter id="col13.ds11402040.param97232">
+<md:name>Pulleniatina primalis</md:name>
+<md:shortName>P. primalis</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="21" fragment="1" id="col13.ds11402040.param97232.term1047585" semanticURI="urn:lsid:marinespecies.org:taxname:735229" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pulleniatina primalis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735229</md:URI>
+</md:term>
+<md:term id="col13.ds11402040.param97232.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11402040.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col13.ds11402040.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>P. primalis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.0" id="col14.ds11402041" source="data" type="numeric">
+<md:parameter id="col14.ds11402041.param613">
+<md:name>Globigerinella aequilateralis</md:name>
+<md:shortName>G. aequilateralis</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="29" fragment="1" id="col14.ds11402041.param613.term1047604" semanticURI="urn:lsid:marinespecies.org:taxname:113439" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinella aequilateralis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113439</md:URI>
+</md:term>
+<md:term id="col14.ds11402041.param613.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11402041.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col14.ds11402041.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. aequilateralis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.0" id="col15.ds11402042" source="data" type="numeric">
+<md:parameter id="col15.ds11402042.param7156">
+<md:name>Neogloboquadrina pachyderma</md:name>
+<md:shortName>N. pachyderma</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113458</md:URI>
+<md:term endOffset="27" fragment="1" id="col15.ds11402042.param7156.term1045155" semanticURI="urn:lsid:marinespecies.org:taxname:113458" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina pachyderma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113458</md:URI>
+</md:term>
+<md:term id="col15.ds11402042.param7156.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds11402042.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col15.ds11402042.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>N. pachyderma [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.0" id="col16.ds11402043" source="data" type="numeric">
+<md:parameter id="col16.ds11402043.param97233">
+<md:name>Globorotalia plesiotumida</md:name>
+<md:shortName>G. plesiotumida</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col16.ds11402043.param97233.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds11402043.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col16.ds11402043.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. plesiotumida [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.0" id="col17.ds11402044" source="data" type="numeric">
+<md:parameter id="col17.ds11402044.param604">
+<md:name>Sphaeroidinella dehiscens</md:name>
+<md:shortName>S. dehiscens</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418108</md:URI>
+<md:term endOffset="25" fragment="1" id="col17.ds11402044.param604.term1047602" semanticURI="urn:lsid:marinespecies.org:taxname:418108" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphaeroidinella dehiscens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418108</md:URI>
+</md:term>
+<md:term id="col17.ds11402044.param604.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds11402044.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col17.ds11402044.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>S. dehiscens [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.0" id="col18.ds11402045" source="data" type="numeric">
+<md:parameter id="col18.ds11402045.param1118">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:shortName>G. hexagonus</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+<md:term endOffset="25" fragment="1" id="col18.ds11402045.param1118.term1902075" semanticURI="urn:lsid:marinespecies.org:taxname:1026605" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+</md:term>
+<md:term id="col18.ds11402045.param1118.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds11402045.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col18.ds11402045.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. hexagonus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.0" id="col19.ds11402046" source="data" type="numeric">
+<md:parameter id="col19.ds11402046.param97234">
+<md:name>Neogloboquadrina acostaensis</md:name>
+<md:shortName>N. acostaensis</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="28" fragment="1" id="col19.ds11402046.param97234.term1047648" semanticURI="urn:lsid:marinespecies.org:taxname:735211" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina acostaensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735211</md:URI>
+</md:term>
+<md:term id="col19.ds11402046.param97234.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds11402046.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col19.ds11402046.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>N. acostaensis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.0" id="col20.ds11402047" source="data" type="numeric">
+<md:parameter id="col20.ds11402047.param625">
+<md:name>Globorotalia scitula</md:name>
+<md:shortName>G. scitula</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+<md:term endOffset="20" fragment="1" id="col20.ds11402047.param625.term1047612" semanticURI="urn:lsid:marinespecies.org:taxname:113452" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia scitula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+</md:term>
+<md:term id="col20.ds11402047.param625.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds11402047.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col20.ds11402047.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. scitula [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0.0" id="col21.ds11402048" source="data" type="numeric">
+<md:parameter id="col21.ds11402048.param1887">
+<md:name>Globigerinoides ruber</md:name>
+<md:shortName>G. ruber</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+<md:term endOffset="21" fragment="1" id="col21.ds11402048.param1887.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term id="col21.ds11402048.param1887.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds11402048.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col21.ds11402048.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. ruber [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.0" id="col22.ds11402049" source="data" type="numeric">
+<md:parameter id="col22.ds11402049.param97235">
+<md:name>Globigerina druryi</md:name>
+<md:shortName>G. druryi</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="18" fragment="1" id="col22.ds11402049.param97235.term1047730" semanticURI="urn:lsid:marinespecies.org:taxname:735116" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina druryi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735116</md:URI>
+</md:term>
+<md:term id="col22.ds11402049.param97235.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds11402049.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col22.ds11402049.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. druryi [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.0" id="col23.ds11402050" source="data" type="numeric">
+<md:parameter id="col23.ds11402050.param56677">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:shortName>G. dehiscens</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col23.ds11402050.param56677.term1047776" semanticURI="urn:lsid:marinespecies.org:taxname:735166" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735166</md:URI>
+</md:term>
+<md:term id="col23.ds11402050.param56677.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds11402050.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col23.ds11402050.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. dehiscens [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.0" id="col24.ds11402051" source="data" type="numeric">
+<md:parameter id="col24.ds11402051.param97236">
+<md:name>Sphaeroidinellopsis seminulina</md:name>
+<md:shortName>S. seminulina</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col24.ds11402051.param97236.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds11402051.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col24.ds11402051.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>S. seminulina [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0.0" id="col25.ds11402052" source="data" type="numeric">
+<md:parameter id="col25.ds11402052.param626">
+<md:name>Globorotalia menardii</md:name>
+<md:shortName>G. menardii</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113450</md:URI>
+<md:term endOffset="21" fragment="1" id="col25.ds11402052.param626.term1047613" semanticURI="urn:lsid:marinespecies.org:taxname:113450" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia menardii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113450</md:URI>
+</md:term>
+<md:term id="col25.ds11402052.param626.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds11402052.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col25.ds11402052.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. menardii [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0.0" id="col26.ds11402053" source="data" type="numeric">
+<md:parameter id="col26.ds11402053.param611">
+<md:name>Globigerina bulloides</md:name>
+<md:shortName>G. bulloides</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+<md:term endOffset="21" fragment="1" id="col26.ds11402053.param611.term1047579" semanticURI="urn:lsid:marinespecies.org:taxname:113434" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+</md:term>
+<md:term id="col26.ds11402053.param611.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds11402053.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col26.ds11402053.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. bulloides [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0.0" id="col27.ds11402054" source="data" type="numeric">
+<md:parameter id="col27.ds11402054.param57629">
+<md:name>Globigerinoides obliquus</md:name>
+<md:shortName>G. obliquus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="24" fragment="1" id="col27.ds11402054.param57629.term1047689" semanticURI="urn:lsid:marinespecies.org:taxname:735144" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides obliqua</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735144</md:URI>
+</md:term>
+<md:term id="col27.ds11402054.param57629.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds11402054.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col27.ds11402054.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. obliquus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0.0" id="col28.ds11402055" source="data" type="numeric">
+<md:parameter id="col28.ds11402055.param51589">
+<md:name>Globigerinoides trilobus</md:name>
+<md:shortName>G. trilobus</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col28.ds11402055.param51589.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds11402055.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col28.ds11402055.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. trilobus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0.0" id="col29.ds11402056" source="data" type="numeric">
+<md:parameter id="col29.ds11402056.param615">
+<md:name>Globigerinita glutinata</md:name>
+<md:shortName>G. glutinata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+<md:term endOffset="23" fragment="1" id="col29.ds11402056.param615.term1047615" semanticURI="urn:lsid:marinespecies.org:taxname:113464" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita glutinata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+</md:term>
+<md:term id="col29.ds11402056.param615.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds11402056.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col29.ds11402056.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. glutinata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0.0" id="col30.ds11402057" source="data" type="numeric">
+<md:parameter id="col30.ds11402057.param57631">
+<md:name>Globoquadrina altispira</md:name>
+<md:shortName>G. altispira</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col30.ds11402057.param57631.term1047581" semanticURI="urn:lsid:marinespecies.org:taxname:735165" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globoquadrina altispira</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735165</md:URI>
+</md:term>
+<md:term id="col30.ds11402057.param57631.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds11402057.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col30.ds11402057.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. altispira [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0.0" id="col31.ds11402058" source="data" type="numeric">
+<md:parameter id="col31.ds11402058.param97237">
+<md:name>Globorotalia mayeri</md:name>
+<md:shortName>G. mayeri</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col31.ds11402058.param97237.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds11402058.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col31.ds11402058.pi876">
+<md:lastName>Kroon</md:lastName>
+<md:firstName>Dick</md:firstName>
+<md:eMail>dick.kroon@ed.ac.uk</md:eMail>
+</md:PI>
+<md:caption>G. mayeri [%]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10791</md:techKeyword>
+<md:techKeyword type="autoGenerated">author37772</md:techKeyword>
+<md:techKeyword type="autoGenerated">author876</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397806</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign89</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13467</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13468</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method61</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1118</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1887</md:techKeyword>
+<md:techKeyword type="autoGenerated">param51589</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56677</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57629</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57631</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57637</md:techKeyword>
+<md:techKeyword type="autoGenerated">param601</md:techKeyword>
+<md:techKeyword type="autoGenerated">param603</md:techKeyword>
+<md:techKeyword type="autoGenerated">param604</md:techKeyword>
+<md:techKeyword type="autoGenerated">param605</md:techKeyword>
+<md:techKeyword type="autoGenerated">param607</md:techKeyword>
+<md:techKeyword type="autoGenerated">param611</md:techKeyword>
+<md:techKeyword type="autoGenerated">param613</md:techKeyword>
+<md:techKeyword type="autoGenerated">param615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param620</md:techKeyword>
+<md:techKeyword type="autoGenerated">param623</md:techKeyword>
+<md:techKeyword type="autoGenerated">param625</md:techKeyword>
+<md:techKeyword type="autoGenerated">param626</md:techKeyword>
+<md:techKeyword type="autoGenerated">param627</md:techKeyword>
+<md:techKeyword type="autoGenerated">param652</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7156</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97231</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97232</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97233</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97234</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97235</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97236</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97237</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi876</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref33638</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045155</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047579</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047581</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047582</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047583</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047585</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047598</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047599</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047602</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047604</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047609</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047611</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047613</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047615</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047648</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047669</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047673</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047689</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047697</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047730</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1902075</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:53:09Z"/>
+<md:entry key="lastModified" value="2017-04-19T14:20:13"/>
+<md:entry key="filename" value="117-722_plank_foram"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-03-02T02:14:33"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

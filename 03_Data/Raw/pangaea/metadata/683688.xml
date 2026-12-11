@@ -1,0 +1,630 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset683688">
+<md:author id="dataset.author20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:author>
+<md:year>2008</md:year>
+<md:title>Colour reflectance of sediment core MD97-2138</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.683688</md:URI>
+<md:dateTime>2008-02-22T17:45:37</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref20274" relationType="Related to" relationTypeId="12">
+<md:author id="ref20274.author982">
+<md:lastName>Michel</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+<md:eMail>Elisabeth.Michel@lsce.ipsl.fr</md:eMail>
+<md:orcid>0000-0001-7810-8888</md:orcid>
+</md:author>
+<md:author id="ref20274.author635">
+<md:lastName>Turon</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>turon@epoc.u-bordeaux.fr</md:eMail>
+</md:author>
+<md:author id="ref20274.author23758">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>B</md:firstName>
+</md:author>
+<md:year>1997</md:year>
+<md:title>Les rapport de campagne à la mer à bord du Marion Dufresne - MD106 (1997), IPHIS I &amp; II</md:title>
+<md:source>Institut Francais pour la Recherche et la technologie Polaires</md:source>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>146.236</md:westBoundLongitude>
+<md:eastBoundLongitude>146.236</md:eastBoundLongitude>
+<md:southBoundLatitude>1.42</md:southBoundLatitude>
+<md:northBoundLatitude>1.42</md:northBoundLatitude>
+<md:meanLongitude>146.236</md:meanLongitude>
+<md:meanLatitude>1.42</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.05</md:min>
+<md:max>32.5</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3001" type="International">
+<md:label>IMAGES</md:label>
+<md:name>International Marine Global Change Study</md:name>
+<md:institution id="project3001.inst277">
+<md:name>MARUM - Center for Marine Environmental Sciences, University Bremen</md:name>
+<md:optionalName>MARUM</md:optionalName>
+<md:URI>http://www.marum.de/</md:URI>
+<md:ROR>https://ror.org/04ers2y35</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event82635" typeName="Generic Event">
+<md:label>MD97-2138</md:label>
+<md:optionalLabel>MD972138</md:optionalLabel>
+<md:latitude>1.42</md:latitude>
+<md:longitude>146.236</md:longitude>
+<md:campaign displayTypeName="Campaign" id="event82635.campaign3374613" legacyId="event82635.campaign10334" typeName="Generic Campaign">
+<md:label>MD106</md:label>
+<md:name warning="deprecated">MD106</md:name>
+<md:optionalLabel>IMAGES III - IPHIS</md:optionalLabel>
+<md:optionalName warning="deprecated">IMAGES III - IPHIS</md:optionalName>
+<md:URI>http://www.ifremer.fr/sismer/UK/catal/campagne/campagnea.htql?crno=97200010</md:URI>
+<md:dateTime>1997-05-06T00:00:00</md:dateTime>
+<md:start warning="deprecated">1997-05-06</md:start>
+<md:dateTime2>1997-05-21T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1997-05-21</md:end>
+<md:basis id="event82635.campaign3374613.basis94">
+<md:name>Marion Dufresne (1995)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)</md:URI>
+<md:callSign>FNIN</md:callSign>
+<md:IMOnumber>9050814</md:IMOnumber>
+</md:basis>
+<md:responsible>Michel, Elisabeth</md:responsible>
+<md:chiefScientist warning="deprecated">Michel, Elisabeth</md:chiefScientist>
+<md:responsible>Turon, Jean-Louis</md:responsible>
+<md:chiefScientist warning="deprecated">Turon, Jean-Louis</md:chiefScientist>
+</md:campaign>
+<md:basis id="event82635.basis94">
+<md:name>Marion Dufresne (1995)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)</md:URI>
+<md:callSign>FNIN</md:callSign>
+<md:IMOnumber>9050814</md:IMOnumber>
+</md:basis>
+<md:method id="event82635.method10861">
+<md:name>Calypso Corer</md:name>
+<md:optionalName>CALYPSO</md:optionalName>
+</md:method>
+<md:attribute attid="19163" name="Recovery">32.55 m</md:attribute>
+</md:event>
+<md:size unit="data points">11871</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.000" id="col0.ds1348205" source="geocode" type="numeric">
+<md:parameter id="col0.ds1348205.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1348205.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1348205.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1348205.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1348205.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="##0.0000" id="col1.ds10287038" source="data" type="numeric">
+<md:parameter id="col1.ds10287038.param2769">
+<md:name>Color reflectance at 400 nm</md:name>
+<md:shortName>Color 400</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col1.ds10287038.param2769.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col1.ds10287038.param2769.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds10287038.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 400 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.0000" id="col2.ds10287039" source="data" type="numeric">
+<md:parameter id="col2.ds10287039.param2771">
+<md:name>Color reflectance at 420 nm</md:name>
+<md:shortName>Color 420</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col2.ds10287039.param2771.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col2.ds10287039.param2771.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds10287039.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 420 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.0000" id="col3.ds10287040" source="data" type="numeric">
+<md:parameter id="col3.ds10287040.param2773">
+<md:name>Color reflectance at 440 nm</md:name>
+<md:shortName>Color 440</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col3.ds10287040.param2773.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col3.ds10287040.param2773.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds10287040.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 440 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.0000" id="col4.ds10287041" source="data" type="numeric">
+<md:parameter id="col4.ds10287041.param2775">
+<md:name>Color reflectance at 460 nm</md:name>
+<md:shortName>Color 460</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col4.ds10287041.param2775.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col4.ds10287041.param2775.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds10287041.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 460 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.0000" id="col5.ds10287042" source="data" type="numeric">
+<md:parameter id="col5.ds10287042.param2777">
+<md:name>Color reflectance at 480 nm</md:name>
+<md:shortName>Color 480</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col5.ds10287042.param2777.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col5.ds10287042.param2777.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds10287042.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 480 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.0000" id="col6.ds10287043" source="data" type="numeric">
+<md:parameter id="col6.ds10287043.param2779">
+<md:name>Color reflectance at 500 nm</md:name>
+<md:shortName>Color 500</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col6.ds10287043.param2779.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col6.ds10287043.param2779.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds10287043.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 500 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.0000" id="col7.ds10287044" source="data" type="numeric">
+<md:parameter id="col7.ds10287044.param2781">
+<md:name>Color reflectance at 520 nm</md:name>
+<md:shortName>Color 520</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col7.ds10287044.param2781.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col7.ds10287044.param2781.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds10287044.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 520 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.0000" id="col8.ds10287045" source="data" type="numeric">
+<md:parameter id="col8.ds10287045.param2783">
+<md:name>Color reflectance at 540 nm</md:name>
+<md:shortName>Color 540</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col8.ds10287045.param2783.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col8.ds10287045.param2783.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds10287045.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 540 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.0000" id="col9.ds10287046" source="data" type="numeric">
+<md:parameter id="col9.ds10287046.param2785">
+<md:name>Color reflectance at 560 nm</md:name>
+<md:shortName>Color 560</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col9.ds10287046.param2785.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col9.ds10287046.param2785.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds10287046.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 560 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.0000" id="col10.ds10287047" source="data" type="numeric">
+<md:parameter id="col10.ds10287047.param2787">
+<md:name>Color reflectance at 580 nm</md:name>
+<md:shortName>Color 580</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col10.ds10287047.param2787.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col10.ds10287047.param2787.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds10287047.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 580 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.0000" id="col11.ds10287048" source="data" type="numeric">
+<md:parameter id="col11.ds10287048.param2789">
+<md:name>Color reflectance at 600 nm</md:name>
+<md:shortName>Color 600</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col11.ds10287048.param2789.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col11.ds10287048.param2789.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds10287048.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 600 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="##0.0000" id="col12.ds10287049" source="data" type="numeric">
+<md:parameter id="col12.ds10287049.param2791">
+<md:name>Color reflectance at 620 nm</md:name>
+<md:shortName>Color 620</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col12.ds10287049.param2791.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col12.ds10287049.param2791.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds10287049.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 620 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.0000" id="col13.ds10287050" source="data" type="numeric">
+<md:parameter id="col13.ds10287050.param2793">
+<md:name>Color reflectance at 640 nm</md:name>
+<md:shortName>Color 640</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col13.ds10287050.param2793.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col13.ds10287050.param2793.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds10287050.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 640 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0.0000" id="col14.ds10287051" source="data" type="numeric">
+<md:parameter id="col14.ds10287051.param2795">
+<md:name>Color reflectance at 660 nm</md:name>
+<md:shortName>Color 660</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col14.ds10287051.param2795.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col14.ds10287051.param2795.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds10287051.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 660 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.0000" id="col15.ds10287052" source="data" type="numeric">
+<md:parameter id="col15.ds10287052.param2797">
+<md:name>Color reflectance at 680 nm</md:name>
+<md:shortName>Color 680</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col15.ds10287052.param2797.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col15.ds10287052.param2797.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds10287052.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 680 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="##0.0000" id="col16.ds10287053" source="data" type="numeric">
+<md:parameter id="col16.ds10287053.param2799">
+<md:name>Color reflectance at 700 nm</md:name>
+<md:shortName>Color 700</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="38" fragment="1" id="col16.ds10287053.param2799.term1074473" semanticURI="urn:obo:pato:term:0001242" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>wavelength</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001242</md:URI>
+</md:term>
+<md:term id="col16.ds10287053.param2799.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds10287053.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>Color 700 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="##0.00" id="col17.ds10287054" source="data" type="numeric">
+<md:parameter id="col17.ds10287054.param2765">
+<md:name>Color, L*, lightness</md:name>
+<md:shortName>L*</md:shortName>
+<md:URI>https://en.wikipedia.org/wiki/L*a*b*</md:URI>
+<md:term endOffset="5" fragment="1" id="col17.ds10287054.param2765.term1073573" semanticURI="urn:obo:pato:term:0000014" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>color</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000014</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds10287054.method768">
+<md:name>Spectrophotometer Minolta CM-2022</md:name>
+<md:term id="col17.ds10287054.method768.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col17.ds10287054.method768.term2299583" semanticURI="SDN:L05::LAB20" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>spectrophotometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB20/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col17.ds10287054.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>L*</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="##0.00" id="col18.ds10287055" source="data" type="numeric">
+<md:parameter id="col18.ds10287055.param2766">
+<md:name>Color, a*</md:name>
+<md:shortName>a*</md:shortName>
+<md:URI>https://en.wikipedia.org/wiki/L*a*b*</md:URI>
+<md:term endOffset="5" fragment="1" id="col18.ds10287055.param2766.term1073573" semanticURI="urn:obo:pato:term:0000014" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>color</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000014</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds10287055.method768">
+<md:name>Spectrophotometer Minolta CM-2022</md:name>
+<md:term id="col18.ds10287055.method768.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col18.ds10287055.method768.term2299583" semanticURI="SDN:L05::LAB20" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>spectrophotometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB20/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col18.ds10287055.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>a*</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="##0.00" id="col19.ds10287056" source="data" type="numeric">
+<md:parameter id="col19.ds10287056.param2767">
+<md:name>Color, b*</md:name>
+<md:shortName>b*</md:shortName>
+<md:URI>https://en.wikipedia.org/wiki/L*a*b*</md:URI>
+<md:term endOffset="5" fragment="1" id="col19.ds10287056.param2767.term1073573" semanticURI="urn:obo:pato:term:0000014" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>color</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000014</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds10287056.method768">
+<md:name>Spectrophotometer Minolta CM-2022</md:name>
+<md:term id="col19.ds10287056.method768.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col19.ds10287056.method768.term2299583" semanticURI="SDN:L05::LAB20" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>spectrophotometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB20/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col19.ds10287056.pi20006">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>Luc</md:firstName>
+<md:eMail>beaufort@cerege.fr</md:eMail>
+<md:orcid>0000-0001-6055-9373</md:orcid>
+</md:PI>
+<md:caption>b*</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term1" type="fromDatabase">IMAGES</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20006</md:techKeyword>
+<md:techKeyword type="autoGenerated">author23758</md:techKeyword>
+<md:techKeyword type="autoGenerated">author635</md:techKeyword>
+<md:techKeyword type="autoGenerated">author982</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis94</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10334</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374613</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82635</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst277</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10861</md:techKeyword>
+<md:techKeyword type="autoGenerated">method768</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2765</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2766</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2767</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2769</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2771</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2773</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2775</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2777</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2779</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2781</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2783</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2785</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2787</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2789</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2795</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2797</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2799</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20006</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3001</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref20274</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073573</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074473</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299583</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T04:48:17Z"/>
+<md:entry key="lastModified" value="2015-04-12T19:35:21"/>
+<md:entry key="filename" value="MD97-2138-colour"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-03-21T02:10:54"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

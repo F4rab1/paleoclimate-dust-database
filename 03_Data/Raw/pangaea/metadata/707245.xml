@@ -1,0 +1,388 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset707245">
+<md:author id="dataset.author33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:author>
+<md:author id="dataset.author33245">
+<md:lastName>Marcantonio</md:lastName>
+<md:firstName>Franco</md:firstName>
+</md:author>
+<md:author id="dataset.author896">
+<md:lastName>Lynch-Stieglitz</md:lastName>
+<md:firstName>Jean</md:firstName>
+<md:eMail>jean@eas.gatech.edu</md:eMail>
+<md:orcid>0000-0002-9353-1972</md:orcid>
+</md:author>
+<md:year>2007</md:year>
+<md:title>(Table 2) Oxygen and thorium isotope ratios, and flux data of ODP Hole 138-851E</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.707245</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.707256</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29319" relationType="Related to" relationTypeId="12">
+<md:author id="ref29319.author33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:author>
+<md:author id="ref29319.author33245">
+<md:lastName>Marcantonio</md:lastName>
+<md:firstName>Franco</md:firstName>
+</md:author>
+<md:author id="ref29319.author896">
+<md:lastName>Lynch-Stieglitz</md:lastName>
+<md:firstName>Jean</md:firstName>
+<md:eMail>jean@eas.gatech.edu</md:eMail>
+<md:orcid>0000-0002-9353-1972</md:orcid>
+</md:author>
+<md:year>2007</md:year>
+<md:title>Deglacial changes in dust flux in the eastern equatorial Pacific</md:title>
+<md:type id="ref29319.reftype1">journal article</md:type>
+<md:source id="ref29319.journal4644" relatedTermIds="34397" type="journal">Earth and Planetary Science Letters</md:source>
+<md:volume>257(1-2)</md:volume>
+<md:URI>https://doi.org/10.1016/j.epsl.2007.02.033</md:URI>
+<md:pages>215-230</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-110.57148</md:westBoundLongitude>
+<md:eastBoundLongitude>-110.57148</md:eastBoundLongitude>
+<md:southBoundLatitude>2.77021</md:southBoundLatitude>
+<md:northBoundLatitude>2.77021</md:northBoundLatitude>
+<md:meanLongitude>-110.57148</md:meanLongitude>
+<md:meanLatitude>2.77021</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1991-06-19T18:42:00</md:minDateTime>
+<md:maxDateTime>1991-06-21T05:55:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>0.6</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31272" typeName="Generic Event">
+<md:label>138-851E</md:label>
+<md:latitude>2.77021</md:latitude>
+<md:longitude>-110.57148</md:longitude>
+<md:location id="event31272.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3760.3</md:elevation>
+<md:dateTime>1991-06-19T18:42:00</md:dateTime>
+<md:dateTime2>1991-06-21T05:55:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31272.campaign3383403" legacyId="event31272.campaign110" typeName="Generic Campaign">
+<md:label>Leg138</md:label>
+<md:dateTime>1991-05-06T00:00:00</md:dateTime>
+<md:dateTime2>1991-07-05T00:00:00</md:dateTime2>
+<md:basis id="event31272.campaign3383403.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Mayer, Larry A</md:responsible>
+<md:responsible>Pisias, Nicklas G</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.138.1992</md:attribute>
+</md:campaign>
+<md:basis id="event31272.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31272.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31272.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">318.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">316.69 m</md:attribute>
+<md:comment>35 cores; 318.4 m cored; 0 m drilled; 99.5 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">56</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.00" id="col0.ds1361354" source="geocode" type="numeric">
+<md:parameter id="col0.ds1361354.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1361354.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1361354.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1361354.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1361354.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="1" format="###0" id="col1.ds1361353" source="geocode" type="numeric">
+<md:parameter id="col1.ds1361353.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col1.ds1361353.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds1361353.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds10662341" source="data" type="string">
+<md:parameter id="col2.ds10662341.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col2.ds10662341.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col2.ds10662341.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.00" id="col3.ds10662342" source="data" type="numeric">
+<md:parameter id="col3.ds10662342.param1513">
+<md:name>Globigerinoides sacculifer, δ18O</md:name>
+<md:shortName>G. sacculifer δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col3.ds10662342.param1513.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col3.ds10662342.param1513.term1073093" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds10662342.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col3.ds10662342.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:caption>G. sacculifer δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00000" id="col4.ds10662343" source="data" type="numeric">
+<md:parameter id="col4.ds10662343.param97">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col4.ds10662343.param97.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds10662343.method125">
+<md:name>Inductively coupled plasma - mass spectrometry (ICP-MS)</md:name>
+<md:term id="col4.ds10662343.method125.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col4.ds10662343.method125.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds10662343.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:caption>232Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds10662344" source="data" type="numeric">
+<md:parameter id="col5.ds10662344.param79830">
+<md:name>Blank effect</md:name>
+<md:shortName>Blank eff</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col5.ds10662344.param79830.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds10662344.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:comment>Blank correction</md:comment>
+<md:caption>Blank eff [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.00" id="col6.ds10662345" source="data" type="numeric">
+<md:parameter id="col6.ds10662345.param791">
+<md:name>Thorium-230 excess</md:name>
+<md:shortName>230Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:PI id="col6.ds10662345.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:caption>230Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0.00" id="col7.ds10662346" source="data" type="numeric">
+<md:parameter id="col7.ds10662346.param15446">
+<md:name>Thorium, flux</md:name>
+<md:shortName>Th flux</md:shortName>
+<md:unit>dpm/m**2/a</md:unit>
+</md:parameter>
+<md:method id="col7.ds10662346.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col7.ds10662346.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:comment>232Th</md:comment>
+<md:caption>Th flux [dpm/m**2/a]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="####0.00" id="col8.ds10662347" source="data" type="numeric">
+<md:parameter id="col8.ds10662347.param26645">
+<md:name>Particle, flux</md:name>
+<md:shortName>Part flux</md:shortName>
+<md:unit>g/m**2/a</md:unit>
+<md:term id="col8.ds10662347.param26645.term44027" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass Accumulation Rate/Flux</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds10662347.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col8.ds10662347.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:comment>dust flux</md:comment>
+<md:caption>Part flux [g/m**2/a]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds10662348" source="data" type="numeric">
+<md:parameter id="col9.ds10662348.param8">
+<md:name>Accumulation rate, mass</md:name>
+<md:shortName>MAR</md:shortName>
+<md:unit>g/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col9.ds10662348.param8.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col9.ds10662348.param8.term38263" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds10662348.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col9.ds10662348.pi33244">
+<md:lastName>McGee</md:lastName>
+<md:firstName>David</md:firstName>
+<md:orcid>0000-0002-7329-3428</md:orcid>
+</md:PI>
+<md:caption>MAR [g/cm**2/ka]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33244</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33245</md:techKeyword>
+<md:techKeyword type="autoGenerated">author896</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign110</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383403</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31272</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal4644</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method125</md:techKeyword>
+<md:techKeyword type="autoGenerated">method250</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1513</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15446</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26645</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79830</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi33244</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44028</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:29:18Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:24"/>
+<md:entry key="filename" value="138-851E_Th_isotope"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-12-12T02:24:34"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

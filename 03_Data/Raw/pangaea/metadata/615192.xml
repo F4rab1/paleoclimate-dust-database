@@ -1,0 +1,734 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset615192">
+<md:author id="dataset.author10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:author>
+<md:year>2007</md:year>
+<md:title>Specific activity of radionuclides in bottom sediments of the Barents Sea sampled from R/V Gidrolog-VNIIO in 2005</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst1217" semanticURI="https://ror.org/01fe6wg83" type="institution">All-Russian Research Institute for Geology and Mineral Resources of the World Ocean, St. Petersburg</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.615192</md:URI>
+<md:dateTime>2007-06-05T11:51:30</md:dateTime>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>52.8443</md:westBoundLongitude>
+<md:eastBoundLongitude>58.0183</md:eastBoundLongitude>
+<md:southBoundLatitude>75.1665</md:southBoundLatitude>
+<md:northBoundLatitude>76.7243</md:northBoundLatitude>
+<md:meanLongitude>55.40135</md:meanLongitude>
+<md:meanLatitude>75.97657142857143</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2005-01-01T00:00:00</md:minDateTime>
+<md:maxDateTime>2005-01-01T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.05</md:min>
+<md:max>0.05</md:max>
+</md:elevation>
+<md:topoType id="topotype6">irregular surface</md:topoType>
+</md:extent>
+<md:project id="project4026" type="International">
+<md:label>ARCOD</md:label>
+<md:name>Archive of Ocean Data</md:name>
+<md:institution id="project4026.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2490061" typeName="Generic Event">
+<md:label>G-VNIIO-05-1</md:label>
+<md:latitude>76.402</md:latitude>
+<md:longitude>58.0183</md:longitude>
+<md:location id="event2490061.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-165.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490061.campaign3397068" legacyId="event2490061.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490061.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490061.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490061.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490061.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490067" typeName="Generic Event">
+<md:label>G-VNIIO-05-2</md:label>
+<md:latitude>76.7243</md:latitude>
+<md:longitude>56.9065</md:longitude>
+<md:location id="event2490067.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-185.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490067.campaign3397068" legacyId="event2490067.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490067.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490067.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490067.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490067.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490068" typeName="Generic Event">
+<md:label>G-VNIIO-05-3</md:label>
+<md:latitude>76.4453</md:latitude>
+<md:longitude>56.19</md:longitude>
+<md:location id="event2490068.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-105.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490068.campaign3397068" legacyId="event2490068.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490068.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490068.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490068.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490069" typeName="Generic Event">
+<md:label>G-VNIIO-05-4</md:label>
+<md:latitude>76.1828</md:latitude>
+<md:longitude>57.1478</md:longitude>
+<md:location id="event2490069.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-66.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490069.campaign3397068" legacyId="event2490069.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490069.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490069.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490069.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490069.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490070" typeName="Generic Event">
+<md:label>G-VNIIO-05-5</md:label>
+<md:latitude>76.0217</md:latitude>
+<md:longitude>56.448</md:longitude>
+<md:location id="event2490070.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-83.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490070.campaign3397068" legacyId="event2490070.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490070.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490070.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490070.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490070.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490071" typeName="Generic Event">
+<md:label>G-VNIIO-05-6</md:label>
+<md:latitude>76.2817</md:latitude>
+<md:longitude>55.2747</md:longitude>
+<md:location id="event2490071.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-104.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490071.campaign3397068" legacyId="event2490071.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490071.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490071.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490071.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490071.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490072" typeName="Generic Event">
+<md:label>G-VNIIO-05-7</md:label>
+<md:latitude>75.9665</md:latitude>
+<md:longitude>54.403</md:longitude>
+<md:location id="event2490072.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-120.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490072.campaign3397068" legacyId="event2490072.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490072.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490072.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490072.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490072.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490073" typeName="Generic Event">
+<md:label>G-VNIIO-05-8</md:label>
+<md:latitude>75.8913</md:latitude>
+<md:longitude>56.0502</md:longitude>
+<md:location id="event2490073.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-100.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490073.campaign3397068" legacyId="event2490073.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490073.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490073.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490073.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490073.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490074" typeName="Generic Event">
+<md:label>G-VNIIO-05-9</md:label>
+<md:latitude>75.4295</md:latitude>
+<md:longitude>54.4968</md:longitude>
+<md:location id="event2490074.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-165.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490074.campaign3397068" legacyId="event2490074.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490074.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490074.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490074.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490074.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490062" typeName="Generic Event">
+<md:label>G-VNIIO-05-10</md:label>
+<md:latitude>75.7698</md:latitude>
+<md:longitude>53.7103</md:longitude>
+<md:location id="event2490062.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-120.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490062.campaign3397068" legacyId="event2490062.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490062.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490062.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490062.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490062.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490063" typeName="Generic Event">
+<md:label>G-VNIIO-05-11</md:label>
+<md:latitude>75.5377</md:latitude>
+<md:longitude>52.8443</md:longitude>
+<md:location id="event2490063.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-129.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490063.campaign3397068" legacyId="event2490063.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490063.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490063.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490063.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490063.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490064" typeName="Generic Event">
+<md:label>G-VNIIO-05-12</md:label>
+<md:latitude>75.1665</md:latitude>
+<md:longitude>53.1665</md:longitude>
+<md:location id="event2490064.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-241.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490064.campaign3397068" legacyId="event2490064.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490064.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490064.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490064.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490064.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490065" typeName="Generic Event">
+<md:label>G-VNIIO-05-13</md:label>
+<md:latitude>75.6432</md:latitude>
+<md:longitude>54.2097</md:longitude>
+<md:location id="event2490065.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-115.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490065.campaign3397068" legacyId="event2490065.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490065.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490065.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490065.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490065.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2490066" typeName="Generic Event">
+<md:label>G-VNIIO-05-14</md:label>
+<md:latitude>76.2097</md:latitude>
+<md:longitude>56.7528</md:longitude>
+<md:location id="event2490066.loc1.term20351">
+<md:name>Barents Sea</md:name>
+</md:location>
+<md:elevation>-66.0</md:elevation>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2490066.campaign3397068" legacyId="event2490066.campaign32087" typeName="Generic Campaign">
+<md:label>Gidrolog-VNIIO-2005</md:label>
+<md:dateTime>2005-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2005-12-31T00:00:00</md:dateTime2>
+<md:basis id="event2490066.campaign3397068.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:responsible>Vanshtein, Boris G</md:responsible>
+</md:campaign>
+<md:basis id="event2490066.basis4604">
+<md:name>Gidrolog-VNIIO</md:name>
+</md:basis>
+<md:method id="event2490066.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2490066.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:size unit="data points">98</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1326724" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="##0.0000" id="col1.ds1326724" source="event" type="numeric">
+<md:parameter id="col1.ds1326724.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1326724" source="event" type="numeric">
+<md:parameter id="col2.ds1326724.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0.0" id="col3.ds1326724" source="event" type="numeric">
+<md:parameter id="col3.ds1326724.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="####0.00" id="col4.ds1326723" source="geocode" type="numeric">
+<md:parameter id="col4.ds1326723.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds1326723.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds1326723.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col4.ds1326723.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col4.ds1326723.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="####0.00" id="col5.ds9619907" source="data" type="numeric">
+<md:parameter id="col5.ds9619907.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds9619907.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col5.ds9619907.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds9619907.pi10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0.00" id="col6.ds9619908" source="data" type="numeric">
+<md:parameter id="col6.ds9619908.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col6.ds9619908.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col6.ds9619908.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col6.ds9619908.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds9619908.pi10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#####0.0" id="col7.ds9619909" source="data" type="numeric">
+<md:parameter id="col7.ds9619909.param4585">
+<md:name>Caesium-137, activity per mass</md:name>
+<md:shortName>137Cs</md:shortName>
+<md:unit>Bq/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds9619909.param4585.term40019" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>caesium-137</md:name>
+<md:optionalName>137Cs</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Caesium-137</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="2" id="col7.ds9619909.param4585.term43761" semanticURI="http://qudt.org/1.1/vocab/quantity#Activity" startOffset="13" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Activity</md:name>
+<md:URI>http://dbpedia.org/resource/Radioactive_decay</md:URI>
+</md:term>
+<md:term endOffset="30" fragment="3" id="col7.ds9619909.param4585.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" startOffset="26" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds9619909.pi10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:PI>
+<md:caption>137Cs [Bq/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0" id="col8.ds9619910" source="data" type="numeric">
+<md:parameter id="col8.ds9619910.param8198">
+<md:name>Potassium-40</md:name>
+<md:shortName>40K</md:shortName>
+<md:unit>Bq/kg</md:unit>
+</md:parameter>
+<md:PI id="col8.ds9619910.pi10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:PI>
+<md:caption>40K [Bq/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0" id="col9.ds9619911" source="data" type="numeric">
+<md:parameter id="col9.ds9619911.param53288">
+<md:name>Thorium-232 activity per mass</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>Bq/kg</md:unit>
+<md:term endOffset="29" fragment="1" id="col9.ds9619911.param53288.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" startOffset="25" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds9619911.pi10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:PI>
+<md:caption>232Th [Bq/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0" id="col10.ds9619912" source="data" type="numeric">
+<md:parameter id="col10.ds9619912.param29874">
+<md:name>Radium-226 activity per mass</md:name>
+<md:shortName>226Ra</md:shortName>
+<md:unit>Bq/kg</md:unit>
+<md:term endOffset="28" fragment="1" id="col10.ds9619912.param29874.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" startOffset="24" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds9619912.pi10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:PI>
+<md:caption>226Ra [Bq/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0" id="col11.ds9619913" source="data" type="numeric">
+<md:parameter id="col11.ds9619913.param53289">
+<md:name>Beta activity, total</md:name>
+<md:shortName>Beta act</md:shortName>
+<md:unit>Bq/kg</md:unit>
+<md:term endOffset="20" fragment="1" id="col11.ds9619913.param53289.term38253" startOffset="15" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds9619913.pi10943">
+<md:lastName>Vanshtein</md:lastName>
+<md:firstName>Boris G</md:firstName>
+</md:PI>
+<md:caption>Beta act [Bq/kg]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10943</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis4604</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign32087</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397068</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490061</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490062</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490063</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490064</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490065</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490066</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490067</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490068</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490069</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490070</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490071</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490072</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490073</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2490074</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10832</md:techKeyword>
+<md:techKeyword type="autoGenerated">param29874</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4585</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53288</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53289</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8198</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10943</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4026</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst1217</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20351</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40019</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43761</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype6</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-09-14T10:37:10Z"/>
+<md:entry key="lastModified" value="2008-02-20T14:42:28"/>
+<md:entry key="filename" value="Gidrolog-VNIIO-05_activity"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2007-07-03T01:08:38"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

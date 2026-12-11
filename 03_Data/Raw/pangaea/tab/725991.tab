@@ -1,0 +1,29 @@
+/* DATA DESCRIPTION:
+Citation:	Frank, Martin; Eckhardt, Joerg-Detlef; Eisenhauer, Anton; Kubik, Peter W; Dittrich-Hannen, Beate; Segl, Monika; Mangini, Augusto (1994): (Table 1) Age determination of sediment core SO60-93 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.725991, 
+	In supplement to: Frank, M et al. (1994): Beryllium 10, thorium 230, and protactinium 231 in Galapagos microplate sediments: Implications of hydrothermal activity and paleoproductivity changes during the last 100,000 years. Paleoceanography, 9(4), 559-578, https://doi.org/10.1029/94PA01132
+Coverage:	LATITUDE: 1.499500 * LONGITUDE: -102.063500
+	DATE/TIME START: 1989-01-18T00:00:00 * DATE/TIME END: 1989-01-18T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.565 m * MAXIMUM DEPTH, sediment/rock: 2.665 m
+Event(s):	SO60_93 (KLH093) * LATITUDE: 1.499500 * LONGITUDE: -102.063500 * DATE/TIME: 1989-01-18T00:00:00 * ELEVATION: -3259.0 m * LOCATION: Equatorial East Pacific * CAMPAIGN: SO60 (HYMAS II) * BASIS: Sonne (URI: https://en.wikipedia.org/wiki/RV_Sonne) * METHOD/DEVICE: Kasten corer (KAL) * COMMENT: KLH
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Depth, top/min [m] (Depth top) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/)
+	Depth, bottom/max [m] (Depth bot) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/)
+	Thorium-230 excess [dpm/g] (230Th xs) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Alpha spectrometry
+	Thorium-230 excess, standard deviation [±] (230Th xs std dev) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Alpha spectrometry * COMMENT: 1 sigma
+	Uranium-234 [dpm/g] (234U) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Alpha spectrometry
+	Uranium-234, standard deviation [±] (234U std dev) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Alpha spectrometry * COMMENT: 1 sigma
+	Potassium [mg/kg] (K) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/)
+	Age model [ka] (Age model) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Age model, Martinson et al (1987) (URI: https://doi.org/10.1016/0033-5894(87)90046-9) * COMMENT: d18O ages
+	Age, standard deviation [±] (Age std dev) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Age model, Martinson et al (1987) (URI: https://doi.org/10.1016/0033-5894(87)90046-9) * COMMENT: d18O ages
+	Age model, optional [ka] (Age model opt) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Electron spin resonance (ESR) * COMMENT: ESR dating
+	Age, minimum/young [ka] (Age min) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Electron spin resonance (ESR) * COMMENT: ESR dating, lower boundary
+	Age, maximum/old [ka] (Age max) * PI: Frank, Martin (https://orcid.org/0000-0002-8606-4421, mfrank@geomar.de, https://www.geomar.de/mfrank/) * METHOD/DEVICE: Electron spin resonance (ESR) * COMMENT: ESR dating, upper boundary
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	60 data points
+*/
+Depth sed [m]	Depth top [m]	Depth bot [m]	230Th xs [dpm/g]	230Th xs std dev [±]	234U [dpm/g]	234U std dev [±]	K [mg/kg]	Age model [ka]	Age std dev [±]	Age model opt [ka]	Age min [ka]	Age max [ka]
+0.565	0.55	0.58	7.4	0.3	0.30	0.06	565	13.6	2.4	13.4	10.2	16.8
+1.165	1.15	1.18	3.7	0.3	0.18	0.03	542	30.8	6.6	32.6	26.9	39.0
+1.565	1.55	1.58	5.6	0.3	0.24	0.06	665	45.6	4.3	51.8	41.6	64.4
+2.165	2.15	2.18	7.6	0.3	0.32	0.05	1082	68.2	4.3	45.2	37.2	54.3
+2.665	2.65	2.68	7.3	0.2	0.29	0.04	1061	86.7	6.7	72.9	53.3	100.9

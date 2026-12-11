@@ -1,0 +1,46 @@
+/* DATA DESCRIPTION:
+Citation:	Papenfuß, Thomas (1999): (Table 4) Age determination of ODP Hole 108-658C [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.869901, 
+	In supplement to: Papenfuß, T (1999): Glazial-Interglaziale Variation von Planktonproduktivität und Nährstoffgehalten im tropisch-subtropischen Ostatlantik im Abbild der Barium-Gehalte. Berichte-Reports, Institut für Geowissenschaften, Universität Kiel, 5, 1-119, https://doi.org/10.2312/reports-ifg.1999.5
+Further details:	Bard, Edouard; Arnold, Maurice; Fairbanks, Richard G; Hamelin, Bruno (1993): Thorium-230/uranium-234 and carbon-14 ages obtained by mass spectrometry on corals. Radiocarbon, 35(1), 191-199, https://doi.org/10.1017/S0033822200013886
+	Stuiver, Minze; Braziunas, Thomas F (1993): Modelling atmospheric 14C influences and 14C ages of marine samples to 10,000 BC. Radiocarbon, 35(1), 137-189, https://doi.org/10.1017/S0033822200013874
+	Voelker, Antje H L; Sarnthein, Michael; Grootes, Pieter Meiert; Erlenkeuser, Helmut; Laj, Carlo E; Mazaud, Alain; Nadeau, Marie-Josée; Schleicher, M (1998): Correlation of marine 14C-ages from the Nordic Seas with the GISP2 isotope record: Implications for radiocarbon calibration beyond 25ka BP. Radiocarbon, 40(1), 517-534, https://doi.org/10.1017/S0033822200030368
+Project(s):	Institute for Geosciences, Christian Albrechts University, Kiel (GIK/IfG) (URI: https://www.ifg.uni-kiel.de/)
+	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	LATITUDE: 20.749200 * LONGITUDE: -18.580800
+	DATE/TIME START: 1986-03-08T00:45:00 * DATE/TIME END: 1986-03-08T16:00:00
+	MINIMUM DEPTH, sediment/rock: 0.095 m * MAXIMUM DEPTH, sediment/rock: 5.155 m
+Event(s):	108-658C * LATITUDE: 20.749200 * LONGITUDE: -18.580800 * DATE/TIME START: 1986-03-08T00:45:00 * DATE/TIME END: 1986-03-08T16:00:00 * ELEVATION: -2273.0 m * PENETRATION: 72.9 m * RECOVERY: 70.38 m * LOCATION: Canarias Sea * CAMPAIGN: Leg108 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 8 cores; 72.9 m cored; 0 m drilled; 96.5 % recovery
+Parameter(s):	Sample code/label (Sample label)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Age, dated material (Dated material) * COMMENT: size fraction 315-400 µm
+	Number of tests [#] (Tests)
+	Sample mass [mg] (Samp m)
+	Age, dated [ka] (Age dated) * METHOD/DEVICE: Age, 14C milieu/reservoir corrected (-400 yr)
+	Age, dated, error to older [ka +] (Age e +) * METHOD/DEVICE: Age, 14C milieu/reservoir corrected (-400 yr) * COMMENT: 1 sigma
+	Age, dated, error to younger [ka -] (Age e -) * METHOD/DEVICE: Age, 14C milieu/reservoir corrected (-400 yr) * COMMENT: 1 sigma
+	Age, difference [ka] (Age diff) * COMMENT: 14C age Globigerina bulloides-Globorotalia inflata
+	Calendar age [ka BP] (Cal age) * METHOD/DEVICE: Age, 14C calibrated
+	Reference/source (Reference) * COMMENT: calendar age calculation
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	179 data points
+*/
+Sample label	Depth sed [m]	Dated material	Tests [#]	Samp m [mg]	Age dated [ka]	Age e + [ka +]	Age e - [ka -]	Age diff [ka]	Cal age [ka BP]	Reference
+108-658C-1H-1,8-11	0.095	Globorotalia inflata	590	11.9	0.54	0.03	0.03		0.524	Stuiver and Braziumas (1993)
+108-658C-1H-1,52-55	0.535	Globorotalia inflata	600	13.7	1.57	0.04	0.04		1.513	Stuiver and Braziumas (1993)
+108-658C-1H-1,120-123	1.215	Globorotalia inflata	600	14.2	4.16	0.02	0.02		4.799	Stuiver and Braziumas (1993)
+108-658C-1H-2,30-33	1.845	Globorotalia inflata	600	16.0	7.28	0.04	0.04	-0.06	8.091	Stuiver and Braziumas (1993)
+108-658C-1H-2,30-33	1.845	Globigerina bulloides	800	12.0	7.22	0.04	0.04		8.008	Stuiver and Braziumas (1993)
+108-658C-1H-2,125-128	2.795	Globorotalia inflata	600	17.2	11.14	0.06	0.06	0.32	12.952	Bard et al. (1993)
+108-658C-1H-2,125-128	2.795	Globigerina bulloides	800	13.3	11.46	0.06	0.06		13.354	Bard et al. (1993)
+108-658C-1H-2,140-143	2.945	Globorotalia inflata	600	17.1	11.53	0.06	0.06	0.43	13.442	Bard et al. (1993)
+108-658C-1H-2,140-143	2.945	Globigerina bulloides	800	13.3	11.96	0.06	0.06		13.981	Bard et al. (1993)
+108-658C-1H-3,5-8	3.135	Globorotalia inflata	600	17.3	12.20	0.06	0.06	0.58	14.280	Bard et al. (1993)
+108-658C-1H-3,5-8	3.135	Globigerina bulloides	800	12.5	12.78	0.08	0.08		15.002	Bard et al. (1993)
+108-658C-1H-3,23-27	3.320	Globorotalia inflata	390	12.9	14.73	0.08	0.08	0.64	17.398	Bard et al. (1993)
+108-658C-1H-3,23-27	3.320	Globigerina bulloides	820	11.5	15.37	0.09	0.09		18.175	Bard et al. (1993)
+108-658C-1H-3,110-114	4.190	Globorotalia inflata	400	9.9	19.13	0.14	0.14	1.42	22.643	Bard et al. (1993)
+108-658C-1H-3,110-114	4.190	Globigerina bulloides	800	12.0	20.55	0.14	0.14		24.287	Bard et al. (1993)
+108-658C-1H-4,35-39	4.990	Globorotalia inflata	550	14.7	31.22	0.51	0.48	0.44	34.600	Voelker et al. (1998)
+108-658C-1H-4,35-39	4.990	Globigerina bulloides	950	15.0	31.66	0.53	0.49		35.280	Voelker et al. (1998)
+108-658C-1H-4,52-55	5.155	Globorotalia inflata	600	14.6	30.92	0.52	0.48	2.78	34.360	Voelker et al. (1998)
+108-658C-1H-4,52-55	5.155	Globigerina bulloides	800	12.6	33.70	0.78	0.71		39.990	Voelker et al. (1998)

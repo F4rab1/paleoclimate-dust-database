@@ -1,0 +1,22 @@
+STAGE WORK LOG
+
+Date: 2026-12-10
+Material studied: project brief (marine sediments), D3v1_01.ipynb, Costa et al. 2020, previous pipeline
+What I completed:
+  - Dedicated conda environment "paleodust" (08_Environment/environment.yml)
+  - PANGAEA search with all keyword variants -> 1166 candidate datasets, 209 D-Sample datasets
+  - Linking by event label -> A-Samples (age models, 14C, d18O) and X-Samples (grain size) of the same cores
+  - Download of 1223 datasets (31 MB of data), harmonisation into standard tables (445 sites)
+  - DMAR with Monte Carlo uncertainties; reliable values for 405 sites
+  - Per-site summary sheets, global maps, Late Holocene / LGM time slices, SQLite database
+What I understood:
+  - DMAR = EC x SBMAR; SBMAR from 230Th normalisation (beta230 * water depth / 230Th_xs,0)
+  - age models are often published as separate PANGAEA datasets linked only by the event label
+  - many authors report Th/U as mg/kg, which converts exactly to activity
+Problems/errors:
+  - D3v1_01 chained-assignment bug (empty ages in stored output) — fixed
+  - 21 % of samples with negative authigenic U (lithogenic ratio too high) — set to 0, flagged
+  - unresolved 230Th excess in old/Arctic sediments — flagged, excluded from "reliable"
+Questions for professor: see 00_Project_Management/Questions_for_Professor.txt
+Next step: discuss QC choices; add NOAA/Zenodo; design thesis infrastructure (database + visualisation)
+--------------------------------------------------

@@ -1,0 +1,603 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset892727">
+<md:author id="dataset.author66179">
+<md:lastName>Dragusin</md:lastName>
+<md:firstName>Virgil</md:firstName>
+</md:author>
+<md:author id="dataset.author66180">
+<md:lastName>Onac</md:lastName>
+<md:firstName>Bogdan P</md:firstName>
+<md:orcid>0000-0003-2332-6858</md:orcid>
+</md:author>
+<md:author id="dataset.author30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:author>
+<md:author id="dataset.author22250">
+<md:lastName>Hoffmann</md:lastName>
+<md:firstName>Dirk L</md:firstName>
+<md:eMail>dirk.hoffmann@eva.mpg.de</md:eMail>
+<md:orcid>0000-0002-9245-2041</md:orcid>
+</md:author>
+<md:author id="dataset.author66181">
+<md:lastName>Assonov</md:lastName>
+<md:firstName>Sergey</md:firstName>
+<md:orcid>0000-0001-9096-4150</md:orcid>
+</md:author>
+<md:prepubStatus>validated</md:prepubStatus>
+<md:title>U-Th ages of speleothems from stalagmites of Ascunsa Cave (South Carpathians) and Tausoare Cave (East Carpathians), Romania</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.pangaea.de/10.1594/PANGAEA.892727</md:URI>
+<md:parentURI>https://doi.pangaea.de/10.1594/PANGAEA.892728</md:parentURI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>22.6</md:westBoundLongitude>
+<md:eastBoundLongitude>24.5166</md:eastBoundLongitude>
+<md:southBoundLatitude>44.0</md:southBoundLatitude>
+<md:northBoundLatitude>47.4333</md:northBoundLatitude>
+<md:meanLongitude>23.558300000000003</md:meanLongitude>
+<md:meanLatitude>45.71665</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode2920" name="DISTANCE" unit="cm">
+<md:min>0.05</md:min>
+<md:max>28.9</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event2889765" typeName="Generic Event">
+<md:label>Ascunsa_cave</md:label>
+<md:optionalLabel>Stalagmite POM1</md:optionalLabel>
+<md:latitude>44.0</md:latitude>
+<md:longitude>22.6</md:longitude>
+<md:location id="event2889765.term43661">
+<md:name>South Carpathians, Romania</md:name>
+</md:location>
+<md:elevation>1050.0</md:elevation>
+</md:event>
+<md:event displayTypeName="Event" id="event2889766" typeName="Generic Event">
+<md:label>Tausoare_cave</md:label>
+<md:optionalLabel>Stalagmite 1152</md:optionalLabel>
+<md:latitude>47.4333</md:latitude>
+<md:longitude>24.5166</md:longitude>
+<md:location id="event2889766.term43662">
+<md:name>East Carpathians, Romania</md:name>
+</md:location>
+<md:elevation>950.0</md:elevation>
+</md:event>
+<md:size unit="data points">563</md:size>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds13512156" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13512156.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds13512156" source="event" type="numeric">
+<md:parameter id="col1.ds13512156.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds13512156.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds13512156" source="event" type="numeric">
+<md:parameter id="col2.ds13512156.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds13512156.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds13512157" source="data" type="string">
+<md:parameter id="col3.ds13512157.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds13512157.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:comment>stalagmite</md:comment>
+<md:caption>Sample label (stalagmite)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="#0.00" id="col4.ds13512158" source="geocode" type="numeric">
+<md:parameter id="col4.ds13512158.geocode2920">
+<md:name>DISTANCE</md:name>
+<md:shortName>Distance</md:shortName>
+<md:unit>cm</md:unit>
+<md:term endOffset="8" fragment="1" id="col4.ds13512158.geocode2920.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term id="col4.ds13512158.geocode2920.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds13512158.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>Distance [cm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0.0" id="col5.ds13512159" source="data" type="numeric">
+<md:parameter id="col5.ds13512159.param16833">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds13512159.param16833.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds13512159.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>238U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0" id="col6.ds13512160" source="data" type="numeric">
+<md:parameter id="col6.ds13512160.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds13512160.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col6.ds13512160.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds13512160.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds13512161" source="data" type="numeric">
+<md:parameter id="col7.ds13512161.param97">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds13512161.param97.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds13512161.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>232Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds13512162" source="data" type="numeric">
+<md:parameter id="col8.ds13512162.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds13512162.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col8.ds13512162.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds13512162.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>232Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0.00" id="col9.ds13512163" source="data" type="numeric">
+<md:parameter id="col9.ds13512163.param1544">
+<md:name>Thorium-230/Thorium-232 activity ratio</md:name>
+<md:shortName>(230Th/232Th)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col9.ds13512163.param1544.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col9.ds13512163.param1544.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds13512163.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>(230Th/232Th)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds13512164" source="data" type="numeric">
+<md:parameter id="col10.ds13512164.param1545">
+<md:name>Thorium-230/Thorium-232 activity ratio, standard deviation</md:name>
+<md:shortName>(230Th/232Th) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds13512164.param1545.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col10.ds13512164.param1545.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col10.ds13512164.param1545.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds13512164.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>(230Th/232Th) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.0000" id="col11.ds13512165" source="data" type="numeric">
+<md:parameter id="col11.ds13512165.param97266">
+<md:name>Thorium-230/Uranium-238 activity ratio</md:name>
+<md:shortName>(230Th/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col11.ds13512165.param97266.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col11.ds13512165.param97266.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds13512165.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>(230Th/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.0000" id="col12.ds13512166" source="data" type="numeric">
+<md:parameter id="col12.ds13512166.param88172">
+<md:name>Thorium-230/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(230Th/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col12.ds13512166.param88172.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col12.ds13512166.param88172.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col12.ds13512166.param88172.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds13512166.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>(230Th/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.0000" id="col13.ds13512167" source="data" type="numeric">
+<md:parameter id="col13.ds13512167.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col13.ds13512167.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col13.ds13512167.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds13512167.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>(234U/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.0000" id="col14.ds13512168" source="data" type="numeric">
+<md:parameter id="col14.ds13512168.param794">
+<md:name>Uranium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234U/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col14.ds13512168.param794.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col14.ds13512168.param794.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col14.ds13512168.param794.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds13512168.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>(234U/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds13512169" source="data" type="numeric">
+<md:parameter id="col15.ds13512169.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col15.ds13512169.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col15.ds13512169.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds13512169.method387">
+<md:name>Age, Uranium-Thorium</md:name>
+</md:method>
+<md:PI id="col15.ds13512169.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:comment>uncorrected</md:comment>
+<md:caption>Age dated [ka] (uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds13512170" source="data" type="numeric">
+<md:parameter id="col16.ds13512170.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col16.ds13512170.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col16.ds13512170.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds13512170.method387">
+<md:name>Age, Uranium-Thorium</md:name>
+</md:method>
+<md:PI id="col16.ds13512170.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:comment>uncorrected</md:comment>
+<md:caption>Age dated std dev [±] (uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds13512171" source="data" type="numeric">
+<md:parameter id="col17.ds13512171.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col17.ds13512171.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col17.ds13512171.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds13512171.method387">
+<md:name>Age, Uranium-Thorium</md:name>
+</md:method>
+<md:PI id="col17.ds13512171.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:comment>corrected</md:comment>
+<md:caption>Age dated [ka] (corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds13512172" source="data" type="numeric">
+<md:parameter id="col18.ds13512172.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col18.ds13512172.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col18.ds13512172.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds13512172.method387">
+<md:name>Age, Uranium-Thorium</md:name>
+</md:method>
+<md:PI id="col18.ds13512172.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:comment>corrected</md:comment>
+<md:caption>Age dated std dev [±] (corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.0000" id="col19.ds13512173" source="data" type="numeric">
+<md:parameter id="col19.ds13512173.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col19.ds13512173.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col19.ds13512173.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds13512173.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:comment>initial</md:comment>
+<md:caption>(234U/238U) (initial)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.0000" id="col20.ds13512174" source="data" type="numeric">
+<md:parameter id="col20.ds13512174.param794">
+<md:name>Uranium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234U/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col20.ds13512174.param794.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col20.ds13512174.param794.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col20.ds13512174.param794.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds13512174.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:comment>initial</md:comment>
+<md:caption>(234U/238U) std dev [±] (initial)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds13512175" source="data" type="string">
+<md:parameter id="col21.ds13512175.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col21.ds13512175.pi30050">
+<md:lastName>Staubwasser</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>m.staubwasser@uni-koeln.de</md:eMail>
+<md:orcid>0000-0002-5892-1115</md:orcid>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">author22250</md:techKeyword>
+<md:techKeyword type="autoGenerated">author30050</md:techKeyword>
+<md:techKeyword type="autoGenerated">author66179</md:techKeyword>
+<md:techKeyword type="autoGenerated">author66180</md:techKeyword>
+<md:techKeyword type="autoGenerated">author66181</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2889765</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2889766</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2920</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">method387</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1545</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16833</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6165</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param794</md:techKeyword>
+<md:techKeyword type="autoGenerated">param88172</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97266</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi30050</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43661</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43662</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T22:22:07Z"/>
+<md:entry key="lastModified" value="2024-02-16T11:46:33"/>
+<md:entry key="filename" value="Ascunsa_Tausoare_Age_speleothem"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="validated"/>
+<md:entry key="status_num" value="3"/>
+<md:entry key="DOIRegistryStatus" value="not to be registered"/>
+<md:entry key="DOIRegistryStatus_num" value="1"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="access rights needed"/>
+<md:entry key="loginOption_num" value="3"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,443 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset756936">
+<md:author id="dataset.author37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:author>
+<md:author id="dataset.author37640">
+<md:lastName>Halls</md:lastName>
+<md:firstName>Henry C</md:firstName>
+</md:author>
+<md:author id="dataset.author37641">
+<md:lastName>Davis</md:lastName>
+<md:firstName>Don W</md:firstName>
+</md:author>
+<md:year>2006</md:year>
+<md:title>Tab.3: U-Pb isotopic data for baddeleyite from mafic dykes in Canada and Greenland</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.756936</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.756937</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref33405" relationType="Related to" relationTypeId="12">
+<md:author id="ref33405.author37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:author>
+<md:author id="ref33405.author37640">
+<md:lastName>Halls</md:lastName>
+<md:firstName>Henry C</md:firstName>
+</md:author>
+<md:author id="ref33405.author37641">
+<md:lastName>Davis</md:lastName>
+<md:firstName>Don W</md:firstName>
+</md:author>
+<md:year>2006</md:year>
+<md:title>A paleomagnetic, geochemical and U-Pb geochronological comparison of the Thule (Greenland) and Devon Island (Canada) Dyke swarms and its relevance to the nares strait problem</md:title>
+<md:source id="ref33405.journal13033" type="journal">Polarforschung</md:source>
+<md:volume>74(1-3)</md:volume>
+<md:URI>hdl:10013/epic.29925.d001</md:URI>
+<md:pages>63-75</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-77.11</md:westBoundLongitude>
+<md:eastBoundLongitude>-68.865</md:eastBoundLongitude>
+<md:southBoundLatitude>77.485</md:southBoundLatitude>
+<md:northBoundLatitude>78.285</md:northBoundLatitude>
+<md:meanLongitude>-72.9875</md:meanLongitude>
+<md:meanLatitude>77.88499999999999</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2002-01-01T00:00:00</md:minDateTime>
+<md:maxDateTime>2004-12-31T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:topoType id="topotype6">irregular surface</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event2622590" typeName="Generic Event">
+<md:label>C_CG</md:label>
+<md:latitude>78.285</md:latitude>
+<md:longitude>-77.11</md:longitude>
+<md:location id="event2622590.term23865">
+<md:name>Canada</md:name>
+</md:location>
+<md:dateTime>2002-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2004-12-31T00:00:00</md:dateTime2>
+<md:method id="event2622590.method11069">
+<md:name>Geological sample</md:name>
+<md:optionalName>GEOS</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2622579" typeName="Generic Event">
+<md:label>G_QA</md:label>
+<md:latitude>77.485</md:latitude>
+<md:longitude>-68.865</md:longitude>
+<md:location id="event2622579.term20851">
+<md:name>Greenland</md:name>
+</md:location>
+<md:dateTime>2002-01-01T00:00:00</md:dateTime>
+<md:dateTime2>2004-12-31T00:00:00</md:dateTime2>
+<md:method id="event2622579.method11069">
+<md:name>Geological sample</md:name>
+<md:optionalName>GEOS</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">90</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1413928" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds11403678" source="data" type="string">
+<md:parameter id="col1.ds11403678.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds11403678.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds11403679" source="data" type="string">
+<md:parameter id="col2.ds11403679.param7055">
+<md:name>Description</md:name>
+<md:shortName>Description</md:shortName>
+<md:term endOffset="11" fragment="1" id="col2.ds11403679.param7055.term40710" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>description</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11403679.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>Description</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.0000" id="col3.ds11403680" source="data" type="numeric">
+<md:parameter id="col3.ds11403680.param31579">
+<md:name>Mass</md:name>
+<md:shortName>Mass</md:shortName>
+<md:unit>mg</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Mass</md:URI>
+<md:term endOffset="4" fragment="1" id="col3.ds11403680.param31579.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11403680.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>Mass [mg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0" id="col4.ds11403681" source="data" type="numeric">
+<md:parameter id="col4.ds11403681.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col4.ds11403681.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11403681.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="0.000" id="col5.ds11403682" source="data" type="numeric">
+<md:parameter id="col5.ds11403682.param78614">
+<md:name>Thorium/Uranium ratio</md:name>
+<md:shortName>Th/U</md:shortName>
+<md:term endOffset="7" fragment="1" id="col5.ds11403682.param78614.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds11403682.param78614.term40550" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col5.ds11403682.param78614.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11403682.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>Th/U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.0" id="col6.ds11403683" source="data" type="numeric">
+<md:parameter id="col6.ds11403683.param97520">
+<md:name>Mass</md:name>
+<md:shortName>Mass</md:shortName>
+<md:unit>pg</md:unit>
+<md:term endOffset="4" fragment="1" id="col6.ds11403683.param97520.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11403683.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:comment>cPb, total measured common Pb assuming the isotopic composition of
+laboratory blank</md:comment>
+<md:caption>Mass [pg] (cPb, total measured common Pb...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.0" id="col7.ds11403684" source="data" type="numeric">
+<md:parameter id="col7.ds11403684.param5126">
+<md:name>Lead-206/Lead-204 ratio</md:name>
+<md:shortName>206Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col7.ds11403684.param5126.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11403684.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>206Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0000" id="col8.ds11403685" source="data" type="numeric">
+<md:parameter id="col8.ds11403685.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col8.ds11403685.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col8.ds11403685.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col8.ds11403685.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11403685.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>206Pb/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.0000" id="col9.ds11403686" source="data" type="numeric">
+<md:parameter id="col9.ds11403686.param53357">
+<md:name>Lead-207/Uranium-235 ratio</md:name>
+<md:shortName>207Pb/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col9.ds11403686.param53357.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col9.ds11403686.param53357.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col9.ds11403686.param53357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11403686.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>207Pb/235U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="########0" id="col10.ds11403689" source="data" type="numeric">
+<md:parameter id="col10.ds11403689.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col10.ds11403689.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col10.ds11403689.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11403689.method841">
+<md:name>Age, 235U/207Pb Uranium-Lead</md:name>
+</md:method>
+<md:PI id="col10.ds11403689.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>Age dated [ka] (Age, 235U/207Pb Uranium-Lead)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#####0" id="col11.ds11403690" source="data" type="numeric">
+<md:parameter id="col11.ds11403690.param79716">
+<md:name>Age, standard deviation</md:name>
+<md:shortName>Age std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col11.ds11403690.param79716.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col11.ds11403690.param79716.term37764" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11403690.method841">
+<md:name>Age, 235U/207Pb Uranium-Lead</md:name>
+</md:method>
+<md:PI id="col11.ds11403690.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>Age std dev [±] (2 sigma, Age, 235U/207Pb Uran...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="########0" id="col12.ds11403687" source="data" type="numeric">
+<md:parameter id="col12.ds11403687.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col12.ds11403687.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col12.ds11403687.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11403687.method838">
+<md:name>Age, 238U/206Pb Uranium-Lead</md:name>
+</md:method>
+<md:PI id="col12.ds11403687.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:caption>Age dated [ka] (Age, 238U/206Pb Uranium-Lead)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#####0" id="col13.ds11403688" source="data" type="numeric">
+<md:parameter id="col13.ds11403688.param79716">
+<md:name>Age, standard deviation</md:name>
+<md:shortName>Age std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col13.ds11403688.param79716.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col13.ds11403688.param79716.term37764" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11403688.method838">
+<md:name>Age, 238U/206Pb Uranium-Lead</md:name>
+</md:method>
+<md:PI id="col13.ds11403688.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>Age std dev [±] (2 sigma, Age, 238U/206Pb Uran...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0.0" id="col14.ds11403691" source="data" type="numeric">
+<md:parameter id="col14.ds11403691.param94780">
+<md:name>Discordance</md:name>
+<md:shortName>D</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col14.ds11403691.param94780.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds11403691.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:comment>for the given age</md:comment>
+<md:caption>D [%] (for the given age)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.0000" id="col15.ds11403692" source="data" type="numeric">
+<md:parameter id="col15.ds11403692.param94858">
+<md:name>Error</md:name>
+<md:shortName>Error</md:shortName>
+</md:parameter>
+<md:PI id="col15.ds11403692.pi37639">
+<md:lastName>Denyszyn</md:lastName>
+<md:firstName>Steven W</md:firstName>
+</md:PI>
+<md:comment>of correlation coefficient</md:comment>
+<md:caption>Error (of correlation coefficient)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author37639</md:techKeyword>
+<md:techKeyword type="autoGenerated">author37640</md:techKeyword>
+<md:techKeyword type="autoGenerated">author37641</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2622579</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2622590</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal13033</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11069</md:techKeyword>
+<md:techKeyword type="autoGenerated">method838</md:techKeyword>
+<md:techKeyword type="autoGenerated">method841</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31579</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5126</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78614</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79716</md:techKeyword>
+<md:techKeyword type="autoGenerated">param94780</md:techKeyword>
+<md:techKeyword type="autoGenerated">param94858</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97520</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi37639</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref33405</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20851</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23865</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40710</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40733</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype6</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T03:44:11Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:35"/>
+<md:entry key="filename" value="Denyszyn-tab3"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-03-26T02:10:35"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

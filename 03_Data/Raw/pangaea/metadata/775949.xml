@@ -1,0 +1,287 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset775949">
+<md:author id="dataset.author40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:author>
+<md:author id="dataset.author604">
+<md:lastName>Leckie</md:lastName>
+<md:firstName>R Mark</md:firstName>
+<md:orcid>0000-0002-7311-2180</md:orcid>
+</md:author>
+<md:year>2009</md:year>
+<md:title>(Table 3) Sea surface temperature reconstruction for ODP Hole 130-806B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.775949</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.775951</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref35734" relationType="Related to" relationTypeId="12">
+<md:author id="ref35734.author40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:author>
+<md:author id="ref35734.author604">
+<md:lastName>Leckie</md:lastName>
+<md:firstName>R Mark</md:firstName>
+<md:orcid>0000-0002-7311-2180</md:orcid>
+</md:author>
+<md:year>2009</md:year>
+<md:title>Early history of the Western Pacific Warm Pool during the middle to late Miocene (~13.2-5.8 Ma): Role of sea-level change and implications for equatorial circulation</md:title>
+<md:type id="ref35734.reftype1">journal article</md:type>
+<md:source id="ref35734.journal12485" relatedTermIds="33972,33974,34030" type="journal">Palaeogeography, Palaeoclimatology, Palaeoecology</md:source>
+<md:volume>274(3-4)</md:volume>
+<md:URI>https://doi.org/10.1016/j.palaeo.2009.01.007</md:URI>
+<md:pages>140-159</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>159.361</md:westBoundLongitude>
+<md:eastBoundLongitude>159.361</md:eastBoundLongitude>
+<md:southBoundLatitude>0.3185</md:southBoundLatitude>
+<md:northBoundLatitude>0.3185</md:northBoundLatitude>
+<md:meanLongitude>159.361</md:meanLongitude>
+<md:meanLatitude>0.3185</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1990-02-18T21:00:00</md:minDateTime>
+<md:maxDateTime>1990-02-23T01:30:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2519.9</md:min>
+<md:max>-2519.9</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31145" typeName="Generic Event">
+<md:label>130-806B</md:label>
+<md:latitude>0.3185</md:latitude>
+<md:longitude>159.361</md:longitude>
+<md:location id="event31145.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2519.9</md:elevation>
+<md:dateTime>1990-02-18T21:00:00</md:dateTime>
+<md:dateTime2>1990-02-23T01:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31145.campaign3383392" legacyId="event31145.campaign102" typeName="Generic Campaign">
+<md:label>Leg130</md:label>
+<md:dateTime>1990-01-18T00:00:00</md:dateTime>
+<md:dateTime2>1990-03-26T00:00:00</md:dateTime2>
+<md:basis id="event31145.campaign3383392.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Berger, Wolfgang H</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.130.1991</md:attribute>
+</md:campaign>
+<md:basis id="event31145.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31145.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31145.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">743.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">666.36 m</md:attribute>
+<md:comment>78 cores; 743.1 m cored; 0 m drilled; 89.7 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">168</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11617167" source="data" type="string">
+<md:parameter id="col0.ds11617167.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11617167.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11617167.pi40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0" id="col1.ds11617168" source="data" type="numeric">
+<md:parameter id="col1.ds11617168.param14025">
+<md:name>Replicates</md:name>
+<md:shortName>Repl</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col1.ds11617168.param14025.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds11617168.pi40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:PI>
+<md:caption>Repl [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.0" id="col2.ds11617169" source="data" type="numeric">
+<md:parameter id="col2.ds11617169.param52472">
+<md:name>Calcium</md:name>
+<md:shortName>Ca2+</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds11617169.param52472.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11617169.pi40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:PI>
+<md:caption>Ca2+ [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.000" id="col3.ds11617170" source="data" type="numeric">
+<md:parameter id="col3.ds11617170.param89914">
+<md:name>Globigerinoides sacculifer, Magnesium/Calcium ratio</md:name>
+<md:shortName>G. sacculifer Mg/Ca</md:shortName>
+<md:unit>mmol/mol</md:unit>
+<md:term endOffset="26" fragment="1" id="col3.ds11617170.param89914.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term endOffset="37" fragment="2" id="col3.ds11617170.param89914.term40665" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term endOffset="45" fragment="3" id="col3.ds11617170.param89914.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="38" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term endOffset="51" fragment="4" id="col3.ds11617170.param89914.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="46" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11617170.pi40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:PI>
+<md:caption>G. sacculifer Mg/Ca [mmol/mol]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds11617171" source="data" type="numeric">
+<md:parameter id="col4.ds11617171.param1538">
+<md:name>Sea surface temperature, annual mean</md:name>
+<md:shortName>SST (1-12)</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="31" fragment="1" id="col4.ds11617171.param1538.term41091" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>annual</md:name>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col4.ds11617171.param1538.term40958" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col4.ds11617171.param1538.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11617171.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col4.ds11617171.pi40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:PI>
+<md:comment>after Dekens et al. (2002, doi:10.1029/2001GC000200), Eq. 6</md:comment>
+<md:caption>SST (1-12) [°C]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds11617172" source="data" type="numeric">
+<md:parameter id="col5.ds11617172.param91393">
+<md:name>Strontium/Calcium ratio</md:name>
+<md:shortName>Sr/Ca</md:shortName>
+<md:unit>mmol/mol</md:unit>
+<md:term endOffset="9" fragment="1" id="col5.ds11617172.param91393.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col5.ds11617172.param91393.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="3" id="col5.ds11617172.param91393.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11617172.pi40644">
+<md:lastName>Nathan</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:PI>
+<md:caption>Sr/Ca [mmol/mol]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author40644</md:techKeyword>
+<md:techKeyword type="autoGenerated">author604</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign102</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383392</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31145</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12485</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14025</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1538</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52472</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param89914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91393</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi40644</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref35734</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40663</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40958</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41091</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43972</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:55:32Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:37"/>
+<md:entry key="filename" value="130-806B_SST"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-03-12T02:09:07"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,486 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset865062">
+<md:author id="dataset.author58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:author>
+<md:author id="dataset.author10663">
+<md:lastName>Dymond</md:lastName>
+<md:firstName>Jack R</md:firstName>
+</md:author>
+<md:year>1967</md:year>
+<md:title>(Table 2, page 1219) Radiochemical data of a series of measurements made on layers inside various manganese nodules from the Pacific Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.865062</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.865063</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref81939" relationType="Related to" relationTypeId="12">
+<md:author id="ref81939.author58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:author>
+<md:author id="ref81939.author10663">
+<md:lastName>Dymond</md:lastName>
+<md:firstName>Jack R</md:firstName>
+</md:author>
+<md:year>1967</md:year>
+<md:title>Rates of accumulation of ferro-manganese nodules</md:title>
+<md:type id="ref81939.reftype1">journal article</md:type>
+<md:source id="ref81939.journal11658" relatedTermIds="34013" type="journal">Nature</md:source>
+<md:volume>213(5082)</md:volume>
+<md:URI>https://doi.org/10.1038/2131218a0</md:URI>
+<md:pages>1218-1219</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-171.0</md:westBoundLongitude>
+<md:eastBoundLongitude>-32.36700000000002</md:eastBoundLongitude>
+<md:southBoundLatitude>-41.983</md:southBoundLatitude>
+<md:northBoundLatitude>19.4167</md:northBoundLatitude>
+<md:meanLongitude>-100.78000000000003</md:meanLongitude>
+<md:meanLatitude>-6.51666</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1950-09-03T00:00:00</md:minDateTime>
+<md:maxDateTime>1963-07-17T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-4200.0</md:min>
+<md:max>-920.0</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4198" type="International">
+<md:label>NOAA-MMS</md:label>
+<md:name>NOAA and MMS Marine Minerals Geochemical Database</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/NOAA-MMS</md:URI>
+</md:project>
+<md:event displayTypeName="Event" id="event2817761" typeName="Generic Event">
+<md:label>CARR-5</md:label>
+<md:latitude>9.45</md:latitude>
+<md:longitude>-113.283</md:longitude>
+<md:location id="event2817761.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3700.0</md:elevation>
+<md:comment>Institute: SIO, Basis: Spencer F. Baird</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2786430" typeName="Generic Event">
+<md:label>DWHD47</md:label>
+<md:latitude>-41.983</md:latitude>
+<md:longitude>-102.017</md:longitude>
+<md:location id="event2786430.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4200.0</md:elevation>
+<md:dateTime>1957-12-13T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2786430.campaign3381569" legacyId="event2786430.campaign41455" typeName="Generic Campaign">
+<md:label>DOWNWIND-H</md:label>
+<md:dateTime>1957-10-21T00:00:00</md:dateTime>
+<md:dateTime2>1957-12-23T00:00:00</md:dateTime2>
+<md:basis id="event2786430.campaign3381569.basis72">
+<md:name>Horizon</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Horizon</md:URI>
+</md:basis>
+<md:responsible>Goldberg, Edward D</md:responsible>
+</md:campaign>
+<md:basis id="event2786430.basis72">
+<md:name>Horizon</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Horizon</md:URI>
+</md:basis>
+<md:method id="event2786430.method10654">
+<md:name>Dredge</md:name>
+<md:optionalName>DRG</md:optionalName>
+<md:term id="event2786430.method10654.term2299441" semanticURI="SDN:L05::24" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>benthos samplers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/24/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2786435" typeName="Generic Event">
+<md:label>DWHD72</md:label>
+<md:latitude>-25.517</md:latitude>
+<md:longitude>-85.233</md:longitude>
+<md:location id="event2786435.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-920.0</md:elevation>
+<md:dateTime>1958-01-26T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2786435.campaign3381569" legacyId="event2786435.campaign41455" typeName="Generic Campaign">
+<md:label>DOWNWIND-H</md:label>
+<md:dateTime>1957-10-21T00:00:00</md:dateTime>
+<md:dateTime2>1957-12-23T00:00:00</md:dateTime2>
+<md:basis id="event2786435.campaign3381569.basis72">
+<md:name>Horizon</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Horizon</md:URI>
+</md:basis>
+<md:responsible>Goldberg, Edward D</md:responsible>
+</md:campaign>
+<md:basis id="event2786435.basis72">
+<md:name>Horizon</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Horizon</md:URI>
+</md:basis>
+<md:method id="event2786435.method10654">
+<md:name>Dredge</md:name>
+<md:optionalName>DRG</md:optionalName>
+<md:term id="event2786435.method10654.term2299441" semanticURI="SDN:L05::24" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>benthos samplers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/24/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2806459" typeName="Generic Event">
+<md:label>LSDA-219D</md:label>
+<md:optionalLabel>D4</md:optionalLabel>
+<md:latitude>6.05</md:latitude>
+<md:longitude>-32.367</md:longitude>
+<md:location id="event2806459.loc1.term20640">
+<md:name>Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3280.0</md:elevation>
+<md:dateTime>1963-07-17T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2806459.campaign3373435" legacyId="event2806459.campaign42858" typeName="Generic Campaign">
+<md:label>LUSIAD-A</md:label>
+<md:optionalLabel>LSDA</md:optionalLabel>
+<md:URI>http://content.cdlib.org/view?docId=kt3g5002xz&amp;brand=calisphere</md:URI>
+<md:dateTime>1962-05-15T00:00:00</md:dateTime>
+<md:dateTime2>1963-08-15T00:00:00</md:dateTime2>
+<md:basis id="event2806459.campaign3373435.basis56">
+<md:name>Argo</md:name>
+</md:basis>
+</md:campaign>
+<md:basis id="event2806459.basis56">
+<md:name>Argo</md:name>
+</md:basis>
+<md:method id="event2806459.method10654">
+<md:name>Dredge</md:name>
+<md:optionalName>DRG</md:optionalName>
+<md:term id="event2806459.method10654.term2299441" semanticURI="SDN:L05::24" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>benthos samplers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/24/</md:URI>
+</md:term>
+</md:method>
+<md:comment>PI = Vacquier, Victor</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2777690" typeName="Generic Event">
+<md:label>MPC-26A-3</md:label>
+<md:optionalLabel>MDPC02HO-MP-026A-3</md:optionalLabel>
+<md:latitude>19.4167</md:latitude>
+<md:longitude>-171.0</md:longitude>
+<md:location id="event2777690.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-1434.0</md:elevation>
+<md:dateTime>1950-09-03T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2777690.campaign3379282" legacyId="event2777690.campaign41157" typeName="Generic Campaign">
+<md:label>MIDPAC</md:label>
+<md:dateTime>1950-08-01T00:00:00</md:dateTime>
+<md:dateTime2>1950-09-26T00:00:00</md:dateTime2>
+<md:basis id="event2777690.campaign3379282.basis72">
+<md:name>Horizon</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Horizon</md:URI>
+</md:basis>
+</md:campaign>
+<md:basis id="event2777690.basis72">
+<md:name>Horizon</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Horizon</md:URI>
+</md:basis>
+<md:method id="event2777690.method11544">
+<md:name>Dredge, rock</md:name>
+<md:optionalName>DRG_R</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">228</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>From 1983 until 1989 NOAA-NCEI compiled the NOAA-MMS Marine Minerals Geochemical Database from journal articles, technical reports and unpublished sources from other institutions. At the time it was the most extended data compilation on ferromanganese deposits world wide. Initially published in a proprietary format incompatible with present day standards it was jointly decided by AWI and NOAA to transcribe this legacy data into PANGAEA. This transfer is augmented by a careful checking of the original sources when available and the encoding of ancillary information (sample description, method of analysis...) not present in the NOAA-MMS database.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds13002394" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13002394.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds13002395" source="data" type="string">
+<md:parameter id="col1.ds13002395.param16065">
+<md:name>Sample ID</md:name>
+<md:shortName>Sample ID</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds13002395.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>Sample ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="#0" id="col2.ds13002396" source="geocode" type="numeric">
+<md:parameter id="col2.ds13002396.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds13002396.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col2.ds13002396.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col2.ds13002396.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col2.ds13002396.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds13002396.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="#0.00" id="col3.ds13002397" source="geocode" type="numeric">
+<md:parameter id="col3.ds13002397.geocode2920">
+<md:name>DISTANCE</md:name>
+<md:shortName>Distance</md:shortName>
+<md:unit>cm</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds13002397.geocode2920.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term id="col3.ds13002397.geocode2920.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds13002397.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>Distance [cm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds13002398" source="data" type="numeric">
+<md:parameter id="col4.ds13002398.param144378">
+<md:name>Distance, minimum</md:name>
+<md:shortName>Dist min</md:shortName>
+<md:unit>mm</md:unit>
+<md:term endOffset="8" fragment="1" id="col4.ds13002398.param144378.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col4.ds13002398.param144378.term41019" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>minimum</md:name>
+</md:term>
+<md:term id="col4.ds13002398.param144378.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds13002398.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>Dist min [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0" id="col5.ds13002399" source="data" type="numeric">
+<md:parameter id="col5.ds13002399.param144379">
+<md:name>Distance, maximum</md:name>
+<md:shortName>Dist max</md:shortName>
+<md:unit>mm</md:unit>
+<md:term endOffset="8" fragment="1" id="col5.ds13002399.param144379.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col5.ds13002399.param144379.term38492" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximum</md:name>
+</md:term>
+<md:term id="col5.ds13002399.param144379.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds13002399.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>Dist max [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds13002400" source="data" type="numeric">
+<md:parameter id="col6.ds13002400.param15195">
+<md:name>Thorium-230/Thorium-232 ratio</md:name>
+<md:shortName>230Th/232Th</md:shortName>
+<md:term endOffset="29" fragment="2" id="col6.ds13002400.param15195.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds13002400.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col6.ds13002400.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>230Th/232Th</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds13002401" source="data" type="numeric">
+<md:parameter id="col7.ds13002401.param97">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds13002401.param97.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds13002401.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col7.ds13002401.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>232Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds13002402" source="data" type="numeric">
+<md:parameter id="col8.ds13002402.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col8.ds13002402.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col8.ds13002402.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds13002402.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col8.ds13002402.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>(234U/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds13002403" source="data" type="numeric">
+<md:parameter id="col9.ds13002403.param794">
+<md:name>Uranium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234U/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds13002403.param794.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col9.ds13002403.param794.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col9.ds13002403.param794.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds13002403.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col9.ds13002403.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>(234U/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds13002404" source="data" type="string">
+<md:parameter id="col10.ds13002404.param144749">
+<md:name>Deposit type</md:name>
+<md:shortName>Deposit type</md:shortName>
+</md:parameter>
+<md:PI id="col10.ds13002404.pi58538">
+<md:lastName>Barnes</md:lastName>
+<md:firstName>Steven S</md:firstName>
+</md:PI>
+<md:caption>Deposit type</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10663</md:techKeyword>
+<md:techKeyword type="autoGenerated">author58538</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis56</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis72</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3373435</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3379282</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3381569</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign41157</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign41455</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign42858</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2777690</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2786430</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2786435</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2806459</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817761</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2920</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal11658</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10654</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11544</md:techKeyword>
+<md:techKeyword type="autoGenerated">method57</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144378</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144749</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15195</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param794</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi58538</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4198</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref81939</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20640</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20898</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299441</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38492</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41019</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-10-14T14:52:29Z"/>
+<md:entry key="lastModified" value="2023-08-28T08:12:59"/>
+<md:entry key="filename" value="Barnes_Dymond_1967_T2"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2016-10-26T03:07:56"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

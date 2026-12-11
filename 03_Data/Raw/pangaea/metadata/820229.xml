@@ -1,0 +1,904 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset820229">
+<md:author id="dataset.author198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:author>
+<md:author id="dataset.author20386">
+<md:lastName>Mahoney</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:author>
+<md:year>1982</md:year>
+<md:title>(Table 2) Geochemistry of clay minerals at DSDP Legs 60 and 54 Holes</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.820229</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.820231</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref60729" relationType="Related to" relationTypeId="12">
+<md:author id="ref60729.author150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:author>
+<md:author id="ref60729.author209">
+<md:lastName>Rosendahl</md:lastName>
+<md:firstName>Bruce R</md:firstName>
+</md:author>
+<md:author id="ref60729.author198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>Ocean crust geothermal processes: A perspective from the Vantage of Leg 54 Drilling</md:title>
+<md:type id="ref60729.reftype15">book chapter</md:type>
+<md:source>In: Rosendahl, B.R.; Hekinian, R.; et al. (eds.), Initial Reports of the Deep Sea Drilling Project (U.S. Govt. Printing Office)</md:source>
+<md:volume>54</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.54.115.1980</md:URI>
+<md:pages>395-422</md:pages>
+</md:reference>
+<md:reference dataciteRelType="References" group="210" id="ref60730" relationType="Related to" relationTypeId="12">
+<md:author id="ref60730.author198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:author>
+<md:author id="ref60730.author20386">
+<md:lastName>Mahoney</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:author>
+<md:year>1982</md:year>
+<md:title>Alteration of igneous rocks at Deep Sea Drilling Project Sites 458 and 459, Mariana fore-arc region: Relationship to basement structure</md:title>
+<md:type id="ref60730.reftype15">book chapter</md:type>
+<md:source>In: Hussong, DM; Uyeda, S; et al. (eds.), Initial Reports of the Deep Sea Drilling Project (U.S. Govt. Printing Office)</md:source>
+<md:volume>60</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.60.145.1982</md:URI>
+<md:pages>769-788</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.1303</md:westBoundLongitude>
+<md:eastBoundLongitude>147.3015</md:eastBoundLongitude>
+<md:southBoundLatitude>0.5938</md:southBoundLatitude>
+<md:northBoundLatitude>17.8625</md:northBoundLatitude>
+<md:meanLongitude>-8.319700000000003</md:meanLongitude>
+<md:meanLatitude>6.3511000000000015</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1977-05-23T00:00:00</md:minDateTime>
+<md:maxDateTime>1978-04-25T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-4121.0</md:min>
+<md:max>-2685.0</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12604" typeName="Generic Event">
+<md:label>54-424</md:label>
+<md:latitude>0.5938</md:latitude>
+<md:longitude>-86.1303</md:longitude>
+<md:location id="event12604.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2685.0</md:elevation>
+<md:dateTime>1977-05-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12604.campaign3374900" legacyId="event12604.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12604.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12604.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12604.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12604.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">76 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">36.4 m</md:attribute>
+<md:comment>7 cores; 66.5 m cored; 9.5 m drilled; 54.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12606" typeName="Generic Event">
+<md:label>54-424B</md:label>
+<md:latitude>0.597</md:latitude>
+<md:longitude>-86.1303</md:longitude>
+<md:location id="event12606.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2705.0</md:elevation>
+<md:dateTime>1977-05-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12606.campaign3374900" legacyId="event12606.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12606.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12606.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12606.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12606.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">46.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">30.3 m</md:attribute>
+<md:comment>6 cores; 46.5 m cored; 0 m drilled; 65.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12671" typeName="Generic Event">
+<md:label>60-459B</md:label>
+<md:latitude>17.8625</md:latitude>
+<md:longitude>147.3015</md:longitude>
+<md:location id="event12671.loc1.term20796">
+<md:name>North Pacific/SEDIMENT POND</md:name>
+</md:location>
+<md:elevation>-4121.0</md:elevation>
+<md:dateTime>1978-04-25T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12671.campaign3374921" legacyId="event12671.campaign182" typeName="Generic Campaign">
+<md:label>Leg60</md:label>
+<md:dateTime>1978-03-15T00:00:00</md:dateTime>
+<md:dateTime2>1978-05-15T00:00:00</md:dateTime2>
+<md:basis id="event12671.campaign3374921.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hussong, Donald M</md:responsible>
+<md:responsible>Uyeda, Seiya</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.60.1982</md:attribute>
+</md:campaign>
+<md:basis id="event12671.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12671.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12671.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">691.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">176.2 m</md:attribute>
+<md:comment>68 cores; 644 m cored; 28.5 m drilled; 27.4 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">333</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Cations per 22 oxygens. Empty cells = no data.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1479442" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1479442" source="event" type="numeric">
+<md:parameter id="col1.ds1479442.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1479442" source="event" type="numeric">
+<md:parameter id="col2.ds1479442.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1479442" source="event" type="numeric">
+<md:parameter id="col3.ds1479442.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds12185645" source="data" type="string">
+<md:parameter id="col4.ds12185645.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds12185645.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds12185645.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds12185646" source="data" type="string">
+<md:parameter id="col5.ds12185646.param7055">
+<md:name>Description</md:name>
+<md:shortName>Description</md:shortName>
+<md:term endOffset="11" fragment="1" id="col5.ds12185646.param7055.term40710" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>description</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds12185646.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Description</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds12185647" source="data" type="string">
+<md:parameter id="col6.ds12185647.param6857">
+<md:name>Reference/source</md:name>
+<md:shortName>Reference</md:shortName>
+</md:parameter>
+<md:PI id="col6.ds12185647.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Reference</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds12185648" source="data" type="string">
+<md:parameter id="col7.ds12185648.param16065">
+<md:name>Sample ID</md:name>
+<md:shortName>Sample ID</md:shortName>
+</md:parameter>
+<md:PI id="col7.ds12185648.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Sample ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds12185649" source="data" type="numeric">
+<md:parameter id="col8.ds12185649.param702">
+<md:name>Silicon dioxide</md:name>
+<md:shortName>SiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Silicon_dioxide</md:URI>
+<md:term endOffset="15" fragment="1" id="col8.ds12185649.param702.term1073224" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30563" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>silicon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30563</md:URI>
+</md:term>
+<md:term id="col8.ds12185649.param702.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds12185649.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col8.ds12185649.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col8.ds12185649.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds12185649.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>SiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds12185650" source="data" type="numeric">
+<md:parameter id="col9.ds12185650.param704">
+<md:name>Aluminium oxide</md:name>
+<md:shortName>Al2O3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col9.ds12185650.param704.term1074034" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30187" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>aluminium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30187</md:URI>
+</md:term>
+<md:term id="col9.ds12185650.param704.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds12185650.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col9.ds12185650.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col9.ds12185650.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds12185650.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Al2O3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds12185651" source="data" type="numeric">
+<md:parameter id="col10.ds12185651.param705">
+<md:name>Iron oxide, Fe2O3</md:name>
+<md:shortName>Fe2O3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col10.ds12185651.param705.term1073388" semanticURI="http://purl.obolibrary.org/obo/CHEBI_50816" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>iron oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_50816</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col10.ds12185651.param705.term40802" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>ferric oxide</md:name>
+<md:optionalName>Fe2O3</md:optionalName>
+</md:term>
+<md:term id="col10.ds12185651.param705.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds12185651.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col10.ds12185651.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col10.ds12185651.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds12185651.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Fe2O3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds12185652" source="data" type="numeric">
+<md:parameter id="col11.ds12185652.param707">
+<md:name>Magnesium oxide</md:name>
+<md:shortName>MgO</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col11.ds12185652.param707.term1074058" semanticURI="http://purl.obolibrary.org/obo/CHEBI_31794" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>magnesium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_31794</md:URI>
+</md:term>
+<md:term id="col11.ds12185652.param707.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds12185652.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col11.ds12185652.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col11.ds12185652.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds12185652.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>MgO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds12185653" source="data" type="numeric">
+<md:parameter id="col12.ds12185653.param708">
+<md:name>Calcium oxide</md:name>
+<md:shortName>CaO</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Calcium_oxide</md:URI>
+<md:term endOffset="13" fragment="1" id="col12.ds12185653.param708.term1074050" semanticURI="http://purl.obolibrary.org/obo/CHEBI_31344" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_31344</md:URI>
+</md:term>
+<md:term id="col12.ds12185653.param708.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds12185653.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col12.ds12185653.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col12.ds12185653.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds12185653.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>CaO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds12185654" source="data" type="numeric">
+<md:parameter id="col13.ds12185654.param1825">
+<md:name>Sodium oxide</md:name>
+<md:shortName>Na2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col13.ds12185654.param1825.term49257" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium oxide</md:name>
+<md:optionalName>Na2O</md:optionalName>
+<md:URI>https://pubchem.ncbi.nlm.nih.gov/compound/73971</md:URI>
+</md:term>
+<md:term id="col13.ds12185654.param1825.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds12185654.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col13.ds12185654.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col13.ds12185654.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col13.ds12185654.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Na2O [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds12185655" source="data" type="numeric">
+<md:parameter id="col14.ds12185655.param811">
+<md:name>Potassium oxide</md:name>
+<md:shortName>K2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col14.ds12185655.param811.term2632269" semanticURI="http://purl.obolibrary.org/obo/CHEBI_88321" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>potassium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_88321</md:URI>
+</md:term>
+<md:term id="col14.ds12185655.param811.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds12185655.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col14.ds12185655.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col14.ds12185655.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col14.ds12185655.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>K2O [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds12185656" source="data" type="numeric">
+<md:parameter id="col15.ds12185656.param703">
+<md:name>Titanium dioxide</md:name>
+<md:shortName>TiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Titanium_dioxide</md:URI>
+<md:term endOffset="16" fragment="1" id="col15.ds12185656.param703.term1074190" semanticURI="http://purl.obolibrary.org/obo/CHEBI_32234" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>titanium dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_32234</md:URI>
+</md:term>
+<md:term id="col15.ds12185656.param703.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds12185656.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col15.ds12185656.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col15.ds12185656.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col15.ds12185656.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>TiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds12185657" source="data" type="numeric">
+<md:parameter id="col16.ds12185657.param706">
+<md:name>Manganese oxide</md:name>
+<md:shortName>MnO</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col16.ds12185657.param706.term40753" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese oxide</md:name>
+</md:term>
+<md:term id="col16.ds12185657.param706.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds12185657.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col16.ds12185657.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col16.ds12185657.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col16.ds12185657.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>MnO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds12185658" source="data" type="numeric">
+<md:parameter id="col17.ds12185658.param98941">
+<md:name>Total</md:name>
+<md:shortName>Total</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="5" fragment="1" id="col17.ds12185658.param98941.term38253" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col17.ds12185658.param98941.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds12185658.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col17.ds12185658.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col17.ds12185658.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col17.ds12185658.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Total [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds12185659" source="data" type="numeric">
+<md:parameter id="col18.ds12185659.param20772">
+<md:name>Silicon</md:name>
+<md:shortName>Si</md:shortName>
+<md:unit># of ions</md:unit>
+<md:URI>http://www.mindat.org/min-3659.html</md:URI>
+<md:term endOffset="7" fragment="1" id="col18.ds12185659.param20772.term38478" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27573" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>silicon</md:name>
+<md:optionalName>Si</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27573</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds12185659.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col18.ds12185659.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Si [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.00" id="col19.ds12185660" source="data" type="numeric">
+<md:parameter id="col19.ds12185660.param20773">
+<md:name>Aluminium (IV)</md:name>
+<md:shortName>Al(IV)</md:shortName>
+<md:unit># of ions</md:unit>
+</md:parameter>
+<md:method id="col19.ds12185660.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col19.ds12185660.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Al(IV) [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.00" id="col20.ds12185661" source="data" type="numeric">
+<md:parameter id="col20.ds12185661.param50541">
+<md:name>Aluminium (VI)</md:name>
+<md:shortName>Al(VI)</md:shortName>
+<md:unit># of ions</md:unit>
+</md:parameter>
+<md:method id="col20.ds12185661.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col20.ds12185661.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Al(VI) [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0.00" id="col21.ds12185662" source="data" type="numeric">
+<md:parameter id="col21.ds12185662.param50543">
+<md:name>Iron 2+ and 3+</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit># of ions</md:unit>
+</md:parameter>
+<md:method id="col21.ds12185662.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col21.ds12185662.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:comment>IV</md:comment>
+<md:caption>Fe [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.00" id="col22.ds12185663" source="data" type="numeric">
+<md:parameter id="col22.ds12185663.param20778">
+<md:name>Iron 3+</md:name>
+<md:shortName>Fe3+</md:shortName>
+<md:unit># of ions</md:unit>
+</md:parameter>
+<md:method id="col22.ds12185663.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col22.ds12185663.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Fe3+ [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.00" id="col23.ds12185664" source="data" type="numeric">
+<md:parameter id="col23.ds12185664.param20779">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg</md:shortName>
+<md:unit># of ions</md:unit>
+<md:term endOffset="9" fragment="1" id="col23.ds12185664.param20779.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds12185664.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col23.ds12185664.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Mg [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.0000" id="col24.ds12185665" source="data" type="numeric">
+<md:parameter id="col24.ds12185665.param20775">
+<md:name>Titanium</md:name>
+<md:shortName>Ti</md:shortName>
+<md:unit># of ions</md:unit>
+<md:term endOffset="8" fragment="1" id="col24.ds12185665.param20775.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds12185665.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col24.ds12185665.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Ti [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0.00" id="col25.ds12185666" source="data" type="numeric">
+<md:parameter id="col25.ds12185666.param20780">
+<md:name>Manganese</md:name>
+<md:shortName>Mn</md:shortName>
+<md:unit># of ions</md:unit>
+<md:term endOffset="9" fragment="1" id="col25.ds12185666.param20780.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds12185666.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col25.ds12185666.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Mn [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0.00" id="col26.ds12185667" source="data" type="numeric">
+<md:parameter id="col26.ds12185667.param20782">
+<md:name>Sodium</md:name>
+<md:shortName>Na</md:shortName>
+<md:unit># of ions</md:unit>
+<md:term endOffset="6" fragment="1" id="col26.ds12185667.param20782.term41048" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds12185667.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col26.ds12185667.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Na [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0.00" id="col27.ds12185668" source="data" type="numeric">
+<md:parameter id="col27.ds12185668.param20783">
+<md:name>Potassium</md:name>
+<md:shortName>K</md:shortName>
+<md:unit># of ions</md:unit>
+<md:term endOffset="9" fragment="1" id="col27.ds12185668.param20783.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds12185668.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col27.ds12185668.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>K [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0.00" id="col28.ds12185669" source="data" type="numeric">
+<md:parameter id="col28.ds12185669.param20781">
+<md:name>Calcium</md:name>
+<md:shortName>Ca</md:shortName>
+<md:unit># of ions</md:unit>
+<md:term endOffset="7" fragment="1" id="col28.ds12185669.param20781.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds12185669.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col28.ds12185669.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Ca [# of ions]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0.00" id="col29.ds12185670" source="data" type="numeric">
+<md:parameter id="col29.ds12185670.param81590">
+<md:name>Sum</md:name>
+<md:shortName>Sum</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="3" fragment="1" id="col29.ds12185670.param81590.term38380" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sum</md:name>
+<md:URI>http://www.oxforddictionaries.com/definition/american_english/sum</md:URI>
+</md:term>
+<md:term id="col29.ds12185670.param81590.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds12185670.method7136">
+<md:name>Calculated based on oxygen number</md:name>
+</md:method>
+<md:PI id="col29.ds12185670.pi198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:PI>
+<md:caption>Sum [#]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author150</md:techKeyword>
+<md:techKeyword type="autoGenerated">author198</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20386</md:techKeyword>
+<md:techKeyword type="autoGenerated">author209</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign176</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign182</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374900</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374921</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12604</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12606</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12671</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7136</md:techKeyword>
+<md:techKeyword type="autoGenerated">method766</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1825</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20772</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20773</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20775</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20778</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20779</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20780</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20781</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20782</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20783</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50541</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50543</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6857</md:techKeyword>
+<md:techKeyword type="autoGenerated">param702</md:techKeyword>
+<md:techKeyword type="autoGenerated">param703</md:techKeyword>
+<md:techKeyword type="autoGenerated">param704</md:techKeyword>
+<md:techKeyword type="autoGenerated">param705</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param706</md:techKeyword>
+<md:techKeyword type="autoGenerated">param707</md:techKeyword>
+<md:techKeyword type="autoGenerated">param708</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param811</md:techKeyword>
+<md:techKeyword type="autoGenerated">param81590</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98941</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi198</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref60729</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref60730</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073224</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073388</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074050</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074058</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074190</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20796</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299466</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2632269</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38380</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38478</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38521</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38522</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40134</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40710</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40753</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40802</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41048</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49257</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67625</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:25:12Z"/>
+<md:entry key="lastModified" value="2025-07-15T13:46:13"/>
+<md:entry key="filename" value="Leg60_54_geochemistry"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-11-19T03:07:43"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

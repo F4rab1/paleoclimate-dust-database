@@ -1,0 +1,1288 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset924537">
+<md:author id="dataset.author78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:author>
+<md:author id="dataset.author50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:author>
+<md:author id="dataset.author56377">
+<md:lastName>Drury</md:lastName>
+<md:firstName>Anna Joy</md:firstName>
+<md:eMail>a.j.drury@ucl.ac.uk</md:eMail>
+<md:URI>https://www.ucl.ac.uk/earth-sciences/people/academic/dr-anna-joy-drury</md:URI>
+<md:orcid>0000-0001-6206-7284</md:orcid>
+</md:author>
+<md:author id="dataset.author78585">
+<md:lastName>Guitián</md:lastName>
+<md:firstName>José</md:firstName>
+<md:eMail>jose.guitian@uvigo.es</md:eMail>
+<md:orcid>0000-0002-3346-4472</md:orcid>
+</md:author>
+<md:author id="dataset.author31237">
+<md:lastName>Stoll</md:lastName>
+<md:firstName>Heather M</md:firstName>
+<md:eMail>heather.stoll@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0002-2953-7835</md:orcid>
+</md:author>
+<md:year>2020</md:year>
+<md:title>Growth rate and pCO2 reconstructions for the late Miocene Cooling</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.924537</md:URI>
+<md:dateTime>2020-11-09T11:25:50</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.924529</md:parentURI>
+</md:citation>
+<md:abstract>This table T6 contains pCO2 and algal growth rate simulations from Tanner et al. 2020 with their reported 1 simga confidence interval based on a full Monte Carlo Simulation (n=10'000). The calculations of simulation 1-7 are based on a multilinear regression model (Stoll et al. 2019) that used the isotopic fractionation (εp) during photosynthetic fixation of carbon, algal growth rate (μ), algal cell radius and the photosynthetic available radiation (PAR) to estimate past CO2. Proxy data are from the Ocean Drilling Program (ODP) core 1088, spanning the time interval of the late Miocene.
+Simulation 8 follows the pCO2 calculations based on alkenones using the traditional, diffusive “b”-term approach (e.g. Zhang et al. 2013). Simulation 9 is a slight variation of this diffusive approach with coccolith size as a proxy for growth rate, according to Zhang et al. 2020.
+The dataset provides a high-resolution trend over the late Miocene Cooling ranging from ~8 to 4.3 Ma. The different CO2-trends in this dataset are the main takeaway from the publication (Tanner et al. 2020) and help the reader understand the different thoughts and approaches that were taken in computing the published trend (based on simulation 1 and 6).</md:abstract>
+<md:reference dataciteRelType="References" group="210" id="ref106277" relationType="Related to" relationTypeId="12">
+<md:author id="ref106277.author78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:author>
+<md:author id="ref106277.author50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:author>
+<md:author id="ref106277.author56377">
+<md:lastName>Drury</md:lastName>
+<md:firstName>Anna Joy</md:firstName>
+<md:eMail>a.j.drury@ucl.ac.uk</md:eMail>
+<md:URI>https://www.ucl.ac.uk/earth-sciences/people/academic/dr-anna-joy-drury</md:URI>
+<md:orcid>0000-0001-6206-7284</md:orcid>
+</md:author>
+<md:author id="ref106277.author78585">
+<md:lastName>Guitián</md:lastName>
+<md:firstName>José</md:firstName>
+<md:eMail>jose.guitian@uvigo.es</md:eMail>
+<md:orcid>0000-0002-3346-4472</md:orcid>
+</md:author>
+<md:author id="ref106277.author31237">
+<md:lastName>Stoll</md:lastName>
+<md:firstName>Heather M</md:firstName>
+<md:eMail>heather.stoll@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0002-2953-7835</md:orcid>
+</md:author>
+<md:prepubStatus>in review</md:prepubStatus>
+<md:title>Decreasing atmospheric CO2 during the Late Miocene Cooling</md:title>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>13.56283</md:westBoundLongitude>
+<md:eastBoundLongitude>13.56283</md:eastBoundLongitude>
+<md:southBoundLatitude>-41.13606</md:southBoundLatitude>
+<md:northBoundLatitude>-41.13606</md:northBoundLatitude>
+<md:meanLongitude>13.56283</md:meanLongitude>
+<md:meanLatitude>-41.13606</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-12-17T09:45:00</md:minDateTime>
+<md:maxDateTime>1997-12-17T23:15:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2081.2</md:min>
+<md:max>-2081.2</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event89560" typeName="Generic Event">
+<md:label>177-1088B</md:label>
+<md:latitude>-41.13606</md:latitude>
+<md:longitude>13.56283</md:longitude>
+<md:location id="event89560.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2081.2</md:elevation>
+<md:dateTime>1997-12-17T09:45:00</md:dateTime>
+<md:dateTime2>1997-12-17T23:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event89560.campaign3383443" legacyId="event89560.campaign10578" typeName="Generic Campaign">
+<md:label>Leg177</md:label>
+<md:dateTime>1997-12-09T00:00:00</md:dateTime>
+<md:dateTime2>1998-02-07T00:00:00</md:dateTime2>
+<md:basis id="event89560.campaign3383443.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:responsible>Hodell, David A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.177.1999</md:attribute>
+</md:campaign>
+<md:basis id="event89560.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event89560.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event89560.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">129 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">125.55 m</md:attribute>
+<md:comment>14 cores; 129 m cored; 0 m drilled; 97.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1600</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="5" col="0" format="####0" id="col0.ds14007260" source="geocode" type="numeric">
+<md:parameter id="col0.ds14007260.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col0.ds14007260.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col0.ds14007260.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col0.ds14007260.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="###0" id="col1.ds14007261" source="data" type="numeric">
+<md:parameter id="col1.ds14007261.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col1.ds14007261.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds14007261.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col1.ds14007261.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 1, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 1, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="###0" id="col2.ds14007262" source="data" type="numeric">
+<md:parameter id="col2.ds14007262.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col2.ds14007262.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds14007262.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col2.ds14007262.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 1, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 1, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0" id="col3.ds14007263" source="data" type="numeric">
+<md:parameter id="col3.ds14007263.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col3.ds14007263.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds14007263.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col3.ds14007263.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 1, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 1, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds14007264" source="data" type="numeric">
+<md:parameter id="col4.ds14007264.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col4.ds14007264.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col4.ds14007264.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds14007264.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 1, 16th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 1, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds14007265" source="data" type="numeric">
+<md:parameter id="col5.ds14007265.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds14007265.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col5.ds14007265.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds14007265.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 1, 50th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 1, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds14007266" source="data" type="numeric">
+<md:parameter id="col6.ds14007266.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds14007266.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col6.ds14007266.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds14007266.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 1, 84th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 1, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0" id="col7.ds14007267" source="data" type="numeric">
+<md:parameter id="col7.ds14007267.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col7.ds14007267.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14007267.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col7.ds14007267.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 2, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 2, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0" id="col8.ds14007268" source="data" type="numeric">
+<md:parameter id="col8.ds14007268.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col8.ds14007268.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14007268.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col8.ds14007268.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 2, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 2, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0" id="col9.ds14007269" source="data" type="numeric">
+<md:parameter id="col9.ds14007269.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col9.ds14007269.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14007269.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col9.ds14007269.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 2, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 2, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds14007270" source="data" type="numeric">
+<md:parameter id="col10.ds14007270.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds14007270.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col10.ds14007270.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds14007270.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 2, 16th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 2, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds14007271" source="data" type="numeric">
+<md:parameter id="col11.ds14007271.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col11.ds14007271.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col11.ds14007271.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds14007271.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 2, 50th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 2, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds14007272" source="data" type="numeric">
+<md:parameter id="col12.ds14007272.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col12.ds14007272.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col12.ds14007272.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds14007272.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 2, 84th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 2, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0" id="col13.ds14007273" source="data" type="numeric">
+<md:parameter id="col13.ds14007273.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col13.ds14007273.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14007273.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col13.ds14007273.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 3, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 3, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="###0" id="col14.ds14007274" source="data" type="numeric">
+<md:parameter id="col14.ds14007274.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col14.ds14007274.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14007274.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col14.ds14007274.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 3, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 3, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="###0" id="col15.ds14007275" source="data" type="numeric">
+<md:parameter id="col15.ds14007275.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col15.ds14007275.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds14007275.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col15.ds14007275.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 3, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 3, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds14007276" source="data" type="numeric">
+<md:parameter id="col16.ds14007276.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col16.ds14007276.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col16.ds14007276.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds14007276.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 3, 16th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 3, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds14007277" source="data" type="numeric">
+<md:parameter id="col17.ds14007277.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col17.ds14007277.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col17.ds14007277.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds14007277.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 3, 50th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 3, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds14007278" source="data" type="numeric">
+<md:parameter id="col18.ds14007278.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col18.ds14007278.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col18.ds14007278.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds14007278.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 3, 84th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 3, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="###0" id="col19.ds14007279" source="data" type="numeric">
+<md:parameter id="col19.ds14007279.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col19.ds14007279.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds14007279.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col19.ds14007279.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 4, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 4, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="###0" id="col20.ds14007280" source="data" type="numeric">
+<md:parameter id="col20.ds14007280.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col20.ds14007280.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds14007280.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col20.ds14007280.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 4, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 4, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="###0" id="col21.ds14007281" source="data" type="numeric">
+<md:parameter id="col21.ds14007281.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col21.ds14007281.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds14007281.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col21.ds14007281.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 4, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 4, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.00" id="col22.ds14007282" source="data" type="numeric">
+<md:parameter id="col22.ds14007282.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col22.ds14007282.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col22.ds14007282.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds14007282.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 4, 16th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 4, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.00" id="col23.ds14007283" source="data" type="numeric">
+<md:parameter id="col23.ds14007283.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col23.ds14007283.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col23.ds14007283.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds14007283.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 4, 50th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 4, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.00" id="col24.ds14007284" source="data" type="numeric">
+<md:parameter id="col24.ds14007284.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col24.ds14007284.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col24.ds14007284.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds14007284.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 4, 84th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 4, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="##0" id="col25.ds14007285" source="data" type="numeric">
+<md:parameter id="col25.ds14007285.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col25.ds14007285.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds14007285.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col25.ds14007285.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 5, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 5, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="###0" id="col26.ds14007286" source="data" type="numeric">
+<md:parameter id="col26.ds14007286.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col26.ds14007286.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds14007286.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col26.ds14007286.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 5, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 5, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="###0" id="col27.ds14007287" source="data" type="numeric">
+<md:parameter id="col27.ds14007287.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col27.ds14007287.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds14007287.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col27.ds14007287.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 5, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 5, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0.00" id="col28.ds14007288" source="data" type="numeric">
+<md:parameter id="col28.ds14007288.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col28.ds14007288.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col28.ds14007288.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds14007288.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 5, 16th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 5, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0.00" id="col29.ds14007289" source="data" type="numeric">
+<md:parameter id="col29.ds14007289.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col29.ds14007289.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col29.ds14007289.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col29.ds14007289.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 5, 50th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 5, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0.00" id="col30.ds14007290" source="data" type="numeric">
+<md:parameter id="col30.ds14007290.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col30.ds14007290.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col30.ds14007290.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col30.ds14007290.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 5, 84th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 5, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="###0" id="col31.ds14007291" source="data" type="numeric">
+<md:parameter id="col31.ds14007291.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col31.ds14007291.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds14007291.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col31.ds14007291.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 6, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 6, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="###0" id="col32.ds14007292" source="data" type="numeric">
+<md:parameter id="col32.ds14007292.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col32.ds14007292.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds14007292.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col32.ds14007292.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 6, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 6, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="###0" id="col33.ds14007293" source="data" type="numeric">
+<md:parameter id="col33.ds14007293.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col33.ds14007293.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds14007293.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col33.ds14007293.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 6, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 6, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="#0.0" id="col34.ds14007294" source="data" type="numeric">
+<md:parameter id="col34.ds14007294.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col34.ds14007294.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col34.ds14007294.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col34.ds14007294.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 6</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 6)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="###0" id="col35.ds14007295" source="data" type="numeric">
+<md:parameter id="col35.ds14007295.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col35.ds14007295.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds14007295.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col35.ds14007295.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 7, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 7, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="###0" id="col36.ds14007296" source="data" type="numeric">
+<md:parameter id="col36.ds14007296.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col36.ds14007296.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds14007296.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col36.ds14007296.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 7, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 7, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="###0" id="col37.ds14007297" source="data" type="numeric">
+<md:parameter id="col37.ds14007297.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col37.ds14007297.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds14007297.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col37.ds14007297.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 7, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 7, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="#0.0" id="col38.ds14007298" source="data" type="numeric">
+<md:parameter id="col38.ds14007298.param187019">
+<md:name>Growth rate, cell divison per day</md:name>
+<md:shortName>µ cell division</md:shortName>
+<md:unit>#/day</md:unit>
+<md:term endOffset="11" fragment="1" id="col38.ds14007298.param187019.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="33" fragment="3" id="col38.ds14007298.param187019.term48982" startOffset="30" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col38.ds14007298.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 7, 16th percentile</md:comment>
+<md:caption>µ cell division [#/day] (Simulation 7, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="###0" id="col39.ds14007299" source="data" type="numeric">
+<md:parameter id="col39.ds14007299.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col39.ds14007299.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds14007299.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col39.ds14007299.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 8, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 8, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="###0" id="col40.ds14007300" source="data" type="numeric">
+<md:parameter id="col40.ds14007300.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col40.ds14007300.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds14007300.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col40.ds14007300.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 8, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 8, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="###0" id="col41.ds14007301" source="data" type="numeric">
+<md:parameter id="col41.ds14007301.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col41.ds14007301.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds14007301.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col41.ds14007301.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 8, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 8, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="###0.00" id="col42.ds14007302" source="data" type="numeric">
+<md:parameter id="col42.ds14007302.param189869">
+<md:name>b-term</md:name>
+<md:shortName>b</md:shortName>
+</md:parameter>
+<md:PI id="col42.ds14007302.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 8, 16th percentile</md:comment>
+<md:caption>b (Simulation 8, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="###0.00" id="col43.ds14007303" source="data" type="numeric">
+<md:parameter id="col43.ds14007303.param189869">
+<md:name>b-term</md:name>
+<md:shortName>b</md:shortName>
+</md:parameter>
+<md:PI id="col43.ds14007303.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 8, 50th percentile</md:comment>
+<md:caption>b (Simulation 8, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="###0.00" id="col44.ds14007304" source="data" type="numeric">
+<md:parameter id="col44.ds14007304.param189869">
+<md:name>b-term</md:name>
+<md:shortName>b</md:shortName>
+</md:parameter>
+<md:PI id="col44.ds14007304.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 8, 84th percentile</md:comment>
+<md:caption>b (Simulation 8, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="###0" id="col45.ds14007305" source="data" type="numeric">
+<md:parameter id="col45.ds14007305.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col45.ds14007305.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds14007305.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col45.ds14007305.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 9, 16th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 9, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="###0" id="col46.ds14007306" source="data" type="numeric">
+<md:parameter id="col46.ds14007306.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col46.ds14007306.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds14007306.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col46.ds14007306.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 9, 50th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 9, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="###0" id="col47.ds14007307" source="data" type="numeric">
+<md:parameter id="col47.ds14007307.param4920">
+<md:name>Carbon dioxide</md:name>
+<md:shortName>CO2</md:shortName>
+<md:unit>ppmv</md:unit>
+<md:term endOffset="14" fragment="1" id="col47.ds14007307.param4920.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds14007307.method81">
+<md:name>Estimated</md:name>
+</md:method>
+<md:PI id="col47.ds14007307.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 9, 84th percentile</md:comment>
+<md:caption>CO2 [ppmv] (Simulation 9, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="##0.00" id="col48.ds14007308" source="data" type="numeric">
+<md:parameter id="col48.ds14007308.param189869">
+<md:name>b-term</md:name>
+<md:shortName>b</md:shortName>
+</md:parameter>
+<md:PI id="col48.ds14007308.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 9, 16th percentile</md:comment>
+<md:caption>b (Simulation 9, 16th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="##0.00" id="col49.ds14007309" source="data" type="numeric">
+<md:parameter id="col49.ds14007309.param189869">
+<md:name>b-term</md:name>
+<md:shortName>b</md:shortName>
+</md:parameter>
+<md:PI id="col49.ds14007309.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 9, 50th percentile</md:comment>
+<md:caption>b (Simulation 9, 50th percentile)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="##0.00" id="col50.ds14007310" source="data" type="numeric">
+<md:parameter id="col50.ds14007310.param189869">
+<md:name>b-term</md:name>
+<md:shortName>b</md:shortName>
+</md:parameter>
+<md:PI id="col50.ds14007310.pi78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:PI>
+<md:comment>Simulation 9, 84th percentile</md:comment>
+<md:caption>b (Simulation 9, 84th percentile)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term60835" type="fromDatabase">Atmospheric CO2</md:keyword>
+<md:keyword id="keywords.term60834" type="fromDatabase">b</md:keyword>
+<md:keyword id="keywords.term53770" type="fromDatabase">growth rates</md:keyword>
+<md:keyword id="keywords.term60836" type="fromDatabase">paleoreconstruction</md:keyword>
+<md:keyword id="keywords.term50429" type="fromDatabase">pCO2</md:keyword>
+<md:techKeyword type="autoGenerated">author31237</md:techKeyword>
+<md:techKeyword type="autoGenerated">author50514</md:techKeyword>
+<md:techKeyword type="autoGenerated">author56377</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78584</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78585</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10578</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383443</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89560</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method81</md:techKeyword>
+<md:techKeyword type="autoGenerated">param187019</md:techKeyword>
+<md:techKeyword type="autoGenerated">param189869</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4920</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi78584</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref106277</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073490</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073966</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50429</md:techKeyword>
+<md:techKeyword type="autoGenerated">term53770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term60834</md:techKeyword>
+<md:techKeyword type="autoGenerated">term60835</md:techKeyword>
+<md:techKeyword type="autoGenerated">term60836</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:00:34Z"/>
+<md:entry key="lastModified" value="2020-12-03T07:33:06"/>
+<md:entry key="filename" value="Table_6_growth_rate_CO2_reconstructions"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2021-01-01T03:48:07"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

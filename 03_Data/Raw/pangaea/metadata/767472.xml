@@ -1,0 +1,1229 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset767472">
+<md:author id="dataset.author232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:author>
+<md:author id="dataset.author39412">
+<md:lastName>Saeed</md:lastName>
+<md:firstName>Ayesha</md:firstName>
+</md:author>
+<md:author id="dataset.author532">
+<md:lastName>O'Brien</md:lastName>
+<md:firstName>Philip E</md:firstName>
+<md:eMail>pobrien@selenite.agso.gov.au</md:eMail>
+<md:orcid>0000-0003-3446-3292</md:orcid>
+</md:author>
+<md:year>2008</md:year>
+<md:title>Lead isotope composition and age determination of zircons in ODP Hole 188-1167A sample 1167 A-19</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.767472</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.767504</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref34860" relationType="Related to" relationTypeId="12">
+<md:author id="ref34860.author232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:author>
+<md:author id="ref34860.author39412">
+<md:lastName>Saeed</md:lastName>
+<md:firstName>Ayesha</md:firstName>
+</md:author>
+<md:author id="ref34860.author532">
+<md:lastName>O'Brien</md:lastName>
+<md:firstName>Philip E</md:firstName>
+<md:eMail>pobrien@selenite.agso.gov.au</md:eMail>
+<md:orcid>0000-0003-3446-3292</md:orcid>
+</md:author>
+<md:year>2008</md:year>
+<md:title>Provenance of the Gamburtsev Subglacial Mountains from U-Pb and Hf analysis of detrital zircons in Cretaceous to Quaternary sediments in Prydz Bay and beneath the Amery Ice Shelf</md:title>
+<md:type id="ref34860.reftype1">journal article</md:type>
+<md:source id="ref34860.journal14608" relatedTermIds="33973" type="journal">Sedimentary Geology</md:source>
+<md:volume>211(1-2)</md:volume>
+<md:URI>https://doi.org/10.1016/j.sedgeo.2008.08.003</md:URI>
+<md:pages>12-32</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>72.28418</md:westBoundLongitude>
+<md:eastBoundLongitude>72.28418</md:eastBoundLongitude>
+<md:southBoundLatitude>-66.40018</md:southBoundLatitude>
+<md:northBoundLatitude>-66.40018</md:northBoundLatitude>
+<md:meanLongitude>72.28418</md:meanLongitude>
+<md:meanLatitude>-66.40018</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2000-02-22T22:00:00</md:minDateTime>
+<md:maxDateTime>2000-02-28T08:25:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>153.035</md:min>
+<md:max>153.035</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2034576" typeName="Generic Event">
+<md:label>188-1167A</md:label>
+<md:latitude>-66.40018</md:latitude>
+<md:longitude>72.28418</md:longitude>
+<md:location id="event2034576.loc1.term20881">
+<md:name>Prydz Bay</md:name>
+</md:location>
+<md:elevation>-1639.9</md:elevation>
+<md:dateTime>2000-02-22T22:00:00</md:dateTime>
+<md:dateTime2>2000-02-28T08:25:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034576.campaign3383790" legacyId="event2034576.campaign21659" typeName="Generic Campaign">
+<md:label>Leg188</md:label>
+<md:dateTime>2000-01-28T00:00:00</md:dateTime>
+<md:dateTime2>2000-02-29T00:00:00</md:dateTime2>
+<md:basis id="event2034576.campaign3383790.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Cooper, Alan K</md:responsible>
+<md:responsible>O'Brien, Philip E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.188.2001</md:attribute>
+</md:campaign>
+<md:basis id="event2034576.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2034576.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2034576.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">447.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">191.33 m</md:attribute>
+<md:comment>49 cores; 447.5 m cored; 0 m drilled; 42.8 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">2808</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="##0.00" id="col0.ds1420431" source="geocode" type="numeric">
+<md:parameter id="col0.ds1420431.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1420431.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1420431.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1420431.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1420431.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="##0.0" id="col1.ds11505027" source="data" type="numeric">
+<md:parameter id="col1.ds11505027.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds11505027.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col1.ds11505027.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds11505027.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.0" id="col2.ds11505028" source="data" type="numeric">
+<md:parameter id="col2.ds11505028.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds11505028.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col2.ds11505028.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col2.ds11505028.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11505028.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds11505029" source="data" type="string">
+<md:parameter id="col3.ds11505029.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds11505029.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00000" id="col4.ds11505030" source="data" type="numeric">
+<md:parameter id="col4.ds11505030.param18988">
+<md:name>Lead-207/Lead-206 ratio</md:name>
+<md:shortName>207Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col4.ds11505030.param18988.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11505030.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col4.ds11505030.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col4.ds11505030.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds11505030.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>207Pb/206Pb (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00000" id="col5.ds11505031" source="data" type="numeric">
+<md:parameter id="col5.ds11505031.param24194">
+<md:name>Lead-207/Lead-206 ratio, standard error</md:name>
+<md:shortName>207Pb/206Pb std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="33" fragment="2" id="col5.ds11505031.param24194.term38527" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11505031.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col5.ds11505031.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds11505031.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds11505031.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>207Pb/206Pb std e [±] (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00000" id="col6.ds11505032" source="data" type="numeric">
+<md:parameter id="col6.ds11505032.param53357">
+<md:name>Lead-207/Uranium-235 ratio</md:name>
+<md:shortName>207Pb/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col6.ds11505032.param53357.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col6.ds11505032.param53357.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col6.ds11505032.param53357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11505032.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col6.ds11505032.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds11505032.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds11505032.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>207Pb/235U (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00000" id="col7.ds11505033" source="data" type="numeric">
+<md:parameter id="col7.ds11505033.param78616">
+<md:name>Lead-207/Uranium-235 ratio, error</md:name>
+<md:shortName>207Pb/235U e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col7.ds11505033.param78616.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col7.ds11505033.param78616.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11505033.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col7.ds11505033.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds11505033.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds11505033.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>207Pb/235U e [±] (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00000" id="col8.ds11505034" source="data" type="numeric">
+<md:parameter id="col8.ds11505034.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col8.ds11505034.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col8.ds11505034.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col8.ds11505034.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11505034.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col8.ds11505034.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds11505034.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds11505034.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>206Pb/238U (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00000" id="col9.ds11505035" source="data" type="numeric">
+<md:parameter id="col9.ds11505035.param78615">
+<md:name>Lead-206/Uranium-238 ratio, error</md:name>
+<md:shortName>206Pb/238U e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col9.ds11505035.param78615.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col9.ds11505035.param78615.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11505035.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col9.ds11505035.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds11505035.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds11505035.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>206Pb/238U e [±] (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00000" id="col10.ds11505036" source="data" type="numeric">
+<md:parameter id="col10.ds11505036.param102450">
+<md:name>Lead-208/Thorium-232 ratio</md:name>
+<md:shortName>208Pb/232Th</md:shortName>
+<md:term endOffset="8" fragment="1" id="col10.ds11505036.param102450.term47765" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-208</md:name>
+<md:optionalName>208Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col10.ds11505036.param102450.term40741" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col10.ds11505036.param102450.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11505036.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col10.ds11505036.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds11505036.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds11505036.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>208Pb/232Th (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00000" id="col11.ds11505037" source="data" type="numeric">
+<md:parameter id="col11.ds11505037.param102451">
+<md:name>Lead-208/Thorium-232 ratio, error</md:name>
+<md:shortName>208Pb/232Th e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col11.ds11505037.param102451.term47765" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-208</md:name>
+<md:optionalName>208Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col11.ds11505037.param102451.term40741" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11505037.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col11.ds11505037.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col11.ds11505037.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds11505037.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>208Pb/232Th e [±] (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00000" id="col12.ds11505038" source="data" type="numeric">
+<md:parameter id="col12.ds11505038.param56281">
+<md:name>Uranium-238/Thorium-232 ratio</md:name>
+<md:shortName>238U/232Th</md:shortName>
+<md:term endOffset="11" fragment="1" id="col12.ds11505038.param56281.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col12.ds11505038.param56281.term40741" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col12.ds11505038.param56281.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11505038.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col12.ds11505038.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col12.ds11505038.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds11505038.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>238U/232Th (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00000" id="col13.ds11505039" source="data" type="numeric">
+<md:parameter id="col13.ds11505039.param17465">
+<md:name>Uranium-238/Thorium-232 ratio, error</md:name>
+<md:shortName>238U/232Th e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col13.ds11505039.param17465.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col13.ds11505039.param17465.term40741" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col13.ds11505039.param17465.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11505039.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col13.ds11505039.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col13.ds11505039.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col13.ds11505039.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>measured ratios</md:comment>
+<md:caption>238U/232Th e [±] (measured ratios, Laser-ablati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="######0" id="col14.ds11505040" source="data" type="numeric">
+<md:parameter id="col14.ds11505040.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col14.ds11505040.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col14.ds11505040.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds11505040.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207Pb/206Pb, uncorrected</md:comment>
+<md:caption>Age dated [ka] (207Pb/206Pb, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="####0" id="col15.ds11505041" source="data" type="numeric">
+<md:parameter id="col15.ds11505041.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col15.ds11505041.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col15.ds11505041.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds11505041.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207Pb/206Pb, uncorrected</md:comment>
+<md:caption>Age dated std dev [±] (207Pb/206Pb, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="######0" id="col16.ds11505042" source="data" type="numeric">
+<md:parameter id="col16.ds11505042.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col16.ds11505042.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col16.ds11505042.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds11505042.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207Pb/238U, uncorrected</md:comment>
+<md:caption>Age dated [ka] (207Pb/238U, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="####0" id="col17.ds11505043" source="data" type="numeric">
+<md:parameter id="col17.ds11505043.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col17.ds11505043.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col17.ds11505043.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds11505043.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207Pb/238U, uncorrected</md:comment>
+<md:caption>Age dated std dev [±] (207Pb/238U, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="######0" id="col18.ds11505044" source="data" type="numeric">
+<md:parameter id="col18.ds11505044.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col18.ds11505044.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col18.ds11505044.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds11505044.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>206Pb/238U, uncorrected</md:comment>
+<md:caption>Age dated [ka] (206Pb/238U, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="####0" id="col19.ds11505045" source="data" type="numeric">
+<md:parameter id="col19.ds11505045.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col19.ds11505045.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col19.ds11505045.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds11505045.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>206Pb/238U, uncorrected</md:comment>
+<md:caption>Age dated std dev [±] (206Pb/238U, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="######0" id="col20.ds11505046" source="data" type="numeric">
+<md:parameter id="col20.ds11505046.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col20.ds11505046.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col20.ds11505046.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds11505046.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>208Pb/232Th, uncorrected</md:comment>
+<md:caption>Age dated [ka] (208Pb/232Th, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="####0" id="col21.ds11505047" source="data" type="numeric">
+<md:parameter id="col21.ds11505047.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col21.ds11505047.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col21.ds11505047.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds11505047.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>208Pb/232Th, uncorrected</md:comment>
+<md:caption>Age dated std dev [±] (208Pb/232Th, uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.00000" id="col22.ds11505048" source="data" type="numeric">
+<md:parameter id="col22.ds11505048.param18988">
+<md:name>Lead-207/Lead-206 ratio</md:name>
+<md:shortName>207Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col22.ds11505048.param18988.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds11505048.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col22.ds11505048.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>207Pb/206Pb (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.00000" id="col23.ds11505049" source="data" type="numeric">
+<md:parameter id="col23.ds11505049.param24194">
+<md:name>Lead-207/Lead-206 ratio, standard error</md:name>
+<md:shortName>207Pb/206Pb std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="33" fragment="2" id="col23.ds11505049.param24194.term38527" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds11505049.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col23.ds11505049.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>207Pb/206Pb std e [±] (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.00000" id="col24.ds11505050" source="data" type="numeric">
+<md:parameter id="col24.ds11505050.param53357">
+<md:name>Lead-207/Uranium-235 ratio</md:name>
+<md:shortName>207Pb/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col24.ds11505050.param53357.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col24.ds11505050.param53357.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col24.ds11505050.param53357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds11505050.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col24.ds11505050.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>207Pb/235U (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0.00000" id="col25.ds11505051" source="data" type="numeric">
+<md:parameter id="col25.ds11505051.param78616">
+<md:name>Lead-207/Uranium-235 ratio, error</md:name>
+<md:shortName>207Pb/235U e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col25.ds11505051.param78616.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col25.ds11505051.param78616.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds11505051.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col25.ds11505051.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>207Pb/235U e [±] (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0.00000" id="col26.ds11505052" source="data" type="numeric">
+<md:parameter id="col26.ds11505052.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col26.ds11505052.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col26.ds11505052.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col26.ds11505052.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds11505052.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col26.ds11505052.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>206Pb/238U (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0.00000" id="col27.ds11505053" source="data" type="numeric">
+<md:parameter id="col27.ds11505053.param78615">
+<md:name>Lead-206/Uranium-238 ratio, error</md:name>
+<md:shortName>206Pb/238U e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col27.ds11505053.param78615.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col27.ds11505053.param78615.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds11505053.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col27.ds11505053.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>206Pb/238U e [±] (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0.00000" id="col28.ds11505054" source="data" type="numeric">
+<md:parameter id="col28.ds11505054.param102450">
+<md:name>Lead-208/Thorium-232 ratio</md:name>
+<md:shortName>208Pb/232Th</md:shortName>
+<md:term endOffset="8" fragment="1" id="col28.ds11505054.param102450.term47765" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-208</md:name>
+<md:optionalName>208Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col28.ds11505054.param102450.term40741" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col28.ds11505054.param102450.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds11505054.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col28.ds11505054.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>208Pb/232Th (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0.00000" id="col29.ds11505055" source="data" type="numeric">
+<md:parameter id="col29.ds11505055.param102451">
+<md:name>Lead-208/Thorium-232 ratio, error</md:name>
+<md:shortName>208Pb/232Th e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col29.ds11505055.param102451.term47765" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-208</md:name>
+<md:optionalName>208Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col29.ds11505055.param102451.term40741" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds11505055.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col29.ds11505055.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>208Pb/232Th e [±] (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0.00" id="col30.ds11505056" source="data" type="numeric">
+<md:parameter id="col30.ds11505056.param56281">
+<md:name>Uranium-238/Thorium-232 ratio</md:name>
+<md:shortName>238U/232Th</md:shortName>
+<md:term endOffset="11" fragment="1" id="col30.ds11505056.param56281.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col30.ds11505056.param56281.term40741" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col30.ds11505056.param56281.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds11505056.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col30.ds11505056.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>238U/232Th (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0.00" id="col31.ds11505057" source="data" type="numeric">
+<md:parameter id="col31.ds11505057.param17465">
+<md:name>Uranium-238/Thorium-232 ratio, error</md:name>
+<md:shortName>238U/232Th e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col31.ds11505057.param17465.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col31.ds11505057.param17465.term40741" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col31.ds11505057.param17465.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds11505057.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col31.ds11505057.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>corrected ratios</md:comment>
+<md:caption>238U/232Th e [±] (corrected ratios, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="######0" id="col32.ds11505058" source="data" type="numeric">
+<md:parameter id="col32.ds11505058.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col32.ds11505058.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col32.ds11505058.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds11505058.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col32.ds11505058.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207Pb/206Pb, corrected</md:comment>
+<md:caption>Age dated [ka] (207Pb/206Pb, corrected, Corre...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="#####0" id="col33.ds11505059" source="data" type="numeric">
+<md:parameter id="col33.ds11505059.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col33.ds11505059.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col33.ds11505059.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds11505059.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col33.ds11505059.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207Pb/206Pb, corrected</md:comment>
+<md:caption>Age dated std dev [±] (207Pb/206Pb, corrected, Corre...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="######0" id="col34.ds11505060" source="data" type="numeric">
+<md:parameter id="col34.ds11505060.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col34.ds11505060.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col34.ds11505060.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds11505060.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col34.ds11505060.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207PB/238U, corrected</md:comment>
+<md:caption>Age dated [ka] (207PB/238U, corrected, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="####0" id="col35.ds11505061" source="data" type="numeric">
+<md:parameter id="col35.ds11505061.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col35.ds11505061.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col35.ds11505061.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds11505061.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col35.ds11505061.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>207PB/238U, corrected</md:comment>
+<md:caption>Age dated std dev [±] (207PB/238U, corrected, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="######0" id="col36.ds11505062" source="data" type="numeric">
+<md:parameter id="col36.ds11505062.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col36.ds11505062.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col36.ds11505062.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds11505062.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col36.ds11505062.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>206Pb/238U, corrected</md:comment>
+<md:caption>Age dated [ka] (206Pb/238U, corrected, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="####0" id="col37.ds11505063" source="data" type="numeric">
+<md:parameter id="col37.ds11505063.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col37.ds11505063.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col37.ds11505063.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds11505063.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col37.ds11505063.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>206Pb/238U, corrected</md:comment>
+<md:caption>Age dated std dev [±] (206Pb/238U, corrected, Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="######0" id="col38.ds11505064" source="data" type="numeric">
+<md:parameter id="col38.ds11505064.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col38.ds11505064.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col38.ds11505064.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds11505064.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col38.ds11505064.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>208Pb/232Th, corrected</md:comment>
+<md:caption>Age dated [ka] (208Pb/232Th, corrected, Corre...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="####0" id="col39.ds11505065" source="data" type="numeric">
+<md:parameter id="col39.ds11505065.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col39.ds11505065.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col39.ds11505065.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds11505065.method7048">
+<md:name>Corrected</md:name>
+</md:method>
+<md:PI id="col39.ds11505065.pi232">
+<md:lastName>Veevers</md:lastName>
+<md:firstName>John J</md:firstName>
+</md:PI>
+<md:comment>208Pb/232Th, corrected</md:comment>
+<md:caption>Age dated std dev [±] (208Pb/232Th, corrected, Corre...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term33871" type="fromDatabase">deNBIchemical</md:techKeyword>
+<md:techKeyword type="autoGenerated">author232</md:techKeyword>
+<md:techKeyword type="autoGenerated">author39412</md:techKeyword>
+<md:techKeyword type="autoGenerated">author532</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign21659</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383790</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034576</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal14608</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method4872</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7048</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102450</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102451</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17465</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18988</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24194</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56281</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6165</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78616</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi232</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref34860</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20881</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term33871</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38527</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40733</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47765</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:22:56Z"/>
+<md:entry key="lastModified" value="2016-10-07T17:04:52"/>
+<md:entry key="filename" value="188-1167A-19_Pb_isotope_age"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-09-26T01:08:48"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

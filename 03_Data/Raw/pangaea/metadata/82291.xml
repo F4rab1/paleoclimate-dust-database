@@ -1,0 +1,508 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset82291">
+<md:author id="dataset.author88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:author>
+<md:year>2002</md:year>
+<md:title>Distribution of planktic foraminifera (250-500 µm) of sediment core GIK23059-3</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.82291</md:URI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref317" relationType="Related to" relationTypeId="12">
+<md:author id="ref317.author88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:author>
+<md:year>1993</md:year>
+<md:title>Planktische Foraminiferen im Europäischen Nordmeer - ihre Bedeutung fuer die paläoozeanograpische Interpretation waehrend der letzten 600.000 Jahre</md:title>
+<md:source id="ref317.journal16642" relatedTermIds="33974" type="journal">Berichte aus dem Sonderforschungsbereich 313, Christian-Albrechts-Universität, Kiel</md:source>
+<md:volume>40</md:volume>
+<md:URI>https://doi.org/10.2312/reports-sfb313.1993.40</md:URI>
+<md:pages>108 pp</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-3.1233333333333</md:westBoundLongitude>
+<md:eastBoundLongitude>-3.1233333333333</md:eastBoundLongitude>
+<md:southBoundLatitude>70.305</md:southBoundLatitude>
+<md:northBoundLatitude>70.305</md:northBoundLatitude>
+<md:meanLongitude>-3.1233333333333</md:meanLongitude>
+<md:meanLatitude>70.305</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1986-07-06T00:00:00</md:minDateTime>
+<md:maxDateTime>1986-07-06T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.01</md:min>
+<md:max>8.94</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project58" type="National DFG">
+<md:label>SFB313</md:label>
+<md:name>Global Environmental Change: The Northern North Atlantic</md:name>
+<md:institution id="project58.inst9">
+<md:name>Geologisch-Paläontologisches Institut, Christian-Albrechts-Universität, Kiel</md:name>
+<md:optionalName>GIK</md:optionalName>
+<md:URI>http://www.ifg.uni-kiel.de/</md:URI>
+<md:ROR>https://ror.org/04v76ef78</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event7627" typeName="Generic Event">
+<md:label>GIK23059-3</md:label>
+<md:latitude>70.305</md:latitude>
+<md:longitude>-3.1233333333333</md:longitude>
+<md:location id="event7627.loc1.term20390">
+<md:name>Norwegian Sea</md:name>
+</md:location>
+<md:elevation>-2281.0</md:elevation>
+<md:dateTime>1986-07-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event7627.campaign3391804" legacyId="event7627.campaign267" typeName="Generic Campaign">
+<md:label>M2/2</md:label>
+<md:location id="event7627.campaign3391804.loc1.term76996">
+<md:name>Trondheim, Norway</md:name>
+</md:location>
+<md:dateTime>1986-07-03T00:00:00</md:dateTime>
+<md:location2 id="event7627.campaign3391804.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1986-07-16T00:00:00</md:dateTime2>
+<md:basis id="event7627.campaign3391804.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:responsible>Thiede, Jörn</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_m2</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19870096</md:attribute>
+</md:campaign>
+<md:basis id="event7627.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:method id="event7627.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event7627.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">7.05 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">5.7 m</md:attribute>
+<md:comment>offset to GIK23059-2 = 10 cm</md:comment>
+</md:event>
+<md:size unit="data points">1652</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.000" id="col0.ds1014754" source="geocode" type="numeric">
+<md:parameter id="col0.ds1014754.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1014754.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1014754.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1014754.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1014754.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="1" format="#####0.000" id="col1.ds1014753" source="geocode" type="numeric">
+<md:parameter id="col1.ds1014753.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col1.ds1014753.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds1014753.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.000" id="col2.ds9343774" source="data" type="numeric">
+<md:parameter id="col2.ds9343774.param4914">
+<md:name>Sample mass</md:name>
+<md:shortName>Samp m</md:shortName>
+<md:unit>g</md:unit>
+<md:term id="col2.ds9343774.param4914.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds9343774.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>Samp m [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0" id="col3.ds9343775" source="data" type="numeric">
+<md:parameter id="col3.ds9343775.param751">
+<md:name>Foraminifera, planktic</md:name>
+<md:shortName>Foram plankt</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col3.ds9343775.param751.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+<md:term id="col3.ds9343775.param751.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds9343775.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>Foram plankt [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.00" id="col4.ds9343776" source="data" type="numeric">
+<md:parameter id="col4.ds9343776.param20864">
+<md:name>Globigerina bulloides</md:name>
+<md:shortName>G. bulloides</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col4.ds9343776.param20864.term1047579" semanticURI="urn:lsid:marinespecies.org:taxname:113434" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds9343776.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col4.ds9343776.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>G. bulloides [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0.00" id="col5.ds9343777" source="data" type="numeric">
+<md:parameter id="col5.ds9343777.param20865">
+<md:name>Globigerina quinqueloba</md:name>
+<md:shortName>G. quinqueloba</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="23" fragment="1" id="col5.ds9343777.param20865.term1047697" semanticURI="urn:lsid:marinespecies.org:taxname:221248" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina quinqueloba</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221248</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds9343777.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col5.ds9343777.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>G. quinqueloba [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0.00" id="col6.ds9343778" source="data" type="numeric">
+<md:parameter id="col6.ds9343778.param20866">
+<md:name>Globigerinita glutinata</md:name>
+<md:shortName>G. glutinata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="23" fragment="1" id="col6.ds9343778.param20866.term1047615" semanticURI="urn:lsid:marinespecies.org:taxname:113464" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita glutinata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds9343778.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col6.ds9343778.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>G. glutinata [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0.00" id="col7.ds9343779" source="data" type="numeric">
+<md:parameter id="col7.ds9343779.param20867">
+<md:name>Globigerinita uvula</md:name>
+<md:shortName>G. uvula</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="19" fragment="1" id="col7.ds9343779.param20867.term1047494" semanticURI="urn:lsid:marinespecies.org:taxname:113465" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita uvula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113465</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds9343779.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col7.ds9343779.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>G. uvula [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0.00" id="col8.ds9343780" source="data" type="numeric">
+<md:parameter id="col8.ds9343780.param20868">
+<md:name>Globigerinella aequilateralis</md:name>
+<md:shortName>G. aequilateralis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="29" fragment="1" id="col8.ds9343780.param20868.term1047604" semanticURI="urn:lsid:marinespecies.org:taxname:113439" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinella aequilateralis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113439</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds9343780.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col8.ds9343780.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>G. aequilateralis [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0.00" id="col9.ds9343781" source="data" type="numeric">
+<md:parameter id="col9.ds9343781.param20869">
+<md:name>Orbulina universa</md:name>
+<md:shortName>O. universa</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="17" fragment="1" id="col9.ds9343781.param20869.term1047597" semanticURI="urn:lsid:marinespecies.org:taxname:113460" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orbulina universa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113460</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds9343781.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col9.ds9343781.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>O. universa [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="###0.00" id="col10.ds9343782" source="data" type="numeric">
+<md:parameter id="col10.ds9343782.param20870">
+<md:name>Globorotalia inflata</md:name>
+<md:shortName>G. inflata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113449</md:URI>
+<md:term endOffset="20" fragment="1" id="col10.ds9343782.param20870.term1047681" semanticURI="urn:lsid:marinespecies.org:taxname:113449" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia inflata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113449</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds9343782.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col10.ds9343782.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>G. inflata [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0.00" id="col11.ds9343783" source="data" type="numeric">
+<md:parameter id="col11.ds9343783.param20871">
+<md:name>Globorotalia scitula</md:name>
+<md:shortName>G. scitula</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="20" fragment="1" id="col11.ds9343783.param20871.term1047612" semanticURI="urn:lsid:marinespecies.org:taxname:113452" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia scitula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds9343783.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col11.ds9343783.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>G. scitula [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="###0.00" id="col12.ds9343784" source="data" type="numeric">
+<md:parameter id="col12.ds9343784.param20872">
+<md:name>Beella megastoma</md:name>
+<md:shortName>B. megastoma</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="16" fragment="1" id="col12.ds9343784.param20872.term1943984" semanticURI="urn:lsid:marinespecies.org:taxname:1026240" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Beella megastoma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026240</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds9343784.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col12.ds9343784.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>B. megastoma [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0" id="col13.ds9343785" source="data" type="numeric">
+<md:parameter id="col13.ds9343785.param14694">
+<md:name>Neogloboquadrina pachyderma sinistral</md:name>
+<md:shortName>N. pachyderma s</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term id="col13.ds9343785.param14694.term1045155" semanticURI="urn:lsid:marinespecies.org:taxname:113458" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina pachyderma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113458</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds9343785.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col13.ds9343785.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>N. pachyderma s [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="###0" id="col14.ds9343786" source="data" type="numeric">
+<md:parameter id="col14.ds9343786.param7704">
+<md:name>Neogloboquadrina pachyderma dextral</md:name>
+<md:shortName>N. pachyderma d</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term id="col14.ds9343786.param7704.term1047656" semanticURI="urn:lsid:marinespecies.org:taxname:113474" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina incompta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113474</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds9343786.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col14.ds9343786.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>N. pachyderma d [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="####0.0" id="col15.ds9343787" source="data" type="numeric">
+<md:parameter id="col15.ds9343787.param1671">
+<md:name>Foraminifera, planktic indeterminata</md:name>
+<md:shortName>Foram plankt indet</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="12" fragment="1" id="col15.ds9343787.param1671.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col15.ds9343787.param1671.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds9343787.method496">
+<md:name>Counting 250-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col15.ds9343787.pi88">
+<md:lastName>Bauch</md:lastName>
+<md:firstName>Henning A</md:firstName>
+<md:eMail>hbauch@geomar.de</md:eMail>
+</md:PI>
+<md:caption>Foram plankt indet [#/g]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author88</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis2</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign267</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391804</md:techKeyword>
+<md:techKeyword type="autoGenerated">event7627</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst9</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal16642</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">method496</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14694</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1671</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20864</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20865</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20866</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20867</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20868</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20869</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20870</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20871</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20872</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param751</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7704</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi88</md:techKeyword>
+<md:techKeyword type="autoGenerated">project58</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref317</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045155</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045523</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047494</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047579</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047597</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047604</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047615</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047656</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047681</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047697</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1755587</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1943984</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20390</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22636</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term76996</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:32:49Z"/>
+<md:entry key="lastModified" value="2007-01-10T12:07:25"/>
+<md:entry key="filename" value="GIK23059-3_planforam_250-500"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-03-07T04:32:34"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

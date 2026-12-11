@@ -1,0 +1,403 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset873933">
+<md:author id="dataset.author61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:author>
+<md:author id="dataset.author41494">
+<md:lastName>Dosseto</md:lastName>
+<md:firstName>Anthony</md:firstName>
+<md:eMail>tonyd@uow.edu.au</md:eMail>
+<md:orcid>0000-0002-3575-0106</md:orcid>
+</md:author>
+<md:author id="dataset.author61243">
+<md:lastName>Kinsley</md:lastName>
+<md:firstName>Leslie P J</md:firstName>
+</md:author>
+<md:year>2017</md:year>
+<md:title>(Table 4) Uranium isotope determination of bedrock collected near Exeter, New South Wales, Australia</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.873933</md:URI>
+<md:dateTime>2017-03-24T09:07:50</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.873936</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref90166" relationType="Related to" relationTypeId="12">
+<md:author id="ref90166.author61182">
+<md:lastName>Saha</md:lastName>
+<md:firstName>Atal</md:firstName>
+<md:eMail>atals@uw.edu</md:eMail>
+<md:orcid>0000-0003-1334-928X</md:orcid>
+</md:author>
+<md:author id="ref90166.author61241">
+<md:lastName>Hauser</md:lastName>
+<md:firstName>Lorenz</md:firstName>
+</md:author>
+<md:author id="ref90166.author61240">
+<md:lastName>Hedeholm</md:lastName>
+<md:firstName>Rasmus</md:firstName>
+</md:author>
+<md:author id="ref90166.author61238">
+<md:lastName>Planque</md:lastName>
+<md:firstName>Benjamin</md:firstName>
+<md:orcid>0000-0002-0557-7410</md:orcid>
+</md:author>
+<md:author id="ref90166.author61239">
+<md:lastName>Fevolden</md:lastName>
+<md:firstName>Svein-Erik</md:firstName>
+</md:author>
+<md:author id="ref90166.author61236">
+<md:lastName>Boje</md:lastName>
+<md:firstName>Jesper</md:firstName>
+<md:orcid>0000-0001-9034-4605</md:orcid>
+</md:author>
+<md:author id="ref90166.author61235">
+<md:lastName>Johansen</md:lastName>
+<md:firstName>Torild</md:firstName>
+</md:author>
+<md:year>2017</md:year>
+<md:title>Cryptic Sebastes norvegicus species in Greenland waters revealed by microsatellites</md:title>
+<md:type id="ref90166.reftype1">journal article</md:type>
+<md:source id="ref90166.journal6692" relatedTermIds="33966,33987,34022" type="journal">ICES Journal of Marine Science</md:source>
+<md:URI>https://doi.org/10.1093/icesjms/fsx039</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>150.318972</md:westBoundLongitude>
+<md:eastBoundLongitude>150.318972</md:eastBoundLongitude>
+<md:southBoundLatitude>-34.620847</md:southBoundLatitude>
+<md:northBoundLatitude>-34.620847</md:northBoundLatitude>
+<md:meanLongitude>150.318972</md:meanLongitude>
+<md:meanLatitude>-34.620847</md:meanLatitude>
+</md:geographic>
+<md:elevation name="Elevation" unit="m">
+<md:min>718.0</md:min>
+<md:max>718.0</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event2834747" typeName="Generic Event">
+<md:label>Exeter_Australia</md:label>
+<md:latitude>-34.620847</md:latitude>
+<md:longitude>150.318972</md:longitude>
+<md:location id="event2834747.term23863">
+<md:name>Australia</md:name>
+</md:location>
+<md:elevation>718.0</md:elevation>
+<md:method id="event2834747.method11546">
+<md:name>Rock drill core</md:name>
+<md:optionalName>RDC</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">369</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Errors are internal analytical uncertainties (2SE). The estimated external relative analytical uncertainties (RSE) were calculated fromreplicate analysis of rock standards and samples; the highest error is reported in this table and used as uncertainties for the error bars in next figures.</md:comment>
+<md:matrixColumn col="0" id="col0.ds13127160" source="data" type="string">
+<md:parameter id="col0.ds13127160.param96278">
+<md:name>Treatment</md:name>
+<md:shortName>Treat</md:shortName>
+<md:term endOffset="9" fragment="1" id="col0.ds13127160.param96278.term41013" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>treatment</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col0.ds13127160.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:caption>Treat</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.000" id="col1.ds13127161" source="data" type="numeric">
+<md:parameter id="col1.ds13127161.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col1.ds13127161.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds13127161.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col1.ds13127161.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col1.ds13127161.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col1.ds13127161.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.000" id="col2.ds13127162" source="data" type="numeric">
+<md:parameter id="col2.ds13127162.param30049">
+<md:name>Standard error</md:name>
+<md:shortName>Std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="14" fragment="1" id="col2.ds13127162.param30049.term38527" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds13127162.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col2.ds13127162.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col2.ds13127162.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col2.ds13127162.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:comment>2SE</md:comment>
+<md:caption>Std e [±] (2SE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.000" id="col3.ds13127163" source="data" type="numeric">
+<md:parameter id="col3.ds13127163.param1546">
+<md:name>Thorium</md:name>
+<md:shortName>Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds13127163.param1546.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds13127163.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col3.ds13127163.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col3.ds13127163.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col3.ds13127163.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:caption>Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.000" id="col4.ds13127164" source="data" type="numeric">
+<md:parameter id="col4.ds13127164.param30049">
+<md:name>Standard error</md:name>
+<md:shortName>Std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="14" fragment="1" id="col4.ds13127164.param30049.term38527" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds13127164.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col4.ds13127164.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col4.ds13127164.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds13127164.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:comment>2SE</md:comment>
+<md:caption>Std e [±] (2SE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds13127165" source="data" type="numeric">
+<md:parameter id="col5.ds13127165.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col5.ds13127165.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col5.ds13127165.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds13127165.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col5.ds13127165.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds13127165.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds13127165.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:caption>(234U/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds13127166" source="data" type="numeric">
+<md:parameter id="col6.ds13127166.param30049">
+<md:name>Standard error</md:name>
+<md:shortName>Std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="14" fragment="1" id="col6.ds13127166.param30049.term38527" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds13127166.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col6.ds13127166.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds13127166.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds13127166.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:comment>2SE</md:comment>
+<md:caption>Std e [±] (2SE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds13127167" source="data" type="numeric">
+<md:parameter id="col7.ds13127167.param56282">
+<md:name>Thorium-230/Uranium-238 ratio</md:name>
+<md:shortName>230Th/238U</md:shortName>
+<md:term endOffset="11" fragment="1" id="col7.ds13127167.param56282.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col7.ds13127167.param56282.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col7.ds13127167.param56282.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds13127167.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col7.ds13127167.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds13127167.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds13127167.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:caption>230Th/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds13127168" source="data" type="numeric">
+<md:parameter id="col8.ds13127168.param30049">
+<md:name>Standard error</md:name>
+<md:shortName>Std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="14" fragment="1" id="col8.ds13127168.param30049.term38527" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds13127168.method6294">
+<md:name>Multi-collector inductively coupled plasma mass spectrometer (MC-ICP-MS)</md:name>
+<md:term id="col8.ds13127168.method6294.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds13127168.method6294.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds13127168.pi61242">
+<md:lastName>Menozzi</md:lastName>
+<md:firstName>Davide</md:firstName>
+<md:eMail>dm791@uowmail.edu.au</md:eMail>
+</md:PI>
+<md:comment>2SE</md:comment>
+<md:caption>Std e [±] (2SE)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author41494</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61182</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61235</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61236</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61238</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61239</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61240</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61241</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61242</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61243</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2834747</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal6692</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11546</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6294</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1546</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30049</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56282</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param96278</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi61242</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref90166</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38527</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41013</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T22:48:31Z"/>
+<md:entry key="lastModified" value="2018-02-13T07:59:02"/>
+<md:entry key="filename" value="Menozzi_T4"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2017-04-21T03:04:25"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

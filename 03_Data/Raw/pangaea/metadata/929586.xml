@@ -1,0 +1,299 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset929586">
+<md:author id="dataset.author62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:author>
+<md:author id="dataset.author661">
+<md:lastName>Koschinsky</md:lastName>
+<md:firstName>Andrea</md:firstName>
+<md:eMail>akoschinsky@constructor.university</md:eMail>
+<md:orcid>0000-0002-9224-0663</md:orcid>
+</md:author>
+<md:year>2021</md:year>
+<md:title>Dissolved organic carbon (DOC) in deep-sea pore waters from multi corer SO268/1_74-1, central equatorial Pacific Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.929586</md:URI>
+<md:dateTime>2021-03-23T12:36:52</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.932940</md:parentURI>
+</md:citation>
+<md:abstract>Samples for dissolved organic carbon (DOC, &lt;0.2 µm) in deep-sea pore waters from the Clarion Clipperton Zone, German and Belgian license areas for polymetallic nodule mining in the Pacific Ocean, were collected with a multicorer in 2019 during cruise SO268. Samples were obtained at 1 to 2 cm intervals for the upper ca. 26 cm of sediment through centrifugation and filtration through 0.2 µm PES syringe filters. Non-purgeable organic carbon (NPOC) was measured with a high temperature combustion method using a multi N/C 2100S (Analytik Jena). The final DOC concentration is reported as the average of duplicate measurements.  The data set complements trace metal work to assess the impact of sediment disturbances on trace metal fluxes, therefore disturbed and undisturbed sites were studied.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-125.86365</md:westBoundLongitude>
+<md:eastBoundLongitude>-125.86365</md:eastBoundLongitude>
+<md:southBoundLatitude>14.13508333</md:southBoundLatitude>
+<md:northBoundLatitude>14.13508333</md:northBoundLatitude>
+<md:meanLongitude>-125.86365</md:meanLongitude>
+<md:meanLatitude>14.13508333</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2019-03-20T02:30:12</md:minDateTime>
+<md:maxDateTime>2019-03-20T02:30:12</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>-0.01</md:min>
+<md:max>0.25</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2913209" typeName="Generic Event">
+<md:label>SO268/1_74-1</md:label>
+<md:optionalLabel>MUC-17</md:optionalLabel>
+<md:latitude>14.13508333</md:latitude>
+<md:longitude>-125.86365</md:longitude>
+<md:location id="event2913209.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4518.1</md:elevation>
+<md:dateTime>2019-03-20T02:30:12</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913209.campaign3390155" legacyId="event2913209.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:name warning="deprecated">SO268/1</md:name>
+<md:location id="event2913209.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-02-17</md:start>
+<md:location2 id="event2913209.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-03-27</md:end>
+<md:basis id="event2913209.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:chiefScientist warning="deprecated">Linke, Peter</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913209.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913209.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:size unit="data points">54</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14095480" source="data" type="string">
+<md:parameter id="col0.ds14095480.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14095480.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds14095477" source="geocode" type="numeric">
+<md:parameter id="col1.ds14095477.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds14095477.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds14095477.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds14095477.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds14095477.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds14095477.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds14095478" source="data" type="numeric">
+<md:parameter id="col2.ds14095478.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds14095478.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col2.ds14095478.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds14095478.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds14095479" source="data" type="numeric">
+<md:parameter id="col3.ds14095479.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds14095479.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col3.ds14095479.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col3.ds14095479.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds14095479.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds14095481" source="data" type="numeric">
+<md:parameter id="col4.ds14095481.param15215">
+<md:name>Carbon, organic, dissolved</md:name>
+<md:shortName>DOC</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col4.ds14095481.param15215.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds14095481.param15215.term44419" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col4.ds14095481.param15215.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="17" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term id="col4.ds14095481.param15215.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14095481.method13300">
+<md:name>Multi analyzer, Analytik Jena, N/C 2100S</md:name>
+</md:method>
+<md:PI id="col4.ds14095481.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>DOC [mg/l]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term50156" type="fromDatabase">CCZ</md:keyword>
+<md:keyword id="keywords.term38853" type="fromDatabase">Deep-sea</md:keyword>
+<md:keyword id="keywords.term47492" type="fromDatabase">DOC</md:keyword>
+<md:keyword id="keywords.term49542" type="fromDatabase">pore water</md:keyword>
+<md:techKeyword type="autoGenerated">author62990</md:techKeyword>
+<md:techKeyword type="autoGenerated">author661</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390155</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46191</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913209</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10668</md:techKeyword>
+<md:techKeyword type="autoGenerated">method13300</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15215</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi62990</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073493</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38853</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44419</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47492</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49542</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50156</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-30T12:05:56Z"/>
+<md:entry key="lastModified" value="2021-09-17T17:26:20"/>
+<md:entry key="filename" value="SO268-1_74-1_DOC"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2021-07-24T04:46:25"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

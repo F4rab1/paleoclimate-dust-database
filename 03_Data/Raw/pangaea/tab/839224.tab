@@ -1,0 +1,111 @@
+/* DATA DESCRIPTION:
+Citation:	Loubere, Paul; Mekik, Figen; Francois, Roger; Pichat, Sylvain (2004): (Table 2) Calcite accumulation rates in the eastern equatorial Pacific [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.839224, 
+	In supplement to: Loubere, P et al. (2004): Export fluxes of calcite in the eastern equatorial Pacific from the Last Glacial Maximum to present. Paleoceanography, 19(2), PA2018, https://doi.org/10.1029/2003PA000986
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	MEDIAN LATITUDE: -1.475970 * MEDIAN LONGITUDE: -94.661000 * SOUTH-BOUND LATITUDE: -3.094930 * WEST-BOUND LONGITUDE: -110.519710 * NORTH-BOUND LATITUDE: 0.183050 * EAST-BOUND LONGITUDE: -86.483330
+	DATE/TIME START: 1989-09-20T00:00:00 * DATE/TIME END: 1991-06-10T12:04:00
+	MINIMUM DEPTH, sediment/rock: 0.000 m * MAXIMUM DEPTH, sediment/rock: 2.610 m
+Event(s):	138-846B * LATITUDE: -3.094930 * LONGITUDE: -90.817960 * DATE/TIME START: 1991-05-21T17:00:00 * DATE/TIME END: 1991-05-24T06:08:00 * ELEVATION: -3295.8 m * PENETRATION: 422.4 m * RECOVERY: 373.44 m * LOCATION: South Pacific Ocean * CAMPAIGN: Leg138 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 45 cores; 422.4 m cored; 0 m drilled; 88.4 % recovery
+	138-849B * LATITUDE: 0.183050 * LONGITUDE: -110.519710 * DATE/TIME START: 1991-06-07T23:25:00 * DATE/TIME END: 1991-06-10T12:04:00 * ELEVATION: -3839.1 m * PENETRATION: 350.5 m * RECOVERY: 343.78 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg138 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 37 cores; 350.5 m cored; 0 m drilled; 98.1 % recovery
+	VNTR01-13GC * LATITUDE: -3.092000 * LONGITUDE: -90.823000 * DATE/TIME: 1989-09-20T00:00:00 * ELEVATION: -3304.0 m * LOCATION: Eastern Equatorial Pacific * CAMPAIGN: VNTR01 * BASIS: Thomas Washington * METHOD/DEVICE: Gravity corer (GC)
+	Y69-71P * LATITUDE: 0.100000 * LONGITUDE: -86.483330 * ELEVATION: -2740.0 m * LOCATION: North Pacific Ocean * CAMPAIGN: YALOC69 * BASIS: Yaquina * METHOD/DEVICE: Piston corer (PC)
+Comment:	Age dating of sediment intervals is based on oxygen isotope stratigraphy and identification of 4 intervals, or boundaries: postdeglacial, MIS 1/2, MIS 2.2, and MIS 2/3. Data are averaged for intervals defined by these boundaries for presentation in Figures 3 and 12.
+Parameter(s):	Event label (Event)
+	Latitude of event (Latitude)
+	Longitude of event (Longitude)
+	Elevation of event [m] (Elevation)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Age, comment (Comm) * PI: Loubere, Paul
+	Comment (Comment) * PI: Loubere, Paul
+	Sedimentation rate [cm/ka] (SR) * PI: Loubere, Paul
+	Density, dry bulk [g/cm**3] (DBD) * PI: Loubere, Paul
+	Calcite [%] (Cal) * PI: Loubere, Paul
+	Accumulation rate, calcite [g/cm**2/ka] (Acc rate cal) * PI: Loubere, Paul
+	Calcite, fractionated [%] (Cal frac) * PI: Loubere, Paul * COMMENT: preserved
+	Calcite, flux [µmol/cm**2/a] (Cal flux) * PI: Loubere, Paul * COMMENT: here µmol/cm**2/a = 10 * g/cm**2/ka
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	274 data points
+*/
+Event	Latitude	Longitude	Elevation [m]	Depth sed [m]	Age [ka BP]	Comm	Comment	SR [cm/ka]	DBD [g/cm**3]	Cal [%]	Acc rate cal [g/cm**2/ka]	Cal frac [%]	Cal flux [µmol/cm**2/a]
+VNTR01-13GC	-3.0920	-90.8230	-3304	0.000	2.0					60.6		15.90	
+VNTR01-13GC	-3.0920	-90.8230	-3304	0.050	3.6					62.9		16.80	
+138-846B	-3.0949	-90.8180	-3296	0.060	5.5					57.4		24.40	
+138-846B	-3.0949	-90.8180	-3296	0.080					0.650				
+138-846B	-3.0949	-90.8180	-3296	0.130	6.9					59.1		31.10	
+138-846B	-3.0949	-90.8180	-3296	0.195	8.2					58.4		32.10	
+138-846B	-3.0949	-90.8180	-3296	0.230					0.770				
+138-846B	-3.0949	-90.8180	-3296				Postdeglacial average	2.53	0.710	59.7	1.07	24.06	44.57
+138-846B	-3.0949	-90.8180	-3296	0.390	12.9					60.9		32.50	
+138-846B	-3.0949	-90.8180	-3296	0.430	13.5				0.720				
+138-846B	-3.0949	-90.8180	-3296				MIS 1/2 interval average	4.87	0.720	60.9	2.14	32.50	65.80
+138-846B	-3.0949	-90.8180	-3296	0.500	15.0					59.8		39.40	
+138-846B	-3.0949	-90.8180	-3296	0.590	17.1					60.2		39.80	
+138-846B	-3.0949	-90.8180	-3296	0.630	18.0				0.610				
+138-846B	-3.0949	-90.8180	-3296	0.690	18.0					54.3		53.30	
+138-846B	-3.0949	-90.8180	-3296				MIS 2.2 interval average	3.95	0.610	58.1	1.40	44.60	31.40
+138-846B	-3.0949	-90.8180	-3296	0.790	21.6					58.0		45.90	
+138-846B	-3.0949	-90.8180	-3296	0.830	22.0				0.650	54.9		41.40	
+138-846B	-3.0949	-90.8180	-3296	0.880	22.6					54.5		62.90	
+138-846B	-3.0949	-90.8180	-3296	0.950	23.7					55.6		43.80	
+138-846B	-3.0949	-90.8180	-3296	1.010	24.7					58.5		56.00	
+138-846B	-3.0949	-90.8180	-3296	1.040					0.640				
+138-846B	-3.0949	-90.8180	-3296	1.070	25.3					57.3		53.70	
+138-846B	-3.0949	-90.8180	-3296	1.130	25.9					56.4		51.50	
+138-846B	-3.0949	-90.8180	-3296	1.190	26.7					58.4		49.30	
+138-846B	-3.0949	-90.8180	-3296	1.230	27.1				0.620				
+138-846B	-3.0949	-90.8180	-3296				MIS 2/3 interval average	8.33	0.640	56.5	3.01	51.20	58.80
+138-846B	-3.0949	-90.8180	-3296	1.240	27.3					52.0		47.00	
+138-846B	-3.0949	-90.8180	-3296	1.290	27.8					51.0		42.90	
+138-846B	-3.0949	-90.8180	-3296	1.330	28.2					51.2		37.30	
+138-846B	-3.0949	-90.8180	-3296	1.450					0.600				
+Y69-71P	0.1000	-86.4833	-2740	0.110	3.5			5.40	0.470	60.6		23.60	
+Y69-71P	0.1000	-86.4833	-2740	0.180	5.0			5.40	0.490	62.0		25.90	
+Y69-71P	0.1000	-86.4833	-2740	0.400	7.0			5.40	0.510	66.4		19.80	
+Y69-71P	0.1000	-86.4833	-2740	0.600	10.6			5.40	0.450	58.2		36.30	
+Y69-71P	0.1000	-86.4833	-2740				Interval average	5.40	0.480	62.1	1.61	26.40	61.00
+Y69-71P	0.1000	-86.4833	-2740	0.726	13.4	isotope 1/2 boundary							
+Y69-71P	0.1000	-86.4833	-2740	0.790	13.6			10.60	0.510	65.7		32.50	
+Y69-71P	0.1000	-86.4833	-2740	0.990	15.5			10.60	0.520	67.6		39.20	
+Y69-71P	0.1000	-86.4833	-2740	1.210	17.5			10.60	0.530	68.5		42.40	
+Y69-71P	0.1000	-86.4833	-2740	1.400	19.0			10.60	0.490	63.8		43.10	
+Y69-71P	0.1000	-86.4833	-2740				Interval average	10.60	0.510	66.4	3.59	39.30	91.30
+Y69-71P	0.1000	-86.4833	-2740	1.530	21.0	isotope stage 2.2							
+Y69-71P	0.1000	-86.4833	-2740	1.800	22.0			16.80	0.500	64.6		35.20	
+Y69-71P	0.1000	-86.4833	-2740	2.000	23.5			16.80	0.520	66.7		37.80	
+Y69-71P	0.1000	-86.4833	-2740	2.210	24.8			16.80	0.510	66.5		36.00	
+Y69-71P	0.1000	-86.4833	-2740	2.410	26.1			16.80	0.490	64.1		48.30	
+Y69-71P	0.1000	-86.4833	-2740				Interval average	16.80	0.510	65.5	5.61	39.30	142.70
+Y69-71P	0.1000	-86.4833	-2740	2.540	27.0	isotope 2/3 boundary							
+Y69-71P	0.1000	-86.4833	-2740	2.610	27.8			8.70	0.470	61.1	2.49	34.90	111.70
+Y69-71P	0.1000	-86.4833	-2740	0.100	3.7				0.530	68.3		28.30	
+Y69-71P	0.1000	-86.4833	-2740	0.200	6.7				0.540	69.8		35.00	
+Y69-71P	0.1000	-86.4833	-2740				Interval average	3.10	0.535	69.1	1.15	31.70	36.20
+Y69-71P	0.1000	-86.4833	-2740	0.290		postglacial							
+Y69-71P	0.1000	-86.4833	-2740	0.300	9.9				0.570	71.8		52.80	
+Y69-71P	0.1000	-86.4833	-2740				Interval average	2.40	0.570	71.8	0.98	52.80	18.60
+Y69-71P	0.1000	-86.4833	-2740	0.380		MIS 1/2							
+Y69-71P	0.1000	-86.4833	-2740	0.400	14.0				0.540	69.7		44.80	
+Y69-71P	0.1000	-86.4833	-2740	0.500	17.3				0.570	72.3		37.70	
+Y69-71P	0.1000	-86.4833	-2740				Interval average	2.50	0.560	71.0	0.99	41.30	24.10
+Y69-71P	0.1000	-86.4833	-2740	0.570		MIS 2.2							
+Y69-71P	0.1000	-86.4833	-2740	0.600	22.0				0.520	66.7		37.80	
+Y69-71P	0.1000	-86.4833	-2740	0.700	27.0				0.560	71.0		42.60	
+Y69-71P	0.1000	-86.4833	-2740				Interval average	2.20	0.540	68.9	0.82	40.20	20.40
+Y69-71P	0.1000	-86.4833	-2740	0.700		MIS 2/3							
+138-849B	0.1830	-110.5197	-3839	0.110	3.4			3.47	0.550	69.0	1.32	26.80	49.30
+138-849B	0.1830	-110.5197	-3839	0.330	9.5	end deglacial							
+138-849B	0.1830	-110.5197	-3839	0.340	10.3			3.84	0.610	77.6		37.40	
+138-849B	0.1830	-110.5197	-3839	0.450	13.0			3.84	0.630	75.8		37.10	
+138-849B	0.1830	-110.5197	-3839				Interval average	3.84	0.620	76.7	1.83	37.30	49.00
+138-849B	0.1830	-110.5197	-3839	0.480	13.4	isotope 1/2 boundary							
+138-849B	0.1830	-110.5197	-3839	0.510	14.5			4.21	0.620	76.3		40.60	
+138-849B	0.1830	-110.5197	-3839	0.630	17.2			4.21	0.620	83.4		38.30	
+138-849B	0.1830	-110.5197	-3839	0.750	20.2			4.21	0.640	81.8		46.50	
+138-849B	0.1830	-110.5197	-3839				Interval average	4.21	0.630	80.5	2.14	41.80	51.10
+138-849B	0.1830	-110.5197	-3839	0.800	21.0	isotope stage 2.2							
+138-849B	0.1830	-110.5197	-3839	0.830	14.5			4.00	0.650	81.0	2.11	46.40	
+138-849B	0.1830	-110.5197	-3839	1.000	17.2			4.00	0.640	78.7	2.01	48.50	
+138-849B	0.1830	-110.5197	-3839		20.2		Interval average	4.00	0.645	79.9	2.06	47.50	43.40
+138-849B	0.1830	-110.5197	-3839	1.040	27.0	isotope 2/3 boundary							
+138-849B	0.1830	-110.5197	-3839	1.100	29.1			4.00	0.640	78.9	2.02	58.00	34.80

@@ -1,0 +1,438 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset793031">
+<md:author id="dataset.author24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:author>
+<md:author id="dataset.author545">
+<md:lastName>Emeis</md:lastName>
+<md:firstName>Kay-Christian</md:firstName>
+<md:eMail>kay.emeis@uni-hamburg.de</md:eMail>
+<md:orcid>0000-0003-0459-913X</md:orcid>
+</md:author>
+<md:author id="dataset.author25114">
+<md:lastName>Degens</md:lastName>
+<md:firstName>Egon T</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>(Table 3B) Carbohydrates in DSDP Hole 90-593: Sugars in residue</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.793031</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.793032</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref37483" relationType="Related to" relationTypeId="12">
+<md:author id="ref37483.author24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:author>
+<md:author id="ref37483.author545">
+<md:lastName>Emeis</md:lastName>
+<md:firstName>Kay-Christian</md:firstName>
+<md:eMail>kay.emeis@uni-hamburg.de</md:eMail>
+<md:orcid>0000-0003-0459-913X</md:orcid>
+</md:author>
+<md:author id="ref37483.author25114">
+<md:lastName>Degens</md:lastName>
+<md:firstName>Egon T</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>Diagenesis of organic compounds in Hole 593, Leg 90 (Tasman Sea)</md:title>
+<md:type id="ref37483.reftype15">book chapter</md:type>
+<md:source>In: Kennett, JP; von der Borch, CC; et al. (eds.), Initial Reports of the Deep Sea Drilling Project, Washington (U.S. Govt. Printing Office)</md:source>
+<md:volume>90</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.90.135.1986</md:URI>
+<md:pages>1265-1269</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6745</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6745</md:eastBoundLongitude>
+<md:southBoundLatitude>-40.5078</md:southBoundLatitude>
+<md:northBoundLatitude>-40.5078</md:northBoundLatitude>
+<md:meanLongitude>167.6745</md:meanLongitude>
+<md:meanLatitude>-40.5078</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1982-12-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>37.5</md:min>
+<md:max>191.1</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">27</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="##0.0" id="col0.ds1443766" source="geocode" type="numeric">
+<md:parameter id="col0.ds1443766.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1443766.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1443766.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1443766.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1443766.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:comment>mbsf</md:comment>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.00" id="col1.ds11879188" source="data" type="numeric">
+<md:parameter id="col1.ds11879188.param8204">
+<md:name>Rhamnose</md:name>
+<md:shortName>Rha</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="8" fragment="1" id="col1.ds11879188.param8204.term1073945" semanticURI="http://purl.obolibrary.org/obo/CHEBI_26546" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>rhamnose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_26546</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds11879188.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col1.ds11879188.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col1.ds11879188.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col1.ds11879188.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Rha [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.00" id="col2.ds11879189" source="data" type="numeric">
+<md:parameter id="col2.ds11879189.param8206">
+<md:name>Mannose</md:name>
+<md:shortName>Man</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds11879189.param8206.term1073950" semanticURI="http://purl.obolibrary.org/obo/CHEBI_37684" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>mannose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_37684</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds11879189.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col2.ds11879189.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col2.ds11879189.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col2.ds11879189.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Man [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00" id="col3.ds11879190" source="data" type="numeric">
+<md:parameter id="col3.ds11879190.param8207">
+<md:name>Fructose</md:name>
+<md:shortName>Fru</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds11879190.param8207.term1073951" semanticURI="http://purl.obolibrary.org/obo/CHEBI_28757" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>fructose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_28757</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds11879190.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col3.ds11879190.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col3.ds11879190.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col3.ds11879190.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Fru [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.00" id="col4.ds11879191" source="data" type="numeric">
+<md:parameter id="col4.ds11879191.param8208">
+<md:name>Arabinose</md:name>
+<md:shortName>Ara</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="9" fragment="1" id="col4.ds11879191.param8208.term1073953" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22599" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>arabinose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_22599</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11879191.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col4.ds11879191.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col4.ds11879191.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds11879191.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Ara [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds11879192" source="data" type="numeric">
+<md:parameter id="col5.ds11879192.param8209">
+<md:name>Fucose</md:name>
+<md:shortName>Fuc</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="6" fragment="1" id="col5.ds11879192.param8209.term1073954" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33984" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>fucose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33984</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11879192.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col5.ds11879192.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds11879192.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds11879192.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Fuc [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11879193" source="data" type="numeric">
+<md:parameter id="col6.ds11879193.param8210">
+<md:name>Galactose</md:name>
+<md:shortName>Gal</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="9" fragment="1" id="col6.ds11879193.param8210.term1073955" semanticURI="http://purl.obolibrary.org/obo/CHEBI_28260" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>galactose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_28260</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11879193.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col6.ds11879193.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds11879193.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds11879193.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Gal [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds11879194" source="data" type="numeric">
+<md:parameter id="col7.ds11879194.param8211">
+<md:name>Xylose</md:name>
+<md:shortName>Xyl</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="6" fragment="1" id="col7.ds11879194.param8211.term1073956" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18222" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>xylose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_18222</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11879194.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col7.ds11879194.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds11879194.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds11879194.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Xyl [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.00" id="col8.ds11879195" source="data" type="numeric">
+<md:parameter id="col8.ds11879195.param8212">
+<md:name>Glucose</md:name>
+<md:shortName>Glc</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="7" fragment="1" id="col8.ds11879195.param8212.term1073957" semanticURI="http://purl.obolibrary.org/obo/CHEBI_17234" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>glucose</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_17234</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11879195.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col8.ds11879195.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds11879195.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds11879195.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:caption>Glc [µg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0.00" id="col9.ds11879196" source="data" type="numeric">
+<md:parameter id="col9.ds11879196.param5280">
+<md:name>Carbohydrates, total</md:name>
+<md:shortName>CHO tot</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="20" fragment="2" id="col9.ds11879196.param5280.term38253" startOffset="15" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11879196.method648">
+<md:name>Ion-exchange-chromatography</md:name>
+<md:term id="col9.ds11879196.method648.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds11879196.method648.term2299500" semanticURI="SDN:L22::TOOL0884" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>Scripps Institution of Oceanography Hydrographic Doppler Sonar System</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0884/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds11879196.pi24439">
+<md:lastName>Mycke</md:lastName>
+<md:firstName>Bernd</md:firstName>
+</md:PI>
+<md:comment>Total sugars</md:comment>
+<md:caption>CHO tot [µg/g]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author24439</md:techKeyword>
+<md:techKeyword type="autoGenerated">author25114</md:techKeyword>
+<md:techKeyword type="autoGenerated">author545</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method648</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5280</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8204</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8206</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8207</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8208</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8209</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8210</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8211</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8212</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi24439</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref37483</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073945</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073950</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073951</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073953</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073954</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073955</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073956</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073957</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299500</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:41:03Z"/>
+<md:entry key="lastModified" value="2016-01-08T15:29:15"/>
+<md:entry key="filename" value="90-593_sugars_residue"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-11-21T03:18:44"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

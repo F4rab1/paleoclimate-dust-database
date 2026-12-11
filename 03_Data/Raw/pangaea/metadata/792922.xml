@@ -1,0 +1,915 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset792922">
+<md:author id="dataset.author32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:author>
+<md:year>1986</md:year>
+<md:title>(Table 1) Geochemistry in interstitial water at DSDP Leg 90 holes</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.792922</md:URI>
+<md:supplementTo id="ref37458">
+<md:author id="ref37458.author32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:author>
+<md:year>1986</md:year>
+<md:title>Pore-water chemistry of carbonate-rich sediments, Lord Howe Rise, Southwest Pacific Ocean</md:title>
+<md:type id="ref37458.reftype15">book chapter</md:type>
+<md:source>In: Kennett, JP; von der Borch, CC; et al. (eds.), Initial Reports of the Deep Sea Drilling Project, Washington (U.S. Govt. Printing Office)</md:source>
+<md:volume>90</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.90.132.1986</md:URI>
+<md:pages>1249-1256</md:pages>
+</md:supplementTo>
+</md:citation>
+<md:abstract>About 200 pore-water samples were recovered and analyzed from eight sites of DSDP Leg 90. At all sites on the carbonate- rich Lord Howe Rise, Ca2+ concentrations increase and Mg2+ concentrations decrease with increasing sub-bottom depth. The value of dCa2+/dMg2+ averages -0.45 mol/mol at these sites, an unusually small negative value in comparison with sites on basaltic crust. This supports the argument that the crust of the Lord Howe Rise is siliceous. Li+ concentrations increase and K+ concentrations decrease with depth. Both of these constituents are affected by reactions within the sediment column. Microbial sulfate reduction occurs to a small extent at all sites. In the upper 200 m of Site 594 on the south side of the Chatham Rise, sulfate reduction and alkalinity production are more pronounced. 
+Carbonate re-crystallization is indicated by large increases in Sr2+ concentrations with depth at all sites. The exact value of the Sr2+ maximum at each site is determined by equilibrium with respect to celestite (SrSO4). The greater the degree of microbial sulfate reduction, the higher is the pore water Sr2+ concentration. The diffusive flux of Sr2 out of the pore waters is consistent with an initial rate of carbonate re-crystallization of 10%/m.y. This re-crystallization must alter the isotopic and trace elemental compositions of some carbonate components.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>161.2267</md:westBoundLongitude>
+<md:eastBoundLongitude>174.948</md:eastBoundLongitude>
+<md:southBoundLatitude>-45.5235</md:southBoundLatitude>
+<md:northBoundLatitude>-21.1847</md:northBoundLatitude>
+<md:meanLongitude>165.04562142857142</md:meanLongitude>
+<md:meanLatitude>-32.49496428571428</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-03T00:00:00</md:minDateTime>
+<md:maxDateTime>1983-01-03T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>4.47</md:min>
+<md:max>623.25</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12965" typeName="Generic Event">
+<md:label>90-587</md:label>
+<md:latitude>-21.1847</md:latitude>
+<md:longitude>161.3332</md:longitude>
+<md:location id="event12965.loc1.term20818">
+<md:name>South Pacific/Coral Sea/BANK</md:name>
+</md:location>
+<md:elevation>-1101.0</md:elevation>
+<md:dateTime>1982-12-03T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12965.campaign3374961" legacyId="event12965.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12965.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12965.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12965.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12965.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">147 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">89 m</md:attribute>
+<md:comment>13 cores; 108.6 m cored; 38.4 m drilled; 82 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12966" typeName="Generic Event">
+<md:label>90-588</md:label>
+<md:latitude>-26.1117</md:latitude>
+<md:longitude>161.2267</md:longitude>
+<md:location id="event12966.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1533.0</md:elevation>
+<md:dateTime>1982-12-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12966.campaign3374961" legacyId="event12966.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12966.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12966.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12966.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12966.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">245.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">220.8 m</md:attribute>
+<md:comment>24 cores; 226.4 m cored; 19.2 m drilled; 97.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12967" typeName="Generic Event">
+<md:label>90-588A</md:label>
+<md:latitude>-26.1117</md:latitude>
+<md:longitude>161.2267</md:longitude>
+<md:location id="event12967.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1533.0</md:elevation>
+<md:dateTime>1982-12-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12967.campaign3374961" legacyId="event12967.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12967.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12967.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12967.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12967.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">344.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">84.3 m</md:attribute>
+<md:comment>18 cores; 103.8 m cored; 0 m drilled; 81.2 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12969" typeName="Generic Event">
+<md:label>90-588C</md:label>
+<md:latitude>-26.1117</md:latitude>
+<md:longitude>161.2267</md:longitude>
+<md:location id="event12969.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1533.0</md:elevation>
+<md:dateTime>1982-12-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12969.campaign3374961" legacyId="event12969.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12969.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12969.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12969.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12969.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">488.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">134.6 m</md:attribute>
+<md:comment>19 cores; 182.4 m cored; 0 m drilled; 73.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12970" typeName="Generic Event">
+<md:label>90-589</md:label>
+<md:latitude>-30.712</md:latitude>
+<md:longitude>163.6398</md:longitude>
+<md:location id="event12970.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1391.0</md:elevation>
+<md:dateTime>1982-12-12T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12970.campaign3374961" legacyId="event12970.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12970.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12970.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12970.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12970.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">36.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">35 m</md:attribute>
+<md:comment>4 cores; 36.1 m cored; 0 m drilled; 97.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12971" typeName="Generic Event">
+<md:label>90-590</md:label>
+<md:latitude>-31.167</md:latitude>
+<md:longitude>163.3585</md:longitude>
+<md:location id="event12971.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1299.0</md:elevation>
+<md:dateTime>1982-12-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12971.campaign3374961" legacyId="event12971.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12971.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12971.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12971.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12971.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">26.2 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">26.4 m</md:attribute>
+<md:comment>3 cores; 26.2 m cored; 0 m drilled; 100.6 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12972" typeName="Generic Event">
+<md:label>90-590A</md:label>
+<md:latitude>-31.167</md:latitude>
+<md:longitude>163.3585</md:longitude>
+<md:location id="event12972.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1299.0</md:elevation>
+<md:dateTime>1982-12-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12972.campaign3374961" legacyId="event12972.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12972.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12972.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12972.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12972.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">280.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">225.1 m</md:attribute>
+<md:comment>26 cores; 245 m cored; 9.6 m drilled; 91.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12973" typeName="Generic Event">
+<md:label>90-590B</md:label>
+<md:latitude>-31.167</md:latitude>
+<md:longitude>163.3585</md:longitude>
+<md:location id="event12973.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1299.0</md:elevation>
+<md:dateTime>1982-12-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12973.campaign3374961" legacyId="event12973.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12973.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12973.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12973.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12973.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">499.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">464.6 m</md:attribute>
+<md:comment>53 cores; 499.1 m cored; 0 m drilled; 93.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12974" typeName="Generic Event">
+<md:label>90-591</md:label>
+<md:latitude>-31.5843</md:latitude>
+<md:longitude>164.4487</md:longitude>
+<md:location id="event12974.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-2131.0</md:elevation>
+<md:dateTime>1982-12-19T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12974.campaign3374961" legacyId="event12974.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12974.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12974.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12974.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12974.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">283.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">276.7 m</md:attribute>
+<md:comment>31 cores; 283.1 m cored; 0 m drilled; 97.7 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12976" typeName="Generic Event">
+<md:label>90-591B</md:label>
+<md:latitude>-31.5843</md:latitude>
+<md:longitude>164.4487</md:longitude>
+<md:location id="event12976.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-2131.0</md:elevation>
+<md:dateTime>1982-12-19T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12976.campaign3374961" legacyId="event12976.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12976.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12976.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12976.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12976.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">500.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">130.9 m</md:attribute>
+<md:comment>24 cores; 229.8 m cored; 0 m drilled; 56.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12977" typeName="Generic Event">
+<md:label>90-592</md:label>
+<md:latitude>-36.4733</md:latitude>
+<md:longitude>165.4422</md:longitude>
+<md:location id="event12977.loc1.term20737">
+<md:name>South Pacific/Tasman Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1088.0</md:elevation>
+<md:dateTime>1982-12-25T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12977.campaign3374961" legacyId="event12977.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12977.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12977.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12977.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12977.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">388.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">342.8 m</md:attribute>
+<md:comment>40 cores; 378.9 m cored; 9.6 m drilled; 90.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12980" typeName="Generic Event">
+<md:label>90-594</md:label>
+<md:latitude>-45.5235</md:latitude>
+<md:longitude>174.948</md:longitude>
+<md:location id="event12980.loc1.term20696">
+<md:name>South Pacific/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1204.0</md:elevation>
+<md:dateTime>1983-01-03T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12980.campaign3374961" legacyId="event12980.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12980.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12980.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12980.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12980.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">505.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">300.7 m</md:attribute>
+<md:comment>50 cores; 475.3 m cored; 28.8 m drilled; 63.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12981" typeName="Generic Event">
+<md:label>90-594A</md:label>
+<md:latitude>-45.5235</md:latitude>
+<md:longitude>174.948</md:longitude>
+<md:location id="event12981.loc1.term20696">
+<md:name>South Pacific/CONT RISE</md:name>
+</md:location>
+<md:elevation>-1204.0</md:elevation>
+<md:dateTime>1983-01-03T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12981.campaign3374961" legacyId="event12981.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12981.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12981.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12981.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12981.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">639.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">161.5 m</md:attribute>
+<md:comment>26 cores; 262.2 m cored; 0 m drilled; 61.6 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1585</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1443580" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1443580" source="event" type="numeric">
+<md:parameter id="col1.ds1443580.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1443580" source="event" type="numeric">
+<md:parameter id="col2.ds1443580.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1443580" source="event" type="numeric">
+<md:parameter id="col3.ds1443580.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11879125" source="data" type="string">
+<md:parameter id="col4.ds11879125.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds11879125.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds11879125.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="####0.00" id="col5.ds1443579" source="geocode" type="numeric">
+<md:parameter id="col5.ds1443579.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds1443579.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds1443579.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds1443579.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds1443579.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:comment>mbsf</md:comment>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.00" id="col6.ds11879127" source="data" type="numeric">
+<md:parameter id="col6.ds11879127.param59">
+<md:name>Calcium</md:name>
+<md:shortName>Ca</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="7" fragment="1" id="col6.ds11879127.param59.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term id="col6.ds11879127.param59.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11879127.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col6.ds11879127.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>Ca [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds11879128" source="data" type="numeric">
+<md:parameter id="col7.ds11879128.param60">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col7.ds11879128.param60.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term id="col7.ds11879128.param60.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11879128.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col7.ds11879128.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>Mg [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0" id="col8.ds11879129" source="data" type="numeric">
+<md:parameter id="col8.ds11879129.param62">
+<md:name>Strontium</md:name>
+<md:shortName>Sr</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col8.ds11879129.param62.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+<md:term id="col8.ds11879129.param62.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11879129.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col8.ds11879129.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>Sr [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.00" id="col9.ds11879130" source="data" type="numeric">
+<md:parameter id="col9.ds11879130.param57">
+<md:name>Potassium</md:name>
+<md:shortName>K</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col9.ds11879130.param57.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+<md:term id="col9.ds11879130.param57.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11879130.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col9.ds11879130.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>K [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.0" id="col10.ds11879131" source="data" type="numeric">
+<md:parameter id="col10.ds11879131.param2212">
+<md:name>Lithium</md:name>
+<md:shortName>Li</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:term id="col10.ds11879131.param2212.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11879131.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col10.ds11879131.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>Li [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0" id="col11.ds11879132" source="data" type="numeric">
+<md:parameter id="col11.ds11879132.param80002">
+<md:name>Silicon dioxide</md:name>
+<md:shortName>SiO2</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Silicon_dioxide</md:URI>
+<md:term endOffset="15" fragment="1" id="col11.ds11879132.param80002.term1073224" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30563" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>silicon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30563</md:URI>
+</md:term>
+<md:term id="col11.ds11879132.param80002.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11879132.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col11.ds11879132.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>SiO2 [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="####0.00" id="col12.ds11879133" source="data" type="numeric">
+<md:parameter id="col12.ds11879133.param762">
+<md:name>Alkalinity, total</md:name>
+<md:shortName>AT</md:shortName>
+<md:unit>mmol(Eq)/l</md:unit>
+<md:term endOffset="17" fragment="1" id="col12.ds11879133.param762.term38253" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col12.ds11879133.param762.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11879133.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col12.ds11879133.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>AT [mmol(Eq)/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0.0" id="col13.ds11879134" source="data" type="numeric">
+<md:parameter id="col13.ds11879134.param50">
+<md:name>Sulfate</md:name>
+<md:shortName>[SO4]2-</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="7" fragment="1" id="col13.ds11879134.param50.term1073219" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16189" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>sulfate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16189</md:URI>
+</md:term>
+<md:term id="col13.ds11879134.param50.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11879134.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col13.ds11879134.pi32220">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Paul A</md:firstName>
+<md:eMail>pbaker@duke.edu</md:eMail>
+<md:orcid>0000-0001-9438-855X</md:orcid>
+</md:PI>
+<md:caption>[SO4]2- [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">supplement</md:techKeyword>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author32220</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12965</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12966</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12967</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12969</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12970</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12971</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12972</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12973</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12974</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12976</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12977</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12980</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12981</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method174</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2212</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59</md:techKeyword>
+<md:techKeyword type="autoGenerated">param60</md:techKeyword>
+<md:techKeyword type="autoGenerated">param62</md:techKeyword>
+<md:techKeyword type="autoGenerated">param762</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param80002</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi32220</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref37458</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073219</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073224</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20696</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20737</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20818</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40134</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40663</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:30:12Z"/>
+<md:entry key="lastModified" value="2016-01-08T15:29:15"/>
+<md:entry key="filename" value="Baker_1986"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-11-20T03:12:09"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

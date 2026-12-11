@@ -1,0 +1,402 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset772834">
+<md:author id="dataset.author10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:author>
+<md:author id="dataset.author39466">
+<md:lastName>Chase</md:lastName>
+<md:firstName>Zanna</md:firstName>
+<md:eMail>Zanna.Chase@utas.edu.au</md:eMail>
+<md:orcid>0000-0001-5060-779X</md:orcid>
+</md:author>
+<md:year>2011</md:year>
+<md:title>230Th measurements for sediment core RC10-196</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.772834</md:URI>
+<md:dateTime>2011-12-15T11:39:21</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.772835</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref35474" relationType="Related to" relationTypeId="12">
+<md:author id="ref35474.author10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:author>
+<md:author id="ref35474.author39466">
+<md:lastName>Chase</md:lastName>
+<md:firstName>Zanna</md:firstName>
+<md:eMail>Zanna.Chase@utas.edu.au</md:eMail>
+<md:orcid>0000-0001-5060-779X</md:orcid>
+</md:author>
+<md:year>2011</md:year>
+<md:title>Controls on deglacial changes in biogenic fluxes in the North Pacific Ocean</md:title>
+<md:type id="ref35474.reftype1">journal article</md:type>
+<md:source id="ref35474.journal13626" relatedTermIds="33972,33974" type="journal">Quaternary Science Reviews</md:source>
+<md:volume>30(23-24)</md:volume>
+<md:URI>https://doi.org/10.1016/j.quascirev.2011.08.007</md:URI>
+<md:pages>3350-3363</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>177.08</md:westBoundLongitude>
+<md:eastBoundLongitude>177.08</md:eastBoundLongitude>
+<md:southBoundLatitude>54.7</md:southBoundLatitude>
+<md:northBoundLatitude>54.7</md:northBoundLatitude>
+<md:meanLongitude>177.08</md:meanLongitude>
+<md:meanLatitude>54.7</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1966-07-10T00:00:00</md:minDateTime>
+<md:maxDateTime>1966-07-10T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.045</md:min>
+<md:max>2.485</md:max>
+</md:elevation>
+</md:extent>
+<md:event displayTypeName="Event" id="event14498" typeName="Generic Event">
+<md:label>RC10-196</md:label>
+<md:latitude>54.7</md:latitude>
+<md:longitude>177.08</md:longitude>
+<md:elevation>-1007.0</md:elevation>
+<md:dateTime>1966-07-10T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event14498.campaign3372688" legacyId="event14498.campaign325" typeName="Generic Campaign">
+<md:label>RC10</md:label>
+<md:name warning="deprecated">RC10</md:name>
+<md:dateTime>1965-12-03T00:00:00</md:dateTime>
+<md:start warning="deprecated">1965-12-03</md:start>
+<md:dateTime2>1966-10-14T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1966-10-14</md:end>
+<md:basis id="event14498.campaign3372688.basis21">
+<md:name>Robert Conrad</md:name>
+</md:basis>
+</md:campaign>
+<md:basis id="event14498.basis21">
+<md:name>Robert Conrad</md:name>
+</md:basis>
+<md:method id="event14498.method10655">
+<md:name>Piston corer</md:name>
+<md:optionalName>PC</md:optionalName>
+</md:method>
+<md:attribute attid="19163" name="Recovery">3.6 m</md:attribute>
+</md:event>
+<md:size unit="data points">153</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.000" id="col0.ds1423448" source="geocode" type="numeric">
+<md:parameter id="col0.ds1423448.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1423448.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1423448.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1423448.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1423448.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="1" format="#0.000" id="col1.ds1423447" source="geocode" type="numeric">
+<md:parameter id="col1.ds1423447.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col1.ds1423447.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds1423447.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.000" id="col2.ds11574238" source="data" type="numeric">
+<md:parameter id="col2.ds11574238.param4949">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col2.ds11574238.param4949.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11574238.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>232Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds11574239" source="data" type="numeric">
+<md:parameter id="col3.ds11574239.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col3.ds11574239.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col3.ds11574239.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11574239.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>232Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds11574240" source="data" type="numeric">
+<md:parameter id="col4.ds11574240.param1553">
+<md:name>Thorium-230</md:name>
+<md:shortName>230Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col4.ds11574240.param1553.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11574240.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>230Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds11574241" source="data" type="numeric">
+<md:parameter id="col5.ds11574241.param1554">
+<md:name>Thorium-230, standard deviation</md:name>
+<md:shortName>230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds11574241.param1554.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col5.ds11574241.param1554.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11574241.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>230Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11574242" source="data" type="numeric">
+<md:parameter id="col6.ds11574242.param103">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds11574242.param103.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11574242.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>238U [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds11574243" source="data" type="numeric">
+<md:parameter id="col7.ds11574243.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds11574243.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col7.ds11574243.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11574243.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds11574244" source="data" type="numeric">
+<md:parameter id="col8.ds11574244.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col8.ds11574244.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col8.ds11574244.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11574244.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>CaCO3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds11574245" source="data" type="numeric">
+<md:parameter id="col9.ds11574245.param71">
+<md:name>Opal, biogenic silica</md:name>
+<md:shortName>bSiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col9.ds11574245.param71.term41260" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>opal</md:name>
+<md:URI>https://www.mindat.org/min-3004.html</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="2" id="col9.ds11574245.param71.term1073209" semanticURI="http://purl.obolibrary.org/obo/CHEBI_64389" startOffset="6" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>biogenic silica</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_64389</md:URI>
+</md:term>
+<md:term id="col9.ds11574245.param71.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11574245.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>bSiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.0000" id="col10.ds11574246" source="data" type="numeric">
+<md:parameter id="col10.ds11574246.param67">
+<md:name>Carbon, organic, total</md:name>
+<md:shortName>TOC</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col10.ds11574246.param67.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col10.ds11574246.param67.term44419" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term endOffset="22" fragment="3" id="col10.ds11574246.param67.term38253" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col10.ds11574246.param67.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds11574246.pi10864">
+<md:lastName>Kohfeld</md:lastName>
+<md:firstName>Karen E</md:firstName>
+<md:eMail>kohfeld@sfu.ca</md:eMail>
+<md:orcid>0000-0001-7241-1624</md:orcid>
+</md:PI>
+<md:caption>TOC [%]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10864</md:techKeyword>
+<md:techKeyword type="autoGenerated">author39466</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis21</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign325</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3372688</md:techKeyword>
+<md:techKeyword type="autoGenerated">event14498</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal13626</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10655</md:techKeyword>
+<md:techKeyword type="autoGenerated">param103</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1553</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1554</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param67</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param71</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10864</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref35474</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073209</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41260</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44419</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T03:31:18Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:36"/>
+<md:entry key="filename" value="RC10-196_Th_U"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-01-12T02:10:09"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

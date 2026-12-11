@@ -1,0 +1,57 @@
+/* DATA DESCRIPTION:
+Citation:	Winckler, Gisela; Anderson, Robert F; Schlosser, Peter (2005): (Table 1) Helium isotope ratios of sediment core TT013_114 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.835164, 
+	Supplement to: Winckler, G et al. (2005): Equatorial Pacific productivity and dust flux during the mid-Pleistocene climate transition. Paleoceanography, 20(4), PA4025, https://doi.org/10.1029/2005PA001177
+Abstract:	We present a helium isotope record for core TT013-114PC from the central equatorial Pacific (140°W, 4°N, 4432 m water depth) spanning a period of 1 million years. We focus on the time interval from 560 to 800 kyr, largely coinciding with the mid-Pleistocene climate transition (MPT) when the dominant period of the Earth's climate variability shifted from 41 kyr to 100 kyr. The terrigenous 4He concentrations from our study correlate very well with published titanium concentrations in this core strongly supporting the use of terrigenous 4He as a monitor of continental dust. Normalizing titanium and terrigenous 4He concentrations to 3He suggests that the dust supply during the MPT was approximately 30% lower compared to the subsequent period (560-100 kyr). The 3He-normalized barium, aluminum and phosphorus concentrations, trace elements with a predominantly biogenic source in these sediments, are relatively constant. This is in contrast to previous studies that reported an apparent rise of titanium-normalized productivity proxies. Rather than a significant increase in productivity during the MPT, we conclude that the dust flux to the central equatorial Pacific was reduced and that the export productivity was approximately constant during this period of climate reorganization.
+Further details:	Clarke, W B; Jenkins, William J; Top, Zafer (1976): Determination of tritium by mass spectrometric measurement of 3He. Applied Radiation and Isotopes, 27(9), 515-522, https://doi.org/10.1016/0020-708X(76)90082-X
+Coverage:	LATITUDE: 4.043300 * LONGITUDE: -139.850800
+	DATE/TIME START: 1992-11-29T12:31:00 * DATE/TIME END: 1992-11-29T12:31:00
+	MINIMUM DEPTH, sediment/rock: 0.20 m * MAXIMUM DEPTH, sediment/rock: 7.75 m
+Event(s):	TT013_114 (11291231 Pistoncore13) * LATITUDE: 4.043300 * LONGITUDE: -139.850800 * DATE/TIME: 1992-11-29T12:31:00 * ELEVATION: -4432.0 m * LOCATION: Equatorial Pacific * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: Piston corer (PC)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Helium-3 [10**-10 cm**3/g] (3He) * PI: Winckler, Gisela (https://orcid.org/0000-0001-8718-2684, winckler@ldeo.columbia.edu) * METHOD/DEVICE: Isotope ratio mass spectrometry (URI: https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry)
+	Helium-3, standard deviation [±] (3He std dev) * PI: Winckler, Gisela (https://orcid.org/0000-0001-8718-2684, winckler@ldeo.columbia.edu) * METHOD/DEVICE: Isotope ratio mass spectrometry (URI: https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry)
+	Helium-3/Helium-4 ratio [10**-4] (3He/4He) * PI: Winckler, Gisela (https://orcid.org/0000-0001-8718-2684, winckler@ldeo.columbia.edu) * METHOD/DEVICE: Normalized * COMMENT: normalized to the atmospheric ratio (Ra = 1.384 * 10**-6) (Clarke et al., 1976)
+	Helium-3/Helium-4 ratio, standard deviation [±] (3He/4He std dev) * PI: Winckler, Gisela (https://orcid.org/0000-0001-8718-2684, winckler@ldeo.columbia.edu) * METHOD/DEVICE: Normalized * COMMENT: normalized to the atmospheric ratio (Ra = 1.384 * 10**-6) (Clarke et al., 1976)
+	Helium-4, terrestrial [10**-9 cm**3/g] (4He terr) * PI: Winckler, Gisela (https://orcid.org/0000-0001-8718-2684, winckler@ldeo.columbia.edu) * METHOD/DEVICE: Isotope ratio mass spectrometry (URI: https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry) * COMMENT: represents the terrigenous fraction of 4He
+	Helium-4, terrestrial, standard deviation [±] (4He terr std dev) * PI: Winckler, Gisela (https://orcid.org/0000-0001-8718-2684, winckler@ldeo.columbia.edu) * METHOD/DEVICE: Isotope ratio mass spectrometry (URI: https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry) * COMMENT: represents the terrigenous fraction of 4He
+	Comment (Comment) * PI: Winckler, Gisela (https://orcid.org/0000-0001-8718-2684, winckler@ldeo.columbia.edu) * COMMENT: duplicate samples, average values are reported
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	225 data points
+*/
+Depth sed [m]	Age [ka BP]	3He [10**-10 cm**3/g]	3He std dev [±]	3He/4He [10**-4]	3He/4He std dev [±]	4He terr [10**-9 cm**3/g]	4He terr std dev [±]	Comment
+0.20	15	0.014220	0.00028	322000	5000	26.04	0.51	duplicate
+0.40	30	0.012270	0.00026	353000	6000	20.01	0.42	
+0.60	46	0.011830	0.00024	379000	6000	17.64	0.36	
+0.80	60	0.017215	0.00034	300000	5000	34.20	0.69	duplicate
+1.20	113	0.058430	0.00117	336000	6000	101.10	2.10	duplicate
+1.40	145	0.013920	0.00028	270000	4000	31.45	0.61	
+1.50	153	0.015290	0.00032	264000	5000	35.42	0.75	
+1.65	164	0.029970	0.00060	357000	6000	48.22	0.94	
+1.85	179	0.088550	0.00186	273000	4000	196.91	3.82	duplicate
+2.00	219	0.043850	0.00088	292000	5000	90.34	1.83	duplicate
+2.15	259	0.020840	0.00040	431000	7000	26.23	0.51	
+2.25	265	0.032090	0.00064	270000	4000	72.64	1.41	
+2.35	271	0.063990	0.00128	258000	5000	152.71	3.22	duplicate
+2.75	334	0.018050	0.00036	289000	5000	37.56	0.76	
+2.90	358	0.058650	0.00117	335000	6000	102.26	2.07	duplicate
+3.10	388	0.090470	0.00181	392000	6000	128.90	2.50	
+3.25	400	0.022120	0.00044	406000	7000	30.12	0.61	
+3.50	452	0.014440	0.00030	291000	5000	29.82	0.60	
+3.80	481	0.087880	0.00176	463000	7000	100.60	1.95	duplicate
+4.15	525	0.015510	0.00033	349000	6000	25.61	0.54	
+4.35	564	0.038750	0.00078	319000	5000	71.52	1.45	
+4.60	583	0.029330	0.00062	393000	7000	41.58	0.84	duplicate
+4.85	637	0.009990	0.00020	430000	7000	12.64	0.25	
+5.00	659	0.006980	0.00017	437000	10000	8.63	0.22	
+5.10	672	0.011910	0.00024	704000	11000	7.25	0.14	
+5.25	677	0.009940	0.00023	336000	7000	17.20	0.39	
+5.55	687	0.044290	0.00097	417000	8000	58.11	1.28	duplicate
+5.80	710	0.009530	0.00019	411000	7000	12.77	0.26	duplicate
+5.95	724	0.013330	0.00027	488000	8000	14.18	0.28	
+6.05	736	0.008690	0.00018	473000	9000	9.66	0.21	
+6.30	766	0.016370	0.00033	373000	6000	24.93	0.50	duplicate
+6.55	795	0.036710	0.00081	414000	8000	49.16	1.08	duplicate
+6.90	837	0.049120	0.00098	384000	7000	71.00	1.44	duplicate
+7.45	907	0.047940	0.00096	414000	7000	63.70	1.24	
+7.75	935	0.031940	0.00064	303000	6000	62.78	1.43	duplicate

@@ -1,0 +1,254 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset832869">
+<md:author id="dataset.author51842">
+<md:lastName>Pourmand</md:lastName>
+<md:firstName>Ali</md:firstName>
+</md:author>
+<md:author id="dataset.author33245">
+<md:lastName>Marcantonio</md:lastName>
+<md:firstName>Franco</md:firstName>
+</md:author>
+<md:author id="dataset.author51843">
+<md:lastName>Bianchi</md:lastName>
+<md:firstName>Thomas S</md:firstName>
+<md:orcid>0000-0002-3068-2933</md:orcid>
+</md:author>
+<md:author id="dataset.author51844">
+<md:lastName>Canuel</md:lastName>
+<md:firstName>Elizabeth A</md:firstName>
+<md:orcid>0000-0002-9219-4652</md:orcid>
+</md:author>
+<md:author id="dataset.author51845">
+<md:lastName>Waterson</md:lastName>
+<md:firstName>Elizabeth J</md:firstName>
+</md:author>
+<md:year>2007</md:year>
+<md:title>(Table 1) U-Th composition of sediment core RC27-42 samples</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.832869</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.832871</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref64190" relationType="Related to" relationTypeId="12">
+<md:author id="ref64190.author51842">
+<md:lastName>Pourmand</md:lastName>
+<md:firstName>Ali</md:firstName>
+</md:author>
+<md:author id="ref64190.author33245">
+<md:lastName>Marcantonio</md:lastName>
+<md:firstName>Franco</md:firstName>
+</md:author>
+<md:author id="ref64190.author51843">
+<md:lastName>Bianchi</md:lastName>
+<md:firstName>Thomas S</md:firstName>
+<md:orcid>0000-0002-3068-2933</md:orcid>
+</md:author>
+<md:author id="ref64190.author51844">
+<md:lastName>Canuel</md:lastName>
+<md:firstName>Elizabeth A</md:firstName>
+<md:orcid>0000-0002-9219-4652</md:orcid>
+</md:author>
+<md:author id="ref64190.author51845">
+<md:lastName>Waterson</md:lastName>
+<md:firstName>Elizabeth J</md:firstName>
+</md:author>
+<md:year>2007</md:year>
+<md:title>A 28-ka history of sea surface temperature, primary productivity and planktonic community variability in the western Arabian Sea</md:title>
+<md:type id="ref64190.reftype1">journal article</md:type>
+<md:source id="ref64190.journal12511" relatedTermIds="33974,34022,34030" type="journal">Paleoceanography</md:source>
+<md:volume>22(4)</md:volume>
+<md:URI>https://doi.org/10.1029/2007PA001502</md:URI>
+<md:pages>PA4208</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>59.783</md:westBoundLongitude>
+<md:eastBoundLongitude>59.783</md:eastBoundLongitude>
+<md:southBoundLatitude>16.518</md:southBoundLatitude>
+<md:northBoundLatitude>16.518</md:northBoundLatitude>
+<md:meanLongitude>59.783</md:meanLongitude>
+<md:meanLatitude>16.518</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1986-06-05T00:00:00</md:minDateTime>
+<md:maxDateTime>1986-06-05T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.15</md:min>
+<md:max>1.9</md:max>
+</md:elevation>
+</md:extent>
+<md:event displayTypeName="Event" id="event17672" typeName="Generic Event">
+<md:label>RC27-42</md:label>
+<md:latitude>16.518</md:latitude>
+<md:longitude>59.783</md:longitude>
+<md:location id="event17672.term20611">
+<md:name>Indian Ocean</md:name>
+</md:location>
+<md:elevation>-2040.0</md:elevation>
+<md:dateTime>1986-06-05T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event17672.campaign3372728" legacyId="event17672.campaign342" typeName="Generic Campaign">
+<md:label>RC27</md:label>
+<md:name warning="deprecated">RC27</md:name>
+<md:dateTime>1986-05-06T00:00:00</md:dateTime>
+<md:start warning="deprecated">1986-05-06</md:start>
+<md:dateTime2>1986-06-07T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1986-06-07</md:end>
+<md:basis id="event17672.campaign3372728.basis21">
+<md:name>Robert Conrad</md:name>
+</md:basis>
+</md:campaign>
+<md:basis id="event17672.basis21">
+<md:name>Robert Conrad</md:name>
+</md:basis>
+<md:method id="event17672.method10655">
+<md:name>Piston corer</md:name>
+<md:optionalName>PC</md:optionalName>
+</md:method>
+<md:attribute attid="19163" name="Recovery">11.1 m</md:attribute>
+</md:event>
+<md:size unit="data points">105</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.00" id="col0.ds1493510" source="geocode" type="numeric">
+<md:parameter id="col0.ds1493510.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1493510.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1493510.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1493510.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1493510.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="1" format="#0.0" id="col1.ds1493509" source="geocode" type="numeric">
+<md:parameter id="col1.ds1493509.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col1.ds1493509.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds1493509.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds12418197" source="data" type="numeric">
+<md:parameter id="col2.ds12418197.param791">
+<md:name>Thorium-230 excess</md:name>
+<md:shortName>230Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:PI id="col2.ds12418197.pi51842">
+<md:lastName>Pourmand</md:lastName>
+<md:firstName>Ali</md:firstName>
+</md:PI>
+<md:caption>230Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds12418198" source="data" type="numeric">
+<md:parameter id="col3.ds12418198.param97">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col3.ds12418198.param97.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds12418198.pi51842">
+<md:lastName>Pourmand</md:lastName>
+<md:firstName>Ali</md:firstName>
+</md:PI>
+<md:caption>232Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds12418199" source="data" type="numeric">
+<md:parameter id="col4.ds12418199.param82393">
+<md:name>Uranium, authigenic</md:name>
+<md:shortName>U auth</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col4.ds12418199.param82393.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="19" fragment="2" id="col4.ds12418199.param82393.term40995" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>authigenic</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds12418199.pi51842">
+<md:lastName>Pourmand</md:lastName>
+<md:firstName>Ali</md:firstName>
+</md:PI>
+<md:caption>U auth [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33245</md:techKeyword>
+<md:techKeyword type="autoGenerated">author51842</md:techKeyword>
+<md:techKeyword type="autoGenerated">author51843</md:techKeyword>
+<md:techKeyword type="autoGenerated">author51844</md:techKeyword>
+<md:techKeyword type="autoGenerated">author51845</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis21</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3372728</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign342</md:techKeyword>
+<md:techKeyword type="autoGenerated">event17672</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12511</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10655</md:techKeyword>
+<md:techKeyword type="autoGenerated">param791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82393</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi51842</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref64190</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20611</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40995</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T23:53:54Z"/>
+<md:entry key="lastModified" value="2015-04-10T10:47:12"/>
+<md:entry key="filename" value="RC27-42_U_Th"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2014-06-18T03:03:59"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,33 @@
+/* DATA DESCRIPTION:
+Citation:	Thomson, John; Colley, S; Anderson, Robert F; Cook, G T; MacKenzie, Angus; Harkness, Douglas D (1993): (Table 2) Age determination and sedimentation rates from surface sediments [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.199552, 
+	In supplement to: Thomson, J et al. (1993): Holocene sediment fluxes in the northeast Atlantic from 230Th excess and radiocarbon measurements. Paleoceanography, 8(5), 631-650, https://doi.org/10.1029/93PA01366
+Project(s):	Biogeochemical Ocean Flux Study (BOFS) (URI: https://www.bodc.ac.uk/resources/inventories/edmed/report/147/)
+	Joint Global Ocean Flux Study (JGOFS) (URI: https://usjgofs.whoi.edu/)
+Coverage:	MEDIAN LATITUDE: 51.039483 * MEDIAN LONGITUDE: -21.472950 * SOUTH-BOUND LATITUDE: 47.773700 * WEST-BOUND LONGITUDE: -22.592000 * NORTH-BOUND LATITUDE: 53.703500 * EAST-BOUND LONGITUDE: -19.710700
+	DATE/TIME START: 1989-07-22T00:00:00 * DATE/TIME END: 1989-07-31T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.05 m * MAXIMUM DEPTH, sediment/rock: 0.05 m
+Event(s):	BOFS3C (BOFS11880#5) * LATITUDE: 47.773700 * LONGITUDE: -19.710700 * DATE/TIME: 1989-07-22T00:00:00 * ELEVATION: -4540.0 m * LOCATION: Northeast Atlantic * CAMPAIGN: D184 * BASIS: Discovery (1962) (URI: https://en.wikipedia.org/wiki/RRS_Discovery_(1962)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer) * COMMENT: BOFS-ID 5135
+	BOFS4C (BOFS11881#4) * LATITUDE: 49.792500 * LONGITUDE: -21.242300 * DATE/TIME: 1989-07-25T00:00:00 * ELEVATION: -4067.0 m * LOCATION: Northeast Atlantic * CAMPAIGN: D184 * BASIS: Discovery (1962) (URI: https://en.wikipedia.org/wiki/RRS_Discovery_(1962)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer) * COMMENT: BOFS-ID 5263
+	BOFS5C (BOFS11882#3) * LATITUDE: 50.678600 * LONGITUDE: -21.862400 * DATE/TIME: 1989-07-26T00:00:00 * ELEVATION: -3547.0 m * LOCATION: Northeast Atlantic * CAMPAIGN: D184 * BASIS: Discovery (1962) (URI: https://en.wikipedia.org/wiki/RRS_Discovery_(1962)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer) * COMMENT: BOFS-ID 5324
+	BOFS7C (BOFS11884#2) * LATITUDE: 51.746000 * LONGITUDE: -22.592000 * DATE/TIME: 1989-07-28T00:00:00 * ELEVATION: -2365.0 m * LOCATION: Northeast Atlantic * CAMPAIGN: D184 * BASIS: Discovery (1962) (URI: https://en.wikipedia.org/wiki/RRS_Discovery_(1962)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer) * COMMENT: BOFS-ID 5401
+	BOFS8C (BOFS11886#4) * LATITUDE: 52.542600 * LONGITUDE: -22.105700 * DATE/TIME: 1989-07-30T00:00:00 * ELEVATION: -4005.0 m * LOCATION: Northeast Atlantic * CAMPAIGN: D184 * BASIS: Discovery (1962) (URI: https://en.wikipedia.org/wiki/RRS_Discovery_(1962)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer) * COMMENT: BOFS-ID 5580
+	BOFS9C (BOFS11889#4) * LATITUDE: 53.703500 * LONGITUDE: -21.324600 * DATE/TIME: 1989-07-31T00:00:00 * ELEVATION: -3275.0 m * LOCATION: Northeast Atlantic * CAMPAIGN: D184 * BASIS: Discovery (1962) (URI: https://en.wikipedia.org/wiki/RRS_Discovery_(1962)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer) * COMMENT: BOFS-ID 5641
+Parameter(s):	Event label (Event)
+	Latitude of event (Latitude)
+	Longitude of event (Longitude)
+	Elevation of event [m] (Elevation)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Sedimentation rate [cm/ka] (SR) * PI: Thomson, John (jth@noc.soton.ac.uk) * METHOD/DEVICE: Calculated
+	Age, dated [ka] (Age dated) * PI: Thomson, John (jth@noc.soton.ac.uk) * METHOD/DEVICE: Age, 14C conventional
+	Age, dated [ka] (Age dated) * PI: Thomson, John (jth@noc.soton.ac.uk) * METHOD/DEVICE: Calculated * COMMENT: model-calculated age of freshly accumulated sediment
+	Mixing depth [cm] (Mix dep) * PI: Thomson, John (jth@noc.soton.ac.uk) * METHOD/DEVICE: Calculated * COMMENT: model-calculated depth of the surface mixed layer (Erlenkeuser, 1980, doi:10.1016/0012-821X(80)90018-7)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	23 data points
+*/
+Event	Latitude	Longitude	Elevation [m]	Depth sed [m]	SR [cm/ka] (Calculated)	Age dated [ka] (Age, 14C conventional)	Age dated [ka] (model-calculated age of fresh...)	Mix dep [cm] (model-calculated depth of the...)
+BOFS3C	47.7737	-19.7107	-4540	0.05	3.5	2.66	0.56	8.7
+BOFS4C	49.7925	-21.2423	-4067	0.05	3.0	23.09	0.61	8.9
+BOFS5C	50.6786	-21.8624	-3547	0.05	6.6	2.03	0.78	9.3
+BOFS7C	51.7460	-22.5920	-2365	0.05	4.3		1.21	0.0
+BOFS8C	52.5426	-22.1057	-4005	0.05	5.9	2.35	0.95	9.3
+BOFS9C	53.7035	-21.3246	-3275	0.05	5.9	2.39	1.00	9.4

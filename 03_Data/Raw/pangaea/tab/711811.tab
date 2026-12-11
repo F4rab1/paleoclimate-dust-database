@@ -1,0 +1,54 @@
+/* DATA DESCRIPTION:
+Citation:	Berger, Wolfgang H; Yasuda, Memorie K; Bickert, Torsten; Wefer, Gerold; Takayama, Toshiaki (1994): (Table 1) Stratigraphic datums from ODP Site 130-806 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.711811
+Abstract:	A 2 m.y. oxygen isotope record of Globigerinoides sacculifer from the Ontong Java Plateau, based on cores from Ocean Drilling Program Leg 130, is dated by matching variations to an orbital template. The procedure allows us to present the most complete Quaternary record available for the western equatorial Pacific. The template-generating algorithm describes a balance between growth and melting of ice. Following basic Milankovitch theory, ice growth is taken as constant, while melting is taken to depend on summer insolation, current ice mass, and average past ice mass. Template settings must be changed once, between 1 and 1.2 Ma, to reflect a major shift in climate. Template fits are strikingly good over much of the record and can be used to detect and fill gaps from core breaks and other disturbances. One result of template dating is an exact age for the Brunhes-Matuyama magnetic reversal boundary, at 790+/-5 ka, as well as several other precise dates (900 ka for the middle Pleistocene climate shift; 1070, 1240, and 1450 ka for isotope stages 31, 37, and 47, respectively). Sedimentation rates fluctuate between 18 and 28 m/m.y., a ca. 400 ka cycle being the most prominent. Major anomalies arise within the transitional regime (1.2 to 1 Ma). The origin of the cycles is unknown; we propose productivity variations in the western equatorial Pacific.
+Related to:	Berger, Wolfgang H; Yasuda, Memorie K; Bickert, Torsten; Wefer, Gerold; Takayama, Toshiaki (1994): Quaternary time scale for the Ontong Java Plateau: Milankovitch template for Ocean Drilling Program Site 806. Geology, 22(5), 463-467, https://doi.org/10.1130/0091-7613(1994)022%3C0463:QTSFTO%3E2.3.CO;2
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	MEDIAN LATITUDE: 0.318583 * MEDIAN LONGITUDE: 159.361000 * SOUTH-BOUND LATITUDE: 0.318500 * WEST-BOUND LONGITUDE: 159.361000 * NORTH-BOUND LATITUDE: 0.318667 * EAST-BOUND LONGITUDE: 159.361000
+	DATE/TIME START: 1990-02-17T00:00:00 * DATE/TIME END: 1990-02-25T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.30 m * MAXIMUM DEPTH, sediment/rock: 38.15 m
+Event(s):	130-806 * LATITUDE: 0.318667 * LONGITUDE: 159.361000 * DATE/TIME START: 1990-02-17T00:00:00 * DATE/TIME END: 1990-02-25T00:00:00 * ELEVATION: -2520.5 m * PENETRATION: 1603.2 m * RECOVERY: 1275.9 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg130 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 149 cores; 1414.4 m cored; 0 m drilled; 90.2% recovery
+	130-806B * LATITUDE: 0.318500 * LONGITUDE: 159.361000 * DATE/TIME START: 1990-02-18T21:00:00 * DATE/TIME END: 1990-02-23T01:30:00 * ELEVATION: -2519.9 m * PENETRATION: 743.1 m * RECOVERY: 666.36 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg130 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 78 cores; 743.1 m cored; 0 m drilled; 89.7 % recovery
+Parameter(s):	Event label (Event)
+	AGE [ka BP] (Age) * GEOCODE
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Berger, Wolfgang H (wberger@ucsd.edu)
+	Age, dated [ka] (Age dated) * PI: Berger, Wolfgang H (wberger@ucsd.edu) * COMMENT: from Ar-Ar dating
+	Datum level (DL) * PI: Berger, Wolfgang H (wberger@ucsd.edu)
+	Comment (Comment) * PI: Berger, Wolfgang H (wberger@ucsd.edu)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	57 data points
+*/
+Event	Age [ka BP]	Depth sed [m]	Age dated std dev [±]	Age dated [ka]	DL	Comment
+130-806	790.0	16.20	5		paleomagnetic reversal: Brunhes/Matuyama (near top of H3)	
+130-806	992.0		10	990	paleomagnetic reversal: top of Jaramillo	boundary occurs at the crest of the 24 obliquity cycle
+130-806	1073.0		10	1050	paleomagnetic reversal: base of Jaramillo	boundary occurs at the crest of the 26 obliquity cycle
+130-806	1783.0		10	1780	paleomagnetic reversal: top of Olduvai	boundary occurs at the 43.3 obliquity cycle
+130-806	1955.0		10	2002	paleomagnetic reversal: base of Olduvai	boundary occurs at the 47.5 obliquity cycle
+130-806B	13.9	0.30			isotopic stage: 1/2	
+130-806B	126.0	2.59			isotopic stage 5e	
+130-806B	130.0	2.67			isotopic stage 5/6	
+130-806B	190.0	3.89			isotopic stage 6/7	
+130-806B	338.0	7.08			isotopic stage 9/10	
+130-806B	427.0	8.91			isotopic stage 11/12	
+130-806B	433.0	9.01	20		biostratigraphic boundary: Pseudoemiliania lacunosa (last observation of taxon)	
+130-806B	620.0	13.42			isotopic stage Milankovitch/Croll, crest of the 15 obliquity cycle	
+130-806B	623.0	13.50			isotopic stage 15/16	
+130-806B	714.0	15.46			isotopic stage 17/18	
+130-806B	790.0	16.20			isotopic stage 19/20	
+130-806B	867.0	17.74			isotopic stage 21/22	
+130-806B	889.0	18.16	25		biostratigraphic boundary: Reticulofenestra asanoi (last observation of taxon)	
+130-806B	900.0	18.36			isotopic stage 22/23, Mid-Pleistocene revolution: first severe post-Laplace glaciation	
+130-806B	1045.0	21.91	25		biostratigraphic boundary: Geophyrocapsa parallela (first observation of taxon)	
+130-806B	1168.0	24.95	25		biostratigraphic boundary: Reticulofenestra asanoi (first observation of taxon)	
+130-806B	1240.0	25.95			isotopic stage 37, Croll/Laplace, crest of the 30 obliquity cycle	
+130-806B	1243.0	26.03	30		biostratigraphic boundary: Geophyrocapsa lge (last observation of taxon)	
+130-806B	1280.0	26.75			isotopic stage 39, crest of the 31 obliquity cycle	
+130-806B	1449.0	30.60			isotopic stage 47, crest of the 35 obliquity cycle	
+130-806B	1451.0	30.66	25		biostratigraphic boundary: Helicosphaera sellii (last observation of taxon)	
+130-806B	1490.0	31.50			next obliquity cycle	
+130-806B	1515.0	32.16	25		biostratigraphic boundary: Geophyrocapsa lge (first observation of taxon)	
+130-806B	1627.0	34.41	25		biostratigraphic boundary: Calcidiscus macintyrei (last observation of taxon)	
+130-806B	1664.0	35.08	25		biostratigraphic boundary: Geophyrocapsa oceanica (first observation of taxon)	
+130-806B	1708.0	35.13	50		biostratigraphic boundary: Geophyrocapsa caribbeanica (first observation of taxon)	
+130-806B	1757.0	36.06	50		biostratigraphic boundary: Globigerinoides fistulosus (last observation of taxon)	
+130-806B	1853.0	38.15			base of Laplace, crest of the 45-th obliquity cycle	

@@ -1,0 +1,1789 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset949747">
+<md:author id="dataset.author27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:author>
+<md:author id="dataset.author32218">
+<md:lastName>Kawagata</md:lastName>
+<md:firstName>Shungo</md:firstName>
+<md:orcid>0000-0001-6147-9690</md:orcid>
+</md:author>
+<md:author id="dataset.author27907">
+<md:lastName>Sabaa</md:lastName>
+<md:firstName>Ashwaq T</md:firstName>
+</md:author>
+<md:author id="dataset.author27906">
+<md:lastName>Grenfell</md:lastName>
+<md:firstName>Hugh R</md:firstName>
+</md:author>
+<md:author id="dataset.author92309">
+<md:lastName>Van Kerckhoven</md:lastName>
+<md:firstName>Liesbeth</md:firstName>
+</md:author>
+<md:author id="dataset.author40521">
+<md:lastName>Johnson</md:lastName>
+<md:firstName>Katherine</md:firstName>
+</md:author>
+<md:author id="dataset.author569">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Ellen</md:firstName>
+<md:eMail>ellen.thomas@yale.edu</md:eMail>
+<md:orcid>0000-0002-7141-9904</md:orcid>
+</md:author>
+<md:year>2022</md:year>
+<md:title>High-resolution census data of Extinction Group species in the Late Pliocene-Pleistocene of ODP Hole 177-1088B, Southern Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.949747</md:URI>
+<md:dateTime>2022-10-17T15:11:54</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.949555</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="IsVariantFormOf" group="420" id="ref115627" relationType="Other version" relationTypeId="13">
+<md:title>Appendix 28. High resolution census data of Ext. Gp species in the Late Pliocene-Pleistocene of ODP 1088, Southern Ocean</md:title>
+<md:URI>https://store.pangaea.de/Publications/Hayward-etal_2012/appendix_28.xlsx</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>13.56283</md:westBoundLongitude>
+<md:eastBoundLongitude>13.56283</md:eastBoundLongitude>
+<md:southBoundLatitude>-41.13606</md:southBoundLatitude>
+<md:northBoundLatitude>-41.13606</md:northBoundLatitude>
+<md:meanLongitude>13.56283</md:meanLongitude>
+<md:meanLatitude>-41.13606</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-12-17T09:45:00</md:minDateTime>
+<md:maxDateTime>1997-12-17T23:15:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2081.2</md:min>
+<md:max>-2081.2</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event89560" typeName="Generic Event">
+<md:label>177-1088B</md:label>
+<md:latitude>-41.13606</md:latitude>
+<md:longitude>13.56283</md:longitude>
+<md:location id="event89560.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2081.2</md:elevation>
+<md:dateTime>1997-12-17T09:45:00</md:dateTime>
+<md:dateTime2>1997-12-17T23:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event89560.campaign3383443" legacyId="event89560.campaign10578" typeName="Generic Campaign">
+<md:label>Leg177</md:label>
+<md:dateTime>1997-12-09T00:00:00</md:dateTime>
+<md:dateTime2>1998-02-07T00:00:00</md:dateTime2>
+<md:basis id="event89560.campaign3383443.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:responsible>Hodell, David A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.177.1999</md:attribute>
+</md:campaign>
+<md:basis id="event89560.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event89560.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event89560.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">129 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">125.55 m</md:attribute>
+<md:comment>14 cores; 129 m cored; 0 m drilled; 97.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">2280</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14751920" source="data" type="string">
+<md:parameter id="col0.ds14751920.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14751920.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="##0.00" id="col1.ds14751921" source="data" type="numeric">
+<md:parameter id="col1.ds14751921.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds14751921.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col1.ds14751921.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds14751921.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="2" format="###0" id="col2.ds14751922" source="geocode" type="numeric">
+<md:parameter id="col2.ds14751922.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col2.ds14751922.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col2.ds14751922.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds14751922.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Hodell at al. 2003</md:comment>
+<md:caption>Age [ka BP] (Hodell at al. 2003)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0" id="col3.ds14751923" source="data" type="numeric">
+<md:parameter id="col3.ds14751923.param514060">
+<md:name>Split</md:name>
+<md:shortName>Split</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds14751923.param514060.term1074076" semanticURI="urn:obo:pato:term:0001786" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>split</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001786</md:URI>
+</md:term>
+<md:term id="col3.ds14751923.param514060.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds14751923.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>&gt; 300 µm</md:comment>
+<md:caption>Split [%] (&gt; 300 µm)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0" id="col4.ds14751924" source="data" type="numeric">
+<md:parameter id="col4.ds14751924.param514060">
+<md:name>Split</md:name>
+<md:shortName>Split</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds14751924.param514060.term1074076" semanticURI="urn:obo:pato:term:0001786" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>split</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001786</md:URI>
+</md:term>
+<md:term id="col4.ds14751924.param514060.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds14751924.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>150-300 µm</md:comment>
+<md:caption>Split [%] (150-300 µm)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds14751925" source="data" type="numeric">
+<md:parameter id="col5.ds14751925.param515159">
+<md:name>Anastomosa gomphiformis</md:name>
+<md:shortName>A. gomphiformis</md:shortName>
+<md:unit>#/g</md:unit>
+</md:parameter>
+<md:method id="col5.ds14751925.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col5.ds14751925.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>A. gomphiformis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds14751926" source="data" type="numeric">
+<md:parameter id="col6.ds14751926.param514865">
+<md:name>Cribroconica stimulea</md:name>
+<md:shortName>C. stimulea</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col6.ds14751926.param514865.term1048306" semanticURI="urn:lsid:marinespecies.org:taxname:711563" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cribroconica stimulea</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=711563</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14751926.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col6.ds14751926.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>C. stimulea [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds14751927" source="data" type="numeric">
+<md:parameter id="col7.ds14751927.param514963">
+<md:name>Scallopostoma ovicula</md:name>
+<md:shortName>S. ovicula</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col7.ds14751927.param514963.term1045647" semanticURI="urn:lsid:marinespecies.org:taxname:711599" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Scallopostoma ovicula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=711599</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14751927.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col7.ds14751927.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. ovicula [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds14751928" source="data" type="numeric">
+<md:parameter id="col8.ds14751928.param92633">
+<md:name>Glandulonodosaria ambigua</md:name>
+<md:shortName>G. ambigua</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="25" fragment="1" id="col8.ds14751928.param92633.term1046655" semanticURI="urn:lsid:marinespecies.org:taxname:578383" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Glandulonodosaria ambigua</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=578383</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14751928.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col8.ds14751928.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>G. ambigua [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds14751929" source="data" type="numeric">
+<md:parameter id="col9.ds14751929.param92634">
+<md:name>Glandulonodosaria glandigena</md:name>
+<md:shortName>G. glandigena</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="28" fragment="1" id="col9.ds14751929.param92634.term1046656" semanticURI="urn:lsid:marinespecies.org:taxname:715339" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Glandulonodosaria glandigena</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715339</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14751929.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col9.ds14751929.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>G. glandigena [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds14751930" source="data" type="numeric">
+<md:parameter id="col10.ds14751930.param92635">
+<md:name>Glandulonodosaria trincherasensis</md:name>
+<md:shortName>G. trincherasensis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="33" fragment="1" id="col10.ds14751930.param92635.term1046657" semanticURI="urn:lsid:marinespecies.org:taxname:715341" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Glandulonodosaria trincherasensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715341</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14751930.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col10.ds14751930.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>G. trincherasensis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds14751931" source="data" type="numeric">
+<md:parameter id="col11.ds14751931.param92659">
+<md:name>Orthomorphina jedlitschkai</md:name>
+<md:shortName>O. jedlitschkai</md:shortName>
+<md:unit>#/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=578378</md:URI>
+<md:term endOffset="26" fragment="1" id="col11.ds14751931.param92659.term1046669" semanticURI="urn:lsid:marinespecies.org:taxname:578378" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orthomorphina jedlitschkai</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=578378</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds14751931.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col11.ds14751931.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>O. jedlitschkai [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds14751932" source="data" type="numeric">
+<md:parameter id="col12.ds14751932.param92660">
+<md:name>Orthomorphina laevis</md:name>
+<md:shortName>O. laevis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="20" fragment="1" id="col12.ds14751932.param92660.term1046670" semanticURI="urn:lsid:marinespecies.org:taxname:715343" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orthomorphina laevis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715343</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14751932.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col12.ds14751932.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>O. laevis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds14751933" source="data" type="numeric">
+<md:parameter id="col13.ds14751933.param92661">
+<md:name>Orthomorphina perversa</md:name>
+<md:shortName>O. perversa</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col13.ds14751933.param92661.term1046671" semanticURI="urn:lsid:marinespecies.org:taxname:709050" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orthomorphina perversa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=709050</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14751933.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col13.ds14751933.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>O. perversa [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds14751934" source="data" type="numeric">
+<md:parameter id="col14.ds14751934.param515141">
+<md:name>Fingerina weaveri</md:name>
+<md:shortName>F. weaveri</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="17" fragment="1" id="col14.ds14751934.param515141.term1046668" semanticURI="urn:lsid:marinespecies.org:taxname:715400" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fingerina weaveri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715400</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14751934.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col14.ds14751934.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>F. weaveri [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds14751935" source="data" type="numeric">
+<md:parameter id="col15.ds14751935.param92655">
+<md:name>Neugoborina longiscata</md:name>
+<md:shortName>N. longiscata</md:shortName>
+<md:unit>#/g</md:unit>
+</md:parameter>
+<md:method id="col15.ds14751935.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col15.ds14751935.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>N. longiscata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds14751936" source="data" type="numeric">
+<md:parameter id="col16.ds14751936.param106159">
+<md:name>Mucronina compressa</md:name>
+<md:shortName>M. compressa</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="19" fragment="1" id="col16.ds14751936.param106159.term1047068" semanticURI="urn:lsid:marinespecies.org:taxname:480296" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Mucronina compressa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=480296</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds14751936.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col16.ds14751936.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>M. compressa [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds14751937" source="data" type="numeric">
+<md:parameter id="col17.ds14751937.param106158">
+<md:name>Mucronina dumontana</md:name>
+<md:shortName>M. dumontana</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="19" fragment="1" id="col17.ds14751937.param106158.term1047067" semanticURI="urn:lsid:marinespecies.org:taxname:716037" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Mucronina dumontana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=716037</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds14751937.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col17.ds14751937.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>M. dumontana [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds14751938" source="data" type="numeric">
+<md:parameter id="col18.ds14751938.param514949">
+<md:name>Staffia tosta</md:name>
+<md:shortName>S. tosta</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="13" fragment="1" id="col18.ds14751938.param514949.term1048143" semanticURI="urn:lsid:marinespecies.org:taxname:715346" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Staffia tosta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715346</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds14751938.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col18.ds14751938.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. tosta [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.00" id="col19.ds14751939" source="data" type="numeric">
+<md:parameter id="col19.ds14751939.param106161">
+<md:name>Amplectoductina multicostata</md:name>
+<md:shortName>A. multicostata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="28" fragment="1" id="col19.ds14751939.param106161.term1047069" semanticURI="urn:lsid:marinespecies.org:taxname:715333" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Amplectoductina multicostata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715333</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds14751939.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col19.ds14751939.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>A. multicostata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.00" id="col20.ds14751940" source="data" type="numeric">
+<md:parameter id="col20.ds14751940.param92629">
+<md:name>Ellipsoglandulina labiata</md:name>
+<md:shortName>E. labiata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="25" fragment="1" id="col20.ds14751940.param92629.term1046651" semanticURI="urn:lsid:marinespecies.org:taxname:720530" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ellipsoglandulina labiata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720530</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds14751940.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col20.ds14751940.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>E. labiata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0.00" id="col21.ds14751941" source="data" type="numeric">
+<md:parameter id="col21.ds14751941.param106162">
+<md:name>Ellipsoidina abbreviata</md:name>
+<md:shortName>E. abbreviata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="23" fragment="1" id="col21.ds14751941.param106162.term1047070" semanticURI="urn:lsid:marinespecies.org:taxname:720622" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ellipsoidina abbreviata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720622</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds14751941.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col21.ds14751941.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>E. abbreviata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.00" id="col22.ds14751942" source="data" type="numeric">
+<md:parameter id="col22.ds14751942.param92630">
+<md:name>Ellipsoidina ellipsoides</md:name>
+<md:shortName>E. ellipsoides</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="24" fragment="1" id="col22.ds14751942.param92630.term1045930" semanticURI="urn:lsid:marinespecies.org:taxname:720624" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ellipsoidina ellipsoides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720624</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds14751942.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col22.ds14751942.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>E. ellipsoides [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.00" id="col23.ds14751943" source="data" type="numeric">
+<md:parameter id="col23.ds14751943.param515009">
+<md:name>Ellipsopolymorphina zuberi</md:name>
+<md:shortName>E. zuberi</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="26" fragment="1" id="col23.ds14751943.param515009.term1046508" semanticURI="urn:lsid:marinespecies.org:taxname:720627" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ellipsopolymorphina zuberi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720627</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds14751943.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col23.ds14751943.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>E. zuberi [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.00" id="col24.ds14751944" source="data" type="numeric">
+<md:parameter id="col24.ds14751944.param106120">
+<md:name>Nodosarella inaequalis</md:name>
+<md:shortName>N. inaequalis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col24.ds14751944.param106120.term1046664" semanticURI="urn:lsid:marinespecies.org:taxname:720637" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nodosarella inaequalis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720637</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds14751944.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col24.ds14751944.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>N. inaequalis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0.00" id="col25.ds14751945" source="data" type="numeric">
+<md:parameter id="col25.ds14751945.param514866">
+<md:name>Obesopleurostomella brevis</md:name>
+<md:shortName>O. brevis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="26" fragment="1" id="col25.ds14751945.param514866.term1045741" semanticURI="urn:lsid:marinespecies.org:taxname:720651" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Obesopleurostomella brevis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720651</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds14751945.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col25.ds14751945.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>O. brevis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0.00" id="col26.ds14751946" source="data" type="numeric">
+<md:parameter id="col26.ds14751946.param514867">
+<md:name>Obesopleurostomella pleurostomella</md:name>
+<md:shortName>O. pleurostomella</md:shortName>
+<md:unit>#/g</md:unit>
+</md:parameter>
+<md:method id="col26.ds14751946.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col26.ds14751946.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>O. pleurostomella [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0.00" id="col27.ds14751947" source="data" type="numeric">
+<md:parameter id="col27.ds14751947.param106238">
+<md:name>Ossaggittia rimosa</md:name>
+<md:shortName>O. rimosa</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="18" fragment="1" id="col27.ds14751947.param106238.term1046817" semanticURI="urn:lsid:marinespecies.org:taxname:720656" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ossaggittia rimosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720656</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds14751947.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col27.ds14751947.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>O. rimosa [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0.00" id="col28.ds14751948" source="data" type="numeric">
+<md:parameter id="col28.ds14751948.param106164">
+<md:name>Ossaggittia russitanoi</md:name>
+<md:shortName>O. russitanoi</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col28.ds14751948.param106164.term1046653" semanticURI="urn:lsid:marinespecies.org:taxname:720658" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ossaggittia russitanoi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720658</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds14751948.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col28.ds14751948.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>O. russitanoi [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0.00" id="col29.ds14751949" source="data" type="numeric">
+<md:parameter id="col29.ds14751949.param92664">
+<md:name>Pleurostomella acuminata</md:name>
+<md:shortName>P. acuminata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="24" fragment="1" id="col29.ds14751949.param92664.term1046674" semanticURI="urn:lsid:marinespecies.org:taxname:709053" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella acuminata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=709053</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds14751949.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col29.ds14751949.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>P. acuminata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0.00" id="col30.ds14751950" source="data" type="numeric">
+<md:parameter id="col30.ds14751950.param92665">
+<md:name>Pleurostomella acuta</md:name>
+<md:shortName>P. acuta</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="20" fragment="1" id="col30.ds14751950.param92665.term1046265" semanticURI="urn:lsid:marinespecies.org:taxname:720660" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella acuta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720660</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds14751950.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col30.ds14751950.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>P. acuta [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0.00" id="col31.ds14751951" source="data" type="numeric">
+<md:parameter id="col31.ds14751951.param106124">
+<md:name>Pleurostomella alazanensis</md:name>
+<md:shortName>P. alazanensis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="26" fragment="1" id="col31.ds14751951.param106124.term1047000" semanticURI="urn:lsid:marinespecies.org:taxname:720661" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella alazanensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720661</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds14751951.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col31.ds14751951.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>P. alazanensis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="#0.00" id="col32.ds14751952" source="data" type="numeric">
+<md:parameter id="col32.ds14751952.param31915">
+<md:name>Pleurostomella alternans</md:name>
+<md:shortName>P. alternans</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="24" fragment="1" id="col32.ds14751952.param31915.term1045739" semanticURI="urn:lsid:marinespecies.org:taxname:113652" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella alternans</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113652</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds14751952.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col32.ds14751952.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>P. alternans [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="#0.00" id="col33.ds14751953" source="data" type="numeric">
+<md:parameter id="col33.ds14751953.param92670">
+<md:name>Pleurostomella lata</md:name>
+<md:shortName>Pleurostomella lata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="19" fragment="1" id="col33.ds14751953.param92670.term1046679" semanticURI="urn:lsid:marinespecies.org:taxname:720666" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella lata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720666</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds14751953.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col33.ds14751953.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>Pleurostomella lata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="#0.00" id="col34.ds14751954" source="data" type="numeric">
+<md:parameter id="col34.ds14751954.param28808">
+<md:name>Pleurostomella subnodosa</md:name>
+<md:shortName>P. subnodosa</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="24" fragment="1" id="col34.ds14751954.param28808.term1045815" semanticURI="urn:lsid:marinespecies.org:taxname:709054" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella subnodosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=709054</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds14751954.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col34.ds14751954.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>P. subnodosa [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="#0.00" id="col35.ds14751955" source="data" type="numeric">
+<md:parameter id="col35.ds14751955.param92673">
+<md:name>Pleurostomella sapperi</md:name>
+<md:shortName>P. sapperi</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col35.ds14751955.param92673.term1046681" semanticURI="urn:lsid:marinespecies.org:taxname:720668" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella sapperi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720668</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds14751955.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col35.ds14751955.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>P. sapperi [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="#0.00" id="col36.ds14751956" source="data" type="numeric">
+<md:parameter id="col36.ds14751956.param106257">
+<md:name>Siphonodosaria campana</md:name>
+<md:shortName>S. campana</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col36.ds14751956.param106257.term1047118" semanticURI="urn:lsid:marinespecies.org:taxname:711525" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Siphonodosaria campana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=711525</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds14751956.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col36.ds14751956.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. campana [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="#0.00" id="col37.ds14751957" source="data" type="numeric">
+<md:parameter id="col37.ds14751957.param514870">
+<md:name>Siphonodosaria jacksonensis</md:name>
+<md:shortName>S. jacksonensis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="27" fragment="1" id="col37.ds14751957.param514870.term1048568" semanticURI="urn:lsid:marinespecies.org:taxname:715216" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Siphonodosaria jacksonensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715216</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds14751957.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col37.ds14751957.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. jacksonensis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="#0.00" id="col38.ds14751958" source="data" type="numeric">
+<md:parameter id="col38.ds14751958.param92685">
+<md:name>Siphonodosaria lepidula</md:name>
+<md:shortName>S. lepidula</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="23" fragment="1" id="col38.ds14751958.param92685.term1046418" semanticURI="urn:lsid:marinespecies.org:taxname:709034" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Siphonodosaria lepidula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=709034</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds14751958.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col38.ds14751958.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. lepidula [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="#0.00" id="col39.ds14751959" source="data" type="numeric">
+<md:parameter id="col39.ds14751959.param106138">
+<md:name>Siphonodosaria lohmani</md:name>
+<md:shortName>S. lohmani</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="23" fragment="1" id="col39.ds14751959.param106138.term1047005" semanticURI="urn:lsid:marinespecies.org:taxname:715218" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Siphonodosaria lohmani</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715218</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds14751959.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col39.ds14751959.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. lohmani [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="#0.00" id="col40.ds14751960" source="data" type="numeric">
+<md:parameter id="col40.ds14751960.param515280">
+<md:name>Siphonodosaria paucicostata</md:name>
+<md:shortName>S. paucicostata</md:shortName>
+<md:unit>#/g</md:unit>
+</md:parameter>
+<md:method id="col40.ds14751960.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col40.ds14751960.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. paucicostata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="#0.00" id="col41.ds14751961" source="data" type="numeric">
+<md:parameter id="col41.ds14751961.param92691">
+<md:name>Stilostomella fistuca</md:name>
+<md:shortName>S. fistuca</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col41.ds14751961.param92691.term1046004" semanticURI="urn:lsid:marinespecies.org:taxname:113023" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stilostomella fistuca</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113023</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds14751961.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col41.ds14751961.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. fistuca [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="#0.00" id="col42.ds14751962" source="data" type="numeric">
+<md:parameter id="col42.ds14751962.param92692">
+<md:name>Stilostomella parexilis</md:name>
+<md:shortName>S. parexilis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715350</md:URI>
+<md:term endOffset="23" fragment="1" id="col42.ds14751962.param92692.term1048573" semanticURI="urn:lsid:marinespecies.org:taxname:715350" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stilostomella parexilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715350</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds14751962.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col42.ds14751962.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. parexilis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="#0.00" id="col43.ds14751963" source="data" type="numeric">
+<md:parameter id="col43.ds14751963.param92693">
+<md:name>Strictocostella advena</md:name>
+<md:shortName>S. advena</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col43.ds14751963.param92693.term1046005" semanticURI="urn:lsid:marinespecies.org:taxname:715353" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Strictocostella advena</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715353</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds14751963.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col43.ds14751963.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. advena [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="#0.00" id="col44.ds14751964" source="data" type="numeric">
+<md:parameter id="col44.ds14751964.param92695">
+<md:name>Strictocostella hyugaensis</md:name>
+<md:shortName>S. hyugaensis</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="26" fragment="1" id="col44.ds14751964.param92695.term1046007" semanticURI="urn:lsid:marinespecies.org:taxname:715355" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Strictocostella hyugaensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715355</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds14751964.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col44.ds14751964.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. hyugaensis [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="#0.00" id="col45.ds14751965" source="data" type="numeric">
+<md:parameter id="col45.ds14751965.param92697">
+<md:name>Strictocostella matanzana</md:name>
+<md:shortName>S. matanzana</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="25" fragment="1" id="col45.ds14751965.param92697.term1046008" semanticURI="urn:lsid:marinespecies.org:taxname:715358" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Strictocostella matanzana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=715358</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds14751965.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col45.ds14751965.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. matanzana [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="#0.00" id="col46.ds14751966" source="data" type="numeric">
+<md:parameter id="col46.ds14751966.param106146">
+<md:name>Strictocostella scharbergana</md:name>
+<md:shortName>S. scharbergana</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="28" fragment="1" id="col46.ds14751966.param106146.term1047012" semanticURI="urn:lsid:marinespecies.org:taxname:709044" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Strictocostella scharbergana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=709044</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds14751966.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col46.ds14751966.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. scharbergana [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="#0.00" id="col47.ds14751967" source="data" type="numeric">
+<md:parameter id="col47.ds14751967.param106147">
+<md:name>Strictocostella spinata</md:name>
+<md:shortName>S. spinata</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="23" fragment="1" id="col47.ds14751967.param106147.term1047062" semanticURI="urn:lsid:marinespecies.org:taxname:709035" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Strictocostella spinata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=709035</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds14751967.method2000">
+<md:name>Counting &gt;150 µm fraction</md:name>
+</md:method>
+<md:PI id="col47.ds14751967.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Extinction Group</md:comment>
+<md:caption>S. spinata [#/g] (Extinction Group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="#0.0" id="col48.ds14751968" source="data" type="numeric">
+<md:parameter id="col48.ds14751968.param118">
+<md:name>Cibicidoides spp., δ18O</md:name>
+<md:shortName>Cibicidoides spp. δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="23" fragment="2" id="col48.ds14751968.param118.term1073093" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col48.ds14751968.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Hodell et al. 2003</md:comment>
+<md:caption>Cibicidoides spp. δ18O [‰ PDB] (Hodell et al. 2003)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="##0.00" id="col49.ds14751969" source="data" type="numeric">
+<md:parameter id="col49.ds14751969.param119">
+<md:name>Cibicidoides spp., δ13C</md:name>
+<md:shortName>Cibicidoides spp. δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="23" fragment="2" id="col49.ds14751969.param119.term1073089" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col49.ds14751969.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Hodell et al. 2003</md:comment>
+<md:caption>Cibicidoides spp. δ13C [‰ PDB] (Hodell et al. 2003)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="##0.00" id="col50.ds14751970" source="data" type="numeric">
+<md:parameter id="col50.ds14751970.param507211">
+<md:name>Sediment dry mass</md:name>
+<md:shortName>Sed dm</md:shortName>
+<md:unit>g</md:unit>
+<md:term endOffset="8" fragment="1" id="col50.ds14751970.param507211.term38263" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="18" fragment="2" id="col50.ds14751970.param507211.term38564" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>dry mass</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Dry_matter</md:URI>
+</md:term>
+<md:term id="col50.ds14751970.param507211.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col50.ds14751970.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Sed dm [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="##0.00" id="col51.ds14751971" source="data" type="numeric">
+<md:parameter id="col51.ds14751971.param99565">
+<md:name>Size fraction &gt; 0.063 mm, sand</md:name>
+<md:shortName>&gt;63 µm</md:shortName>
+<md:unit>g</md:unit>
+<md:term endOffset="4" fragment="1" id="col51.ds14751971.param99565.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col51.ds14751971.param99565.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+<md:term endOffset="30" fragment="3" id="col51.ds14751971.param99565.term42093" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sand</md:name>
+</md:term>
+<md:term id="col51.ds14751971.param99565.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col51.ds14751971.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>&gt;63 µm [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="##0.00" id="col52.ds14751972" source="data" type="numeric">
+<md:parameter id="col52.ds14751972.param1555">
+<md:name>Size fraction &gt; 0.063 mm, sand</md:name>
+<md:shortName>&gt;63 µm</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col52.ds14751972.param1555.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col52.ds14751972.param1555.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+<md:term endOffset="30" fragment="3" id="col52.ds14751972.param1555.term42093" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sand</md:name>
+</md:term>
+<md:term id="col52.ds14751972.param1555.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col52.ds14751972.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>&gt;63 µm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="##0" id="col53.ds14751973" source="data" type="numeric">
+<md:parameter id="col53.ds14751973.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col53.ds14751973.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col53.ds14751973.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col53.ds14751973.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>Hodell et al. 2003</md:comment>
+<md:caption>CaCO3 [%] (Hodell et al. 2003)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="#0.0" id="col54.ds14751974" source="data" type="numeric">
+<md:parameter id="col54.ds14751974.param190920">
+<md:name>Linear sedimentation rate</md:name>
+<md:shortName>LSR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term id="col54.ds14751974.param190920.term43398" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col54.ds14751974.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>LSR [cm/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="##0.00" id="col55.ds14751975" source="data" type="numeric">
+<md:parameter id="col55.ds14751975.param392">
+<md:name>Fragmentation index</md:name>
+<md:shortName>F index</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col55.ds14751975.param392.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col55.ds14751975.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>F index [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="##0.0" id="col56.ds14751976" source="data" type="numeric">
+<md:parameter id="col56.ds14751976.param399">
+<md:name>Foraminifera, planktic</md:name>
+<md:shortName>Foram plankt</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col56.ds14751976.param399.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col56.ds14751976.param399.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+<md:term id="col56.ds14751976.param399.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col56.ds14751976.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Foram plankt [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="####0" id="col57.ds14751977" source="data" type="numeric">
+<md:parameter id="col57.ds14751977.param15436">
+<md:name>Ice rafted debris</md:name>
+<md:shortName>IRD</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col57.ds14751977.param15436.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col57.ds14751977.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>IRD [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" format="###0.00" id="col58.ds14751978" source="data" type="numeric">
+<md:parameter id="col58.ds14751978.param15963">
+<md:name>Ice rafted debris</md:name>
+<md:shortName>IRD</md:shortName>
+<md:unit>#/g</md:unit>
+</md:parameter>
+<md:PI id="col58.ds14751978.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>IRD [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" format="##0.00" id="col59.ds14751979" source="data" type="numeric">
+<md:parameter id="col59.ds14751979.param7361">
+<md:name>Accumulation rate, ice rafted debris by number</md:name>
+<md:shortName>Acc rate IRD</md:shortName>
+<md:unit>#/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col59.ds14751979.param7361.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="46" fragment="2" id="col59.ds14751979.param7361.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="40" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col59.ds14751979.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Acc rate IRD [#/cm**2/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" format="##0.00" id="col60.ds14751980" source="data" type="numeric">
+<md:parameter id="col60.ds14751980.param90269">
+<md:name>Foraminifera, benthic extinction group</md:name>
+<md:shortName>Foram benth ext</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="12" fragment="1" id="col60.ds14751980.param90269.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col60.ds14751980.param90269.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col60.ds14751980.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Foram benth ext [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" format="#0.00" id="col61.ds14751981" source="data" type="numeric">
+<md:parameter id="col61.ds14751981.param90269">
+<md:name>Foraminifera, benthic extinction group</md:name>
+<md:shortName>Foram benth ext</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="12" fragment="1" id="col61.ds14751981.param90269.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col61.ds14751981.param90269.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col61.ds14751981.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>uniserial</md:comment>
+<md:caption>Foram benth ext [#/g] (uniserial)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" format="#0" id="col62.ds14751982" source="data" type="numeric">
+<md:parameter id="col62.ds14751982.param810">
+<md:name>Number of species</md:name>
+<md:shortName>Spec No</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col62.ds14751982.param810.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col62.ds14751982.param810.term49384" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+<md:term id="col62.ds14751982.param810.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col62.ds14751982.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>extinction group</md:comment>
+<md:caption>Spec No [#] (extinction group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" format="#0.00" id="col63.ds14751983" source="data" type="numeric">
+<md:parameter id="col63.ds14751983.param105595">
+<md:name>Foraminifera, benthic survivor group</md:name>
+<md:shortName>Foram benth survivor</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="12" fragment="1" id="col63.ds14751983.param105595.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col63.ds14751983.param105595.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col63.ds14751983.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Foram benth survivor [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" format="#0" id="col64.ds14751984" source="data" type="numeric">
+<md:parameter id="col64.ds14751984.param810">
+<md:name>Number of species</md:name>
+<md:shortName>Spec No</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col64.ds14751984.param810.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col64.ds14751984.param810.term49384" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+<md:term id="col64.ds14751984.param810.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col64.ds14751984.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>survivor group</md:comment>
+<md:caption>Spec No [#] (survivor group)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" format="##0.00" id="col65.ds14751985" source="data" type="numeric">
+<md:parameter id="col65.ds14751985.param90270">
+<md:name>Foraminifera, benthic low oxygen group</md:name>
+<md:shortName>Foram benth low-O</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="12" fragment="1" id="col65.ds14751985.param90270.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col65.ds14751985.param90270.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col65.ds14751985.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:comment>LOW-O TOLERANT Gp</md:comment>
+<md:caption>Foram benth low-O [#/g] (LOW-O TOLERANT Gp)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" format="##0.00" id="col66.ds14751986" source="data" type="numeric">
+<md:parameter id="col66.ds14751986.param1910">
+<md:name>Radiolarians</md:name>
+<md:shortName>Rad</md:shortName>
+<md:unit>#/g</md:unit>
+<md:term endOffset="12" fragment="1" id="col66.ds14751986.param1910.term1746455" semanticURI="urn:pangaea:itis.gov:itis_tsn:46088:vern_id:2703" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>radiolarians</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col66.ds14751986.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Rad [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" format="#0.00" id="col67.ds14751987" source="data" type="numeric">
+<md:parameter id="col67.ds14751987.param136505">
+<md:name>Ostracoda valves per unit mass</md:name>
+<md:shortName>Ostrac valves/sed</md:shortName>
+<md:unit>#/g</md:unit>
+</md:parameter>
+<md:PI id="col67.ds14751987.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Ostrac valves/sed [#/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" format="##0.0" id="col68.ds14751988" source="data" type="numeric">
+<md:parameter id="col68.ds14751988.param106110">
+<md:name>Accumulation rate, benthic foraminifera extinction group by number</md:name>
+<md:shortName>Acc rate benth foram ext</md:shortName>
+<md:unit>#/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col68.ds14751988.param106110.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="66" fragment="2" id="col68.ds14751988.param106110.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="60" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col68.ds14751988.pi27905">
+<md:lastName>Hayward</md:lastName>
+<md:firstName>Bruce William</md:firstName>
+<md:eMail>b.hayward@geomarine.org.nz</md:eMail>
+<md:orcid>0000-0003-1302-7686</md:orcid>
+</md:PI>
+<md:caption>Acc rate benth foram ext [#/cm**2/ka]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term71511" type="fromDatabase">Deep-sea benthic foraminifera</md:keyword>
+<md:keyword id="keywords.term51325" type="fromDatabase">extinction</md:keyword>
+<md:keyword id="keywords.term71512" type="fromDatabase">mid-Pleistocene climate transition</md:keyword>
+<md:techKeyword type="autoGenerated">author27905</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27906</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27907</md:techKeyword>
+<md:techKeyword type="autoGenerated">author32218</md:techKeyword>
+<md:techKeyword type="autoGenerated">author40521</md:techKeyword>
+<md:techKeyword type="autoGenerated">author569</md:techKeyword>
+<md:techKeyword type="autoGenerated">author92309</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10578</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383443</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89560</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method2000</md:techKeyword>
+<md:techKeyword type="autoGenerated">param105595</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106110</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106120</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106124</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106138</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106146</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106147</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106158</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106159</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106161</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106162</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106164</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106238</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106257</md:techKeyword>
+<md:techKeyword type="autoGenerated">param118</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119</md:techKeyword>
+<md:techKeyword type="autoGenerated">param136505</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15436</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1555</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15963</md:techKeyword>
+<md:techKeyword type="autoGenerated">param190920</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1910</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28808</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31915</md:techKeyword>
+<md:techKeyword type="autoGenerated">param392</md:techKeyword>
+<md:techKeyword type="autoGenerated">param399</md:techKeyword>
+<md:techKeyword type="autoGenerated">param507211</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514060</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514865</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514866</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514867</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514870</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514963</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515009</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515141</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515159</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515280</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7361</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param810</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90269</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90270</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92629</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92630</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92633</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92634</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92635</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92655</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92659</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92660</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92661</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92664</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92665</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92670</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92673</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92685</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92691</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92692</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92693</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92695</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92697</md:techKeyword>
+<md:techKeyword type="autoGenerated">param99565</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi27905</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref115627</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045523</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045647</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045739</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045815</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045930</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046004</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046007</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046008</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046265</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046418</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046508</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046651</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046653</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046655</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046656</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046657</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046664</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046668</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046669</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046670</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046671</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046674</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046679</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046681</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046817</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047000</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047012</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047062</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047067</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047068</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047069</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047070</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047118</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048143</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048306</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048568</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048573</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074076</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1746455</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1755587</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663481</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38564</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44028</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49384</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51325</md:techKeyword>
+<md:techKeyword type="autoGenerated">term71511</md:techKeyword>
+<md:techKeyword type="autoGenerated">term71512</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:14:34Z"/>
+<md:entry key="lastModified" value="2022-10-19T07:32:07"/>
+<md:entry key="filename" value="App28_177-1088B_ext_gp"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-11-16T18:11:59"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

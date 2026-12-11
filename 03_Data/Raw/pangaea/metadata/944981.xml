@@ -1,0 +1,309 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset944981">
+<md:author id="dataset.author69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:author>
+<md:author id="dataset.author36925">
+<md:lastName>McCulloch</md:lastName>
+<md:firstName>Malcolm T</md:firstName>
+<md:eMail>Malcolm.McCulloch@uwa.edu.au</md:eMail>
+<md:orcid>0000-0003-1538-1558</md:orcid>
+</md:author>
+<md:year>2022</md:year>
+<md:title>High-resolution Porites coral trace element record of core HI03-1 from the High Island</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.944981</md:URI>
+<md:dateTime>2022-06-02T13:58:04</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.944992</md:parentURI>
+</md:citation>
+<md:abstract>Trace element (Sr/Ca, Ba/Ca and U/Ca) high-resolution (~weekly) records from a Porites coral core from the Great Barrier Reef.</md:abstract>
+<md:reference dataciteRelType="References" group="210" id="ref113172" relationType="Related to" relationTypeId="12">
+<md:author id="ref113172.author69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:author>
+<md:author id="ref113172.author36925">
+<md:lastName>McCulloch</md:lastName>
+<md:firstName>Malcolm T</md:firstName>
+<md:eMail>Malcolm.McCulloch@uwa.edu.au</md:eMail>
+<md:orcid>0000-0003-1538-1558</md:orcid>
+</md:author>
+<md:year>2022</md:year>
+<md:title>Impact of European settlement and land use changes on Great Barrier Reef river catchments reconstructed from long-term coral Ba/Ca records</md:title>
+<md:type id="ref113172.reftype1">journal article</md:type>
+<md:source id="ref113172.journal14514" relatedTermIds="33964" type="journal">Science of the Total Environment</md:source>
+<md:volume>830</md:volume>
+<md:URI>https://doi.org/10.1016/j.scitotenv.2022.154461</md:URI>
+<md:pages>154461</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>146.0</md:westBoundLongitude>
+<md:eastBoundLongitude>146.0</md:eastBoundLongitude>
+<md:southBoundLatitude>-17.17</md:southBoundLatitude>
+<md:northBoundLatitude>-17.17</md:northBoundLatitude>
+<md:meanLongitude>146.0</md:meanLongitude>
+<md:meanLatitude>-17.17</md:meanLatitude>
+</md:geographic>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:award id="award1369">
+<md:funder id="award1369.funder20758" semanticURI="doi:10.13039/501100000923">
+<md:name>Australian Research Council</md:name>
+<md:optionalName>ARC</md:optionalName>
+<md:URI>https://www.arc.gov.au/</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100000923</md:crossrefFunderId>
+</md:funder>
+<md:number>CE140100020</md:number>
+<md:title>ARC Centre of Excellence for Coral Reef Studies</md:title>
+<md:URI>https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/CE140100020</md:URI>
+</md:award>
+<md:award id="award1368">
+<md:funder id="award1368.funder20758" semanticURI="doi:10.13039/501100000923">
+<md:name>Australian Research Council</md:name>
+<md:optionalName>ARC</md:optionalName>
+<md:URI>https://www.arc.gov.au/</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100000923</md:crossrefFunderId>
+</md:funder>
+<md:number>LF120100049</md:number>
+<md:title>Laureate Fellowship awarded to Professor Malcolm McCulloch</md:title>
+</md:award>
+<md:event displayTypeName="Event" id="event3008511" typeName="Generic Event">
+<md:label>HI03-1</md:label>
+<md:optionalLabel>High Island</md:optionalLabel>
+<md:latitude>-17.17</md:latitude>
+<md:longitude>146.0</md:longitude>
+<md:location id="event3008511.loc1.term28627">
+<md:name>Great Barrier Reef, Australia</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Great_Barrier_Reef</md:URI>
+</md:location>
+<md:method id="event3008511.method14638">
+<md:name>Underwater drill</md:name>
+<md:optionalName>UWD</md:optionalName>
+</md:method>
+<md:comment>Campaign: ANU2004; Date/time: 38339; Elevation: unknown; Species: Porites sp</md:comment>
+</md:event>
+<md:size unit="data points">31700</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="5" col="0" format="##0.000000" id="col0.ds14596623" source="geocode" type="numeric">
+<md:parameter id="col0.ds14596623.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col0.ds14596623.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col0.ds14596623.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col0.ds14596623.pi69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:PI>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="####0.000" id="col1.ds14596624" source="data" type="numeric">
+<md:parameter id="col1.ds14596624.param2936">
+<md:name>Age</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>a AD/CE</md:unit>
+<md:term endOffset="3" fragment="1" id="col1.ds14596624.param2936.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds14596624.param2936.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds14596624.pi69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:PI>
+<md:caption>Age [a AD/CE]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00000" id="col2.ds14596625" source="data" type="numeric">
+<md:parameter id="col2.ds14596625.param512456">
+<md:name>Porites spp., Strontium-86/Calcium-43</md:name>
+<md:shortName>Porites spp. 86Sr/43Ca</md:shortName>
+<md:unit>mmol/mol</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds14596625.param512456.term2775731" semanticURI="urn:lsid:marinespecies.org:taxname:759894" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neoporites</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=759894</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col2.ds14596625.param512456.term40739" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds14596625.method12704">
+<md:name>Laser ablation, ICP-MS</md:name>
+</md:method>
+<md:PI id="col2.ds14596625.pi69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:PI>
+<md:caption>Porites spp. 86Sr/43Ca [mmol/mol]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00000" id="col3.ds14596626" source="data" type="numeric">
+<md:parameter id="col3.ds14596626.param512457">
+<md:name>Porites spp., Barium-137/Calcium-43</md:name>
+<md:shortName>Porites spp. 137Ba/43Ca</md:shortName>
+<md:unit>µmol/mol</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds14596626.param512457.term2775731" semanticURI="urn:lsid:marinespecies.org:taxname:759894" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neoporites</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=759894</md:URI>
+</md:term>
+<md:term endOffset="24" fragment="3" id="col3.ds14596626.param512457.term49335" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium-137</md:name>
+<md:optionalName>137Ba</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds14596626.method12704">
+<md:name>Laser ablation, ICP-MS</md:name>
+</md:method>
+<md:PI id="col3.ds14596626.pi69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:PI>
+<md:caption>Porites spp. 137Ba/43Ca [µmol/mol]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00000" id="col4.ds14596627" source="data" type="numeric">
+<md:parameter id="col4.ds14596627.param512458">
+<md:name>Porites spp., Barium-138/Calcium-43</md:name>
+<md:shortName>Porites spp. 138Ba/43Ca</md:shortName>
+<md:unit>µmol/mol</md:unit>
+<md:term endOffset="7" fragment="2" id="col4.ds14596627.param512458.term2775731" semanticURI="urn:lsid:marinespecies.org:taxname:759894" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neoporites</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=759894</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14596627.method12704">
+<md:name>Laser ablation, ICP-MS</md:name>
+</md:method>
+<md:PI id="col4.ds14596627.pi69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:PI>
+<md:caption>Porites spp. 138Ba/43Ca [µmol/mol]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00000" id="col5.ds14596628" source="data" type="numeric">
+<md:parameter id="col5.ds14596628.param512459">
+<md:name>Porites spp., Uranium-238/Calcium-43</md:name>
+<md:shortName>Porites spp. 238U/43Ca</md:shortName>
+<md:unit>µmol/mol</md:unit>
+<md:term endOffset="7" fragment="1" id="col5.ds14596628.param512459.term2775731" semanticURI="urn:lsid:marinespecies.org:taxname:759894" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neoporites</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=759894</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="3" id="col5.ds14596628.param512459.term40744" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds14596628.method12704">
+<md:name>Laser ablation, ICP-MS</md:name>
+</md:method>
+<md:PI id="col5.ds14596628.pi69328">
+<md:lastName>D'Olivo</md:lastName>
+<md:firstName>Juan Pablo</md:firstName>
+<md:eMail>dolivo@cmarl.unam.mx</md:eMail>
+<md:orcid>0000-0002-3291-7484</md:orcid>
+</md:PI>
+<md:caption>Porites spp. 238U/43Ca [µmol/mol]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+<md:processingLevel id="proclevel40">
+<md:label>ProcLevel3</md:label>
+<md:name>PANGAEA data processing level 3</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Processing_levels#PANGAEA_data_processing_level_3</md:URI>
+</md:processingLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term51134" type="fromDatabase">Coral Ba/Ca</md:keyword>
+<md:keyword id="keywords.term48361" type="fromDatabase">Great Barrier Reef</md:keyword>
+<md:keyword id="keywords.term48666" type="fromDatabase">Porites</md:keyword>
+<md:keyword id="keywords.term68052" type="fromDatabase">Terrestrial input</md:keyword>
+<md:techKeyword type="autoGenerated">author36925</md:techKeyword>
+<md:techKeyword type="autoGenerated">author69328</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1368</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1369</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3008511</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20758</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal14514</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method12704</md:techKeyword>
+<md:techKeyword type="autoGenerated">method14638</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2936</md:techKeyword>
+<md:techKeyword type="autoGenerated">param512456</md:techKeyword>
+<md:techKeyword type="autoGenerated">param512457</md:techKeyword>
+<md:techKeyword type="autoGenerated">param512458</md:techKeyword>
+<md:techKeyword type="autoGenerated">param512459</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi69328</md:techKeyword>
+<md:techKeyword type="autoGenerated">proclevel40</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref113172</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2775731</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28627</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40739</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48361</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48666</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49335</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51134</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68052</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T17:26:34Z"/>
+<md:entry key="lastModified" value="2022-06-03T07:02:58"/>
+<md:entry key="filename" value="HI03-1_BaCa"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-07-02T05:12:51"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,218 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset682039">
+<md:author id="dataset.author275">
+<md:lastName>Ciesielski</md:lastName>
+<md:firstName>Paul F</md:firstName>
+</md:author>
+<md:author id="dataset.author26531">
+<md:lastName>Bjorklund</md:lastName>
+<md:firstName>Kjell R</md:firstName>
+<md:eMail>k.r.bjorklund@nhm.uio.no</md:eMail>
+</md:author>
+<md:year>1995</md:year>
+<md:title>(Table 1) Distribution of Cycladophora davisiana davisiana and isotope stage determination in upper Pliocene and Pleistocene sediments of ODP Hole 105-646B in the Labrador Sea</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.682039</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.682041</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref28476" relationType="Related to" relationTypeId="12">
+<md:author id="ref28476.author275">
+<md:lastName>Ciesielski</md:lastName>
+<md:firstName>Paul F</md:firstName>
+</md:author>
+<md:author id="ref28476.author26531">
+<md:lastName>Bjorklund</md:lastName>
+<md:firstName>Kjell R</md:firstName>
+<md:eMail>k.r.bjorklund@nhm.uio.no</md:eMail>
+</md:author>
+<md:year>1995</md:year>
+<md:title>Ecology, morphology, stratigraphy, and the paleoceanographic significance of Cycladophora davisiana davisiana. Part II: Stratigraphy in the North Atlantic (DSDP Site 609) and Labrador Sea (ODP Site 646B)</md:title>
+<md:type id="ref28476.reftype1">journal article</md:type>
+<md:source id="ref28476.journal10825" relatedTermIds="34030" type="journal">Marine Micropaleontology</md:source>
+<md:volume>25(1)</md:volume>
+<md:URI>https://doi.org/10.1016/0377-8398(94)00027-K</md:URI>
+<md:pages>67-86</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-48.3691</md:westBoundLongitude>
+<md:eastBoundLongitude>-48.3691</md:eastBoundLongitude>
+<md:southBoundLatitude>58.2093</md:southBoundLatitude>
+<md:northBoundLatitude>58.2093</md:northBoundLatitude>
+<md:meanLongitude>-48.3691</md:meanLongitude>
+<md:meanLatitude>58.2093</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1985-10-04T08:45:00</md:minDateTime>
+<md:maxDateTime>1985-10-13T21:01:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-3459.0</md:min>
+<md:max>-3459.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13300" typeName="Generic Event">
+<md:label>105-646B</md:label>
+<md:latitude>58.2093</md:latitude>
+<md:longitude>-48.3691</md:longitude>
+<md:location id="event13300.loc1.term21123">
+<md:name>Labrador Sea</md:name>
+</md:location>
+<md:elevation>-3459.0</md:elevation>
+<md:dateTime>1985-10-04T08:45:00</md:dateTime>
+<md:dateTime2>1985-10-13T21:01:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13300.campaign3375416" legacyId="event13300.campaign77" typeName="Generic Campaign">
+<md:label>Leg105</md:label>
+<md:dateTime>1985-08-23T00:00:00</md:dateTime>
+<md:dateTime2>1985-10-27T00:00:00</md:dateTime2>
+<md:basis id="event13300.campaign3375416.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Srivastava, Surat P</md:responsible>
+<md:responsible>Arthur, Michael A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.105.1987</md:attribute>
+</md:campaign>
+<md:basis id="event13300.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13300.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13300.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">766.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">404.25 m</md:attribute>
+<md:comment>80 cores; 766.2 m cored; 0 m drilled; 52.8 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">87</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>ages follwo Srivastava et al. (1987) and Aksu et al. (1989)</md:comment>
+<md:matrixColumn behaviour="5" col="0" format="###0" id="col0.ds1347742" source="geocode" type="numeric">
+<md:parameter id="col0.ds1347742.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col0.ds1347742.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col0.ds1347742.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds10261663" source="data" type="string">
+<md:parameter id="col1.ds10261663.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds10261663.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds10261663.pi275">
+<md:lastName>Ciesielski</md:lastName>
+<md:firstName>Paul F</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="####0.00" id="col2.ds10261664" source="data" type="numeric">
+<md:parameter id="col2.ds10261664.param57796">
+<md:name>Cycladophora davisiana davisiana</md:name>
+<md:shortName>C. davisiana davisiana</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col2.ds10261664.param57796.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds10261664.method748">
+<md:name>Counting &gt;45 µm fraction</md:name>
+</md:method>
+<md:PI id="col2.ds10261664.pi275">
+<md:lastName>Ciesielski</md:lastName>
+<md:firstName>Paul F</md:firstName>
+</md:PI>
+<md:caption>C. davisiana davisiana [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0.00" id="col3.ds10261665" source="data" type="numeric">
+<md:parameter id="col3.ds10261665.param145964">
+<md:name>Marine isotopic stage</md:name>
+<md:shortName>MIS</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds10261665.pi275">
+<md:lastName>Ciesielski</md:lastName>
+<md:firstName>Paul F</md:firstName>
+</md:PI>
+<md:caption>MIS</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author26531</md:techKeyword>
+<md:techKeyword type="autoGenerated">author275</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375416</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign77</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13300</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal10825</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method748</md:techKeyword>
+<md:techKeyword type="autoGenerated">param145964</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57796</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi275</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref28476</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21123</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:03:13Z"/>
+<md:entry key="lastModified" value="2015-11-25T21:01:27"/>
+<md:entry key="filename" value="105-646B_cycladophora"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-03-12T02:13:55"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

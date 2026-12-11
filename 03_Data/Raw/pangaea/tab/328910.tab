@@ -1,0 +1,62 @@
+/* DATA DESCRIPTION:
+Citation:	Kaiser, Jérôme; Lamy, Frank; Hebbeln, Dierk (2005): (Table 1) Age-Depth relation for ODP Site 202-1233 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.328910, 
+	In supplement to: Kaiser, J et al. (2005): A 70-kyr sea surface temperature record off southern Chile (Ocean Drilling Programm Site 1233). Paleoceanography, 20(4), PA4009, https://doi.org/10.1029/2005PA001146
+Related to:	Lamy, Frank; Kaiser, Jérôme; Ninnemann, Ulysses S; Hebbeln, Dierk; Arz, Helge Wolfgang; Stoner, Joseph S (2004): Antarctic timing of surface water changes off Chile and Patagonian ice-sheet response. Science, 304(5679), 1959-1962, https://doi.org/10.1126/science.1097863
+	Lund, Steven P; Stoner, Joseph S; Lamy, Frank (2006): Late Quaternary Paleomagnetic Secular Variation and Chronostratigraphy from ODP Sites 1233 and 1234. In: Tiedemann, R, Mix, AC, Richter, C, and Ruddiman, WF (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program), 202, 1-22, https://doi.org/10.2973/odp.proc.sr.202.208.2006
+Project(s):	Center for Marine Environmental Sciences (MARUM) (URI: https://www.marum.de/en/)
+	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	LATITUDE: -41.000080 * LONGITUDE: -74.449860
+	DATE/TIME START: 2002-04-12T00:00:00 * DATE/TIME END: 2002-04-12T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.00 m * MAXIMUM DEPTH, sediment/rock: 133.75 m
+Event(s):	202-1233 * LATITUDE: -41.000080 * LONGITUDE: -74.449860 * DATE/TIME: 2002-04-12T00:00:00 * ELEVATION: -838.0 m * PENETRATION: 451.6 m * RECOVERY: 422.2 m * LOCATION: South-East Pacific * CAMPAIGN: Leg202 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: cores; 411 m cored; 40.6 m drilled; 102.7 % recovery
+Comment:	depht, sediment = mcd, meters composit depht / Dating Method: * Correlation to the 14C AMS dated core GeoB 3313-1 from the same location (Lamy et al., 2001, doi:10.1016/S0012-821X(00)00381-2) using the magnetic susceptibility and Ca relative concentration records.
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Age, dated [ka] (Age dated) * PI: Kaiser, Jérôme (https://orcid.org/0000-0002-0290-9088, jerome.kaiser@io-warnemuende.de) * METHOD/DEVICE: Age, 14C AMS (URI: https://doi.org/10.1146/annurev.ns.30.120180.002253)
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Kaiser, Jérôme (https://orcid.org/0000-0002-0290-9088, jerome.kaiser@io-warnemuende.de) * METHOD/DEVICE: Calculated
+	Age, dated [ka] (Age dated) * PI: Kaiser, Jérôme (https://orcid.org/0000-0002-0290-9088, jerome.kaiser@io-warnemuende.de) * METHOD/DEVICE: Age, 14C milieu/reservoir corrected (-400 yr)
+	Method comment (Method comm) * PI: Kaiser, Jérôme (https://orcid.org/0000-0002-0290-9088, jerome.kaiser@io-warnemuende.de)
+	Reference/source (Reference) * PI: Kaiser, Jérôme (https://orcid.org/0000-0002-0290-9088, jerome.kaiser@io-warnemuende.de)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	154 data points
+*/
+Depth sed [m]	Age dated [ka] (Age, 14C AMS)	Age dated std dev [±] (Calculated)	Age dated [ka] (Age, 14C milieu/reservoir cor...)	Method comm	Reference
+0.00			-0.05	Assumption 0 mcd = 2000 AD	Kaiser et al., 2005
+0.41			0.16	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+1.45			0.88	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+2.49			1.62	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+3.19			2.05	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+3.75			2.66	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+3.99			3.05	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+4.35			3.58	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+5.28			4.47	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+6.10			5.20	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+7.70			6.09	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+8.42			6.62	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+8.86			6.93	Correlation to core GeoB 3313-1*	Kaiser et al., 2005
+10.55	8.30	0.06	8.78	14C AMS	Lamy et al., 2004
+12.94	9.34	0.08	10.04	14C AMS	Lamy et al., 2004
+17.01	10.80	0.07	12.26	14C AMS	Lamy et al., 2004
+20.22	12.28	0.07	13.62	14C AMS	Lamy et al., 2004
+25.10	14.42	0.11	17.24	14C AMS	Lamy et al., 2004
+29.81	17.07	0.11	19.68	14C AMS	Lamy et al., 2004
+33.51	18.52	0.13	21.48	14C AMS	Lamy et al., 2004
+36.56	19.74	0.14	22.51	14C AMS	Lamy et al., 2004
+39.50	21.08	0.15	23.86	14C AMS	Lamy et al., 2004
+43.72	22.93	0.23	26.05	14C AMS	Lamy et al., 2004
+47.25	25.28	0.24	28.83	14C AMS	Lamy et al., 2004
+49.11	26.10	0.29	29.51	14C AMS	Lamy et al., 2004
+50.72	26.52	0.30	29.78	14C AMS	Lamy et al., 2004
+55.02	29.03	0.39	32.34	14C AMS	Lamy et al., 2004
+59.03	32.19	0.58	36.36	14C AMS	Lamy et al., 2004
+62.50	34.48	0.75	39.05	14C AMS	Lamy et al., 2004
+64.81	35.77	0.79	40.02	14C AMS	Lamy et al., 2004
+67.80			41.00	Paleomagnetic age (Laschamp event)	Lund et al., 2006
+74.62			43.01	SST tuned on Byrd d18O	Kaiser et al., 2005
+81.25			47.31	SST tuned on Byrd d18O	Kaiser et al., 2005
+88.26			51.65	SST tuned on Byrd d18O	Kaiser et al., 2005
+96.66			54.76	SST tuned on Byrd d18O	Kaiser et al., 2005
+101.55			56.95	SST tuned on Byrd d18O	Kaiser et al., 2005
+111.36			59.31	SST tuned on Byrd d18O	Kaiser et al., 2005
+121.17			63.70	SST tuned on Byrd d18O	Kaiser et al., 2005
+129.56			67.84	SST tuned on Byrd d18O	Kaiser et al., 2005
+133.75			69.21	SST tuned on Byrd d18O	Kaiser et al., 2005

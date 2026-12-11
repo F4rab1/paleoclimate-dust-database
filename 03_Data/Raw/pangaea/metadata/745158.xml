@@ -1,0 +1,507 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset745158">
+<md:author id="dataset.author36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:author>
+<md:author id="dataset.author22877">
+<md:lastName>Aksu</md:lastName>
+<md:firstName>Ali E</md:firstName>
+<md:orcid>0000-0002-5338-375X</md:orcid>
+</md:author>
+<md:author id="dataset.author36558">
+<md:lastName>Nielsen</md:lastName>
+<md:firstName>Ole Bjorslev</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>(Table 1) Mineralogy of light fraction at ODP Site 105-645</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.745158</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.745167</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref32443" relationType="Related to" relationTypeId="12">
+<md:author id="ref32443.author36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:author>
+<md:author id="ref32443.author22877">
+<md:lastName>Aksu</md:lastName>
+<md:firstName>Ali E</md:firstName>
+<md:orcid>0000-0002-5338-375X</md:orcid>
+</md:author>
+<md:author id="ref32443.author36558">
+<md:lastName>Nielsen</md:lastName>
+<md:firstName>Ole Bjorslev</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>Provenance and dispersal patterns, Pliocene-Pleistocene section at Site 645, Baffin Bay</md:title>
+<md:type id="ref32443.reftype15">book chapter</md:type>
+<md:source>In: Srivastava, SP; Arthur, M; Clement, B; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>105</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.105.117.1989</md:URI>
+<md:pages>31-52</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-64.6548</md:westBoundLongitude>
+<md:eastBoundLongitude>-64.6548</md:eastBoundLongitude>
+<md:southBoundLatitude>70.45755</md:southBoundLatitude>
+<md:northBoundLatitude>70.45755</md:northBoundLatitude>
+<md:meanLongitude>-64.6548</md:meanLongitude>
+<md:meanLatitude>70.45755</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1985-09-03T00:00:00</md:minDateTime>
+<md:maxDateTime>1985-09-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2018.1</md:min>
+<md:max>-2018.1</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2074620" typeName="Generic Event">
+<md:label>105-645</md:label>
+<md:latitude>70.45755</md:latitude>
+<md:longitude>-64.6548</md:longitude>
+<md:location id="event2074620.loc1.term20910">
+<md:name>Baffin Bay</md:name>
+</md:location>
+<md:elevation>-2018.1</md:elevation>
+<md:dateTime>1985-09-03T00:00:00</md:dateTime>
+<md:dateTime2>1985-09-28T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074620.campaign3375416" legacyId="event2074620.campaign77" typeName="Generic Campaign">
+<md:label>Leg105</md:label>
+<md:name warning="deprecated">Leg105</md:name>
+<md:dateTime>1985-08-23T00:00:00</md:dateTime>
+<md:start warning="deprecated">1985-08-23</md:start>
+<md:dateTime2>1985-10-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1985-10-27</md:end>
+<md:basis id="event2074620.campaign3375416.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Srivastava, Surat P</md:responsible>
+<md:chiefScientist warning="deprecated">Srivastava, Surat P</md:chiefScientist>
+<md:responsible>Arthur, Michael A</md:responsible>
+<md:chiefScientist warning="deprecated">Arthur, Michael A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.105.1987</md:attribute>
+</md:campaign>
+<md:basis id="event2074620.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074620.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">1980 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">850.8 m</md:attribute>
+<md:comment>139 cores; 1276.8 m cored; 0 m drilled; 66.6% recovery</md:comment>
+</md:event>
+<md:size unit="data points">651</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11171611" source="data" type="string">
+<md:parameter id="col0.ds11171611.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11171611.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11171611.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds11171612" source="data" type="string">
+<md:parameter id="col1.ds11171612.param5440">
+<md:name>Lithologic unit/sequence</md:name>
+<md:shortName>Unit</md:shortName>
+<md:term endOffset="24" fragment="1" id="col1.ds11171612.param5440.term37737" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sequence</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds11171612.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Unit</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.0" id="col2.ds11171613" source="data" type="numeric">
+<md:parameter id="col2.ds11171613.param276">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-3337.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col2.ds11171613.param276.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col2.ds11171613.param276.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds11171613.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col2.ds11171613.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Qz [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.0" id="col3.ds11171614" source="data" type="numeric">
+<md:parameter id="col3.ds11171614.param278">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1624.html</md:URI>
+<md:term endOffset="8" fragment="1" id="col3.ds11171614.param278.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+<md:term id="col3.ds11171614.param278.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds11171614.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col3.ds11171614.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Fsp [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds11171615" source="data" type="numeric">
+<md:parameter id="col4.ds11171615.param564671">
+<md:name>Sedimentary rock, fragments</md:name>
+<md:shortName>Sed rock fragm</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="16" fragment="1" id="col4.ds11171615.param564671.term1074247" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002016" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>sedimentary rock</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002016</md:URI>
+</md:term>
+<md:term id="col4.ds11171615.param564671.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11171615.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col4.ds11171615.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Sed rock fragm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds11171616" source="data" type="string">
+<md:parameter id="col5.ds11171616.param45137">
+<md:name>Calcareous fragments</md:name>
+<md:shortName>Calc fragm</md:shortName>
+</md:parameter>
+<md:method id="col5.ds11171616.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col5.ds11171616.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Calc fragm</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0" id="col6.ds11171617" source="data" type="numeric">
+<md:parameter id="col6.ds11171617.param5287">
+<md:name>Volcanic components</md:name>
+<md:shortName>Volcanic</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col6.ds11171617.param5287.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11171617.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col6.ds11171617.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Volcanic [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0" id="col7.ds11171618" source="data" type="numeric">
+<md:parameter id="col7.ds11171618.param114851">
+<md:name>Metamorphic rocks, fragments</md:name>
+<md:shortName>Metam rock fragm</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col7.ds11171618.param114851.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11171618.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col7.ds11171618.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:caption>Metam rock fragm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0" id="col8.ds11171619" source="data" type="numeric">
+<md:parameter id="col8.ds11171619.param4923">
+<md:name>Oxides/hydroxides</md:name>
+<md:shortName>Ox/hydrox</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="2" id="col8.ds11171619.param4923.term1115518" semanticURI="http://purl.obolibrary.org/obo/CHEBI_24651" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>hydroxides</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_24651</md:URI>
+</md:term>
+<md:term id="col8.ds11171619.param4923.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11171619.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col8.ds11171619.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:comment>iron oxides, except where marked # to indicate significant glauconite</md:comment>
+<md:caption>Ox/hydrox [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.0" id="col9.ds11171620" source="data" type="numeric">
+<md:parameter id="col9.ds11171620.param1865">
+<md:name>Heavy minerals</md:name>
+<md:shortName>HM</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="5" fragment="1" id="col9.ds11171620.param1865.term2663914" semanticURI="urn:pangaea:obo:pato:syn:0_0000582" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>heavy</md:name>
+</md:term>
+<md:term id="col9.ds11171620.param1865.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11171620.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col9.ds11171620.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:comment># = micas predominant in this component</md:comment>
+<md:caption>HM [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0" id="col10.ds11171621" source="data" type="numeric">
+<md:parameter id="col10.ds11171621.param79437">
+<md:name>Quartz, surface texture</md:name>
+<md:shortName>Qz texture</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col10.ds11171621.param79437.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col10.ds11171621.param79437.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11171621.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col10.ds11171621.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:comment>grains with abraded overgrowth</md:comment>
+<md:caption>Qz texture [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0" id="col11.ds11171622" source="data" type="numeric">
+<md:parameter id="col11.ds11171622.param6395">
+<md:name>Quartz, rounded</md:name>
+<md:shortName>Qz round</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col11.ds11171622.param6395.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col11.ds11171622.param6395.term2662995" semanticURI="urn:pangaea:obo:pato:syn:1_0000411" startOffset="8" terminologyId="14" terminologyLabel="PATO">
+<md:name>rounded</md:name>
+</md:term>
+<md:term id="col11.ds11171622.param6395.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11171622.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col11.ds11171622.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:comment>roundness, p, in excess of 4 (round and very round on Folk's scale, 1955)</md:comment>
+<md:caption>Qz round [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0" id="col12.ds11171623" source="data" type="numeric">
+<md:parameter id="col12.ds11171623.param6394">
+<md:name>Quartz, angular</md:name>
+<md:shortName>Qz ang</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col12.ds11171623.param6394.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col12.ds11171623.param6394.term1073554" semanticURI="urn:obo:pato:term:0001977" startOffset="8" terminologyId="14" terminologyLabel="PATO">
+<md:name>angular</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001977</md:URI>
+</md:term>
+<md:term id="col12.ds11171623.param6394.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11171623.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col12.ds11171623.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:comment>grains with roundness, p, less than 4 (very angular, angular, subangular, and subround grains on Folk's scale, 1955)</md:comment>
+<md:caption>Qz ang [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0" id="col13.ds11171624" source="data" type="numeric">
+<md:parameter id="col13.ds11171624.param90282">
+<md:name>Quartz, fractionated</md:name>
+<md:shortName>Qz frac</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col13.ds11171624.param90282.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col13.ds11171624.param90282.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11171624.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col13.ds11171624.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:comment>with igneous or coarsely crystalline metamorphic clasts</md:comment>
+<md:caption>Qz frac [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds11171625" source="data" type="numeric">
+<md:parameter id="col14.ds11171625.param2194">
+<md:name>Dolomite</md:name>
+<md:shortName>Dol</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1304.html</md:URI>
+<md:term endOffset="8" fragment="1" id="col14.ds11171625.param2194.term41317" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>dolomite</md:name>
+<md:URI>https://www.mindat.org/min-1304.html</md:URI>
+</md:term>
+<md:term id="col14.ds11171625.param2194.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11171625.method5306">
+<md:name>Counting 63-2000 µm fraction</md:name>
+</md:method>
+<md:PI id="col14.ds11171625.pi36557">
+<md:lastName>Hiscott</md:lastName>
+<md:firstName>Richard N</md:firstName>
+</md:PI>
+<md:comment>dolomite + calcite</md:comment>
+<md:caption>Dol [%]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22877</md:techKeyword>
+<md:techKeyword type="autoGenerated">author36557</md:techKeyword>
+<md:techKeyword type="autoGenerated">author36558</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375416</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign77</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074620</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10895</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5306</md:techKeyword>
+<md:techKeyword type="autoGenerated">param114851</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1865</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2194</md:techKeyword>
+<md:techKeyword type="autoGenerated">param276</md:techKeyword>
+<md:techKeyword type="autoGenerated">param278</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45137</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4923</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5287</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5440</md:techKeyword>
+<md:techKeyword type="autoGenerated">param564671</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6394</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6395</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79437</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90282</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi36557</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref32443</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073554</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074247</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1115518</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20910</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2662995</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663914</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37737</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41317</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-06-19T08:07:41Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:31"/>
+<md:entry key="filename" value="105-645_light_fraction"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-10-11T01:09:50"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

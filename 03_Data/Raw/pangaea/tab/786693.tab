@@ -1,0 +1,30 @@
+/* DATA DESCRIPTION:
+Citation:	Étourneau, Johan; Schneider, Ralph R; Blanz, Thomas; Martinez, Philippe (2010): (Appendix 2) UK'37 index and sea surface temperature reconstruction of ODP Site 130-806 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.786693, 
+	In supplement to: Étourneau, J et al. (2010): Intensification of the Walker and Hadley atmospheric circulations during the Pliocene-Pleistocene climate transition. Earth and Planetary Science Letters, 297(1-2), 103-110, https://doi.org/10.1016/j.epsl.2010.06.010
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	MEDIAN LATITUDE: 0.318750 * MEDIAN LONGITUDE: 159.361000 * SOUTH-BOUND LATITUDE: 0.318500 * WEST-BOUND LONGITUDE: 159.361000 * NORTH-BOUND LATITUDE: 0.319000 * EAST-BOUND LONGITUDE: 159.361000
+	DATE/TIME START: 1990-02-17T20:45:00 * DATE/TIME END: 1990-02-23T01:30:00
+	MINIMUM DEPTH, sediment/rock: 14.94 m * MAXIMUM DEPTH, sediment/rock: 68.78 m
+Event(s):	130-806A * LATITUDE: 0.319000 * LONGITUDE: 159.361000 * DATE/TIME START: 1990-02-17T20:45:00 * DATE/TIME END: 1990-02-18T21:00:00 * ELEVATION: -2520.7 m * PENETRATION: 83.7 m * RECOVERY: 85.95 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg130 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 9 cores; 83.7 m cored; 0 m drilled; 102.7 % recovery
+	130-806B * LATITUDE: 0.318500 * LONGITUDE: 159.361000 * DATE/TIME START: 1990-02-18T21:00:00 * DATE/TIME END: 1990-02-23T01:30:00 * ELEVATION: -2519.9 m * PENETRATION: 743.1 m * RECOVERY: 666.36 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg130 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 78 cores; 743.1 m cored; 0 m drilled; 89.7 % recovery
+Comment:	DEPTH, sediment [m] is given in mbsf.
+Parameter(s):	Event label (Event)
+	Sample code/label (Sample label) * PI: Étourneau, Johan (johan.etourneau@u-bordeaux.fr) * METHOD/DEVICE: DSDP/ODP/IODP sample designation (URI: hdl:10013/epic.27914.d001)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Depth, composite [mcd] (Depth comp) * PI: Étourneau, Johan (johan.etourneau@u-bordeaux.fr) * METHOD/DEVICE: Intercore correlation
+	AGE [ka BP] (Age) * GEOCODE
+	Alkenone, unsaturation index UK'37 (UK'37) * PI: Étourneau, Johan (johan.etourneau@u-bordeaux.fr)
+	Sea surface temperature, annual mean [°C] (SST (1-12)) * PI: Étourneau, Johan (johan.etourneau@u-bordeaux.fr) * METHOD/DEVICE: Calculated from UK'37 (Müller et al, 1998) (URI: https://doi.org/10.1016/S0016-7037(98)00097-0)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	36 data points
+*/
+Event	Sample label	Depth sed [m]	Depth comp [mcd]	Age [ka BP]	UK'37	SST (1-12) [°C]
+130-806A	130-806A-2H-5,124-126	14.94	14.94	736.15	0.986	29.09
+130-806A	130-806A-3H-3,23-25	20.43	20.43	981.85	0.984	29.00
+130-806A	130-806A-3H-6,103-105	25.73	25.73	1218.30	0.986	29.09
+130-806A	130-806A-4H-4,117-119	32.37	32.37	1515.50	0.984	29.00
+130-806A	130-806A-5H-2,134-136	39.04	39.04	1761.50	0.975	28.61
+130-806A	130-806A-6H-6,94-96	54.14	54.14	2500.60	0.992	29.35
+130-806B	130-806B-6H-5,78-80	51.28	51.28	2404.00	0.990	29.26
+130-806B	130-806B-7H-4,118-120	59.68	59.68	2690.10	0.993	29.39
+130-806B	130-806B-8H-4,78-80	68.78	68.78	2995.50	0.981	28.87

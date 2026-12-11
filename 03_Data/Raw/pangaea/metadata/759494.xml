@@ -1,0 +1,960 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset759494">
+<md:author id="dataset.author32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:author>
+<md:author id="dataset.author20375">
+<md:lastName>Frey</md:lastName>
+<md:firstName>Frederick A</md:firstName>
+<md:orcid>0000-0002-5403-5677</md:orcid>
+</md:author>
+<md:year>1991</md:year>
+<md:title>(Table 3) Sr, Pb, and Nd isotopic compositions in ODP Leg 121 samples</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.759494</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.759538</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref33916" relationType="Related to" relationTypeId="12">
+<md:author id="ref33916.author32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:author>
+<md:author id="ref33916.author20375">
+<md:lastName>Frey</md:lastName>
+<md:firstName>Frederick A</md:firstName>
+<md:orcid>0000-0002-5403-5677</md:orcid>
+</md:author>
+<md:year>1991</md:year>
+<md:title>Isotope geochemistry of Ninetyeast Ridge basement basalts: Sr, Nd, and Pb evidence for involvement of the Kerguelen Hot Spot</md:title>
+<md:type id="ref33916.reftype15">book chapter</md:type>
+<md:source>In: Weissel, J; Peirce, J; Taylor, E; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>121</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.121.170.1991</md:URI>
+<md:pages>591-610</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>87.5974</md:westBoundLongitude>
+<md:eastBoundLongitude>90.3612</md:eastBoundLongitude>
+<md:southBoundLatitude>-27.355</md:southBoundLatitude>
+<md:northBoundLatitude>5.3842</md:northBoundLatitude>
+<md:meanLongitude>88.43425</md:meanLongitude>
+<md:meanLatitude>-16.58695</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1988-05-26T00:00:00</md:minDateTime>
+<md:maxDateTime>1988-06-24T13:30:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2935.0</md:min>
+<md:max>-1524.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13551" typeName="Generic Event">
+<md:label>121-756C</md:label>
+<md:latitude>-27.354</md:latitude>
+<md:longitude>87.5982</md:longitude>
+<md:location id="event13551.loc1.term20827">
+<md:name>South Indian Ridge, South Indian Ocean</md:name>
+</md:location>
+<md:elevation>-1527.0</md:elevation>
+<md:dateTime>1988-05-26T00:00:00</md:dateTime>
+<md:dateTime2>1988-05-27T18:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13551.campaign3397810" legacyId="event13551.campaign93" typeName="Generic Campaign">
+<md:label>Leg121</md:label>
+<md:dateTime>1988-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1988-06-28T00:00:00</md:dateTime2>
+<md:basis id="event13551.campaign3397810.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Weissel, Jeffrey K</md:responsible>
+<md:responsible>Peirce, John W</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.121.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13551.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13551.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13551.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">159 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">61.81 m</md:attribute>
+<md:comment>11 core; 76.6 m cored; 0 m drilled; 80.7 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13552" typeName="Generic Event">
+<md:label>121-756D</md:label>
+<md:latitude>-27.355</md:latitude>
+<md:longitude>87.5974</md:longitude>
+<md:location id="event13552.loc1.term20827">
+<md:name>South Indian Ridge, South Indian Ocean</md:name>
+</md:location>
+<md:elevation>-1524.0</md:elevation>
+<md:dateTime>1988-05-27T18:45:00</md:dateTime>
+<md:dateTime2>1988-05-29T10:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13552.campaign3397810" legacyId="event13552.campaign93" typeName="Generic Campaign">
+<md:label>Leg121</md:label>
+<md:dateTime>1988-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1988-06-28T00:00:00</md:dateTime2>
+<md:basis id="event13552.campaign3397810.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Weissel, Jeffrey K</md:responsible>
+<md:responsible>Peirce, John W</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.121.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13552.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13552.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13552.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">221 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">46.04 m</md:attribute>
+<md:comment>11 core; 101.2 m cored; 0 m drilled; 45.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13555" typeName="Generic Event">
+<md:label>121-757C</md:label>
+<md:latitude>-17.023</md:latitude>
+<md:longitude>88.1802</md:longitude>
+<md:location id="event13555.loc1.term20827">
+<md:name>South Indian Ridge, South Indian Ocean</md:name>
+</md:location>
+<md:elevation>-1655.0</md:elevation>
+<md:dateTime>1988-06-04T06:15:00</md:dateTime>
+<md:dateTime2>1988-06-05T18:10:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13555.campaign3397810" legacyId="event13555.campaign93" typeName="Generic Campaign">
+<md:label>Leg121</md:label>
+<md:dateTime>1988-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1988-06-28T00:00:00</md:dateTime2>
+<md:basis id="event13555.campaign3397810.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Weissel, Jeffrey K</md:responsible>
+<md:responsible>Peirce, John W</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.121.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13555.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13555.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13555.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">420.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">67.78 m</md:attribute>
+<md:comment>11 core; 106.1 m cored; 0 m drilled; 63.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13556" typeName="Generic Event">
+<md:label>121-758A</md:label>
+<md:latitude>5.3842</md:latitude>
+<md:longitude>90.3612</md:longitude>
+<md:location id="event13556.loc1.term20611">
+<md:name>Indian Ocean</md:name>
+</md:location>
+<md:elevation>-2935.0</md:elevation>
+<md:dateTime>1988-06-15T23:50:00</md:dateTime>
+<md:dateTime2>1988-06-24T13:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13556.campaign3397810" legacyId="event13556.campaign93" typeName="Generic Campaign">
+<md:label>Leg121</md:label>
+<md:dateTime>1988-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1988-06-28T00:00:00</md:dateTime2>
+<md:basis id="event13556.campaign3397810.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Weissel, Jeffrey K</md:responsible>
+<md:responsible>Peirce, John W</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.121.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13556.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13556.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13556.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">676.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">453.83 m</md:attribute>
+<md:comment>73 cores; 676.8 m cored; 0 m drilled; 67.1 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1223</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>For Sr and Nd isotopic composition, the measured ratios are given with the 2sigma m (2 sigma on the mean of the measurement), whereas for Pb, the 2 sigma precision is &lt;0.l % for 2 0 6Pb/204Pb and 207Pb/204Pb and &lt;0.15% for 2 08Pb/204Pb. Measured ratios are normalized to 86Sr/88Sr = 0.1194 for Sr isotopic ratios and to 146Nd/144Nd = 0.7219 for Nd isotopic ratios. For Pb, a mass-fractionation correction factor of 0.13% ± 0.04% per atomic mass unit was applied to all the isotopic ratios, on the basis of 72 analyses of the NBS 981 Pb standard. The "initial" ratios were calculated at 38 Ma for Site 756, 58 Ma for Site 757, and 88 Ma for Site 758 (Peirce, Weissel, et al., 1989, doi:10.2973/odp.proc.ir.121.1989; R. A. Duncan, pers. comm., 1990). "Initial" 87Sr/86Sr ratios were calculated for unleached samples on the basis of their XRF-measured Rb and Sr concentrations. Assuming a comparable 87Rb/86Sr range (0 to 0.467) in the acid-leached samples to that in the unleached samples, the corresponding maximum corrections for 38, 58, and 88 Ma are, respectively, 0.00025, 0.00038, and 0.00058 for the 87Sr/86Sr ratios, which is significant, but will not change the general interpretation of the origin of Ninetyeast Ridge. The correction factors are much smaller for Nd because of the longer half-life of 147Sm in comparison with 87Rb (1.53*10**11 and 7.04*10**10yr).</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1416158" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds11434652" source="data" type="string">
+<md:parameter id="col1.ds11434652.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds11434652.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds11434652.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds11434653" source="data" type="string">
+<md:parameter id="col2.ds11434653.param5440">
+<md:name>Lithologic unit/sequence</md:name>
+<md:shortName>Unit</md:shortName>
+<md:term endOffset="24" fragment="1" id="col2.ds11434653.param5440.term37737" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sequence</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11434653.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Unit</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds11434654" source="data" type="string">
+<md:parameter id="col3.ds11434654.param14029">
+<md:name>Petrography description</md:name>
+<md:shortName>Petrogr descr</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds11434654.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Petrogr descr</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11434655" source="data" type="string">
+<md:parameter id="col4.ds11434655.param55133">
+<md:name>Sample code/label 2</md:name>
+<md:shortName>Sample label 2</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds11434655.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Sample label 2</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds11434656" source="data" type="numeric">
+<md:parameter id="col5.ds11434656.param678">
+<md:name>Rubidium</md:name>
+<md:shortName>Rb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col5.ds11434656.param678.term41045" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rubidium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11434656.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col5.ds11434656.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col5.ds11434656.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds11434656.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Rb [mg/kg] (X-ray fluorescence (XRF))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0" id="col6.ds11434657" source="data" type="numeric">
+<md:parameter id="col6.ds11434657.param81">
+<md:name>Strontium</md:name>
+<md:shortName>Sr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col6.ds11434657.param81.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11434657.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col6.ds11434657.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col6.ds11434657.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds11434657.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Sr [mg/kg] (X-ray fluorescence (XRF))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0000" id="col7.ds11434658" source="data" type="numeric">
+<md:parameter id="col7.ds11434658.param24668">
+<md:name>Rubidium-87/Strontium-86 ratio</md:name>
+<md:shortName>87Rb/86Sr</md:shortName>
+<md:term endOffset="24" fragment="1" id="col7.ds11434658.param24668.term40739" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+<md:term endOffset="30" fragment="2" id="col7.ds11434658.param24668.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="25" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11434658.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>87Rb/86Sr</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00000" id="col8.ds11434659" source="data" type="numeric">
+<md:parameter id="col8.ds11434659.param1666">
+<md:name>Strontium-87/Strontium-86 ratio</md:name>
+<md:shortName>87Sr/86Sr</md:shortName>
+<md:term endOffset="12" fragment="1" id="col8.ds11434659.param1666.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col8.ds11434659.param1666.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="3" id="col8.ds11434659.param1666.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="26" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11434659.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>unleached</md:comment>
+<md:caption>87Sr/86Sr (unleached)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00000" id="col9.ds11434660" source="data" type="numeric">
+<md:parameter id="col9.ds11434660.param6099">
+<md:name>Strontium-87/Strontium-86 ratio, error</md:name>
+<md:shortName>87Sr/86Sr e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="12" fragment="1" id="col9.ds11434660.param6099.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col9.ds11434660.param6099.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11434660.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>unleached, 2 sigma m</md:comment>
+<md:caption>87Sr/86Sr e [±] (unleached, 2 sigma m)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds11434661" source="data" type="numeric">
+<md:parameter id="col10.ds11434661.param91399">
+<md:name>Weight</md:name>
+<md:shortName>Weight</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col10.ds11434661.param91399.term43989" semanticURI="http://qudt.org/1.1/vocab/quantity#Weight" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Weight</md:name>
+<md:URI>http://dbpedia.org/resource/Weight</md:URI>
+</md:term>
+<md:term id="col10.ds11434661.param91399.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds11434661.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>leached, is the difference between the weight of the powder before 6 N HCI acid leaching and that of the remaining powder after acid leaching</md:comment>
+<md:caption>Weight [%] (leached, is the difference be...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00000" id="col11.ds11434662" source="data" type="numeric">
+<md:parameter id="col11.ds11434662.param1666">
+<md:name>Strontium-87/Strontium-86 ratio</md:name>
+<md:shortName>87Sr/86Sr</md:shortName>
+<md:term endOffset="12" fragment="1" id="col11.ds11434662.param1666.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col11.ds11434662.param1666.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="3" id="col11.ds11434662.param1666.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="26" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds11434662.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>leached</md:comment>
+<md:caption>87Sr/86Sr (leached)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00000" id="col12.ds11434663" source="data" type="numeric">
+<md:parameter id="col12.ds11434663.param6099">
+<md:name>Strontium-87/Strontium-86 ratio, error</md:name>
+<md:shortName>87Sr/86Sr e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="12" fragment="1" id="col12.ds11434663.param6099.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col12.ds11434663.param6099.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds11434663.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>leached</md:comment>
+<md:caption>87Sr/86Sr e [±] (leached)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.0" id="col13.ds11434664" source="data" type="numeric">
+<md:parameter id="col13.ds11434664.param688">
+<md:name>Samarium</md:name>
+<md:shortName>Sm</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col13.ds11434664.param688.term38532" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33374" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>samarium</md:name>
+<md:optionalName>Sm</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33374</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11434664.method511">
+<md:name>Instrumental neutron activation analysis (INAA) (Reimann et al., 1998)</md:name>
+</md:method>
+<md:PI id="col13.ds11434664.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Sm [mg/kg] (Instrumental neutron activati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.0" id="col14.ds11434665" source="data" type="numeric">
+<md:parameter id="col14.ds11434665.param687">
+<md:name>Neodymium</md:name>
+<md:shortName>Nd</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col14.ds11434665.param687.term42031" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>neodymium</md:name>
+<md:optionalName>Nd</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds11434665.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Nd [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00000" id="col15.ds11434666" source="data" type="numeric">
+<md:parameter id="col15.ds11434666.param2270">
+<md:name>Neodymium-143/Neodymium-144 ratio</md:name>
+<md:shortName>143Nd/144Nd</md:shortName>
+<md:term endOffset="33" fragment="2" id="col15.ds11434666.param2270.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds11434666.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>143Nd/144Nd</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00000" id="col16.ds11434667" source="data" type="numeric">
+<md:parameter id="col16.ds11434667.param18576">
+<md:name>Neodymium-143/Neodymium-144 ratio, error</md:name>
+<md:shortName>143Nd/144Nd e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="13" fragment="1" id="col16.ds11434667.param18576.term41204" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>neodymium-143</md:name>
+<md:optionalName>143Nd</md:optionalName>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col16.ds11434667.param18576.term41205" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>neodymium-144</md:name>
+<md:optionalName>144Nd</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds11434667.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>143Nd/144Nd e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.0" id="col17.ds11434668" source="data" type="numeric">
+<md:parameter id="col17.ds11434668.param17761">
+<md:name>ε-Neodymium</md:name>
+<md:shortName>ε-Nd</md:shortName>
+</md:parameter>
+<md:PI id="col17.ds11434668.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>ε-Nd</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds11434669" source="data" type="numeric">
+<md:parameter id="col18.ds11434669.param700">
+<md:name>Lead</md:name>
+<md:shortName>Pb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="4" fragment="1" id="col18.ds11434669.param700.term44323" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds11434669.method6323">
+<md:name>Isotope dilution</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_dilution</md:URI>
+</md:method>
+<md:PI id="col18.ds11434669.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Pb [mg/kg] (Isotope dilution)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.00" id="col19.ds11434670" source="data" type="numeric">
+<md:parameter id="col19.ds11434670.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col19.ds11434670.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds11434670.method6323">
+<md:name>Isotope dilution</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_dilution</md:URI>
+</md:method>
+<md:PI id="col19.ds11434670.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>U [mg/kg] (Isotope dilution)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.00" id="col20.ds11434671" source="data" type="numeric">
+<md:parameter id="col20.ds11434671.param1546">
+<md:name>Thorium</md:name>
+<md:shortName>Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col20.ds11434671.param1546.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds11434671.method511">
+<md:name>Instrumental neutron activation analysis (INAA) (Reimann et al., 1998)</md:name>
+</md:method>
+<md:PI id="col20.ds11434671.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Th [mg/kg] (Instrumental neutron activati...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0.000" id="col21.ds11434672" source="data" type="numeric">
+<md:parameter id="col21.ds11434672.param5126">
+<md:name>Lead-206/Lead-204 ratio</md:name>
+<md:shortName>206Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col21.ds11434672.param5126.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds11434672.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>206Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.000" id="col22.ds11434673" source="data" type="numeric">
+<md:parameter id="col22.ds11434673.param24196">
+<md:name>Lead-207/Lead-204 ratio</md:name>
+<md:shortName>207Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col22.ds11434673.param24196.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds11434673.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>207Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.00" id="col23.ds11434674" source="data" type="numeric">
+<md:parameter id="col23.ds11434674.param24198">
+<md:name>Lead-208/Lead-204 ratio</md:name>
+<md:shortName>208Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col23.ds11434674.param24198.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds11434674.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>208Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.00000" id="col24.ds11434675" source="data" type="numeric">
+<md:parameter id="col24.ds11434675.param1666">
+<md:name>Strontium-87/Strontium-86 ratio</md:name>
+<md:shortName>87Sr/86Sr</md:shortName>
+<md:term endOffset="12" fragment="1" id="col24.ds11434675.param1666.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col24.ds11434675.param1666.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="3" id="col24.ds11434675.param1666.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="26" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds11434675.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>initial</md:comment>
+<md:caption>87Sr/86Sr (initial)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0.000" id="col25.ds11434676" source="data" type="numeric">
+<md:parameter id="col25.ds11434676.param5126">
+<md:name>Lead-206/Lead-204 ratio</md:name>
+<md:shortName>206Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col25.ds11434676.param5126.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds11434676.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>initial</md:comment>
+<md:caption>206Pb/204Pb (initial)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0.000" id="col26.ds11434677" source="data" type="numeric">
+<md:parameter id="col26.ds11434677.param24196">
+<md:name>Lead-207/Lead-204 ratio</md:name>
+<md:shortName>207Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col26.ds11434677.param24196.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col26.ds11434677.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>initial</md:comment>
+<md:caption>207Pb/204Pb (initial)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0.00" id="col27.ds11434678" source="data" type="numeric">
+<md:parameter id="col27.ds11434678.param24198">
+<md:name>Lead-208/Lead-204 ratio</md:name>
+<md:shortName>208Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col27.ds11434678.param24198.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col27.ds11434678.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:comment>initial</md:comment>
+<md:caption>208Pb/204Pb (initial)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0.00" id="col28.ds11434679" source="data" type="numeric">
+<md:parameter id="col28.ds11434679.param47528">
+<md:name>Uranium-238/Lead-204 ratio</md:name>
+<md:shortName>238U/204Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col28.ds11434679.param47528.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col28.ds11434679.param47528.term47764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-204</md:name>
+<md:optionalName>204Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col28.ds11434679.param47528.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds11434679.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>238U/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0.0000" id="col29.ds11434680" source="data" type="numeric">
+<md:parameter id="col29.ds11434680.param77847">
+<md:name>Uranium-235/Lead-204 ratio</md:name>
+<md:shortName>235U/204Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col29.ds11434680.param77847.term44362" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col29.ds11434680.param77847.term47764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-204</md:name>
+<md:optionalName>204Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col29.ds11434680.param77847.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col29.ds11434680.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>235U/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="##0.00" id="col30.ds11434681" source="data" type="numeric">
+<md:parameter id="col30.ds11434681.param77848">
+<md:name>Thorium-232/Lead-204 ratio</md:name>
+<md:shortName>232Th/204Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col30.ds11434681.param77848.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col30.ds11434681.param77848.term47764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-204</md:name>
+<md:optionalName>204Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col30.ds11434681.param77848.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col30.ds11434681.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>232Th/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0.00" id="col31.ds11434682" source="data" type="numeric">
+<md:parameter id="col31.ds11434682.param78614">
+<md:name>Thorium/Uranium ratio</md:name>
+<md:shortName>Th/U</md:shortName>
+<md:term endOffset="7" fragment="1" id="col31.ds11434682.param78614.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col31.ds11434682.param78614.term40550" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col31.ds11434682.param78614.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col31.ds11434682.pi32446">
+<md:lastName>Weis</md:lastName>
+<md:firstName>Dominique A M</md:firstName>
+<md:eMail>dweis@eos.ubc.ca</md:eMail>
+<md:orcid>0000-0002-6638-5543</md:orcid>
+</md:PI>
+<md:caption>Th/U</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20375</md:techKeyword>
+<md:techKeyword type="autoGenerated">author32446</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397810</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign93</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13551</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13552</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13555</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13556</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method36</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method511</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6323</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14029</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1546</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1666</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17761</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18576</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2270</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24196</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24198</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24668</md:techKeyword>
+<md:techKeyword type="autoGenerated">param47528</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5126</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5440</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55133</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6099</md:techKeyword>
+<md:techKeyword type="autoGenerated">param678</md:techKeyword>
+<md:techKeyword type="autoGenerated">param687</md:techKeyword>
+<md:techKeyword type="autoGenerated">param688</md:techKeyword>
+<md:techKeyword type="autoGenerated">param700</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param77847</md:techKeyword>
+<md:techKeyword type="autoGenerated">param77848</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78614</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param81</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91399</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi32446</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref33916</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20611</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20827</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299416</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37737</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38532</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40663</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40739</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41045</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42031</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43989</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44323</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44325</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67649</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:51:47Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:35"/>
+<md:entry key="filename" value="Leg121_Sr_Pb_Nd"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-05-11T01:13:12"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

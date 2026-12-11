@@ -1,0 +1,736 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset948391">
+<md:author id="dataset.author92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:author>
+<md:year>2024</md:year>
+<md:title>Uranium-Lead LA-ICPMS analysis of calcite sample Vendee_PP5 from the Vendée coast</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.948391</md:URI>
+<md:dateTime>2024-09-16T00:00:52</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.948396</md:parentURI>
+</md:citation>
+<md:abstract>This data provide all details concerning LA-ICPMS U-Pb analyzis on calcites from the Vendée coast in France. The 3 calcites samples PP5, PN201 and ASN201 come from veins hosted in the sedimentary cover below the unconformity with the Armorican Massif below.
+The LA-ICPMS U-Pb analyzis were proceed with the GeOHeLiS Platform from Université Rennes 1 (France) using WC1 standard as quality control.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-1.6478949999999994</md:westBoundLongitude>
+<md:eastBoundLongitude>-1.6478949999999994</md:eastBoundLongitude>
+<md:southBoundLatitude>46.42681000000002</md:southBoundLatitude>
+<md:northBoundLatitude>46.42681000000002</md:northBoundLatitude>
+<md:meanLongitude>-1.6478949999999994</md:meanLongitude>
+<md:meanLatitude>46.42681000000002</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode8128" name="ELEVATION" unit="m a.s.l.">
+<md:min>0.0</md:min>
+<md:max>0.0</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event3025804" typeName="Generic Event">
+<md:label>Vendee_PP5</md:label>
+<md:latitude>46.42681</md:latitude>
+<md:longitude>-1.647895</md:longitude>
+<md:method id="event3025804.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">400</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="2" col="0" format="##0.000000" id="col0.ds14700344" source="geocode" type="numeric">
+<md:parameter id="col0.ds14700344.geocode1600">
+<md:name>LATITUDE</md:name>
+<md:shortName>Latitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col0.ds14700344.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="1" format="##0.000000" id="col1.ds14700345" source="geocode" type="numeric">
+<md:parameter id="col1.ds14700345.geocode1601">
+<md:name>LONGITUDE</md:name>
+<md:shortName>Longitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col1.ds14700345.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="#0" id="col2.ds14700346" source="geocode" type="numeric">
+<md:parameter id="col2.ds14700346.geocode8128">
+<md:name>ELEVATION</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m a.s.l.</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Elevation</md:URI>
+<md:term endOffset="9" fragment="1" id="col2.ds14700346.geocode8128.term1073934" semanticURI="urn:obo:pato:term:0001687" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>elevation</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001687</md:URI>
+</md:term>
+<md:term id="col2.ds14700346.geocode8128.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds14700346.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>Elevation [m a.s.l.]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0" id="col3.ds14700347" source="data" type="numeric">
+<md:parameter id="col3.ds14700347.param512751">
+<md:name>Year of analysis</md:name>
+<md:shortName>Year analysis</md:shortName>
+<md:unit>a AD</md:unit>
+<md:term endOffset="4" fragment="1" id="col3.ds14700347.param512751.term41076" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>year</md:name>
+</md:term>
+<md:term id="col3.ds14700347.param512751.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds14700347.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>Year analysis [a AD]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds14700348" source="data" type="string">
+<md:parameter id="col4.ds14700348.param7056">
+<md:name>Identification</md:name>
+<md:shortName>ID</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds14700348.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="####0" id="col5.ds14700349" source="data" type="numeric">
+<md:parameter id="col5.ds14700349.param94779">
+<md:name>Lead-206</md:name>
+<md:shortName>206Pb</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col5.ds14700349.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col5.ds14700349.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds14700349.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds14700349.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>ppm</md:comment>
+<md:caption>206Pb [mg/kg] (ppm, Laser-ablation inductive...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds14700350" source="data" type="numeric">
+<md:parameter id="col6.ds14700350.param16833">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds14700350.param16833.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14700350.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col6.ds14700350.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds14700350.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds14700350.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>ppm</md:comment>
+<md:caption>238U [mg/kg] (ppm, Laser-ablation inductive...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds14700351" source="data" type="numeric">
+<md:parameter id="col7.ds14700351.param82124">
+<md:name>Uranium-238/Lead-206 ratio</md:name>
+<md:shortName>238U/206Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col7.ds14700351.param82124.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col7.ds14700351.param82124.term40733" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col7.ds14700351.param82124.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14700351.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col7.ds14700351.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds14700351.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds14700351.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>238U/206Pb (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.0" id="col8.ds14700352" source="data" type="numeric">
+<md:parameter id="col8.ds14700352.param167324">
+<md:name>Uranium-238/Lead-206 ratio, error, relative</md:name>
+<md:shortName>238U/206Pb e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds14700352.param167324.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col8.ds14700352.param167324.term40733" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="37" fragment="3" id="col8.ds14700352.param167324.term42421" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col8.ds14700352.param167324.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14700352.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col8.ds14700352.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds14700352.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds14700352.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>2se</md:comment>
+<md:caption>238U/206Pb e rel [%] (2se, Laser-ablation inductive...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00000" id="col9.ds14700353" source="data" type="numeric">
+<md:parameter id="col9.ds14700353.param18988">
+<md:name>Lead-207/Lead-206 ratio</md:name>
+<md:shortName>207Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col9.ds14700353.param18988.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14700353.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col9.ds14700353.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds14700353.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds14700353.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>207Pb/206Pb (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.0" id="col10.ds14700354" source="data" type="numeric">
+<md:parameter id="col10.ds14700354.param106929">
+<md:name>Lead-207/Lead-206 ratio, error, relative</md:name>
+<md:shortName>207Pb/206Pb e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="34" fragment="2" id="col10.ds14700354.param106929.term42421" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col10.ds14700354.param106929.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14700354.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col10.ds14700354.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds14700354.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds14700354.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>2se</md:comment>
+<md:caption>207Pb/206Pb e rel [%] (2se, Laser-ablation inductive...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds14700355" source="data" type="numeric">
+<md:parameter id="col11.ds14700355.param102452">
+<md:name>Correlation coefficient, isotope ratio error</md:name>
+<md:shortName>Rho</md:shortName>
+<md:term endOffset="32" fragment="1" id="col11.ds14700355.param102452.term40077" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>isotope</md:name>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col11.ds14700355.param102452.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds14700355.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>207Pb/206Pb</md:comment>
+<md:caption>Rho (207Pb/206Pb)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="####0.00" id="col12.ds14700356" source="data" type="numeric">
+<md:parameter id="col12.ds14700356.param53357">
+<md:name>Lead-207/Uranium-235 ratio</md:name>
+<md:shortName>207Pb/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col12.ds14700356.param53357.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col12.ds14700356.param53357.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col12.ds14700356.param53357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14700356.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col12.ds14700356.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col12.ds14700356.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds14700356.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>207Pb/235U (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.0" id="col13.ds14700357" source="data" type="numeric">
+<md:parameter id="col13.ds14700357.param114410">
+<md:name>Lead-207/Uranium-235 ratio, error, relative</md:name>
+<md:shortName>207Pb/235U e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col13.ds14700357.param114410.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col13.ds14700357.param114410.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="37" fragment="3" id="col13.ds14700357.param114410.term42421" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col13.ds14700357.param114410.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14700357.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col13.ds14700357.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col13.ds14700357.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col13.ds14700357.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>2se</md:comment>
+<md:caption>207Pb/235U e rel [%] (2se, Laser-ablation inductive...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0.000" id="col14.ds14700358" source="data" type="numeric">
+<md:parameter id="col14.ds14700358.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col14.ds14700358.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col14.ds14700358.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col14.ds14700358.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14700358.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col14.ds14700358.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col14.ds14700358.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col14.ds14700358.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>206Pb/238U (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.0" id="col15.ds14700359" source="data" type="numeric">
+<md:parameter id="col15.ds14700359.param106928">
+<md:name>Lead-206/Uranium-238 ratio, error, relative</md:name>
+<md:shortName>206Pb/238U e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col15.ds14700359.param106928.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col15.ds14700359.param106928.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="37" fragment="4" id="col15.ds14700359.param106928.term42421" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col15.ds14700359.param106928.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds14700359.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col15.ds14700359.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col15.ds14700359.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col15.ds14700359.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>2se</md:comment>
+<md:caption>206Pb/238U e rel [%] (2se, Laser-ablation inductive...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds14700360" source="data" type="numeric">
+<md:parameter id="col16.ds14700360.param102452">
+<md:name>Correlation coefficient, isotope ratio error</md:name>
+<md:shortName>Rho</md:shortName>
+<md:term endOffset="32" fragment="1" id="col16.ds14700360.param102452.term40077" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>isotope</md:name>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col16.ds14700360.param102452.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds14700360.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>206Pb/238U</md:comment>
+<md:caption>Rho (206Pb/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="####0" id="col17.ds14700361" source="data" type="numeric">
+<md:parameter id="col17.ds14700361.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col17.ds14700361.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col17.ds14700361.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds14700361.method7873">
+<md:name>Age, 207Pb/206Pb Lead-Lead</md:name>
+</md:method>
+<md:PI id="col17.ds14700361.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>Age dated [ka] (Age, 207Pb/206Pb Lead-Lead)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="##0" id="col18.ds14700362" source="data" type="numeric">
+<md:parameter id="col18.ds14700362.param137529">
+<md:name>Age, dated standard error</md:name>
+<md:shortName>Age std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col18.ds14700362.param137529.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds14700362.method7873">
+<md:name>Age, 207Pb/206Pb Lead-Lead</md:name>
+</md:method>
+<md:PI id="col18.ds14700362.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>2se (abs)</md:comment>
+<md:caption>Age std e [±] (2se (abs), Age, 207Pb/206Pb L...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="####0" id="col19.ds14700363" source="data" type="numeric">
+<md:parameter id="col19.ds14700363.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col19.ds14700363.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col19.ds14700363.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds14700363.method7271">
+<md:name>Age, 206Pb/238U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col19.ds14700363.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>Age dated [ka] (Age, 206Pb/238U Lead-Uranium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="###0" id="col20.ds14700364" source="data" type="numeric">
+<md:parameter id="col20.ds14700364.param137529">
+<md:name>Age, dated standard error</md:name>
+<md:shortName>Age std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col20.ds14700364.param137529.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds14700364.method7271">
+<md:name>Age, 206Pb/238U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col20.ds14700364.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>2se (abs)</md:comment>
+<md:caption>Age std e [±] (2se (abs), Age, 206Pb/238U Le...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="####0" id="col21.ds14700365" source="data" type="numeric">
+<md:parameter id="col21.ds14700365.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col21.ds14700365.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col21.ds14700365.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds14700365.method7273">
+<md:name>Age, 207Pb/235U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col21.ds14700365.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:caption>Age dated [ka] (Age, 207Pb/235U Lead-Uranium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="###0" id="col22.ds14700366" source="data" type="numeric">
+<md:parameter id="col22.ds14700366.param137529">
+<md:name>Age, dated standard error</md:name>
+<md:shortName>Age std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col22.ds14700366.param137529.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds14700366.method7273">
+<md:name>Age, 207Pb/235U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col22.ds14700366.pi92096">
+<md:lastName>Bouat</md:lastName>
+<md:firstName>Loic</md:firstName>
+<md:eMail>loic.bouat@univ-lemans.fr</md:eMail>
+<md:orcid>0000-0002-5024-0809</md:orcid>
+</md:PI>
+<md:comment>2se (abs)</md:comment>
+<md:caption>Age std e [±] (2se (abs), Age, 207Pb/235U Le...)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term69591" type="fromDatabase">Calcite</md:keyword>
+<md:keyword id="keywords.term51707" type="fromDatabase">dating</md:keyword>
+<md:keyword id="keywords.term53899" type="fromDatabase">U-Pb dating</md:keyword>
+<md:techKeyword type="autoGenerated">author92096</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3025804</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11547</md:techKeyword>
+<md:techKeyword type="autoGenerated">method4872</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7271</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7273</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7873</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102452</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106928</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106929</md:techKeyword>
+<md:techKeyword type="autoGenerated">param114410</md:techKeyword>
+<md:techKeyword type="autoGenerated">param137529</md:techKeyword>
+<md:techKeyword type="autoGenerated">param167324</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16833</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18988</md:techKeyword>
+<md:techKeyword type="autoGenerated">param512751</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7056</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82124</md:techKeyword>
+<md:techKeyword type="autoGenerated">param94779</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi92096</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073934</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40077</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40733</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41076</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42421</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51707</md:techKeyword>
+<md:techKeyword type="autoGenerated">term53899</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term69591</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T21:30:06Z"/>
+<md:entry key="lastModified" value="2024-09-16T00:00:52"/>
+<md:entry key="filename" value="Vendee_PP5_U-Pb"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2024-10-14T01:01:16"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

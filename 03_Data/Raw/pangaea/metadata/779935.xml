@@ -1,0 +1,2042 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset779935">
+<md:author id="dataset.author28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:author>
+<md:year>1993</md:year>
+<md:title>(Table 14) Calcareous nannofossil occurrences in ODP Hole 130-806B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.779935</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.779965</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref36263" relationType="Related to" relationTypeId="12">
+<md:author id="ref36263.author28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:author>
+<md:year>1993</md:year>
+<md:title>Notes on Neogene calcareous nannofossil biostratigraphy of the Ontong Java Plateau and size variations of Reticulofenestra coccoliths</md:title>
+<md:type id="ref36263.reftype15">book chapter</md:type>
+<md:source>In: Berger, WH; Kroenke, LW; Mayer, LA; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>130</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.130.020.1993</md:URI>
+<md:pages>179-229</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>159.361</md:westBoundLongitude>
+<md:eastBoundLongitude>159.361</md:eastBoundLongitude>
+<md:southBoundLatitude>0.3185</md:southBoundLatitude>
+<md:northBoundLatitude>0.3185</md:northBoundLatitude>
+<md:meanLongitude>159.361</md:meanLongitude>
+<md:meanLatitude>0.3185</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1990-02-18T21:00:00</md:minDateTime>
+<md:maxDateTime>1990-02-23T01:30:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>39.76</md:min>
+<md:max>719.07</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31145" typeName="Generic Event">
+<md:label>130-806B</md:label>
+<md:latitude>0.3185</md:latitude>
+<md:longitude>159.361</md:longitude>
+<md:location id="event31145.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2519.9</md:elevation>
+<md:dateTime>1990-02-18T21:00:00</md:dateTime>
+<md:dateTime2>1990-02-23T01:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31145.campaign3383392" legacyId="event31145.campaign102" typeName="Generic Campaign">
+<md:label>Leg130</md:label>
+<md:dateTime>1990-01-18T00:00:00</md:dateTime>
+<md:dateTime2>1990-03-26T00:00:00</md:dateTime2>
+<md:basis id="event31145.campaign3383392.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Berger, Wolfgang H</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.130.1991</md:attribute>
+</md:campaign>
+<md:basis id="event31145.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31145.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31145.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">743.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">666.36 m</md:attribute>
+<md:comment>78 cores; 743.1 m cored; 0 m drilled; 89.7 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">13248</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>&lt;1 = traces, ?1 = present but questionable.</md:comment>
+<md:matrixColumn col="0" id="col0.ds11669214" source="data" type="string">
+<md:parameter id="col0.ds11669214.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11669214.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11669214.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds1430437" source="geocode" type="numeric">
+<md:parameter id="col1.ds1430437.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1430437.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1430437.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1430437.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1430437.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds11669216" source="data" type="string">
+<md:parameter id="col2.ds11669216.param15398">
+<md:name>Nannofossil zone</md:name>
+<md:shortName>Nannos zone</md:shortName>
+</md:parameter>
+<md:method id="col2.ds11669216.method592">
+<md:name>Nannofossil Zone; Martini, 1971</md:name>
+</md:method>
+<md:PI id="col2.ds11669216.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>Nannos zone</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0" id="col3.ds11669217" source="data" type="numeric">
+<md:parameter id="col3.ds11669217.param108837">
+<md:name>Amaurolithus amplificus</md:name>
+<md:shortName>A. amplificus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col3.ds11669217.param108837.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds11669217.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col3.ds11669217.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>A. amplificus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds11669218" source="data" type="numeric">
+<md:parameter id="col4.ds11669218.param108838">
+<md:name>Amaurolithus delicatus</md:name>
+<md:shortName>A. delicatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col4.ds11669218.param108838.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11669218.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col4.ds11669218.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>A. delicatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0" id="col5.ds11669219" source="data" type="numeric">
+<md:parameter id="col5.ds11669219.param84953">
+<md:name>Amaurolithus primus</md:name>
+<md:shortName>A. primus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col5.ds11669219.param84953.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11669219.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col5.ds11669219.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>A. primus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0" id="col6.ds11669220" source="data" type="numeric">
+<md:parameter id="col6.ds11669220.param108839">
+<md:name>Amaurolithus tricorniculatus</md:name>
+<md:shortName>A. tricorniculatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col6.ds11669220.param108839.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11669220.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col6.ds11669220.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>A. tricorniculatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0" id="col7.ds11669221" source="data" type="numeric">
+<md:parameter id="col7.ds11669221.param20889">
+<md:name>Calcidiscus leptoporus</md:name>
+<md:shortName>C. leptoporus</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235923</md:URI>
+<md:term endOffset="22" fragment="1" id="col7.ds11669221.param20889.term1062263" semanticURI="urn:lsid:marinespecies.org:taxname:235923" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calcidiscus leptoporus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235923</md:URI>
+</md:term>
+<md:term id="col7.ds11669221.param20889.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11669221.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col7.ds11669221.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. leptoporus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0" id="col8.ds11669222" source="data" type="numeric">
+<md:parameter id="col8.ds11669222.param84851">
+<md:name>Calcidiscus macintyrei</md:name>
+<md:shortName>C. macintyrei</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col8.ds11669222.param84851.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11669222.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col8.ds11669222.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. macintyrei [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0" id="col9.ds11669223" source="data" type="numeric">
+<md:parameter id="col9.ds11669223.param84928">
+<md:name>Calcidiscus premacintyrei</md:name>
+<md:shortName>C. premacintyrei</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col9.ds11669223.param84928.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11669223.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col9.ds11669223.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. premacintyrei [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0" id="col10.ds11669224" source="data" type="numeric">
+<md:parameter id="col10.ds11669224.param84929">
+<md:name>Catinaster calyculus</md:name>
+<md:shortName>C. calyculus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col10.ds11669224.param84929.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11669224.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col10.ds11669224.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. calyculus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0" id="col11.ds11669225" source="data" type="numeric">
+<md:parameter id="col11.ds11669225.param84930">
+<md:name>Catinaster coalitus</md:name>
+<md:shortName>C. coalitus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col11.ds11669225.param84930.term1063957" semanticURI="urn:lsid:marinespecies.org:taxname:627852" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Catinaster coalitus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627852</md:URI>
+</md:term>
+<md:term id="col11.ds11669225.param84930.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11669225.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col11.ds11669225.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. coalitus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0" id="col12.ds11669226" source="data" type="numeric">
+<md:parameter id="col12.ds11669226.param84896">
+<md:name>Ceratolithus acutus</md:name>
+<md:shortName>C. acutus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col12.ds11669226.param84896.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11669226.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col12.ds11669226.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. acutus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0" id="col13.ds11669227" source="data" type="numeric">
+<md:parameter id="col13.ds11669227.param84898">
+<md:name>Ceratolithus rugosus</md:name>
+<md:shortName>C. rugosus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="20" fragment="1" id="col13.ds11669227.param84898.term1062534" semanticURI="urn:lsid:marinespecies.org:taxname:577673" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ceratolithus rugosus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=577673</md:URI>
+</md:term>
+<md:term id="col13.ds11669227.param84898.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11669227.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col13.ds11669227.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. rugosus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0" id="col14.ds11669228" source="data" type="numeric">
+<md:parameter id="col14.ds11669228.param108840">
+<md:name>Coccolithus crassipons</md:name>
+<md:shortName>C. crassipons</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col14.ds11669228.param108840.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11669228.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col14.ds11669228.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. crassipons [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0" id="col15.ds11669229" source="data" type="numeric">
+<md:parameter id="col15.ds11669229.param84853">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:shortName>C. miopelagicus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="24" fragment="1" id="col15.ds11669229.param84853.term1062543" semanticURI="urn:lsid:marinespecies.org:taxname:577852" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=577852</md:URI>
+</md:term>
+<md:term id="col15.ds11669229.param84853.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds11669229.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col15.ds11669229.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. miopelagicus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0" id="col16.ds11669230" source="data" type="numeric">
+<md:parameter id="col16.ds11669230.param20891">
+<md:name>Coccolithus pelagicus</md:name>
+<md:shortName>C. pelagicus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col16.ds11669230.param20891.term1061613" semanticURI="urn:lsid:marinespecies.org:taxname:178600" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus pelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=178600</md:URI>
+</md:term>
+<md:term id="col16.ds11669230.param20891.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds11669230.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col16.ds11669230.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. pelagicus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0" id="col17.ds11669231" source="data" type="numeric">
+<md:parameter id="col17.ds11669231.param84854">
+<md:name>Coccolithus streckeri</md:name>
+<md:shortName>C. streckeri</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col17.ds11669231.param84854.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds11669231.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col17.ds11669231.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. streckeri [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0" id="col18.ds11669232" source="data" type="numeric">
+<md:parameter id="col18.ds11669232.param84932">
+<md:name>Coronocyclus nitescens</md:name>
+<md:shortName>C. nitescens</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col18.ds11669232.param84932.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds11669232.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col18.ds11669232.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. nitescens [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="##0" id="col19.ds11669233" source="data" type="numeric">
+<md:parameter id="col19.ds11669233.param84858">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:shortName>C. floridanus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="27" fragment="1" id="col19.ds11669233.param84858.term1061854" semanticURI="urn:lsid:marinespecies.org:taxname:627855" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627855</md:URI>
+</md:term>
+<md:term id="col19.ds11669233.param84858.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds11669233.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col19.ds11669233.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. floridanus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0" id="col20.ds11669234" source="data" type="numeric">
+<md:parameter id="col20.ds11669234.param84859">
+<md:name>Cyclolithella annulus</md:name>
+<md:shortName>C. annulus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col20.ds11669234.param84859.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds11669234.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col20.ds11669234.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>C. annulus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0" id="col21.ds11669235" source="data" type="numeric">
+<md:parameter id="col21.ds11669235.param50874">
+<md:name>Dictyococcites productus</md:name>
+<md:shortName>D. productus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col21.ds11669235.param50874.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds11669235.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col21.ds11669235.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. productus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0" id="col22.ds11669236" source="data" type="numeric">
+<md:parameter id="col22.ds11669236.param84902">
+<md:name>Discoaster adamanteus</md:name>
+<md:shortName>D. adamanteus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col22.ds11669236.param84902.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds11669236.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col22.ds11669236.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. adamanteus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0" id="col23.ds11669237" source="data" type="numeric">
+<md:parameter id="col23.ds11669237.param84903">
+<md:name>Discoaster asymmetricus</md:name>
+<md:shortName>D. asymmetricus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col23.ds11669237.param84903.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds11669237.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col23.ds11669237.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. asymmetricus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0" id="col24.ds11669238" source="data" type="numeric">
+<md:parameter id="col24.ds11669238.param84938">
+<md:name>Discoaster bellus</md:name>
+<md:shortName>D. bellus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col24.ds11669238.param84938.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds11669238.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col24.ds11669238.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. bellus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0" id="col25.ds11669239" source="data" type="numeric">
+<md:parameter id="col25.ds11669239.param84905">
+<md:name>Discoaster berggrenii</md:name>
+<md:shortName>D. berggrenii</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=618700</md:URI>
+<md:term endOffset="21" fragment="1" id="col25.ds11669239.param84905.term1062605" semanticURI="urn:lsid:marinespecies.org:taxname:618700" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discoaster berggrenii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=618700</md:URI>
+</md:term>
+<md:term id="col25.ds11669239.param84905.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds11669239.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col25.ds11669239.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. berggrenii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0" id="col26.ds11669240" source="data" type="numeric">
+<md:parameter id="col26.ds11669240.param108841">
+<md:name>Discoaster blackstockae</md:name>
+<md:shortName>D. blackstockae</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col26.ds11669240.param108841.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds11669240.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col26.ds11669240.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. blackstockae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0" id="col27.ds11669241" source="data" type="numeric">
+<md:parameter id="col27.ds11669241.param84906">
+<md:name>Discoaster bollii</md:name>
+<md:shortName>D. bollii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col27.ds11669241.param84906.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds11669241.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col27.ds11669241.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. bollii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0" id="col28.ds11669242" source="data" type="numeric">
+<md:parameter id="col28.ds11669242.param84907">
+<md:name>Discoaster brouweri</md:name>
+<md:shortName>D. brouweri</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col28.ds11669242.param84907.term1181662" semanticURI="urn:lsid:itis.gov:itis_tsn:2274" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Discoaster brouweri</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=2274</md:URI>
+</md:term>
+<md:term id="col28.ds11669242.param84907.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds11669242.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col28.ds11669242.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. brouweri [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0" id="col29.ds11669243" source="data" type="numeric">
+<md:parameter id="col29.ds11669243.param84939">
+<md:name>Discoaster calcaris</md:name>
+<md:shortName>D. calcaris</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col29.ds11669243.param84939.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds11669243.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col29.ds11669243.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. calcaris [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0" id="col30.ds11669244" source="data" type="numeric">
+<md:parameter id="col30.ds11669244.param84908">
+<md:name>Discoaster challengerii</md:name>
+<md:shortName>D. challengerii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col30.ds11669244.param84908.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds11669244.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col30.ds11669244.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. challengerii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0" id="col31.ds11669245" source="data" type="numeric">
+<md:parameter id="col31.ds11669245.param84909">
+<md:name>Discoaster decorus</md:name>
+<md:shortName>D. decorus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col31.ds11669245.param84909.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds11669245.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col31.ds11669245.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. decorus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="#0" id="col32.ds11669246" source="data" type="numeric">
+<md:parameter id="col32.ds11669246.param57531">
+<md:name>Discoaster deflandrei</md:name>
+<md:shortName>D. deflandrei</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col32.ds11669246.param57531.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds11669246.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col32.ds11669246.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. deflandrei [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="#0" id="col33.ds11669247" source="data" type="numeric">
+<md:parameter id="col33.ds11669247.param57532">
+<md:name>Discoaster druggii</md:name>
+<md:shortName>D. druggii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col33.ds11669247.param57532.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds11669247.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col33.ds11669247.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. druggii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="#0" id="col34.ds11669248" source="data" type="numeric">
+<md:parameter id="col34.ds11669248.param84910">
+<md:name>Discoaster exilis</md:name>
+<md:shortName>D. exilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col34.ds11669248.param84910.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds11669248.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col34.ds11669248.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. exilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="#0" id="col35.ds11669249" source="data" type="numeric">
+<md:parameter id="col35.ds11669249.param84941">
+<md:name>Discoaster formosus</md:name>
+<md:shortName>D. formosus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col35.ds11669249.param84941.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds11669249.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col35.ds11669249.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. formosus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="#0" id="col36.ds11669250" source="data" type="numeric">
+<md:parameter id="col36.ds11669250.param84911">
+<md:name>Discoaster hamatus</md:name>
+<md:shortName>D. hamatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col36.ds11669250.param84911.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds11669250.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col36.ds11669250.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. hamatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="#0" id="col37.ds11669251" source="data" type="numeric">
+<md:parameter id="col37.ds11669251.param57533">
+<md:name>Discoaster kugleri</md:name>
+<md:shortName>D. kugleri</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col37.ds11669251.param57533.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds11669251.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col37.ds11669251.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. kugleri [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="#0" id="col38.ds11669252" source="data" type="numeric">
+<md:parameter id="col38.ds11669252.param108842">
+<md:name>Discoaster loeblichii</md:name>
+<md:shortName>D. loeblichii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col38.ds11669252.param108842.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds11669252.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col38.ds11669252.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. loeblichii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="#0" id="col39.ds11669253" source="data" type="numeric">
+<md:parameter id="col39.ds11669253.param84913">
+<md:name>Discoaster neohamatus</md:name>
+<md:shortName>D. neohamatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col39.ds11669253.param84913.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds11669253.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col39.ds11669253.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. neohamatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="#0" id="col40.ds11669254" source="data" type="numeric">
+<md:parameter id="col40.ds11669254.param84943">
+<md:name>Discoaster neorectus</md:name>
+<md:shortName>D. neorectus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col40.ds11669254.param84943.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds11669254.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col40.ds11669254.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. neorectus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="#0" id="col41.ds11669255" source="data" type="numeric">
+<md:parameter id="col41.ds11669255.param84914">
+<md:name>Discoaster pansus</md:name>
+<md:shortName>D. pansus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col41.ds11669255.param84914.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds11669255.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col41.ds11669255.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. pansus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="#0" id="col42.ds11669256" source="data" type="numeric">
+<md:parameter id="col42.ds11669256.param84861">
+<md:name>Discoaster pentaradiatus</md:name>
+<md:shortName>D. pentaradiatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col42.ds11669256.param84861.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds11669256.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col42.ds11669256.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. pentaradiatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="#0" id="col43.ds11669257" source="data" type="numeric">
+<md:parameter id="col43.ds11669257.param84944">
+<md:name>Discoaster prepentaradiatus</md:name>
+<md:shortName>D. prepentaradiatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col43.ds11669257.param84944.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds11669257.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col43.ds11669257.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. prepentaradiatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="#0" id="col44.ds11669258" source="data" type="numeric">
+<md:parameter id="col44.ds11669258.param84918">
+<md:name>Discoaster quinqueramus</md:name>
+<md:shortName>D. quinqueramus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col44.ds11669258.param84918.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds11669258.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col44.ds11669258.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. quinqueramus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="#0" id="col45.ds11669259" source="data" type="numeric">
+<md:parameter id="col45.ds11669259.param84863">
+<md:name>Discoaster spp.</md:name>
+<md:shortName>Discoaster spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col45.ds11669259.param84863.term1061670" semanticURI="urn:lsid:marinespecies.org:taxname:603376" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discoaster</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=603376</md:URI>
+</md:term>
+<md:term id="col45.ds11669259.param84863.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds11669259.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col45.ds11669259.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>Discoaster spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="#0" id="col46.ds11669260" source="data" type="numeric">
+<md:parameter id="col46.ds11669260.param84919">
+<md:name>Discoaster surculus</md:name>
+<md:shortName>D. surculus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col46.ds11669260.param84919.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds11669260.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col46.ds11669260.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. surculus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="#0" id="col47.ds11669261" source="data" type="numeric">
+<md:parameter id="col47.ds11669261.param84921">
+<md:name>Discoaster triradiatus</md:name>
+<md:shortName>D. triradiatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col47.ds11669261.param84921.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds11669261.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col47.ds11669261.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. triradiatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="#0" id="col48.ds11669262" source="data" type="numeric">
+<md:parameter id="col48.ds11669262.param84862">
+<md:name>Discoaster variabilis</md:name>
+<md:shortName>D. variabilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col48.ds11669262.param84862.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds11669262.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col48.ds11669262.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. variabilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="#0" id="col49.ds11669263" source="data" type="numeric">
+<md:parameter id="col49.ds11669263.param84864">
+<md:name>Discolithina japonica</md:name>
+<md:shortName>D. japonica</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col49.ds11669263.param84864.term1062351" semanticURI="urn:lsid:marinespecies.org:taxname:235950" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discolithina japonica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235950</md:URI>
+</md:term>
+<md:term id="col49.ds11669263.param84864.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds11669263.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col49.ds11669263.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>D. japonica [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="#0" id="col50.ds11669264" source="data" type="numeric">
+<md:parameter id="col50.ds11669264.param108843">
+<md:name>Ericsonia obruta</md:name>
+<md:shortName>E. obruta</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col50.ds11669264.param108843.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds11669264.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col50.ds11669264.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>E. obruta [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="#0" id="col51.ds11669265" source="data" type="numeric">
+<md:parameter id="col51.ds11669265.param84868">
+<md:name>Gephyrocapsa aperta</md:name>
+<md:shortName>G. aperta</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col51.ds11669265.param84868.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col51.ds11669265.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col51.ds11669265.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>G. aperta [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="#0" id="col52.ds11669266" source="data" type="numeric">
+<md:parameter id="col52.ds11669266.param84870">
+<md:name>Gephyrocapsa sinuosa</md:name>
+<md:shortName>G. sinuosa</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col52.ds11669266.param84870.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds11669266.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col52.ds11669266.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>G. sinuosa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="#0" id="col53.ds11669267" source="data" type="numeric">
+<md:parameter id="col53.ds11669267.param26761">
+<md:name>Gephyrocapsa sp.</md:name>
+<md:shortName>Gephyrocapsa sp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235823</md:URI>
+<md:term endOffset="12" fragment="1" id="col53.ds11669267.param26761.term1061682" semanticURI="urn:lsid:marinespecies.org:taxname:235823" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235823</md:URI>
+</md:term>
+<md:term id="col53.ds11669267.param26761.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds11669267.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col53.ds11669267.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:comment>small</md:comment>
+<md:caption>Gephyrocapsa sp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="#0" id="col54.ds11669268" source="data" type="numeric">
+<md:parameter id="col54.ds11669268.param84955">
+<md:name>Hayaster perplexus</md:name>
+<md:shortName>H. perplexus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col54.ds11669268.param84955.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds11669268.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col54.ds11669268.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. perplexus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="#0" id="col55.ds11669269" source="data" type="numeric">
+<md:parameter id="col55.ds11669269.param20896">
+<md:name>Helicosphaera carteri</md:name>
+<md:shortName>H. carteri</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+<md:term endOffset="21" fragment="1" id="col55.ds11669269.param20896.term1061692" semanticURI="urn:lsid:marinespecies.org:taxname:615435" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera carteri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+</md:term>
+<md:term id="col55.ds11669269.param20896.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds11669269.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col55.ds11669269.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. carteri [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="#0" id="col56.ds11669270" source="data" type="numeric">
+<md:parameter id="col56.ds11669270.param57537">
+<md:name>Helicosphaera euphratis</md:name>
+<md:shortName>H. euphratis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col56.ds11669270.param57537.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds11669270.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col56.ds11669270.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. euphratis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="#0" id="col57.ds11669271" source="data" type="numeric">
+<md:parameter id="col57.ds11669271.param57538">
+<md:name>Helicosphaera granulata</md:name>
+<md:shortName>H. granulata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col57.ds11669271.param57538.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col57.ds11669271.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col57.ds11669271.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. granulata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" format="#0" id="col58.ds11669272" source="data" type="numeric">
+<md:parameter id="col58.ds11669272.param84871">
+<md:name>Helicosphaera hyalina</md:name>
+<md:shortName>H. hyalina</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col58.ds11669272.param84871.term1061693" semanticURI="urn:lsid:marinespecies.org:taxname:235960" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera hyalina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235960</md:URI>
+</md:term>
+<md:term id="col58.ds11669272.param84871.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col58.ds11669272.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col58.ds11669272.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. hyalina [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" format="#0" id="col59.ds11669273" source="data" type="numeric">
+<md:parameter id="col59.ds11669273.param108844">
+<md:name>Helicosphaera intermedia</md:name>
+<md:shortName>H. intermedia</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col59.ds11669273.param108844.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col59.ds11669273.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col59.ds11669273.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. intermedia [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" format="#0" id="col60.ds11669274" source="data" type="numeric">
+<md:parameter id="col60.ds11669274.param84924">
+<md:name>Helicosphaera neogranulata</md:name>
+<md:shortName>H. neogranulata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col60.ds11669274.param84924.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col60.ds11669274.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col60.ds11669274.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. neogranulata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" format="#0" id="col61.ds11669275" source="data" type="numeric">
+<md:parameter id="col61.ds11669275.param84875">
+<md:name>Helicosphaera sellii</md:name>
+<md:shortName>H. sellii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col61.ds11669275.param84875.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col61.ds11669275.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col61.ds11669275.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. sellii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" format="#0" id="col62.ds11669276" source="data" type="numeric">
+<md:parameter id="col62.ds11669276.param84876">
+<md:name>Helicosphaera wallichii</md:name>
+<md:shortName>H. wallichii</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col62.ds11669276.param84876.term1061695" semanticURI="urn:lsid:marinespecies.org:taxname:619112" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera wallichii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=619112</md:URI>
+</md:term>
+<md:term id="col62.ds11669276.param84876.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col62.ds11669276.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col62.ds11669276.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>H. wallichii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" format="#0" id="col63.ds11669277" source="data" type="numeric">
+<md:parameter id="col63.ds11669277.param21043">
+<md:name>Oolithotus fragilis</md:name>
+<md:shortName>O. fragilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col63.ds11669277.param21043.term1061647" semanticURI="urn:lsid:marinespecies.org:taxname:235962" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Oolithotus fragilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235962</md:URI>
+</md:term>
+<md:term id="col63.ds11669277.param21043.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col63.ds11669277.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col63.ds11669277.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>O. fragilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" format="#0" id="col64.ds11669278" source="data" type="numeric">
+<md:parameter id="col64.ds11669278.param108845">
+<md:name>Pontosphaera spp.</md:name>
+<md:shortName>Pontosphaera spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col64.ds11669278.param108845.term1061851" semanticURI="urn:lsid:marinespecies.org:taxname:115082" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pontosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115082</md:URI>
+</md:term>
+<md:term id="col64.ds11669278.param108845.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col64.ds11669278.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col64.ds11669278.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>Pontosphaera spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" format="#0" id="col65.ds11669279" source="data" type="numeric">
+<md:parameter id="col65.ds11669279.param64922">
+<md:name>Pseudoemiliania lacunosa</md:name>
+<md:shortName>P. lacunosa</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col65.ds11669279.param64922.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col65.ds11669279.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col65.ds11669279.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>P. lacunosa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" format="#0" id="col66.ds11669280" source="data" type="numeric">
+<md:parameter id="col66.ds11669280.param64921">
+<md:name>Reticulofenestra ampla</md:name>
+<md:shortName>R. ampla</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col66.ds11669280.param64921.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col66.ds11669280.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col66.ds11669280.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. ampla [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" format="#0" id="col67.ds11669281" source="data" type="numeric">
+<md:parameter id="col67.ds11669281.param84880">
+<md:name>Reticulofenestra asanoi</md:name>
+<md:shortName>R. asanoi</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col67.ds11669281.param84880.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col67.ds11669281.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col67.ds11669281.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. asanoi [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" format="##0" id="col68.ds11669282" source="data" type="numeric">
+<md:parameter id="col68.ds11669282.param84881">
+<md:name>Reticulofenestra gelida</md:name>
+<md:shortName>R. gelida</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col68.ds11669282.param84881.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col68.ds11669282.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col68.ds11669282.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. gelida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" format="#0" id="col69.ds11669283" source="data" type="numeric">
+<md:parameter id="col69.ds11669283.param108846">
+<md:name>Reticulofenestra haqii</md:name>
+<md:shortName>R. haqii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col69.ds11669283.param108846.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col69.ds11669283.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col69.ds11669283.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. haqii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" format="##0" id="col70.ds11669284" source="data" type="numeric">
+<md:parameter id="col70.ds11669284.param64920">
+<md:name>Reticulofenestra minuta</md:name>
+<md:shortName>R. minuta</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col70.ds11669284.param64920.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col70.ds11669284.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col70.ds11669284.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. minuta [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" format="#0" id="col71.ds11669285" source="data" type="numeric">
+<md:parameter id="col71.ds11669285.param64926">
+<md:name>Reticulofenestra minutula</md:name>
+<md:shortName>R. minutula</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col71.ds11669285.param64926.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col71.ds11669285.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col71.ds11669285.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. minutula [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" format="#0" id="col72.ds11669286" source="data" type="numeric">
+<md:parameter id="col72.ds11669286.param84882">
+<md:name>Reticulofenestra pseudoumbilicus</md:name>
+<md:shortName>R. pseudoumbilicus</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://nannotax.org/content/reticulofenestra-pseudoumbilicus</md:URI>
+<md:term id="col72.ds11669286.param84882.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col72.ds11669286.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col72.ds11669286.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. pseudoumbilicus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="73" format="#0" id="col73.ds11669287" source="data" type="numeric">
+<md:parameter id="col73.ds11669287.param21046">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:shortName>R. clavigera</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col73.ds11669287.param21046.term1061728" semanticURI="urn:lsid:marinespecies.org:taxname:235972" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235972</md:URI>
+</md:term>
+<md:term id="col73.ds11669287.param21046.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col73.ds11669287.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col73.ds11669287.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. clavigera [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="74" format="#0" id="col74.ds11669288" source="data" type="numeric">
+<md:parameter id="col74.ds11669288.param84884">
+<md:name>Rhabdosphaera stylifera</md:name>
+<md:shortName>R. stylifera</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col74.ds11669288.param84884.term1062444" semanticURI="urn:lsid:marinespecies.org:taxname:236069" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera stylifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=236069</md:URI>
+</md:term>
+<md:term id="col74.ds11669288.param84884.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col74.ds11669288.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col74.ds11669288.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>R. stylifera [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="75" format="#0" id="col75.ds11669289" source="data" type="numeric">
+<md:parameter id="col75.ds11669289.param84885">
+<md:name>Scapholithus fossilis</md:name>
+<md:shortName>S. fossilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col75.ds11669289.param84885.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col75.ds11669289.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col75.ds11669289.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. fossilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="76" format="#0" id="col76.ds11669290" source="data" type="numeric">
+<md:parameter id="col76.ds11669290.param84886">
+<md:name>Scyphosphaera spp.</md:name>
+<md:shortName>Scyphosphaera spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col76.ds11669290.param84886.term1062274" semanticURI="urn:lsid:marinespecies.org:taxname:235974" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Scyphosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235974</md:URI>
+</md:term>
+<md:term id="col76.ds11669290.param84886.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col76.ds11669290.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col76.ds11669290.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>Scyphosphaera spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="77" format="##0" id="col77.ds11669291" source="data" type="numeric">
+<md:parameter id="col77.ds11669291.param84887">
+<md:name>Sphenolithus abies</md:name>
+<md:shortName>S. abies</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col77.ds11669291.param84887.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col77.ds11669291.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col77.ds11669291.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. abies [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="78" format="#0" id="col78.ds11669292" source="data" type="numeric">
+<md:parameter id="col78.ds11669292.param84959">
+<md:name>Sphenolithus belemnos</md:name>
+<md:shortName>S. belemnos</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col78.ds11669292.param84959.term1062839" semanticURI="urn:lsid:marinespecies.org:taxname:627853" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphenolithus belemnos</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627853</md:URI>
+</md:term>
+<md:term id="col78.ds11669292.param84959.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col78.ds11669292.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col78.ds11669292.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. belemnos [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="79" format="#0" id="col79.ds11669293" source="data" type="numeric">
+<md:parameter id="col79.ds11669293.param108847">
+<md:name>Sphenolithus compactus</md:name>
+<md:shortName>S. compactus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col79.ds11669293.param108847.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col79.ds11669293.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col79.ds11669293.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. compactus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="80" format="#0" id="col80.ds11669294" source="data" type="numeric">
+<md:parameter id="col80.ds11669294.param84960">
+<md:name>Sphenolithus conicus</md:name>
+<md:shortName>S. conicus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col80.ds11669294.param84960.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col80.ds11669294.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col80.ds11669294.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. conicus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="81" format="#0" id="col81.ds11669295" source="data" type="numeric">
+<md:parameter id="col81.ds11669295.param108848">
+<md:name>Sphenolithus delphix</md:name>
+<md:shortName>S. delphix</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col81.ds11669295.param108848.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col81.ds11669295.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col81.ds11669295.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. delphix [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="82" format="#0" id="col82.ds11669296" source="data" type="numeric">
+<md:parameter id="col82.ds11669296.param84965">
+<md:name>Sphenolithus dissimilis</md:name>
+<md:shortName>S. dissimilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col82.ds11669296.param84965.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col82.ds11669296.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col82.ds11669296.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. dissimilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="83" format="#0" id="col83.ds11669297" source="data" type="numeric">
+<md:parameter id="col83.ds11669297.param108849">
+<md:name>Sphenolithus grandis</md:name>
+<md:shortName>S. grandis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col83.ds11669297.param108849.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col83.ds11669297.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col83.ds11669297.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. grandis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="84" format="#0" id="col84.ds11669298" source="data" type="numeric">
+<md:parameter id="col84.ds11669298.param84888">
+<md:name>Sphenolithus heteromorphus</md:name>
+<md:shortName>S. heteromorphus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="26" fragment="1" id="col84.ds11669298.param84888.term1062841" semanticURI="urn:lsid:marinespecies.org:taxname:627854" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphenolithus heteromorphus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627854</md:URI>
+</md:term>
+<md:term id="col84.ds11669298.param84888.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col84.ds11669298.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col84.ds11669298.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. heteromorphus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="85" format="#0" id="col85.ds11669299" source="data" type="numeric">
+<md:parameter id="col85.ds11669299.param84889">
+<md:name>Sphenolithus moriformis</md:name>
+<md:shortName>S. moriformis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col85.ds11669299.param84889.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col85.ds11669299.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col85.ds11669299.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. moriformis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="86" format="#0" id="col86.ds11669300" source="data" type="numeric">
+<md:parameter id="col86.ds11669300.param20907">
+<md:name>Syracosphaera pulchra</md:name>
+<md:shortName>S. pulchra</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+<md:term endOffset="21" fragment="1" id="col86.ds11669300.param20907.term1061755" semanticURI="urn:lsid:marinespecies.org:taxname:235979" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Syracosphaera pulchra</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+</md:term>
+<md:term id="col86.ds11669300.param20907.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col86.ds11669300.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col86.ds11669300.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>S. pulchra [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="87" format="#0" id="col87.ds11669301" source="data" type="numeric">
+<md:parameter id="col87.ds11669301.param108850">
+<md:name>Tetralithoides symeonidesii</md:name>
+<md:shortName>T. symeonidesii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col87.ds11669301.param108850.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col87.ds11669301.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col87.ds11669301.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>T. symeonidesii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="88" format="#0" id="col88.ds11669302" source="data" type="numeric">
+<md:parameter id="col88.ds11669302.param108851">
+<md:name>Triquetrorhabdulus carinatus</md:name>
+<md:shortName>T. carinatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="28" fragment="1" id="col88.ds11669302.param108851.term1062873" semanticURI="urn:lsid:marinespecies.org:taxname:616624" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Triquetrorhabdulus carinatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=616624</md:URI>
+</md:term>
+<md:term id="col88.ds11669302.param108851.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col88.ds11669302.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col88.ds11669302.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>T. carinatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="89" format="#0" id="col89.ds11669303" source="data" type="numeric">
+<md:parameter id="col89.ds11669303.param108852">
+<md:name>Triquetrorhabdulus milowii</md:name>
+<md:shortName>T. milowii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col89.ds11669303.param108852.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col89.ds11669303.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col89.ds11669303.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>T. milowii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="90" format="#0" id="col90.ds11669304" source="data" type="numeric">
+<md:parameter id="col90.ds11669304.param84952">
+<md:name>Triquetrorhabdulus rugosus</md:name>
+<md:shortName>T. rugosus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="26" fragment="1" id="col90.ds11669304.param84952.term1062877" semanticURI="urn:lsid:marinespecies.org:taxname:627851" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Triquetrorhabdulus rugosus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627851</md:URI>
+</md:term>
+<md:term id="col90.ds11669304.param84952.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col90.ds11669304.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col90.ds11669304.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>T. rugosus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="91" format="#0" id="col91.ds11669305" source="data" type="numeric">
+<md:parameter id="col91.ds11669305.param21044">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:shortName>U. sibogae</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+<md:term endOffset="23" fragment="1" id="col91.ds11669305.param21044.term1061770" semanticURI="urn:lsid:marinespecies.org:taxname:235985" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+</md:term>
+<md:term id="col91.ds11669305.param21044.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col91.ds11669305.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col91.ds11669305.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>U. sibogae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="92" format="#0" id="col92.ds11669306" source="data" type="numeric">
+<md:parameter id="col92.ds11669306.param21047">
+<md:name>Nannofossils indeterminata</md:name>
+<md:shortName>Nannos indet</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col92.ds11669306.param21047.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col92.ds11669306.method131">
+<md:name>Smear slide analysis</md:name>
+</md:method>
+<md:PI id="col92.ds11669306.pi28562">
+<md:lastName>Takayama</md:lastName>
+<md:firstName>Toshiaki</md:firstName>
+</md:PI>
+<md:caption>Nannos indet [#]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28562</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign102</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383392</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31145</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method131</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method592</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108837</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108838</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108839</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108840</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108841</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108842</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108843</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108844</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108845</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108846</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108847</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108848</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108849</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108850</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108851</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108852</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15398</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20889</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20891</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20896</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20907</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21043</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21044</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21046</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21047</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26761</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50874</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57531</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57532</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57533</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57537</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57538</md:techKeyword>
+<md:techKeyword type="autoGenerated">param64920</md:techKeyword>
+<md:techKeyword type="autoGenerated">param64921</md:techKeyword>
+<md:techKeyword type="autoGenerated">param64922</md:techKeyword>
+<md:techKeyword type="autoGenerated">param64926</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84851</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84853</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84854</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84858</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84859</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84861</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84862</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84863</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84864</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84868</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84870</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84871</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84875</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84876</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84880</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84881</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84882</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84884</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84885</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84886</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84887</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84888</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84889</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84896</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84898</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84902</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84903</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84905</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84906</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84907</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84908</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84909</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84910</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84911</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84913</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84918</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84919</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84921</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84924</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84928</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84929</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84930</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84932</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84938</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84939</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84941</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84943</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84944</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84952</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84953</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84955</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84959</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84960</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84965</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi28562</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref36263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061613</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061647</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061670</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061682</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061692</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061693</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061695</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061728</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061755</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061851</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061854</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062274</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062351</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062444</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062534</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062543</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062605</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062839</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062873</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062877</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063957</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1181662</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:40:17Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:38"/>
+<md:entry key="filename" value="130-806B_nannofossils"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-05-23T01:08:06"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

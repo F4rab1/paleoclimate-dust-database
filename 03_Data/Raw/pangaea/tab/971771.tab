@@ -1,0 +1,76 @@
+/* DATA DESCRIPTION:
+Citation:	Bukar, Shettima; von Dobeneck, Tilo (2025): Grain-size distribution and grain-size dependent magnetic susceptibility of sediment core GeoB18530-1 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.971771, 
+	In: von Dobeneck, Tilo; Bukar, Shettima (2025): Rock magnetic, geochemical and sedimentological properties related to IRD composition and content of sediment core GeoB18530-1 [dataset bundled publication]. PANGAEA, https://doi.org/10.1594/PANGAEA.971785
+Abstract:	Since the weight percentages of (classifiable) IRD particles > 1 mm and (unclassifiable, but separable) IRD particles > 125 µm both largely underestimate the total content and magnetic impact of IRD, it is important to quantify also the finer IRD fractions and their magnetic susceptibilities. From each of the IRD-rich sediment units H1, I1 and H2, six magnetic cube samples of 6.2 cm³ each were combined, dried, weighed and ultrasonically suspended in water. These three slurries were successively washed through 16 stacked sieves with mesh sizes in approximately 0.5 phi steps from 4000 µm to 5 µm using a Fritsch wet sieve shaker. The sieve fractions were carefully collected, dried, weighed and measured in a Kappabridge KLY2 susceptometer. The data and therefrom-derived partial susceptibilities and cumulative distributions clearly demonstrate that the magnetically most dominant and "volatile" sediment particles fall into the 40-125 µm range. Detrital particles of such sizes are too coarse to have been current-transported over long distances and were therefore probably at least partially ice-rafted.
+Keyword(s):	Geochemistry; grain size distribution; Grand Banks Margin; Heinrich events; Ice-Rafted Detritus; Rock magnetism
+Related to:	Bukar, Shettima; von Dobeneck, Tilo; Wang, Yiyun; Max, Lars; Frederichs, Thomas; Dallanave, Edoardo; St-Onge, Guillaume (2025): Ice-Rafted Detritus of the Southeast Grand Banks Slope, Newfoundland, Throughout Heinrich Layers 1 to 5a: 2. Magnetic Properties. Geochemistry, Geophysics, Geosystems, 26(10), e2024GC011931, https://doi.org/10.1029/2024GC011931
+References:	von Dobeneck, Tilo; Bukar, Shettima (2025): Petrological classification and lithology-specific abundance analysis of ice-rafted detritus (IRD) of sediment core GeoB18530-1 [dataset bundled publication]. PANGAEA, https://doi.org/10.1594/PANGAEA.971290
+Project(s):	Processes and impacts of climate change in the North Atlantic Ocean and the Canadian Arctic (ArcTrain)
+Funding:	German Research Foundation (DFG) (URI: http://www.dfg.de/en/), grant/award no. 221211316: GRK/IRTG 1904: ArcTrain - Processes and impacts of climate change in the North Atlantic Ocean and the Canadian Arctic (URI: https://gepris.dfg.de/project/221211316)
+	Petroleum Technology Development Fund (PTDF) (URI: https://ptdf.gov.ng), grant/award no. Shettima Bukar: Overseas postgraduate scholarship to Shettima Bukar
+Coverage:	LATITUDE: 42.839500 * LONGITUDE: -49.234833
+	DATE/TIME START: 2014-06-14T13:58:00 * DATE/TIME END: 2014-06-14T13:58:00
+	MINIMUM DEPTH, sediment/rock: 5.8330 m * MAXIMUM DEPTH, sediment/rock: 6.6035 m
+Event(s):	GeoB18530-1 (509-1) * LATITUDE: 42.839500 * LONGITUDE: -49.234833 * DATE/TIME: 2014-06-14T13:58:00 * ELEVATION: -1888.0 m * RECOVERY: 10.74 m * LOCATION: SE Grand Banks Slope * CAMPAIGN: MSM39 * BASIS: Maria S. Merian (URI: https://en.wikipedia.org/wiki/RV_Maria_S._Merian) * METHOD/DEVICE: Gravity corer (GC)
+Comment:	Corresponds to Figure 6.
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * METHOD/DEVICE: Calculated
+	Depth, sediment/rock, top/minimum [m] (Depth sed top) * PI: Wang, Yiyun (yiyunwang@163.com) * COMMENT: six pooled 6.2 cm³ cube samples
+	Depth, sediment/rock, bottom/maximum [m] (Depth sed bot) * PI: Wang, Yiyun (yiyunwang@163.com) * COMMENT: six pooled 6.2 cm³ cube samples
+	Heinrich event (Heinrich event) * PI: Bukar, Shettima (https://orcid.org/0000-0003-4154-6045, bukar@uni-bremen.de) * COMMENT: HE stratigraphy based on Ca/Sr
+	Grain size, minimum [µm] (Grain size min) * PI: Bukar, Shettima (https://orcid.org/0000-0003-4154-6045, bukar@uni-bremen.de) * METHOD/DEVICE: Wet sieve shaker * COMMENT: 200 mm Ø nylon and inox sieves
+	Grain size, maximum [µm] (Grain size max) * PI: Bukar, Shettima (https://orcid.org/0000-0003-4154-6045, bukar@uni-bremen.de) * METHOD/DEVICE: Wet sieve shaker * COMMENT: 200 mm Ø nylon and inox sieves
+	Size fraction [%] (Size fraction) * PI: Bukar, Shettima (https://orcid.org/0000-0003-4154-6045, bukar@uni-bremen.de) * METHOD/DEVICE: Precision scale, Sartorius * COMMENT: Accuracy 0.1 mg
+	Magnetic susceptibility [m**3/kg] (MAGS) * PI: Bukar, Shettima (https://orcid.org/0000-0003-4154-6045, bukar@uni-bremen.de) * METHOD/DEVICE: Kappabridge, AGICO KLY-2
+License:	Creative Commons Attribution 4.0 International (CC-BY-4.0) (URI: https://creativecommons.org/licenses/by/4.0/)
+Status:	Curation Level: Enhanced curation (URI: https://wiki.pangaea.de/wiki/Curation_levels)
+Size:	336 data points
+*/
+Depth sed [m]	Depth sed top [m]	Depth sed bot [m]	Heinrich event	Grain size min [µm]	Grain size max [µm]	Size fraction [%]	MAGS [m**3/kg]
+5.8330	5.764	5.902	H1	2000	4000	2.03	3.556E-06
+5.8330	5.764	5.902	H1	1000	2000	1.38	8.078E-07
+5.8330	5.764	5.902	H1	710	1000	1.20	6.227E-07
+5.8330	5.764	5.902	H1	500	710	1.44	3.603E-07
+5.8330	5.764	5.902	H1	355	500	2.44	2.477E-07
+5.8330	5.764	5.902	H1	250	355	3.66	4.932E-07
+5.8330	5.764	5.902	H1	180	250	5.19	4.360E-07
+5.8330	5.764	5.902	H1	125	180	6.97	6.674E-07
+5.8330	5.764	5.902	H1	90	125	9.97	5.186E-07
+5.8330	5.764	5.902	H1	63	90	12.97	5.492E-07
+5.8330	5.764	5.902	H1	40	63	13.56	9.874E-07
+5.8330	5.764	5.902	H1	32	40	8.81	1.512E-06
+5.8330	5.764	5.902	H1	20	32	9.61	1.005E-06
+5.8330	5.764	5.902	H1	15	20	7.16	1.176E-06
+5.8330	5.764	5.902	H1	11	15	3.75	9.318E-07
+5.8330	5.764	5.902	H1	5	11	9.85	9.080E-07
+6.3735	6.316	6.431	I1	2000	4000	6.45	1.601E-07
+6.3735	6.316	6.431	I1	1000	2000	3.08	9.143E-07
+6.3735	6.316	6.431	I1	710	1000	1.65	4.328E-07
+6.3735	6.316	6.431	I1	500	710	2.87	4.225E-07
+6.3735	6.316	6.431	I1	355	500	4.26	2.827E-07
+6.3735	6.316	6.431	I1	250	355	4.25	4.171E-07
+6.3735	6.316	6.431	I1	180	250	6.69	2.643E-07
+6.3735	6.316	6.431	I1	125	180	5.76	5.496E-07
+6.3735	6.316	6.431	I1	90	125	7.07	5.248E-07
+6.3735	6.316	6.431	I1	63	90	12.43	5.087E-07
+6.3735	6.316	6.431	I1	40	63	10.51	8.762E-07
+6.3735	6.316	6.431	I1	32	40	6.77	1.021E-06
+6.3735	6.316	6.431	I1	20	32	13.46	1.227E-06
+6.3735	6.316	6.431	I1	15	20	5.46	1.293E-06
+6.3735	6.316	6.431	I1	11	15	2.12	1.194E-06
+6.3735	6.316	6.431	I1	5	11	7.18	1.113E-06
+6.6035	6.546	6.661	H2	2000	4000	5.95	2.183E-07
+6.6035	6.546	6.661	H2	1000	2000	2.32	8.112E-07
+6.6035	6.546	6.661	H2	710	1000	1.86	4.888E-07
+6.6035	6.546	6.661	H2	500	710	1.77	5.986E-07
+6.6035	6.546	6.661	H2	355	500	2.48	1.004E-06
+6.6035	6.546	6.661	H2	250	355	3.91	3.931E-07
+6.6035	6.546	6.661	H2	180	250	4.96	8.318E-07
+6.6035	6.546	6.661	H2	125	180	7.64	8.736E-07
+6.6035	6.546	6.661	H2	90	125	12.58	1.232E-06
+6.6035	6.546	6.661	H2	63	90	10.00	1.355E-06
+6.6035	6.546	6.661	H2	40	63	16.76	1.736E-06
+6.6035	6.546	6.661	H2	32	40	2.81	1.252E-06
+6.6035	6.546	6.661	H2	20	32	9.43	1.426E-06
+6.6035	6.546	6.661	H2	15	20	5.53	1.455E-06
+6.6035	6.546	6.661	H2	11	15	4.72	1.282E-06
+6.6035	6.546	6.661	H2	5	11	7.27	1.292E-06

@@ -1,0 +1,28 @@
+/* DATA DESCRIPTION:
+Citation:	Berger, Glenn W (2007): (Table 5) Luminescence-dating of sediment core PS1524-2 of the Arctic Ocean [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.669557, 
+	In supplement to: Berger, GW (2006): Trans-arctic-ocean tests of fine-silt luminescence sediment dating provide a basis for an additional geochronometer for this region. Quaternary Science Reviews, 25(19-20), 2529-2551, https://doi.org/10.1016/j.quascirev.2005.07.024
+Coverage:	LATITUDE: 85.361667 * LONGITUDE: 26.276667
+	DATE/TIME START: 1987-07-27T00:00:00 * DATE/TIME END: 1987-07-27T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.020 m * MAXIMUM DEPTH, sediment/rock: 0.320 m
+Event(s):	PS1524-2 (GIK21524-2 PS11/364-2) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1524-stationcard.pdf) * LATITUDE: 85.361667 * LONGITUDE: 26.276667 * DATE/TIME: 1987-07-27T00:00:00 * ELEVATION: -3646.0 m * PENETRATION: 5.5 m * RECOVERY: 4.155 m * LOCATION: Svalbard * CAMPAIGN: ARK-IV/3 (PS11) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Kasten corer (KAL)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Depth, top/min [m] (Depth top) * PI: Berger, Glenn W (gwberger@dri.edu)
+	Depth, bottom/max [m] (Depth bot) * PI: Berger, Glenn W (gwberger@dri.edu)
+	Sample code/label (Sample label) * PI: Berger, Glenn W (gwberger@dri.edu)
+	Dose rate [mGy/a] (D s) * PI: Berger, Glenn W (gwberger@dri.edu) * COMMENT: cosmic ray component is estimated to be zero, based on the large water depths
+	Dose rate, standard deviation [±] (D std dev) * PI: Berger, Glenn W (gwberger@dri.edu) * COMMENT: dose rate, [mGy/a]
+	Dose rate, standard deviation [±] (D std dev) * PI: Berger, Glenn W (gwberger@dri.edu) * COMMENT: dose rate equivalent, [Gy]
+	Equivalent dose [Gy] (De) * PI: Berger, Glenn W (gwberger@dri.edu)
+	Method comment (Method comm) * PI: Berger, Glenn W (gwberger@dri.edu)
+	Age, dated [ka] (Age dated) * PI: Berger, Glenn W (gwberger@dri.edu) * COMMENT: luminescence
+	Age, dated [ka] (Age dated) * PI: Berger, Glenn W (gwberger@dri.edu) * COMMENT: expected, 14C yrs B.P. either from data representing close horizons or from interpolation and extrapolation from other dated horizons or from correlations
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Berger, Glenn W (gwberger@dri.edu) * COMMENT: luminescence
+	Difference (Diff) * PI: Berger, Glenn W (gwberger@dri.edu) * COMMENT: difference between calculated luminescence age and the expected age
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	45 data points
+*/
+Depth sed [m]	Depth top [m]	Depth bot [m]	Sample label	D s [mGy/a] (cosmic ray component is estim...)	D std dev [±] (dose rate, [mGy/a])	D std dev [±] (dose rate equivalent, [Gy])	De [Gy]	Method comm	Age dated [ka] (luminescence)	Age dated [ka] (expected, 14C yrs B.P. either...)	Age dated std dev [±] (luminescence)	Diff (difference between calculated...)
+0.020	0.00	0.04	BRM99-1	3600	430.0	5.6	81.8	IR-PSL detected at ca 420 nm. Filters GG400+K5-58+BG39	22.7	4.0	2.3	19
+0.020	0.00	0.04	BRM99-1			5.0	48.0	IR-PSL detected at 560 nm. Filters GG515+BG39	13.3		2.1	9
+0.165	0.15	0.18	BRM99-2	5950	620.0	16.0	280.0	weighted (by inverse variance) mean of the 420- and 560-nm IR-PSL results, when they are not different at a 1sigma level of confidence	47.1	33.0	4.1	14
+0.320	0.30	0.34	BRM99-10	4080	840.0	39.0	261.0	weighted (by inverse variance) mean of the 420- and 560-nm IR-PSL results, when they are not different at a 1sigma level of confidence	64.0	63.0	9.1	1

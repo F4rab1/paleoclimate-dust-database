@@ -1,0 +1,106 @@
+/* DATA DESCRIPTION:
+Citation:	Portilho-Ramos, Rodrigo Costa; Chiessi, Cristiano Mazur; Zhang, Yancheng; Mulitza, Stefan; Kucera, Michal; Siccha, Michael; Prange, Matthias; Paul, André (2017): A proxy for the mixed layer depth based on relative abundance of planktonic foraminifera species of sediment core GeoB16206-1 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.875268, 
+	In supplement to: Portilho-Ramos, RC et al. (2017): Coupling of equatorial Atlantic surface stratification to glacial shifts in the tropical rainbelt. Scientific Reports, 7(1), https://doi.org/10.1038/s41598-017-01629-z
+Project(s):	Center for Marine Environmental Sciences (MARUM) (URI: https://www.marum.de/en/)
+Coverage:	LATITUDE: -1.579167 * LONGITUDE: -43.023667
+	DATE/TIME START: 2012-02-24T02:00:00 * DATE/TIME END: 2012-02-24T02:00:00
+	MINIMUM DEPTH, sediment/rock: 0.02 m * MAXIMUM DEPTH, sediment/rock: 8.10 m
+Event(s):	GeoB16206-1 (057-1) * LATITUDE: -1.579167 * LONGITUDE: -43.023667 * DATE/TIME: 2012-02-24T02:00:00 * ELEVATION: -1367.0 m * RECOVERY: 8.12 m * LOCATION: Continental Slope Northeast Brazil * CAMPAIGN: MSM20/3 (AMADEUS) * BASIS: Maria S. Merian (URI: https://en.wikipedia.org/wiki/RV_Maria_S._Merian) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: Geology, 812 cm
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+	AGE [ka BP] (Age) * GEOCODE * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+	Sedimentation rate [cm/ka] (SR) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+	Globigerinita glutinata [%] (G. glutinata) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+	Neogloboquadrina dutertrei [%] (N. dutertrei) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+	Neogloboquadrina incompta [%] (N. incompta) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+	Neogloboquadrina sp. [%] (Neogloboquadrina sp.) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+	Ratio [%] (Ratio) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de) * COMMENT: RN/Gg = %Neogloboquadrina/(%Neogloboquadrina + %G. glutinata)
+	Confidence interval (CI) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de) * COMMENT: 2.5%
+	Confidence interval (CI) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de) * COMMENT: 97.5%
+	Temperature, water, interpolated [°C] (Temp interp) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de) * COMMENT: Annual Temp. at 50 m
+	Temperature, water, standard error [±] (T std e) * PI: Portilho-Ramos, Rodrigo Costa (https://orcid.org/0000-0002-1182-1547, rcpramos@marum.de)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	820 data points
+*/
+Depth sed [m]	Age [ka BP]	SR [cm/ka]	G. glutinata [%]	N. dutertrei [%]	N. incompta [%]	Neogloboquadrina sp. [%]	Ratio [%] (RN/Gg = %Neogloboquadrina/(%N...)	CI (2.5%)	CI (97.5%)	Temp interp [°C] (Annual Temp. at 50 m)	T std e [±]
+0.02	0.2	8.5	18.3	0.4	0.7	1.1	0.1	0.0	0.1	26.2	0.7
+0.10	1.2	8.7	11.0	1.0	1.3	2.4	0.2	0.1	0.3	26.4	0.7
+0.20	2.3	8.7	8.7	1.5	0.3	1.8	0.2	0.0	0.3	26.6	0.7
+0.30	3.5	8.7	7.0	0.6	0.8	1.4	0.2	0.0	0.3	26.7	0.4
+0.40	4.6	8.7	11.7	0.9	0.7	1.5	0.1	0.0	0.2	24.7	2.7
+0.50	5.8	8.7	17.2	0.0	1.5	1.5	0.1	0.0	0.2	25.1	2.5
+0.60	6.9	8.7	12.8	1.0	1.0	2.0	0.1	0.0	0.3	25.1	2.5
+0.70	8.1	95.2	8.7	1.7	4.4	6.1	0.4	0.3	0.6	26.6	0.5
+0.80	8.2	95.2	8.6	1.5	0.7	2.2	0.2	0.1	0.4	26.3	0.5
+0.90	8.3	95.2	13.5	0.2	1.3	1.6	0.1	0.0	0.2	26.4	0.5
+1.00	8.4	95.2	20.8	1.2	0.4	1.6	0.1	0.0	0.1	26.2	0.9
+1.10	8.5	95.2	21.3	0.2	3.4	3.6	0.1	0.1	0.2	26.1	1.5
+1.20	8.6	95.2	12.6	2.3	1.9	4.1	0.2	0.1	0.4	26.5	0.8
+1.30	8.7	51.4	17.8	0.0	3.3	3.3	0.2	0.1	0.2	26.3	1.3
+1.40	8.9	35.5	18.3	2.1	0.9	3.0	0.1	0.1	0.2	25.4	1.4
+1.50	9.2	35.5	15.0	2.1	2.8	4.9	0.2	0.1	0.4	25.1	1.8
+1.60	9.5	35.5	21.5	1.7	2.9	4.6	0.2	0.1	0.3	25.0	2.0
+1.70	9.7	35.5	18.7	0.5	4.0	4.5	0.2	0.1	0.3	26.0	1.1
+1.80	10.0	35.5	23.5	0.6	2.3	2.8	0.1	0.0	0.2	25.7	1.4
+1.90	10.3	35.5	16.5	1.1	1.1	2.1	0.1	0.0	0.2	26.3	0.9
+2.00	10.6	63.3	14.8	1.0	1.3	2.4	0.1	0.1	0.2	26.3	1.0
+2.10	10.7	63.3	13.3	0.9	3.4	4.3	0.2	0.1	0.4	26.0	1.0
+2.20	10.9	63.3	18.4	1.2	1.0	2.2	0.1	0.0	0.2	26.0	1.1
+2.30	11.1	63.3	15.6	0.6	3.9	4.5	0.2	0.1	0.3	26.2	0.7
+2.40	11.2	63.3	15.7	2.5	0.8	3.3	0.2	0.1	0.3	26.8	0.3
+2.50	11.4	63.3	7.9	1.0	3.8	4.8	0.4	0.2	0.5	26.0	0.9
+2.60	11.5	63.3	14.3	2.0	2.8	4.8	0.3	0.1	0.4	26.0	1.6
+2.70	11.7	63.3	9.3	1.0	8.1	9.1	0.5	0.4	0.6	24.9	2.1
+2.80	11.8	63.3	8.9	3.1	3.1	6.3	0.4	0.3	0.5	25.3	2.0
+2.90	12.0	63.3	5.5	1.4	5.9	7.2	0.6	0.4	0.7	24.8	1.7
+3.00	12.2	63.3	6.7	4.5	3.6	8.1	0.5	0.4	0.7	24.6	1.6
+3.10	12.3	63.3	12.3	2.2	7.2	9.4	0.4	0.3	0.6	24.7	1.8
+3.20	12.5	63.3	5.4	2.7	2.9	5.7	0.5	0.3	0.7	24.4	1.5
+3.30	12.6	63.3	10.2	1.3	4.1	5.4	0.3	0.2	0.5	25.5	0.9
+3.40	12.8	63.3	10.8	1.8	2.5	4.3	0.3	0.2	0.4	26.0	0.9
+3.50	12.9	63.3	11.6	1.9	3.9	5.8	0.3	0.2	0.5	25.6	1.0
+3.60	13.1	27.2	16.1	0.6	1.8	2.4	0.1	0.0	0.2	24.7	2.0
+3.70	13.5	27.2	13.5	1.5	2.0	3.6	0.2	0.1	0.3	25.3	1.7
+3.80	13.8	27.2	17.8	2.0	2.0	4.0	0.2	0.1	0.3	25.9	1.6
+3.90	14.2	27.2	15.6	1.3	4.2	5.5	0.3	0.2	0.4	25.7	1.6
+4.00	14.6	78.1	12.1	0.5	2.6	3.1	0.2	0.1	0.3	26.1	0.9
+4.10	14.7	92.6	13.3	3.3	3.5	6.8	0.3	0.2	0.5	25.0	1.9
+4.20	14.8	92.6	13.3	2.8	4.3	7.1	0.3	0.2	0.5	25.6	0.9
+4.30	14.9	92.6	4.9	6.8	12.7	19.5	0.8	0.7	0.9	22.4	2.2
+4.40	15.0	92.6	6.5	13.1	8.7	21.8	0.8	0.7	0.9	23.0	2.8
+4.50	15.1	92.6	8.0	6.4	12.3	18.7	0.7	0.6	0.8	22.6	2.3
+4.60	15.2	92.6	9.4	10.0	12.3	22.2	0.7	0.6	0.8	23.4	2.7
+4.70	15.3	92.6	1.7	7.0	16.7	23.7	0.9	0.9	1.0	21.9	2.1
+4.80	15.4	92.6	6.4	11.4	10.1	21.5	0.8	0.7	0.9	21.8	2.1
+4.90	15.6	92.6	8.7	9.4	10.0	19.4	0.7	0.6	0.8	22.6	2.3
+5.00	15.7	60.2	4.9	10.8	8.5	19.2	0.8	0.7	0.9	23.6	2.5
+5.10	15.8	60.2	5.2	7.1	16.3	23.4	0.8	0.7	0.9	23.0	2.8
+5.20	16.0	60.2	4.2	15.0	8.0	23.1	0.8	0.8	0.9	21.1	2.1
+5.30	16.2	60.2	5.8	7.6	12.4	20.0	0.8	0.7	0.9	22.9	2.7
+5.40	16.3	60.2	3.1	10.0	10.5	20.5	0.9	0.8	0.9	22.1	2.0
+5.50	16.5	60.2	2.8	6.1	20.8	26.9	0.9	0.8	1.0	21.3	1.3
+5.60	16.7	60.2	3.9	16.6	8.2	24.9	0.9	0.8	0.9	22.5	2.8
+5.70	16.8	60.2	7.9	8.9	17.5	26.4	0.8	0.7	0.8	21.9	2.3
+5.80	17.0	60.2	7.8	14.0	14.0	28.1	0.8	0.7	0.9	21.1	2.1
+5.90	17.2	60.2	11.2	6.9	10.8	17.7	0.6	0.5	0.7	23.9	2.4
+6.00	17.3	40.9	6.9	13.9	7.6	21.5	0.8	0.7	0.8	21.8	2.6
+6.10	17.6	40.9	10.3	3.8	12.8	16.6	0.6	0.5	0.7	24.7	1.8
+6.20	17.8	40.9	11.5	9.2	10.6	19.8	0.6	0.5	0.7	24.2	2.2
+6.30	18.1	40.9	9.5	7.7	11.8	19.5	0.7	0.6	0.8	22.8	2.5
+6.40	18.3	40.9	8.1	12.6	7.8	20.4	0.7	0.6	0.8	22.1	2.3
+6.50	18.5	40.9	15.3	12.3	10.5	22.8	0.6	0.5	0.7	23.0	2.8
+6.60	18.8	13.1	23.0	7.6	5.6	13.2	0.4	0.3	0.5	25.7	1.0
+6.70	19.6	7.8	28.1	5.4	6.1	11.4	0.3	0.2	0.4	25.4	2.0
+6.80	20.8	7.8	23.3	6.4	5.6	12.0	0.3	0.3	0.4	25.0	2.0
+6.90	22.1	8.0	29.7	7.5	9.6	17.1	0.4	0.3	0.4	24.4	2.3
+7.00	23.4	10.4	21.5	10.0	7.8	17.8	0.5	0.4	0.5	24.7	2.2
+7.10	24.3	17.5	23.8	9.6	11.2	20.8	0.5	0.4	0.5	24.1	2.5
+7.20	24.9	17.5	19.3	13.3	11.0	24.2	0.6	0.5	0.6	22.8	2.9
+7.30	25.5	17.6	19.8	7.5	6.2	13.6	0.4	0.3	0.5	25.5	1.4
+7.40	26.0	18.1	21.1	7.6	3.9	11.6	0.4	0.3	0.4	25.8	1.1
+7.50	26.6	17.6	21.7	6.0	4.9	10.8	0.3	0.2	0.4	25.8	1.1
+7.60	27.2	17.1	18.6	8.7	3.5	12.2	0.4	0.3	0.5	23.7	2.9
+7.70	27.7	17.6	15.3	5.3	6.0	11.3	0.4	0.3	0.5	25.7	1.0
+7.80	28.3	17.6	14.8	5.3	9.9	15.2	0.5	0.4	0.6	22.2	2.7
+7.90	28.9	17.6	16.1	5.7	3.9	9.6	0.4	0.3	0.5	24.8	1.8
+8.00	29.5	17.6	15.8	4.0	4.9	9.0	0.4	0.3	0.5	25.5	1.1
+8.10	30.0	27.0	15.8	5.9	3.9	9.8	0.4	0.3	0.5	24.7	1.7

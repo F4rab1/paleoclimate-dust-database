@@ -1,0 +1,307 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset711382">
+<md:author id="dataset.author28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:author>
+<md:author id="dataset.author33506">
+<md:lastName>Slowey</md:lastName>
+<md:firstName>Niall C</md:firstName>
+<md:orcid>0000-0001-5682-3282</md:orcid>
+</md:author>
+<md:author id="dataset.author33542">
+<md:lastName>Haddad</md:lastName>
+<md:firstName>Geoffrey A</md:firstName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>(Table 1) Uranium concentrations and isotope ratios from Bahamas seawater</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.711382</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.711398</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29570" relationType="Related to" relationTypeId="12">
+<md:author id="ref29570.author28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:author>
+<md:author id="ref29570.author33506">
+<md:lastName>Slowey</md:lastName>
+<md:firstName>Niall C</md:firstName>
+<md:orcid>0000-0001-5682-3282</md:orcid>
+</md:author>
+<md:author id="ref29570.author33542">
+<md:lastName>Haddad</md:lastName>
+<md:firstName>Geoffrey A</md:firstName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>Fluid flow through carbonate platforms: constraints from 234U/238U and Cl[-] in Bahamas pore-waters</md:title>
+<md:type id="ref29570.reftype1">journal article</md:type>
+<md:source id="ref29570.journal4644" relatedTermIds="34397" type="journal">Earth and Planetary Science Letters</md:source>
+<md:volume>169(1-2)</md:volume>
+<md:URI>https://doi.org/10.1016/S0012-821X(99)00065-5</md:URI>
+<md:pages>99-111</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-76.0833</md:westBoundLongitude>
+<md:eastBoundLongitude>-76.0833</md:eastBoundLongitude>
+<md:southBoundLatitude>23.784999999999997</md:southBoundLatitude>
+<md:northBoundLatitude>23.784999999999997</md:northBoundLatitude>
+<md:meanLongitude>-76.0833</md:meanLongitude>
+<md:meanLatitude>23.784999999999997</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>0.0</md:min>
+<md:max>30.4</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:size unit="data points">25</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Lee Stocking Island</md:comment>
+<md:matrixColumn behaviour="2" col="0" format="###0.000" id="col0.ds1363274" source="geocode" type="numeric">
+<md:parameter id="col0.ds1363274.geocode1600">
+<md:name>LATITUDE</md:name>
+<md:shortName>Latitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="1" format="###0.0000" id="col1.ds1363275" source="geocode" type="numeric">
+<md:parameter id="col1.ds1363275.geocode1601">
+<md:name>LONGITUDE</md:name>
+<md:shortName>Longitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="###0.0" id="col2.ds1363273" source="geocode" type="numeric">
+<md:parameter id="col2.ds1363273.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds1363273.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col2.ds1363273.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col2.ds1363273.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.000" id="col3.ds10715744" source="data" type="numeric">
+<md:parameter id="col3.ds10715744.param4914">
+<md:name>Sample mass</md:name>
+<md:shortName>Samp m</md:shortName>
+<md:unit>g</md:unit>
+<md:term id="col3.ds10715744.param4914.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds10715744.pi28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:PI>
+<md:caption>Samp m [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.000" id="col4.ds10715745" source="data" type="numeric">
+<md:parameter id="col4.ds10715745.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col4.ds10715745.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col4.ds10715745.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds10715745.method6374">
+<md:name>Mass spectrometer VG Sector 54</md:name>
+<md:term id="col4.ds10715745.method6374.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col4.ds10715745.method6374.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds10715745.pi28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:PI>
+<md:caption>(234U/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.000" id="col5.ds10715746" source="data" type="numeric">
+<md:parameter id="col5.ds10715746.param794">
+<md:name>Uranium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234U/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds10715746.param794.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col5.ds10715746.param794.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col5.ds10715746.param794.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds10715746.method6374">
+<md:name>Mass spectrometer VG Sector 54</md:name>
+<md:term id="col5.ds10715746.method6374.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds10715746.method6374.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds10715746.pi28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>(234U/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0.000000" id="col6.ds10715747" source="data" type="numeric">
+<md:parameter id="col6.ds10715747.param16833">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds10715747.param16833.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds10715747.method6374">
+<md:name>Mass spectrometer VG Sector 54</md:name>
+<md:term id="col6.ds10715747.method6374.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds10715747.method6374.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds10715747.pi28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:PI>
+<md:caption>238U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.000000" id="col7.ds10715748" source="data" type="numeric">
+<md:parameter id="col7.ds10715748.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds10715748.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col7.ds10715748.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds10715748.method6374">
+<md:name>Mass spectrometer VG Sector 54</md:name>
+<md:term id="col7.ds10715748.method6374.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds10715748.method6374.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds10715748.pi28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28606</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33506</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33542</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal4644</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6374</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16833</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param794</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi28606</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29570</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299515</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T04:26:46Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:25"/>
+<md:entry key="filename" value="Bahamas_U_seawater"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2009-02-12T02:12:53"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

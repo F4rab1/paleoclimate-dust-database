@@ -1,0 +1,624 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset816143">
+<md:author id="dataset.author10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:author>
+<md:year>1983</md:year>
+<md:title>(Table 13) Pore-water Si, Ca and Mg for in situ and centrifuge samples at DSDP Holes 70-506 to 70-509</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.816143</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.816145</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref59547" relationType="Related to" relationTypeId="12">
+<md:author id="ref59547.author10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:author>
+<md:year>1983</md:year>
+<md:title>Pore-water chemistry, Sites 506 - 509, Deep Sea Drilling Project</md:title>
+<md:type id="ref59547.reftype15">book chapter</md:type>
+<md:source>In: Honnorez, J; Von Herzen, RP; et al. (eds.), Initial Reports of the Deep Sea Drilling Project (U.S. Govt. Printing Office)</md:source>
+<md:volume>70</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.70.119.1983</md:URI>
+<md:pages>343-353</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.40999999999997</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.09129999999999</md:eastBoundLongitude>
+<md:southBoundLatitude>0.5333</md:southBoundLatitude>
+<md:northBoundLatitude>1.6132</md:northBoundLatitude>
+<md:meanLongitude>-86.14192999999995</md:meanLongitude>
+<md:meanLatitude>0.67892</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1979-11-15T00:00:00</md:minDateTime>
+<md:maxDateTime>1979-11-29T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>15.0</md:min>
+<md:max>96.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12769" typeName="Generic Event">
+<md:label>70-506B</md:label>
+<md:latitude>0.6102</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12769.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2711.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12769.campaign3374938" legacyId="event12769.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12769.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12769.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12769.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12769.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">20.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">20.2 m</md:attribute>
+<md:comment>6 cores; 20.7 m cored; 0 m drilled; 97.6 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12773" typeName="Generic Event">
+<md:label>70-506F</md:label>
+<md:latitude>0.6105</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12773.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2712.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12773.campaign3374938" legacyId="event12773.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12773.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12773.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12773.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12773.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:comment>OBJECTIVE REACHED</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12787" typeName="Generic Event">
+<md:label>70-508</md:label>
+<md:latitude>0.5333</md:latitude>
+<md:longitude>-86.1</md:longitude>
+<md:location id="event12787.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2783.0</md:elevation>
+<md:dateTime>1979-11-24T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12787.campaign3374938" legacyId="event12787.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12787.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12787.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12787.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12787.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">35.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">34.7 m</md:attribute>
+<md:comment>9 cores; 35.3 m cored; 0 m drilled; 98.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12788" typeName="Generic Event">
+<md:label>70-508A</md:label>
+<md:latitude>0.5333</md:latitude>
+<md:longitude>-86.1</md:longitude>
+<md:location id="event12788.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2783.0</md:elevation>
+<md:dateTime>1979-11-24T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12788.campaign3374938" legacyId="event12788.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12788.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12788.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12788.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12788.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:comment>OBJECTIVE REACHED</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12792" typeName="Generic Event">
+<md:label>70-508E</md:label>
+<md:latitude>0.5333</md:latitude>
+<md:longitude>-86.1</md:longitude>
+<md:location id="event12792.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2777.0</md:elevation>
+<md:dateTime>1979-11-24T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12792.campaign3374938" legacyId="event12792.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12792.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12792.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12792.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12792.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:comment>OBJECTIVE REACHED</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12793" typeName="Generic Event">
+<md:label>70-509</md:label>
+<md:latitude>0.589</md:latitude>
+<md:longitude>-86.1315</md:longitude>
+<md:location id="event12793.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2677.0</md:elevation>
+<md:dateTime>1979-11-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12793.campaign3374938" legacyId="event12793.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12793.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12793.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12793.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12793.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">32.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">32.5 m</md:attribute>
+<md:comment>9 cores; 32.3 m cored; 0 m drilled; 100.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12795" typeName="Generic Event">
+<md:label>70-509B</md:label>
+<md:latitude>0.5888</md:latitude>
+<md:longitude>-86.1322</md:longitude>
+<md:location id="event12795.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2687.0</md:elevation>
+<md:dateTime>1979-11-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12795.campaign3374938" legacyId="event12795.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12795.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12795.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12795.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12795.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">33.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">32.5 m</md:attribute>
+<md:comment>8 cores; 33.8 m cored; 0 m drilled; 96.2 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12796" typeName="Generic Event">
+<md:label>70-509C</md:label>
+<md:latitude>0.5888</md:latitude>
+<md:longitude>-86.1315</md:longitude>
+<md:location id="event12796.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2687.0</md:elevation>
+<md:dateTime>1979-11-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12796.campaign3374938" legacyId="event12796.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12796.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12796.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12796.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12796.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:comment>OBJECTIVE REACHED</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12797" typeName="Generic Event">
+<md:label>70-509D</md:label>
+<md:latitude>0.5888</md:latitude>
+<md:longitude>-86.1315</md:longitude>
+<md:location id="event12797.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2687.0</md:elevation>
+<md:dateTime>1979-11-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12797.campaign3374938" legacyId="event12797.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12797.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12797.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12797.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12797.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:comment>OBJECTIVE REACHED</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12798" typeName="Generic Event">
+<md:label>70-510</md:label>
+<md:latitude>1.6132</md:latitude>
+<md:longitude>-86.41</md:longitude>
+<md:location id="event12798.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2781.0</md:elevation>
+<md:dateTime>1979-11-29T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12798.campaign3374938" legacyId="event12798.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12798.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12798.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12798.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12798.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">132.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">63 m</md:attribute>
+<md:comment>11 cores; 75.5 m cored; 0 m drilled; 83.4 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">64</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1475614" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1475614" source="event" type="numeric">
+<md:parameter id="col1.ds1475614.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1475614" source="event" type="numeric">
+<md:parameter id="col2.ds1475614.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1475614" source="event" type="numeric">
+<md:parameter id="col3.ds1475614.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds12131681" source="data" type="string">
+<md:parameter id="col4.ds12131681.param7056">
+<md:name>Identification</md:name>
+<md:shortName>ID</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds12131681.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="#0" id="col5.ds1475613" source="geocode" type="numeric">
+<md:parameter id="col5.ds1475613.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds1475613.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds1475613.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds1475613.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds1475613.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:comment>mbsf</md:comment>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0" id="col6.ds12131683" source="data" type="numeric">
+<md:parameter id="col6.ds12131683.param49320">
+<md:name>Silicon</md:name>
+<md:shortName>Si</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:term endOffset="7" fragment="1" id="col6.ds12131683.param49320.term38478" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27573" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>silicon</md:name>
+<md:optionalName>Si</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27573</md:URI>
+</md:term>
+<md:term id="col6.ds12131683.param49320.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds12131683.method6386">
+<md:name>Colorimetry</md:name>
+</md:method>
+<md:PI id="col6.ds12131683.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Si [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0" id="col7.ds12131684" source="data" type="numeric">
+<md:parameter id="col7.ds12131684.param59">
+<md:name>Calcium</md:name>
+<md:shortName>Ca</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="7" fragment="1" id="col7.ds12131684.param59.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term id="col7.ds12131684.param59.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds12131684.method713">
+<md:name>EGTA titration (Tsunogai et al., 1968)</md:name>
+<md:URI>https://doi.org/10.1016/0039-9140(68)80247-4%C2%A0</md:URI>
+</md:method>
+<md:PI id="col7.ds12131684.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Ca [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0" id="col8.ds12131685" source="data" type="numeric">
+<md:parameter id="col8.ds12131685.param60">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col8.ds12131685.param60.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term id="col8.ds12131685.param60.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds12131685.method713">
+<md:name>EGTA titration (Tsunogai et al., 1968)</md:name>
+<md:URI>https://doi.org/10.1016/0039-9140(68)80247-4%C2%A0</md:URI>
+</md:method>
+<md:PI id="col8.ds12131685.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Mg [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10466</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign192</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374938</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12769</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12773</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12787</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12788</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12792</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12793</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12795</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12796</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12797</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12798</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6386</md:techKeyword>
+<md:techKeyword type="autoGenerated">method713</md:techKeyword>
+<md:techKeyword type="autoGenerated">param49320</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59</md:techKeyword>
+<md:techKeyword type="autoGenerated">param60</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7056</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10466</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref59547</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38478</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:12:48Z"/>
+<md:entry key="lastModified" value="2016-01-05T15:41:56"/>
+<md:entry key="filename" value="Leg70_Si_Ca_Mg_comparison"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-07-26T03:05:18"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

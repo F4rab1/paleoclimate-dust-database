@@ -1,0 +1,523 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset756817">
+<md:author id="dataset.author10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:author>
+<md:author id="dataset.author249">
+<md:lastName>Prell</md:lastName>
+<md:firstName>Warren L</md:firstName>
+<md:eMail>warren_prell@brown.edu</md:eMail>
+</md:author>
+<md:year>1991</md:year>
+<md:title>(Appendix) Sedimentation rates, carbonate and organic carbon concentrations of ODP Hole 117-722B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.756817</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.756821</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref28587" relationType="Related to" relationTypeId="12">
+<md:author id="ref28587.author10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:author>
+<md:author id="ref28587.author249">
+<md:lastName>Prell</md:lastName>
+<md:firstName>Warren L</md:firstName>
+<md:eMail>warren_prell@brown.edu</md:eMail>
+</md:author>
+<md:year>1991</md:year>
+<md:title>Pliocene to Pleistocene variations in calcium carbonate organic carbon, and opal on the Owen Ridge, northern Arabian Sea</md:title>
+<md:type id="ref28587.reftype15">book chapter</md:type>
+<md:source>In: Prell, W.J., Niitsuma, N., et al., (eds.), Proceedings of the Ocean Drilling Program. Scientific Results, College Station, Texas</md:source>
+<md:volume>117</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.117.141.1991</md:URI>
+<md:pages>343-363</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>59.7953</md:westBoundLongitude>
+<md:eastBoundLongitude>59.7953</md:eastBoundLongitude>
+<md:southBoundLatitude>16.6218</md:southBoundLatitude>
+<md:northBoundLatitude>16.6218</md:northBoundLatitude>
+<md:meanLongitude>59.7953</md:meanLongitude>
+<md:meanLatitude>16.6218</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1987-09-08T12:00:00</md:minDateTime>
+<md:maxDateTime>1987-09-13T10:15:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.01</md:min>
+<md:max>105.51</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13468" typeName="Generic Event">
+<md:label>117-722B</md:label>
+<md:latitude>16.6218</md:latitude>
+<md:longitude>59.7953</md:longitude>
+<md:location id="event13468.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2033.0</md:elevation>
+<md:dateTime>1987-09-08T12:00:00</md:dateTime>
+<md:dateTime2>1987-09-13T10:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13468.campaign3397806" legacyId="event13468.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13468.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13468.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13468.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13468.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">565.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">385.8 m</md:attribute>
+<md:comment>59 cores; 565.1 m cored; 0 m drilled; 68.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">6301</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11402216" source="data" type="string">
+<md:parameter id="col0.ds11402216.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11402216.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11402216.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds1542796" source="geocode" type="numeric">
+<md:parameter id="col1.ds1542796.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1542796.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1542796.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1542796.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1542796.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.00" id="col2.ds11402215" source="data" type="numeric">
+<md:parameter id="col2.ds11402215.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds11402215.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col2.ds11402215.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds11402215.method64">
+<md:name>Intercore correlation</md:name>
+</md:method>
+<md:PI id="col2.ds11402215.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:caption>Depth comp [mcd] (Intercore correlation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.0" id="col3.ds11402218" source="data" type="numeric">
+<md:parameter id="col3.ds11402218.param6">
+<md:name>Age model</md:name>
+<md:shortName>Age model</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col3.ds11402218.param6.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds11402218.method463">
+<md:name>Age, paleomagnetic</md:name>
+</md:method>
+<md:PI id="col3.ds11402218.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>ship age</md:comment>
+<md:caption>Age model [ka] (ship age, Age, paleomagnetic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds11402219" source="data" type="numeric">
+<md:parameter id="col4.ds11402219.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col4.ds11402219.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11402219.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col4.ds11402219.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>ship</md:comment>
+<md:caption>SR [cm/ka] (ship, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0.0" id="col5.ds11402220" source="data" type="numeric">
+<md:parameter id="col5.ds11402220.param6666">
+<md:name>Age model, optional</md:name>
+<md:shortName>Age model opt</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col5.ds11402220.param6666.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11402220.method450">
+<md:name>Age, oxygen isotope</md:name>
+</md:method>
+<md:PI id="col5.ds11402220.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>isotope age</md:comment>
+<md:caption>Age model opt [ka] (isotope age, Age, oxygen isotope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11402221" source="data" type="numeric">
+<md:parameter id="col6.ds11402221.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col6.ds11402221.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11402221.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col6.ds11402221.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>isotope</md:comment>
+<md:caption>SR [cm/ka] (isotope, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds11402222" source="data" type="numeric">
+<md:parameter id="col7.ds11402222.param37">
+<md:name>Susceptibility</md:name>
+<md:shortName>Suscept</md:shortName>
+<md:unit>sensor values</md:unit>
+<md:term endOffset="14" fragment="1" id="col7.ds11402222.param37.term2663714" semanticURI="urn:pangaea:obo:pato:syn:0_0001043" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>susceptibility</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11402222.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>composite, 10**-6 cps</md:comment>
+<md:caption>Suscept [sensor values] (composite, 10**-6 cps)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds11402223" source="data" type="numeric">
+<md:parameter id="col8.ds11402223.param23">
+<md:name>Density, wet bulk</md:name>
+<md:shortName>WBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col8.ds11402223.param23.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11402223.method117">
+<md:name>Gamma-ray attenuation porosity evaluator (GRAPE)</md:name>
+<md:term id="col8.ds11402223.method117.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds11402223.method117.term2299479" semanticURI="SDN:L05::LAB22" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gamma-ray spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB22/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds11402223.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>composite</md:comment>
+<md:caption>WBD [g/cm**3] (composite, Gamma-ray attenuat...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds11402224" source="data" type="numeric">
+<md:parameter id="col9.ds11402224.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col9.ds11402224.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col9.ds11402224.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11402224.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:caption>CaCO3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.00" id="col10.ds11402225" source="data" type="numeric">
+<md:parameter id="col10.ds11402225.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col10.ds11402225.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col10.ds11402225.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds11402225.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>composite</md:comment>
+<md:caption>CaCO3 [%] (composite)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.0" id="col11.ds11402226" source="data" type="numeric">
+<md:parameter id="col11.ds11402226.param30338">
+<md:name>Size fraction &gt; 0.150 mm</md:name>
+<md:shortName>&gt;150 µm</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col11.ds11402226.param30338.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col11.ds11402226.param30338.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+<md:term id="col11.ds11402226.param30338.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds11402226.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:caption>&gt;150 µm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.000" id="col12.ds11402227" source="data" type="numeric">
+<md:parameter id="col12.ds11402227.param67">
+<md:name>Carbon, organic, total</md:name>
+<md:shortName>TOC</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col12.ds11402227.param67.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col12.ds11402227.param67.term44419" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term endOffset="22" fragment="3" id="col12.ds11402227.param67.term38253" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col12.ds11402227.param67.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11402227.method238">
+<md:name>Element analyser CNS, Carlo Erba NA1500</md:name>
+<md:term id="col12.ds11402227.method238.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col12.ds11402227.method238.term2299468" semanticURI="SDN:L05::LAB01" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>elemental analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB01/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds11402227.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:caption>TOC [%] (Element analyser CNS, Carlo E...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.000" id="col13.ds11402228" source="data" type="numeric">
+<md:parameter id="col13.ds11402228.param1513">
+<md:name>Globigerinoides sacculifer, δ18O</md:name>
+<md:shortName>G. sacculifer δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col13.ds11402228.param1513.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col13.ds11402228.param1513.term1073093" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds11402228.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>size fraction 300-355 µm, ? = sample generated low gas volumes during analysis. Data are suspect</md:comment>
+<md:caption>G. sacculifer δ18O [‰ PDB] (size fraction 300-355 µm, ? =...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds11402229" source="data" type="string">
+<md:parameter id="col14.ds11402229.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col14.ds11402229.pi10849">
+<md:lastName>Murray</md:lastName>
+<md:firstName>David W</md:firstName>
+<md:eMail>David_Murray@Brown.EDU</md:eMail>
+</md:PI>
+<md:comment>spliced data from Hole:</md:comment>
+<md:caption>Comment (spliced data from Hole:)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10849</md:techKeyword>
+<md:techKeyword type="autoGenerated">author249</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397806</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign89</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13468</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method117</md:techKeyword>
+<md:techKeyword type="autoGenerated">method238</md:techKeyword>
+<md:techKeyword type="autoGenerated">method450</md:techKeyword>
+<md:techKeyword type="autoGenerated">method463</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method64</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1513</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30338</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6666</md:techKeyword>
+<md:techKeyword type="autoGenerated">param67</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10849</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref28587</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299479</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663714</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44419</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67625</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:15:18Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:34"/>
+<md:entry key="filename" value="117-722B_sed_rate"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-03-03T02:09:50"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,213 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset932498">
+<md:author id="dataset.author44300">
+<md:lastName>Knappertsbusch</md:lastName>
+<md:firstName>Michael W</md:firstName>
+<md:eMail>michael.knappertsbusch@unibas.ch</md:eMail>
+<md:URI>https://micropal-basel.unibas.ch</md:URI>
+<md:orcid>0000-0002-1219-9825</md:orcid>
+<md:affiliation id="dataset.author44300.inst20379">
+<md:name>Naturhistorisches Museum Basel</md:name>
+<md:optionalName>UNIBAS</md:optionalName>
+<md:ROR>https://ror.org/03chnjt72</md:ROR>
+</md:affiliation>
+</md:author>
+<md:year>2021</md:year>
+<md:title>IMAGES of menardiform globorotalids at Western Pacific Warm Pool ODP Hole 130-806C</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.932498</md:URI>
+<md:dateTime>2021-06-10T11:55:46</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.932504</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="IsDocumentedBy" group="640" id="ref108747" relationType="Further details" relationTypeId="17">
+<md:title>ODP Hole 130-860C processing scheme</md:title>
+<md:attachmentURI>https://download.pangaea.de/reference/108747/attachments/806C_processing_scheme.pdf</md:attachmentURI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>159.361</md:westBoundLongitude>
+<md:eastBoundLongitude>159.361</md:eastBoundLongitude>
+<md:southBoundLatitude>0.3185</md:southBoundLatitude>
+<md:northBoundLatitude>0.3185</md:northBoundLatitude>
+<md:meanLongitude>159.361</md:meanLongitude>
+<md:meanLatitude>0.3185</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1990-02-23T01:30:00</md:minDateTime>
+<md:maxDateTime>1990-02-25T19:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2520.8</md:min>
+<md:max>-2520.8</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:award id="award503">
+<md:funder id="award503.funder20720" semanticURI="https://doi.org/10.13039/501100001711">
+<md:name>Swiss National Science Foundation</md:name>
+<md:optionalName>SNF</md:optionalName>
+<md:URI>http://www.snf.ch/en/</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100001711</md:crossrefFunderId>
+</md:funder>
+<md:number>169048</md:number>
+<md:title>Testing the Agulhas Dispersial Hypothesis for Neogene planktonic foraminifer Globorotalia menardii: Indian Ocean or Pacific home versus Central-American passage</md:title>
+<md:URI>https://data.snf.ch/grants/grant/169048</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event31146" typeName="Generic Event">
+<md:label>130-806C</md:label>
+<md:latitude>0.3185</md:latitude>
+<md:longitude>159.361</md:longitude>
+<md:location id="event31146.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2520.8</md:elevation>
+<md:dateTime>1990-02-23T01:30:00</md:dateTime>
+<md:dateTime2>1990-02-25T19:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31146.campaign3383392" legacyId="event31146.campaign102" typeName="Generic Campaign">
+<md:label>Leg130</md:label>
+<md:dateTime>1990-01-18T00:00:00</md:dateTime>
+<md:dateTime2>1990-03-26T00:00:00</md:dateTime2>
+<md:basis id="event31146.campaign3383392.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Berger, Wolfgang H</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.130.1991</md:attribute>
+</md:campaign>
+<md:basis id="event31146.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31146.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31146.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">776.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">523.62 m</md:attribute>
+<md:comment>62 cores; 587.6 m cored; 0 m drilled; 89.1 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">119</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14143632" source="data" type="string">
+<md:parameter id="col0.ds14143632.param99583">
+<md:name>File content</md:name>
+<md:shortName>Content</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14143632.pi44300">
+<md:lastName>Knappertsbusch</md:lastName>
+<md:firstName>Michael W</md:firstName>
+<md:eMail>michael.knappertsbusch@unibas.ch</md:eMail>
+<md:URI>https://micropal-basel.unibas.ch</md:URI>
+<md:orcid>0000-0002-1219-9825</md:orcid>
+</md:PI>
+<md:caption>Content</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds14143631" source="data" type="string">
+<md:parameter id="col1.ds14143631.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds14143631.pi44300">
+<md:lastName>Knappertsbusch</md:lastName>
+<md:firstName>Michael W</md:firstName>
+<md:eMail>michael.knappertsbusch@unibas.ch</md:eMail>
+<md:URI>https://micropal-basel.unibas.ch</md:URI>
+<md:orcid>0000-0002-1219-9825</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds14143633" source="data" type="filename">
+<md:parameter id="col2.ds14143633.param146419">
+<md:name>Binary Object</md:name>
+<md:shortName>Binary</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds14143633.pi44300">
+<md:lastName>Knappertsbusch</md:lastName>
+<md:firstName>Michael W</md:firstName>
+<md:eMail>michael.knappertsbusch@unibas.ch</md:eMail>
+<md:URI>https://micropal-basel.unibas.ch</md:URI>
+<md:orcid>0000-0002-1219-9825</md:orcid>
+</md:PI>
+<md:caption>Binary</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel20">
+<md:label>CurationLevelB</md:label>
+<md:name>Basic curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term51525" type="fromDatabase">evolution</md:keyword>
+<md:keyword id="keywords.term68435" type="fromDatabase">Globorotalia menardii</md:keyword>
+<md:keyword id="keywords.term47423" type="fromDatabase">Morphometry</md:keyword>
+<md:keyword id="keywords.term49952" type="fromDatabase">Neogene</md:keyword>
+<md:keyword id="keywords.term68434" type="fromDatabase">ODP Hole 806C</md:keyword>
+<md:keyword id="keywords.term47429" type="fromDatabase">Planktonic foraminifera</md:keyword>
+<md:techKeyword type="autoGenerated">author44300</md:techKeyword>
+<md:techKeyword type="autoGenerated">award503</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign102</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383392</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel20</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31146</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20720</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20379</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">param146419</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param99583</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi44300</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref108747</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47423</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47429</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49952</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51525</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68435</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:39:27Z"/>
+<md:entry key="lastModified" value="2024-04-20T10:42:05"/>
+<md:entry key="filename" value="130-806C_images"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2021-07-17T05:24:15"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,827 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset832857">
+<md:author id="dataset.author29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:author>
+<md:author id="dataset.author28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:author>
+<md:author id="dataset.author10064">
+<md:lastName>McCave</md:lastName>
+<md:firstName>I Nicholas</md:firstName>
+<md:eMail>mccave@esc.cam.ac.uk</md:eMail>
+<md:orcid>0000-0002-4702-5489</md:orcid>
+</md:author>
+<md:year>2007</md:year>
+<md:title>(Table S1) U, Th, 230Th, and 231Pa concentrations and U isotopic composition for surface sediments from RRS Charles Darwin Cruises 129 (WIND) and 154</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.832857</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.832859</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref64185" relationType="Related to" relationTypeId="12">
+<md:author id="ref64185.author29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:author>
+<md:author id="ref64185.author28606">
+<md:lastName>Henderson</md:lastName>
+<md:firstName>Gideon M</md:firstName>
+<md:orcid>0000-0002-6279-7137</md:orcid>
+</md:author>
+<md:author id="ref64185.author10064">
+<md:lastName>McCave</md:lastName>
+<md:firstName>I Nicholas</md:firstName>
+<md:eMail>mccave@esc.cam.ac.uk</md:eMail>
+<md:orcid>0000-0002-4702-5489</md:orcid>
+</md:author>
+<md:year>2007</md:year>
+<md:title>Constant bottom water flow into the Indian Ocean for the past 140 ka indicated by sediment 231PAPa/230Th ratios</md:title>
+<md:type id="ref64185.reftype1">journal article</md:type>
+<md:source id="ref64185.journal12511" relatedTermIds="33974,34022,34030" type="journal">Paleoceanography</md:source>
+<md:volume>22(4)</md:volume>
+<md:URI>https://doi.org/10.1029/2007PA001415</md:URI>
+<md:pages>PA4210</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>21.55</md:westBoundLongitude>
+<md:eastBoundLongitude>51.46</md:eastBoundLongitude>
+<md:southBoundLatitude>-36.96</md:southBoundLatitude>
+<md:northBoundLatitude>-10.09</md:northBoundLatitude>
+<md:meanLongitude>38.04523857142857</md:meanLongitude>
+<md:meanLatitude>-27.55338142857143</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2003-12-16T00:00:00</md:minDateTime>
+<md:maxDateTime>2004-01-05T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>0.0</md:max>
+</md:elevation>
+</md:extent>
+<md:event displayTypeName="Event" id="event2730122" typeName="Generic Event">
+<md:label>CD154-04-4PK</md:label>
+<md:latitude>-29.61</md:latitude>
+<md:longitude>33.45</md:longitude>
+<md:location id="event2730122.loc1.term23748">
+<md:name>Agulhas Current</md:name>
+</md:location>
+<md:elevation>-2533.0</md:elevation>
+<md:dateTime>2003-12-16T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2730122.campaign3385155" legacyId="event2730122.campaign40111" typeName="Generic Campaign">
+<md:label>CD154</md:label>
+<md:URI>https://www.bodc.ac.uk/data/information_and_inventories/cruise_inventory/report/6083/</md:URI>
+<md:location id="event2730122.campaign3385155.loc1.term67576">
+<md:name>Durban, South Africa</md:name>
+</md:location>
+<md:dateTime>2003-12-13T00:00:00</md:dateTime>
+<md:location2 id="event2730122.campaign3385155.loc2.term30188">
+<md:name>Cape Town, South Africa</md:name>
+</md:location2>
+<md:dateTime2>2004-01-10T00:00:00</md:dateTime2>
+<md:basis id="event2730122.campaign3385155.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>Hall, Ian R</md:responsible>
+</md:campaign>
+<md:basis id="event2730122.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2730122.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event2730122.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.51 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2730124" typeName="Generic Event">
+<md:label>CD154-05-5PK</md:label>
+<md:latitude>-29.92</md:latitude>
+<md:longitude>32.79</md:longitude>
+<md:location id="event2730124.loc1.term23748">
+<md:name>Agulhas Current</md:name>
+</md:location>
+<md:elevation>-1784.0</md:elevation>
+<md:dateTime>2003-12-17T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2730124.campaign3385155" legacyId="event2730124.campaign40111" typeName="Generic Campaign">
+<md:label>CD154</md:label>
+<md:URI>https://www.bodc.ac.uk/data/information_and_inventories/cruise_inventory/report/6083/</md:URI>
+<md:location id="event2730124.campaign3385155.loc1.term67576">
+<md:name>Durban, South Africa</md:name>
+</md:location>
+<md:dateTime>2003-12-13T00:00:00</md:dateTime>
+<md:location2 id="event2730124.campaign3385155.loc2.term30188">
+<md:name>Cape Town, South Africa</md:name>
+</md:location2>
+<md:dateTime2>2004-01-10T00:00:00</md:dateTime2>
+<md:basis id="event2730124.campaign3385155.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>Hall, Ian R</md:responsible>
+</md:campaign>
+<md:basis id="event2730124.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2730124.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event2730124.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.93 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2730137" typeName="Generic Event">
+<md:label>CD154-16-15K</md:label>
+<md:latitude>-33.7</md:latitude>
+<md:longitude>28.24</md:longitude>
+<md:location id="event2730137.loc1.term23748">
+<md:name>Agulhas Current</md:name>
+</md:location>
+<md:elevation>-3166.0</md:elevation>
+<md:dateTime>2003-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2730137.campaign3385155" legacyId="event2730137.campaign40111" typeName="Generic Campaign">
+<md:label>CD154</md:label>
+<md:URI>https://www.bodc.ac.uk/data/information_and_inventories/cruise_inventory/report/6083/</md:URI>
+<md:location id="event2730137.campaign3385155.loc1.term67576">
+<md:name>Durban, South Africa</md:name>
+</md:location>
+<md:dateTime>2003-12-13T00:00:00</md:dateTime>
+<md:location2 id="event2730137.campaign3385155.loc2.term30188">
+<md:name>Cape Town, South Africa</md:name>
+</md:location2>
+<md:dateTime2>2004-01-10T00:00:00</md:dateTime2>
+<md:basis id="event2730137.campaign3385155.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>Hall, Ian R</md:responsible>
+</md:campaign>
+<md:basis id="event2730137.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2730137.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event2730137.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">1.06 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2730150" typeName="Generic Event">
+<md:label>CD154-24-25K</md:label>
+<md:latitude>-36.96</md:latitude>
+<md:longitude>21.55</md:longitude>
+<md:location id="event2730150.loc1.term23748">
+<md:name>Agulhas Current</md:name>
+</md:location>
+<md:elevation>-3429.0</md:elevation>
+<md:dateTime>2004-01-05T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2730150.campaign3385155" legacyId="event2730150.campaign40111" typeName="Generic Campaign">
+<md:label>CD154</md:label>
+<md:URI>https://www.bodc.ac.uk/data/information_and_inventories/cruise_inventory/report/6083/</md:URI>
+<md:location id="event2730150.campaign3385155.loc1.term67576">
+<md:name>Durban, South Africa</md:name>
+</md:location>
+<md:dateTime>2003-12-13T00:00:00</md:dateTime>
+<md:location2 id="event2730150.campaign3385155.loc2.term30188">
+<md:name>Cape Town, South Africa</md:name>
+</md:location2>
+<md:dateTime2>2004-01-10T00:00:00</md:dateTime2>
+<md:basis id="event2730150.campaign3385155.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>Hall, Ian R</md:responsible>
+</md:campaign>
+<md:basis id="event2730150.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2730150.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event2730150.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">3.82 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2733293" typeName="Generic Event">
+<md:label>WIND-3B</md:label>
+<md:latitude>-32.59417</md:latitude>
+<md:longitude>48.494</md:longitude>
+<md:elevation>-3731.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2733293.campaign3378626" legacyId="event2733293.campaign32063" typeName="Generic Campaign">
+<md:label>CD129</md:label>
+<md:optionalLabel>WIND</md:optionalLabel>
+<md:dateTime>2001-07-06T00:00:00</md:dateTime>
+<md:dateTime2>2001-08-11T00:00:00</md:dateTime2>
+<md:basis id="event2733293.campaign3378626.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>McCave, I Nicholas</md:responsible>
+</md:campaign>
+<md:basis id="event2733293.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2733293.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2733293.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2733294" typeName="Generic Event">
+<md:label>WIND-15B</md:label>
+<md:latitude>-19.9995</md:latitude>
+<md:longitude>50.33267</md:longitude>
+<md:elevation>-4629.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2733294.campaign3378626" legacyId="event2733294.campaign32063" typeName="Generic Campaign">
+<md:label>CD129</md:label>
+<md:optionalLabel>WIND</md:optionalLabel>
+<md:dateTime>2001-07-06T00:00:00</md:dateTime>
+<md:dateTime2>2001-08-11T00:00:00</md:dateTime2>
+<md:basis id="event2733294.campaign3378626.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>McCave, I Nicholas</md:responsible>
+</md:campaign>
+<md:basis id="event2733294.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2733294.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2733294.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2620580" typeName="Generic Event">
+<md:label>WIND-28B</md:label>
+<md:latitude>-10.09</md:latitude>
+<md:longitude>51.46</md:longitude>
+<md:location id="event2620580.loc1.term28906">
+<md:name>West Indian Ocean</md:name>
+</md:location>
+<md:elevation>-4147.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2620580.campaign3378626" legacyId="event2620580.campaign32063" typeName="Generic Campaign">
+<md:label>CD129</md:label>
+<md:optionalLabel>WIND</md:optionalLabel>
+<md:dateTime>2001-07-06T00:00:00</md:dateTime>
+<md:dateTime2>2001-08-11T00:00:00</md:dateTime2>
+<md:basis id="event2620580.campaign3378626.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>McCave, I Nicholas</md:responsible>
+</md:campaign>
+<md:basis id="event2620580.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2620580.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2620580.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:size unit="data points">129</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>DEPTH, sediment/rock [m] gives mbsf.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1493503" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1493503" source="event" type="numeric">
+<md:parameter id="col1.ds1493503.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1493503" source="event" type="numeric">
+<md:parameter id="col2.ds1493503.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1493503" source="event" type="numeric">
+<md:parameter id="col3.ds1493503.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds12418100" source="data" type="string">
+<md:parameter id="col4.ds12418100.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds12418100.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="#0" id="col5.ds1493502" source="geocode" type="numeric">
+<md:parameter id="col5.ds1493502.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds1493502.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds1493502.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds1493502.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds1493502.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds12418102" source="data" type="numeric">
+<md:parameter id="col6.ds12418102.param103">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds12418102.param103.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds12418102.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>238U [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds12418103" source="data" type="numeric">
+<md:parameter id="col7.ds12418103.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds12418103.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col7.ds12418103.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds12418103.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds12418104" source="data" type="numeric">
+<md:parameter id="col8.ds12418104.param4949">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds12418104.param4949.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds12418104.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>232Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds12418105" source="data" type="numeric">
+<md:parameter id="col9.ds12418105.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds12418105.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col9.ds12418105.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds12418105.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>232Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds12418106" source="data" type="numeric">
+<md:parameter id="col10.ds12418106.param53356">
+<md:name>Uranium/Thorium ratio</md:name>
+<md:shortName>U/Th</md:shortName>
+<md:term endOffset="7" fragment="1" id="col10.ds12418106.param53356.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col10.ds12418106.param53356.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="8" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col10.ds12418106.param53356.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds12418106.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>U/Th</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.000" id="col11.ds12418107" source="data" type="numeric">
+<md:parameter id="col11.ds12418107.param21027">
+<md:name>Standard deviation</md:name>
+<md:shortName>Std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="18" fragment="1" id="col11.ds12418107.param21027.term37764" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds12418107.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:comment>U/Th</md:comment>
+<md:caption>Std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="###0.0" id="col12.ds12418108" source="data" type="numeric">
+<md:parameter id="col12.ds12418108.param27400">
+<md:name>δ234 Uranium</md:name>
+<md:shortName>δ234U</md:shortName>
+<md:unit>‰</md:unit>
+</md:parameter>
+<md:PI id="col12.ds12418108.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>δ234U [‰]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.0" id="col13.ds12418109" source="data" type="numeric">
+<md:parameter id="col13.ds12418109.param27401">
+<md:name>δ234 Uranium, standard deviation</md:name>
+<md:shortName>δ234U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="32" fragment="1" id="col13.ds12418109.param27401.term37764" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds12418109.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>δ234U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds12418110" source="data" type="numeric">
+<md:parameter id="col14.ds12418110.param82393">
+<md:name>Uranium, authigenic</md:name>
+<md:shortName>U auth</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col14.ds12418110.param82393.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="19" fragment="2" id="col14.ds12418110.param82393.term40995" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>authigenic</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds12418110.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>U auth [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds12418111" source="data" type="numeric">
+<md:parameter id="col15.ds12418111.param4605">
+<md:name>Uranium, standard deviation</md:name>
+<md:shortName>U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="7" fragment="1" id="col15.ds12418111.param4605.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col15.ds12418111.param4605.term37764" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds12418111.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.0" id="col16.ds12418112" source="data" type="numeric">
+<md:parameter id="col16.ds12418112.param791">
+<md:name>Thorium-230 excess</md:name>
+<md:shortName>230Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:PI id="col16.ds12418112.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:comment>decay corrected</md:comment>
+<md:caption>230Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.0" id="col17.ds12418113" source="data" type="numeric">
+<md:parameter id="col17.ds12418113.param792">
+<md:name>Thorium-230 excess, standard deviation</md:name>
+<md:shortName>230Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="1" id="col17.ds12418113.param792.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds12418113.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:comment>decay corrected</md:comment>
+<md:caption>230Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds12418114" source="data" type="numeric">
+<md:parameter id="col18.ds12418114.param4951">
+<md:name>Protactinium-231 excess</md:name>
+<md:shortName>231Pa xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:PI id="col18.ds12418114.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:comment>decay corrected</md:comment>
+<md:caption>231Pa xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.00" id="col19.ds12418115" source="data" type="numeric">
+<md:parameter id="col19.ds12418115.param4952">
+<md:name>Protactinium-231 excess, standard deviation</md:name>
+<md:shortName>231Pa xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="43" fragment="1" id="col19.ds12418115.param4952.term37764" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds12418115.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:comment>decay corrected</md:comment>
+<md:caption>231Pa xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.000" id="col20.ds12418116" source="data" type="numeric">
+<md:parameter id="col20.ds12418116.param7347">
+<md:name>Protactinium-231/Thorium-230 excess</md:name>
+<md:shortName>231Pa/230Th xs</md:shortName>
+<md:term endOffset="16" fragment="1" id="col20.ds12418116.param7347.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds12418116.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:comment>decay corrected</md:comment>
+<md:caption>231Pa/230Th xs</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0.000" id="col21.ds12418117" source="data" type="numeric">
+<md:parameter id="col21.ds12418117.param7348">
+<md:name>Protactinium-231/Thorium-230 excess ratio, standard deviation</md:name>
+<md:shortName>231Pa/230Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="16" fragment="1" id="col21.ds12418117.param7348.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+<md:term endOffset="55" fragment="2" id="col21.ds12418117.param7348.term37764" startOffset="37" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds12418117.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:comment>decay corrected</md:comment>
+<md:caption>231Pa/230Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.00" id="col22.ds12418118" source="data" type="numeric">
+<md:parameter id="col22.ds12418118.param8">
+<md:name>Accumulation rate, mass</md:name>
+<md:shortName>MAR</md:shortName>
+<md:unit>g/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col22.ds12418118.param8.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col22.ds12418118.param8.term38263" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds12418118.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>MAR [g/cm**2/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.00" id="col23.ds12418119" source="data" type="numeric">
+<md:parameter id="col23.ds12418119.param821">
+<md:name>Accumulation rate, sediment, standard deviation</md:name>
+<md:shortName>MAR std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="17" fragment="1" id="col23.ds12418119.param821.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col23.ds12418119.param821.term38263" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="47" fragment="3" id="col23.ds12418119.param821.term37764" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds12418119.pi29378">
+<md:lastName>Thomas</md:lastName>
+<md:firstName>Alexander L</md:firstName>
+<md:eMail>alex.thomas@ed.ac.uk</md:eMail>
+<md:orcid>0000-0002-0734-9593</md:orcid>
+</md:PI>
+<md:caption>MAR std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10064</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28606</md:techKeyword>
+<md:techKeyword type="autoGenerated">author29378</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis43</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign32063</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3378626</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3385155</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign40111</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2620580</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2730122</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2730124</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2730137</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2730150</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2733293</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2733294</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12511</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10832</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">param103</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21027</md:techKeyword>
+<md:techKeyword type="autoGenerated">param27400</md:techKeyword>
+<md:techKeyword type="autoGenerated">param27401</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4605</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4951</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4952</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53356</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7347</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7348</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param792</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8</md:techKeyword>
+<md:techKeyword type="autoGenerated">param821</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82393</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi29378</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref64185</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23748</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28906</md:techKeyword>
+<md:techKeyword type="autoGenerated">term30188</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40992</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40995</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44028</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67576</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:36:27Z"/>
+<md:entry key="lastModified" value="2015-04-10T10:47:12"/>
+<md:entry key="filename" value="WIND_surface"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2014-06-17T03:02:39"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,48 @@
+/* DATA DESCRIPTION:
+Citation:	Spielhagen, Robert F; Baumann, Karl-Heinz; Erlenkeuser, Helmut; Nowaczyk, Norbert R; Nørgaard-Pedersen, Niels; Vogt, Christoph; Weiel, Dominik (2004): Sedimentology and age control parameter of core PS1535-5 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.206409, 
+	In supplement to: Spielhagen, RF et al. (2004): Arctic Ocean deep-sea record of Northern Eurasian ice sheet history. Quaternary Science Reviews, 23(11-13), 1455-1483, https://doi.org/10.1016/j.quascirev.2003.12.015
+Project(s):	Paleoenvironmental Reconstructions from Marine Sediments @ AWI (AWI_Paleo) (URI: https://www.awi.de/en/science/geosciences/marine-geology.html)
+	Quaternary Environment of the Eurasian North (QUEEN) (URI: https://cordis.europa.eu/project/id/MAS3980185)
+Funding:	Fourth Framework Programme (FP4), grant/award no. MAS3980185: Quaternary Environment of the Eurasian North (URI: https://cordis.europa.eu/project/id/MAS3980185)
+Coverage:	LATITUDE: 78.750000 * LONGITUDE: 1.775000
+	DATE/TIME START: 1987-08-24T00:00:00 * DATE/TIME END: 1987-08-24T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.000 m * MAXIMUM DEPTH, sediment/rock: 0.225 m
+Event(s):	PS1535-5 (GIK21535-5 PS11/430-5) * LATITUDE: 78.750000 * LONGITUDE: 1.775000 * DATE/TIME: 1987-08-24T00:00:00 * ELEVATION: -2554.0 m * PENETRATION: 0.31 m * RECOVERY: 0.31 m * LOCATION: Fram Strait (URI: http://en.wikipedia.org/wiki/Fram_Strait) * CAMPAIGN: ARK-IV/3 (PS11) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Depth, composite [mcd] (Depth comp) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de) * METHOD/DEVICE: Intercore correlation
+	Age, dated [ka] (Age dated) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de) * METHOD/DEVICE: Age, 14C AMS (URI: https://doi.org/10.1146/annurev.ns.30.120180.002253) * COMMENT: reservoir corrected by 402 years
+	Age, comment (Comm) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de) * COMMENT: J&K88=correlated to PS1295 (Jones & Keigwin, 1988); IE=isotopic event
+	Neogloboquadrina pachyderma sinistral, δ18O [‰ PDB] (N. pachyderma s δ18O) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de) * METHOD/DEVICE: Isotope ratio mass spectrometry (URI: https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry)
+	Neogloboquadrina pachyderma sinistral, δ13C [‰ PDB] (N. pachyderma s δ13C) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de) * METHOD/DEVICE: Isotope ratio mass spectrometry (URI: https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry)
+	Size fraction > 0.063 mm, sand [%] (>63 µm) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de)
+	Size fraction > 0.500 mm, gravel [%] (>500 µm) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de)
+	Foraminifera, planktic [#/g] (Foram plankt) * PI: Spielhagen, Robert F (https://orcid.org/0000-0001-9740-667X, rspielhagen@geomar.de) * METHOD/DEVICE: Counting 125-500 µm fraction
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	112 data points
+*/
+Depth sed [m]	Age [ka BP]	Depth comp [mcd]	Age dated [ka]	Comm	N. pachyderma s δ18O [‰ PDB]	N. pachyderma s δ13C [‰ PDB]	>63 µm [%]	>500 µm [%]	Foram plankt [#/g]
+0.000	0.00	0.000	0.00	res.age					
+0.005	0.38	0.005			3.11	0.49			
+0.015	1.13	0.015			3.55	0.70	24.71	5.20	3644
+0.025	1.88	0.025			3.57	0.74	22.34	2.03	2480
+0.035	2.63	0.035			3.42	0.64	22.12	2.29	2045
+0.045	3.38	0.045			3.45	0.75	21.69	3.67	1818
+0.055	4.13	0.055			3.35	0.78	9.46	0.92	4486
+0.065	4.88	0.065			3.39	0.70	9.51	0.85	2822
+0.075	5.63	0.075							581
+0.085	6.39	0.085			3.52	0.53	9.01	1.10	86
+0.095	7.14	0.095			3.44	0.67	7.09	0.70	87
+0.105	7.89	0.105					10.94	5.32	0
+0.115	8.64	0.115	7.78	J&K88	3.29	0.66	10.88	2.81	0
+0.125	9.46	0.125					10.16	1.75	0
+0.135	10.28	0.135					10.58	1.97	0
+0.145	11.11	0.145					10.42	1.39	0
+0.155	11.93	0.155					11.25	0.90	0
+0.165	12.75	0.165					15.30	1.47	0
+0.175	13.57	0.175					12.26	0.25	0
+0.185	14.39	0.185					9.67	0.34	0
+0.195	15.21	0.195					9.75	0.92	0
+0.205	16.04	0.205					4.24	0.35	0
+0.215	16.86	0.215					4.99	0.36	0
+0.225	17.68	0.225					7.77	0.96	0

@@ -1,0 +1,263 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset204353">
+<md:author id="dataset.author508">
+<md:lastName>Janecek</md:lastName>
+<md:firstName>Thomas R</md:firstName>
+<md:eMail>curator@gly.fsu.edu</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>(Table T1) Biogenic opal concentrations, ODP Hole 177-1094A</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.204353</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.735267</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref22468" relationType="Related to" relationTypeId="12">
+<md:author id="ref22468.author508">
+<md:lastName>Janecek</md:lastName>
+<md:firstName>Thomas R</md:firstName>
+<md:eMail>curator@gly.fsu.edu</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>Data report: Late Pleistocene biogenic opal data for Leg 177 Sites 1093 and 1094</md:title>
+<md:type id="ref22468.reftype15">book chapter</md:type>
+<md:source>In: Gersonde, R; Hodell, DA; Blum, P (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>177</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.177.108.2001</md:URI>
+<md:pages>1-5</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>5.1304</md:westBoundLongitude>
+<md:eastBoundLongitude>5.1304</md:eastBoundLongitude>
+<md:southBoundLatitude>-53.1802</md:southBoundLatitude>
+<md:northBoundLatitude>-53.1802</md:northBoundLatitude>
+<md:meanLongitude>5.1304</md:meanLongitude>
+<md:meanLatitude>-53.1802</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1998-01-20T20:00:00</md:minDateTime>
+<md:maxDateTime>1998-01-21T23:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>40.05</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event89586" typeName="Generic Event">
+<md:label>177-1094A</md:label>
+<md:latitude>-53.1802</md:latitude>
+<md:longitude>5.1304</md:longitude>
+<md:location id="event89586.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2807.6</md:elevation>
+<md:dateTime>1998-01-20T20:00:00</md:dateTime>
+<md:dateTime2>1998-01-21T23:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event89586.campaign3383443" legacyId="event89586.campaign10578" typeName="Generic Campaign">
+<md:label>Leg177</md:label>
+<md:dateTime>1997-12-09T00:00:00</md:dateTime>
+<md:dateTime2>1998-02-07T00:00:00</md:dateTime2>
+<md:basis id="event89586.campaign3383443.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:responsible>Hodell, David A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.177.1999</md:attribute>
+</md:campaign>
+<md:basis id="event89586.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event89586.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event89586.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">159.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">135.08 m</md:attribute>
+<md:comment>18 cores; 158.6 m cored; 1 m drilled; 85.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1172</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.00" id="col0.ds1066467" source="geocode" type="numeric">
+<md:parameter id="col0.ds1066467.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1066467.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1066467.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1066467.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1066467.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds6935178" source="data" type="string">
+<md:parameter id="col1.ds6935178.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds6935178.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds6935178.pi508">
+<md:lastName>Janecek</md:lastName>
+<md:firstName>Thomas R</md:firstName>
+<md:eMail>curator@gly.fsu.edu</md:eMail>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.00" id="col2.ds6935180" source="data" type="numeric">
+<md:parameter id="col2.ds6935180.param16050">
+<md:name>Differential Offset</md:name>
+<md:shortName>Diff Offset</md:shortName>
+<md:unit>m</md:unit>
+<md:term id="col2.ds6935180.param16050.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds6935180.pi508">
+<md:lastName>Janecek</md:lastName>
+<md:firstName>Thomas R</md:firstName>
+<md:eMail>curator@gly.fsu.edu</md:eMail>
+</md:PI>
+<md:caption>Diff Offset [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0.00" id="col3.ds6935181" source="data" type="numeric">
+<md:parameter id="col3.ds6935181.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds6935181.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col3.ds6935181.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds6935181.method64">
+<md:name>Intercore correlation</md:name>
+</md:method>
+<md:PI id="col3.ds6935181.pi508">
+<md:lastName>Janecek</md:lastName>
+<md:firstName>Thomas R</md:firstName>
+<md:eMail>curator@gly.fsu.edu</md:eMail>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.00" id="col4.ds6935182" source="data" type="numeric">
+<md:parameter id="col4.ds6935182.param71">
+<md:name>Opal, biogenic silica</md:name>
+<md:shortName>bSiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col4.ds6935182.param71.term41260" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>opal</md:name>
+<md:URI>https://www.mindat.org/min-3004.html</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="2" id="col4.ds6935182.param71.term1073209" semanticURI="http://purl.obolibrary.org/obo/CHEBI_64389" startOffset="6" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>biogenic silica</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_64389</md:URI>
+</md:term>
+<md:term id="col4.ds6935182.param71.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds6935182.method151">
+<md:name>Opal extraction according to Mortlock &amp; Froelich, 1989</md:name>
+<md:URI>https://doi.org/10.1016/0198-0149(89)90092-7</md:URI>
+</md:method>
+<md:PI id="col4.ds6935182.pi508">
+<md:lastName>Janecek</md:lastName>
+<md:firstName>Thomas R</md:firstName>
+<md:eMail>curator@gly.fsu.edu</md:eMail>
+</md:PI>
+<md:caption>bSiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author508</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10578</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383443</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89586</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method151</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method64</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16050</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param71</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi508</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref22468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073209</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41260</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:38:00Z"/>
+<md:entry key="lastModified" value="2010-03-19T12:35:41"/>
+<md:entry key="filename" value="177-1094A_opal"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-01-30T06:38:59"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

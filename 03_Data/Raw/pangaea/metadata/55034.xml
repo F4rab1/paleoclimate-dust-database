@@ -1,0 +1,2190 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset55034">
+<md:author id="dataset.author22499">
+<md:lastName>Agwu</md:lastName>
+<md:firstName>Chiori O C</md:firstName>
+</md:author>
+<md:author id="dataset.author586">
+<md:lastName>Beug</md:lastName>
+<md:firstName>Hans-Jürgen</md:firstName>
+<md:eMail>hj.beug@arcor.de</md:eMail>
+</md:author>
+<md:author id="dataset.author10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:author>
+<md:year>1982</md:year>
+<md:title>Pollen analysis on sediment core GIK12310-4, West African coast (Fig. 4)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.55034</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.548485</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref10781" relationType="Related to" relationTypeId="12">
+<md:author id="ref10781.author22499">
+<md:lastName>Agwu</md:lastName>
+<md:firstName>Chiori O C</md:firstName>
+</md:author>
+<md:author id="ref10781.author586">
+<md:lastName>Beug</md:lastName>
+<md:firstName>Hans-Jürgen</md:firstName>
+<md:eMail>hj.beug@arcor.de</md:eMail>
+</md:author>
+<md:year>1982</md:year>
+<md:title>Palynological studies of marine sediments off the West African coast</md:title>
+<md:source>Meteor Forschungsergebnisse, Deutsche Forschungsgemeinschaft, Reihe C Geologie und Geophysik, Gebrüder Bornträger, Berlin, Stuttgart</md:source>
+<md:volume>C36</md:volume>
+<md:pages>1-30</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-18.7166666666</md:westBoundLongitude>
+<md:eastBoundLongitude>-18.7166666666</md:eastBoundLongitude>
+<md:southBoundLatitude>23.4983333333</md:southBoundLatitude>
+<md:northBoundLatitude>23.4983333333</md:northBoundLatitude>
+<md:meanLongitude>-18.7166666666</md:meanLongitude>
+<md:meanLatitude>23.4983333333</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1971-11-02T00:00:00</md:minDateTime>
+<md:maxDateTime>1971-11-02T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.125</md:min>
+<md:max>5.51</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event10924" typeName="Generic Event">
+<md:label>GIK12310-4</md:label>
+<md:latitude>23.4983333333</md:latitude>
+<md:longitude>-18.7166666666</md:longitude>
+<md:location id="event10924.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-3080.0</md:elevation>
+<md:dateTime>1971-11-02T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10924.campaign3391567" legacyId="event10924.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10924.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10924.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10924.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event10924.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">5.57 m</md:attribute>
+</md:event>
+<md:size unit="data points">1824</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.000" id="col0.ds1003566" source="geocode" type="numeric">
+<md:parameter id="col0.ds1003566.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1003566.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1003566.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1003566.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1003566.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="######0.00" id="col1.ds2019145" source="data" type="numeric">
+<md:parameter id="col1.ds2019145.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds2019145.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col1.ds2019145.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds2019145.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="######0.00" id="col2.ds2019146" source="data" type="numeric">
+<md:parameter id="col2.ds2019146.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds2019146.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col2.ds2019146.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col2.ds2019146.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds2019146.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0" id="col3.ds2019147" source="data" type="numeric">
+<md:parameter id="col3.ds2019147.param5560">
+<md:name>Acacia/Parkia</md:name>
+<md:shortName>AcacPark</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col3.ds2019147.param5560.term1029959" semanticURI="urn:lsid:itis.gov:itis_tsn:26417" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Acacia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=26417</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col3.ds2019147.param5560.term1044420" semanticURI="urn:lsid:itis.gov:itis_tsn:500724" startOffset="7" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Parkia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=500724</md:URI>
+</md:term>
+<md:term id="col3.ds2019147.param5560.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds2019147.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col3.ds2019147.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>AcacPark [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="####0" id="col4.ds2019148" source="data" type="numeric">
+<md:parameter id="col4.ds2019148.param5563">
+<md:name>Acanthus</md:name>
+<md:shortName>Atu</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col4.ds2019148.param5563.term1823180" semanticURI="urn:lsid:marinespecies.org:taxname:344738" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Acanthus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=344738</md:URI>
+</md:term>
+<md:term id="col4.ds2019148.param5563.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds2019148.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col4.ds2019148.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Atu [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="####0" id="col5.ds2019149" source="data" type="numeric">
+<md:parameter id="col5.ds2019149.param2965">
+<md:name>Acer</md:name>
+<md:shortName>Ace</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="4" fragment="1" id="col5.ds2019149.param2965.term1030117" semanticURI="urn:lsid:itis.gov:itis_tsn:28727" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Acer</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=28727</md:URI>
+</md:term>
+<md:term id="col5.ds2019149.param2965.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds2019149.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col5.ds2019149.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Ace [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0" id="col6.ds2019150" source="data" type="numeric">
+<md:parameter id="col6.ds2019150.param5574">
+<md:name>Alchornea</md:name>
+<md:shortName>Alchornea</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col6.ds2019150.param5574.term1032815" semanticURI="urn:lsid:itis.gov:itis_tsn:28202" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Alchornea</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=28202</md:URI>
+</md:term>
+<md:term id="col6.ds2019150.param5574.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds2019150.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col6.ds2019150.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Alchornea [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0" id="col7.ds2019151" source="data" type="numeric">
+<md:parameter id="col7.ds2019151.param2972">
+<md:name>Alnus</md:name>
+<md:shortName>Aln</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="5" fragment="1" id="col7.ds2019151.param2972.term1030149" semanticURI="urn:lsid:itis.gov:itis_tsn:19466" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Alnus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=19466</md:URI>
+</md:term>
+<md:term id="col7.ds2019151.param2972.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds2019151.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col7.ds2019151.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Aln [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="####0" id="col8.ds2019152" source="data" type="numeric">
+<md:parameter id="col8.ds2019152.param5588">
+<md:name>Umbelliferae</md:name>
+<md:shortName>Umb</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col8.ds2019152.param5588.term1032821" semanticURI="urn:lsid:itis.gov:itis_tsn:29430" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Umbelliferae</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=29430</md:URI>
+</md:term>
+<md:term id="col8.ds2019152.param5588.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds2019152.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col8.ds2019152.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Umb [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="####0" id="col9.ds2019153" source="data" type="numeric">
+<md:parameter id="col9.ds2019153.param5592">
+<md:name>Argania</md:name>
+<md:shortName>Argania</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col9.ds2019153.param5592.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds2019153.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col9.ds2019153.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Argania [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="####0" id="col10.ds2019154" source="data" type="numeric">
+<md:parameter id="col10.ds2019154.param5593">
+<md:name>Artemisia (Africa)</md:name>
+<md:shortName>Artemisi</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col10.ds2019154.param5593.term1061899" semanticURI="urn:lsid:marinespecies.org:taxname:426064" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Artemisia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=426064</md:URI>
+</md:term>
+<md:term id="col10.ds2019154.param5593.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds2019154.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col10.ds2019154.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Artemisi [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="####0" id="col11.ds2019155" source="data" type="numeric">
+<md:parameter id="col11.ds2019155.param3301">
+<md:name>Asphodelus</md:name>
+<md:shortName>Aph</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col11.ds2019155.param3301.term1061901" semanticURI="urn:lsid:marinespecies.org:taxname:382481" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asphodelus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=382481</md:URI>
+</md:term>
+<md:term id="col11.ds2019155.param3301.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds2019155.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col11.ds2019155.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Aph [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="####0" id="col12.ds2019156" source="data" type="numeric">
+<md:parameter id="col12.ds2019156.param5594">
+<md:name>Compositae Liguliflorae</md:name>
+<md:shortName>AsteLigu</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col12.ds2019156.param5594.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds2019156.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col12.ds2019156.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>AsteLigu [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="####0" id="col13.ds2019157" source="data" type="numeric">
+<md:parameter id="col13.ds2019157.param5595">
+<md:name>Compositae Tubuliflorae</md:name>
+<md:shortName>AsteTubu</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col13.ds2019157.param5595.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds2019157.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col13.ds2019157.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>AsteTubu [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="####0" id="col14.ds2019158" source="data" type="numeric">
+<md:parameter id="col14.ds2019158.param2979">
+<md:name>Betula</md:name>
+<md:shortName>Bet</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col14.ds2019158.param2979.term1030175" semanticURI="urn:lsid:itis.gov:itis_tsn:19478" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Betula</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=19478</md:URI>
+</md:term>
+<md:term id="col14.ds2019158.param2979.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds2019158.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col14.ds2019158.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Bet [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="####0" id="col15.ds2019159" source="data" type="numeric">
+<md:parameter id="col15.ds2019159.param3328">
+<md:name>Borago</md:name>
+<md:shortName>Bor</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col15.ds2019159.param3328.term1031293" semanticURI="urn:lsid:itis.gov:itis_tsn:31726" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Borago</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=31726</md:URI>
+</md:term>
+<md:term id="col15.ds2019159.param3328.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds2019159.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col15.ds2019159.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Bor [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="####0" id="col16.ds2019160" source="data" type="numeric">
+<md:parameter id="col16.ds2019160.param4879">
+<md:name>Brassicaceae</md:name>
+<md:shortName>Braae</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col16.ds2019160.param4879.term1062123" semanticURI="urn:lsid:marinespecies.org:taxname:382437" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Brassicaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=382437</md:URI>
+</md:term>
+<md:term id="col16.ds2019160.param4879.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds2019160.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col16.ds2019160.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Braae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="####0" id="col17.ds2019161" source="data" type="numeric">
+<md:parameter id="col17.ds2019161.param5626">
+<md:name>Calligonum</md:name>
+<md:shortName>Cag</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col17.ds2019161.param5626.term1062183" semanticURI="urn:lsid:marinespecies.org:taxname:382477" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calligonum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=382477</md:URI>
+</md:term>
+<md:term id="col17.ds2019161.param5626.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds2019161.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col17.ds2019161.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Cag [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="####0" id="col18.ds2019162" source="data" type="numeric">
+<md:parameter id="col18.ds2019162.param5641">
+<md:name>Caylusea</md:name>
+<md:shortName>Caylusea</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col18.ds2019162.param5641.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds2019162.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col18.ds2019162.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Caylusea [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="####0" id="col19.ds2019163" source="data" type="numeric">
+<md:parameter id="col19.ds2019163.param5646">
+<md:name>Centaurea perrottettii-type</md:name>
+<md:shortName>C.jace-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col19.ds2019163.param5646.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds2019163.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col19.ds2019163.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>C.jace-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="####0" id="col20.ds2019164" source="data" type="numeric">
+<md:parameter id="col20.ds2019164.param5638">
+<md:name>Caryophyllaceae, Chenopodiaceae, Amaranthaceae</md:name>
+<md:shortName>CCA</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="15" fragment="1" id="col20.ds2019164.param5638.term1061911" semanticURI="urn:lsid:marinespecies.org:taxname:395046" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Caryophyllaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=395046</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col20.ds2019164.param5638.term1062116" semanticURI="urn:lsid:marinespecies.org:taxname:382483" startOffset="17" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chenopodiaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=382483</md:URI>
+</md:term>
+<md:term endOffset="46" fragment="3" id="col20.ds2019164.param5638.term1062117" semanticURI="urn:lsid:marinespecies.org:taxname:414754" startOffset="33" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Amaranthaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=414754</md:URI>
+</md:term>
+<md:term id="col20.ds2019164.param5638.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds2019164.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col20.ds2019164.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>CCA [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="####0" id="col21.ds2019165" source="data" type="numeric">
+<md:parameter id="col21.ds2019165.param5657">
+<md:name>Cistus</md:name>
+<md:shortName>Ciu</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col21.ds2019165.param5657.term1032876" semanticURI="urn:lsid:itis.gov:itis_tsn:22277" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Cistus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=22277</md:URI>
+</md:term>
+<md:term id="col21.ds2019165.param5657.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds2019165.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col21.ds2019165.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Ciu [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="####0" id="col22.ds2019166" source="data" type="numeric">
+<md:parameter id="col22.ds2019166.param5669">
+<md:name>Combretaceae/Melastomataceae</md:name>
+<md:shortName>Comb/Mela</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col22.ds2019166.param5669.term1062189" semanticURI="urn:lsid:marinespecies.org:taxname:235048" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Combretaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235048</md:URI>
+</md:term>
+<md:term endOffset="28" fragment="2" id="col22.ds2019166.param5669.term1039158" semanticURI="urn:lsid:itis.gov:itis_tsn:27683" startOffset="13" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Melastomataceae</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=27683</md:URI>
+</md:term>
+<md:term id="col22.ds2019166.param5669.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds2019166.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col22.ds2019166.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Comb/Mela [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="####0" id="col23.ds2019167" source="data" type="numeric">
+<md:parameter id="col23.ds2019167.param3127">
+<md:name>Corylus</md:name>
+<md:shortName>Cor</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col23.ds2019167.param3127.term1030850" semanticURI="urn:lsid:itis.gov:itis_tsn:19505" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Corylus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=19505</md:URI>
+</md:term>
+<md:term id="col23.ds2019167.param3127.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds2019167.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col23.ds2019167.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Cor [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="####0" id="col24.ds2019168" source="data" type="numeric">
+<md:parameter id="col24.ds2019168.param5689">
+<md:name>Cyperaceae undifferentiated</md:name>
+<md:shortName>Cypae.ud</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col24.ds2019168.param5689.term1061932" semanticURI="urn:lsid:marinespecies.org:taxname:382428" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyperaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=382428</md:URI>
+</md:term>
+<md:term id="col24.ds2019168.param5689.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds2019168.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col24.ds2019168.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Cypae.ud [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="####0" id="col25.ds2019169" source="data" type="numeric">
+<md:parameter id="col25.ds2019169.param5711">
+<md:name>Echinops (Africa)</md:name>
+<md:shortName>Echinops</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col25.ds2019169.param5711.term1031570" semanticURI="urn:lsid:itis.gov:itis_tsn:37285" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Echinops</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=37285</md:URI>
+</md:term>
+<md:term id="col25.ds2019169.param5711.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds2019169.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col25.ds2019169.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Echinops [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="####0" id="col26.ds2019170" source="data" type="numeric">
+<md:parameter id="col26.ds2019170.param5712">
+<md:name>Echiochilon</md:name>
+<md:shortName>Echiochi</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col26.ds2019170.param5712.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds2019170.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col26.ds2019170.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Echiochi [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="####0" id="col27.ds2019171" source="data" type="numeric">
+<md:parameter id="col27.ds2019171.param5713">
+<md:name>Echium (Africa)</md:name>
+<md:shortName>Echium</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col27.ds2019171.param5713.term1031585" semanticURI="urn:lsid:itis.gov:itis_tsn:31896" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Echium</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=31896</md:URI>
+</md:term>
+<md:term id="col27.ds2019171.param5713.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds2019171.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col27.ds2019171.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Echium [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="####0" id="col28.ds2019172" source="data" type="numeric">
+<md:parameter id="col28.ds2019172.param5714">
+<md:name>Elaeis guineensis</md:name>
+<md:shortName>Elaeguin</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="17" fragment="1" id="col28.ds2019172.param5714.term1033106" semanticURI="urn:lsid:itis.gov:itis_tsn:506719" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Elaeis guineensis</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=506719</md:URI>
+</md:term>
+<md:term id="col28.ds2019172.param5714.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds2019172.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col28.ds2019172.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Elaeguin [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="####0" id="col29.ds2019173" source="data" type="numeric">
+<md:parameter id="col29.ds2019173.param3143">
+<md:name>Ephedra distachya-type</md:name>
+<md:shortName>Eph.d-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="17" fragment="1" id="col29.ds2019173.param3143.term1030871" semanticURI="urn:lsid:itis.gov:itis_tsn:183500" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Ephedra distachya</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=183500</md:URI>
+</md:term>
+<md:term id="col29.ds2019173.param3143.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds2019173.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col29.ds2019173.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Eph.d-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="####0" id="col30.ds2019174" source="data" type="numeric">
+<md:parameter id="col30.ds2019174.param3146">
+<md:name>Ephedra fragilis-type</md:name>
+<md:shortName>Eph.f-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="16" fragment="1" id="col30.ds2019174.param3146.term1030873" semanticURI="urn:lsid:itis.gov:itis_tsn:822540" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Ephedra fragilis</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=822540</md:URI>
+</md:term>
+<md:term id="col30.ds2019174.param3146.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds2019174.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col30.ds2019174.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Eph.f-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="####0" id="col31.ds2019175" source="data" type="numeric">
+<md:parameter id="col31.ds2019175.param5717">
+<md:name>Erica (Africa)</md:name>
+<md:shortName>Erica</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="5" fragment="1" id="col31.ds2019175.param5717.term1032721" semanticURI="urn:lsid:itis.gov:itis_tsn:23647" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Erica</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=23647</md:URI>
+</md:term>
+<md:term id="col31.ds2019175.param5717.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds2019175.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col31.ds2019175.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Erica [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="####0" id="col32.ds2019176" source="data" type="numeric">
+<md:parameter id="col32.ds2019176.param5722">
+<md:name>Euphorbia-type</md:name>
+<md:shortName>Eup-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col32.ds2019176.param5722.term1061935" semanticURI="urn:lsid:marinespecies.org:taxname:246823" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Euphorbia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=246823</md:URI>
+</md:term>
+<md:term id="col32.ds2019176.param5722.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds2019176.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col32.ds2019176.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Eup-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="####0" id="col33.ds2019177" source="data" type="numeric">
+<md:parameter id="col33.ds2019177.param5725">
+<md:name>Papilionoideae</md:name>
+<md:shortName>Papilion</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col33.ds2019177.param5725.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds2019177.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col33.ds2019177.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Papilion [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="####0" id="col34.ds2019178" source="data" type="numeric">
+<md:parameter id="col34.ds2019178.param3015">
+<md:name>Fagus</md:name>
+<md:shortName>Fag</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="5" fragment="1" id="col34.ds2019178.param3015.term1030646" semanticURI="urn:lsid:itis.gov:itis_tsn:19461" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Fagus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=19461</md:URI>
+</md:term>
+<md:term id="col34.ds2019178.param3015.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds2019178.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col34.ds2019178.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Fag [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="####0" id="col35.ds2019179" source="data" type="numeric">
+<md:parameter id="col35.ds2019179.param5740">
+<md:name>Gisekia</md:name>
+<md:shortName>Gisekia</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col35.ds2019179.param5740.term1033206" semanticURI="urn:lsid:itis.gov:itis_tsn:500295" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Gisekia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=500295</md:URI>
+</md:term>
+<md:term id="col35.ds2019179.param5740.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds2019179.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col35.ds2019179.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Gisekia [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="####0" id="col36.ds2019180" source="data" type="numeric">
+<md:parameter id="col36.ds2019180.param5745">
+<md:name>Gymnocarpos</md:name>
+<md:shortName>Gymnocar</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="11" fragment="1" id="col36.ds2019180.param5745.term1033210" semanticURI="urn:lsid:itis.gov:itis_tsn:823560" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Gymnocarpos</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=823560</md:URI>
+</md:term>
+<md:term id="col36.ds2019180.param5745.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds2019180.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col36.ds2019180.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Gymnocar [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="####0" id="col37.ds2019181" source="data" type="numeric">
+<md:parameter id="col37.ds2019181.param5746">
+<md:name>Gymnosporia</md:name>
+<md:shortName>Gymnospo</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col37.ds2019181.param5746.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds2019181.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col37.ds2019181.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Gymnospo [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="####0" id="col38.ds2019182" source="data" type="numeric">
+<md:parameter id="col38.ds2019182.param3529">
+<md:name>Gypsophila</md:name>
+<md:shortName>Gyp</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col38.ds2019182.param3529.term1031701" semanticURI="urn:lsid:itis.gov:itis_tsn:20289" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Gypsophila</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=20289</md:URI>
+</md:term>
+<md:term id="col38.ds2019182.param3529.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds2019182.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col38.ds2019182.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Gyp [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="####0" id="col39.ds2019183" source="data" type="numeric">
+<md:parameter id="col39.ds2019183.param3158">
+<md:name>Helianthemum</md:name>
+<md:shortName>Hel</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col39.ds2019183.param3158.term1061877" semanticURI="urn:lsid:marinespecies.org:taxname:425794" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helianthemum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=425794</md:URI>
+</md:term>
+<md:term id="col39.ds2019183.param3158.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds2019183.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col39.ds2019183.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Hel [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="####0" id="col40.ds2019184" source="data" type="numeric">
+<md:parameter id="col40.ds2019184.param5753">
+<md:name>Heliotropium</md:name>
+<md:shortName>Helio</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col40.ds2019184.param5753.term1062193" semanticURI="urn:lsid:marinespecies.org:taxname:415457" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Heliotropium</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=415457</md:URI>
+</md:term>
+<md:term id="col40.ds2019184.param5753.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds2019184.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col40.ds2019184.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Helio [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="####0" id="col41.ds2019185" source="data" type="numeric">
+<md:parameter id="col41.ds2019185.param5757">
+<md:name>Hippophae</md:name>
+<md:shortName>Hpp</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col41.ds2019185.param5757.term1062194" semanticURI="urn:lsid:marinespecies.org:taxname:425755" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Hippophae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=425755</md:URI>
+</md:term>
+<md:term id="col41.ds2019185.param5757.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds2019185.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col41.ds2019185.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Hpp [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="####0" id="col42.ds2019186" source="data" type="numeric">
+<md:parameter id="col42.ds2019186.param5773">
+<md:name>Juniperus (Africa)</md:name>
+<md:shortName>Juniperu</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col42.ds2019186.param5773.term1030906" semanticURI="urn:lsid:itis.gov:itis_tsn:18047" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Juniperus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=18047</md:URI>
+</md:term>
+<md:term id="col42.ds2019186.param5773.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds2019186.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col42.ds2019186.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Juniperu [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="####0" id="col43.ds2019187" source="data" type="numeric">
+<md:parameter id="col43.ds2019187.param5779">
+<md:name>Knautia (Africa)</md:name>
+<md:shortName>Knautia</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col43.ds2019187.param5779.term1031707" semanticURI="urn:lsid:itis.gov:itis_tsn:35407" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Knautia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=35407</md:URI>
+</md:term>
+<md:term id="col43.ds2019187.param5779.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds2019187.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col43.ds2019187.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Knautia [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="####0" id="col44.ds2019188" source="data" type="numeric">
+<md:parameter id="col44.ds2019188.param5781">
+<md:name>Labiatae</md:name>
+<md:shortName>Lab</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col44.ds2019188.param5781.term1031402" semanticURI="urn:lsid:itis.gov:itis_tsn:32252" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Labiatae</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=32252</md:URI>
+</md:term>
+<md:term id="col44.ds2019188.param5781.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds2019188.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col44.ds2019188.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Lab [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="####0" id="col45.ds2019189" source="data" type="numeric">
+<md:parameter id="col45.ds2019189.param5791">
+<md:name>Liliaceae undifferentiated</md:name>
+<md:shortName>Lilae.ud</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col45.ds2019189.param5791.term1061951" semanticURI="urn:lsid:marinespecies.org:taxname:382480" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Liliaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=382480</md:URI>
+</md:term>
+<md:term id="col45.ds2019189.param5791.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds2019189.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col45.ds2019189.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Lilae.ud [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="####0" id="col46.ds2019190" source="data" type="numeric">
+<md:parameter id="col46.ds2019190.param5832">
+<md:name>Molluginaceae</md:name>
+<md:shortName>Mollceae</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col46.ds2019190.param5832.term1033259" semanticURI="urn:lsid:itis.gov:itis_tsn:19941" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Molluginaceae</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=19941</md:URI>
+</md:term>
+<md:term id="col46.ds2019190.param5832.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds2019190.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col46.ds2019190.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Mollceae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="####0" id="col47.ds2019191" source="data" type="numeric">
+<md:parameter id="col47.ds2019191.param5834">
+<md:name>Moltkia</md:name>
+<md:shortName>Mol</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col47.ds2019191.param5834.term2653245" semanticURI="urn:lsid:marinespecies.org:taxname:1452421" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Moltkia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1452421</md:URI>
+</md:term>
+<md:term id="col47.ds2019191.param5834.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds2019191.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col47.ds2019191.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Mol [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="####0" id="col48.ds2019192" source="data" type="numeric">
+<md:parameter id="col48.ds2019192.param3034">
+<md:name>Olea</md:name>
+<md:shortName>Ole</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="4" fragment="1" id="col48.ds2019192.param3034.term1061865" semanticURI="urn:lsid:marinespecies.org:taxname:494598" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Olea</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=494598</md:URI>
+</md:term>
+<md:term id="col48.ds2019192.param3034.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds2019192.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col48.ds2019192.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Ole [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="####0" id="col49.ds2019193" source="data" type="numeric">
+<md:parameter id="col49.ds2019193.param3039">
+<md:name>Ostrya</md:name>
+<md:shortName>Ost</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col49.ds2019193.param3039.term1030692" semanticURI="urn:lsid:itis.gov:itis_tsn:19508" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Ostrya</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=19508</md:URI>
+</md:term>
+<md:term id="col49.ds2019193.param3039.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds2019193.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col49.ds2019193.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Ost [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="####0" id="col50.ds2019194" source="data" type="numeric">
+<md:parameter id="col50.ds2019194.param3046">
+<md:name>Pinus</md:name>
+<md:shortName>Pin</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="5" fragment="1" id="col50.ds2019194.param3046.term1030695" semanticURI="urn:lsid:itis.gov:itis_tsn:18035" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Pinus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=18035</md:URI>
+</md:term>
+<md:term id="col50.ds2019194.param3046.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds2019194.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col50.ds2019194.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pin [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="####0" id="col51.ds2019195" source="data" type="numeric">
+<md:parameter id="col51.ds2019195.param3192">
+<md:name>Pistacia</md:name>
+<md:shortName>Pst</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col51.ds2019195.param3192.term1030970" semanticURI="urn:lsid:itis.gov:itis_tsn:28806" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Pistacia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=28806</md:URI>
+</md:term>
+<md:term id="col51.ds2019195.param3192.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col51.ds2019195.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col51.ds2019195.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pst [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="####0" id="col52.ds2019196" source="data" type="numeric">
+<md:parameter id="col52.ds2019196.param3689">
+<md:name>Plantago</md:name>
+<md:shortName>Pla</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col52.ds2019196.param3689.term1061919" semanticURI="urn:lsid:marinespecies.org:taxname:382435" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Plantago</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=382435</md:URI>
+</md:term>
+<md:term id="col52.ds2019196.param3689.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds2019196.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col52.ds2019196.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pla [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="####0" id="col53.ds2019197" source="data" type="numeric">
+<md:parameter id="col53.ds2019197.param5888">
+<md:name>Plumbaginaceae undifferentiated</md:name>
+<md:shortName>Pluae.ud</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="14" fragment="1" id="col53.ds2019197.param5888.term1061972" semanticURI="urn:lsid:marinespecies.org:taxname:182767" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Plumbaginaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=182767</md:URI>
+</md:term>
+<md:term id="col53.ds2019197.param5888.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds2019197.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col53.ds2019197.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pluae.ud [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="####0" id="col54.ds2019198" source="data" type="numeric">
+<md:parameter id="col54.ds2019198.param5889">
+<md:name>Poaceae undifferentiated</md:name>
+<md:shortName>Poac.ud</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col54.ds2019198.param5889.term1062208" semanticURI="urn:lsid:marinespecies.org:taxname:234036" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Poaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=234036</md:URI>
+</md:term>
+<md:term id="col54.ds2019198.param5889.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds2019198.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col54.ds2019198.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Poac.ud [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="####0" id="col55.ds2019199" source="data" type="numeric">
+<md:parameter id="col55.ds2019199.param5893">
+<md:name>Polycarpaea-type</md:name>
+<md:shortName>Pcarpaea-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="11" fragment="1" id="col55.ds2019199.param5893.term1194980" semanticURI="urn:lsid:itis.gov:itis_tsn:20355" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Polycarpaea</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=20355</md:URI>
+</md:term>
+<md:term id="col55.ds2019199.param5893.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds2019199.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col55.ds2019199.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pcarpaea-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="####0" id="col56.ds2019200" source="data" type="numeric">
+<md:parameter id="col56.ds2019200.param5894">
+<md:name>Polycarpon</md:name>
+<md:shortName>Pon</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col56.ds2019200.param5894.term1033345" semanticURI="urn:lsid:itis.gov:itis_tsn:500498" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Polycarpon</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=500498</md:URI>
+</md:term>
+<md:term id="col56.ds2019200.param5894.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds2019200.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col56.ds2019200.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pon [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="####0" id="col57.ds2019201" source="data" type="numeric">
+<md:parameter id="col57.ds2019201.param3719">
+<md:name>Polygonum aviculare-type</md:name>
+<md:shortName>Pol.i-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col57.ds2019201.param3719.term1195286" semanticURI="urn:lsid:itis.gov:itis_tsn:20876" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Polygonum aviculare</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=20876</md:URI>
+</md:term>
+<md:term id="col57.ds2019201.param3719.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col57.ds2019201.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col57.ds2019201.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pol.i-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" format="####0" id="col58.ds2019202" source="data" type="numeric">
+<md:parameter id="col58.ds2019202.param3078">
+<md:name>Quercus ilex-type</md:name>
+<md:shortName>Que.i-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col58.ds2019202.param3078.term1030715" semanticURI="urn:lsid:itis.gov:itis_tsn:506536" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Quercus ilex</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=506536</md:URI>
+</md:term>
+<md:term id="col58.ds2019202.param3078.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col58.ds2019202.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col58.ds2019202.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Que.i-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" format="####0" id="col59.ds2019203" source="data" type="numeric">
+<md:parameter id="col59.ds2019203.param3080">
+<md:name>Quercus pubescens-type</md:name>
+<md:shortName>Que.p-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col59.ds2019203.param3080.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col59.ds2019203.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col59.ds2019203.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Que.p-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" format="####0" id="col60.ds2019204" source="data" type="numeric">
+<md:parameter id="col60.ds2019204.param3755">
+<md:name>Ranunculaceae</md:name>
+<md:shortName>Ranae</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col60.ds2019204.param3755.term1061982" semanticURI="urn:lsid:marinespecies.org:taxname:416214" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ranunculaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=416214</md:URI>
+</md:term>
+<md:term id="col60.ds2019204.param3755.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col60.ds2019204.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col60.ds2019204.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Ranae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" format="####0" id="col61.ds2019205" source="data" type="numeric">
+<md:parameter id="col61.ds2019205.param5915">
+<md:name>Resedaceae</md:name>
+<md:shortName>Redae</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col61.ds2019205.param5915.term1031905" semanticURI="urn:lsid:itis.gov:itis_tsn:23439" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Resedaceae</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=23439</md:URI>
+</md:term>
+<md:term id="col61.ds2019205.param5915.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col61.ds2019205.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col61.ds2019205.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Redae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" format="####0" id="col62.ds2019206" source="data" type="numeric">
+<md:parameter id="col62.ds2019206.param5921">
+<md:name>Rhizophora</md:name>
+<md:shortName>Rhiz</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col62.ds2019206.param5921.term1062212" semanticURI="urn:lsid:marinespecies.org:taxname:235091" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizophora</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235091</md:URI>
+</md:term>
+<md:term id="col62.ds2019206.param5921.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col62.ds2019206.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col62.ds2019206.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Rhiz [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" format="####0" id="col63.ds2019207" source="data" type="numeric">
+<md:parameter id="col63.ds2019207.param5924">
+<md:name>Rhus-type</md:name>
+<md:shortName>Rhu-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="4" fragment="1" id="col63.ds2019207.param5924.term1030978" semanticURI="urn:lsid:itis.gov:itis_tsn:28772" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Rhus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=28772</md:URI>
+</md:term>
+<md:term id="col63.ds2019207.param5924.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col63.ds2019207.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col63.ds2019207.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Rhu-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" format="####0" id="col64.ds2019208" source="data" type="numeric">
+<md:parameter id="col64.ds2019208.param5931">
+<md:name>Rubiaceae undifferentiated</md:name>
+<md:shortName>Rubea.ud</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col64.ds2019208.param5931.term1061986" semanticURI="urn:lsid:marinespecies.org:taxname:235102" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rubiaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235102</md:URI>
+</md:term>
+<md:term id="col64.ds2019208.param5931.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col64.ds2019208.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col64.ds2019208.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Rubea.ud [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" format="####0" id="col65.ds2019209" source="data" type="numeric">
+<md:parameter id="col65.ds2019209.param3780">
+<md:name>Rumex</md:name>
+<md:shortName>Rum</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="5" fragment="1" id="col65.ds2019209.param3780.term1061987" semanticURI="urn:lsid:marinespecies.org:taxname:415941" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rumex</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=415941</md:URI>
+</md:term>
+<md:term id="col65.ds2019209.param3780.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col65.ds2019209.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col65.ds2019209.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Rum [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" format="####0" id="col66.ds2019210" source="data" type="numeric">
+<md:parameter id="col66.ds2019210.param3803">
+<md:name>Sanguisorba minor</md:name>
+<md:shortName>San.m</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="17" fragment="1" id="col66.ds2019210.param3803.term1031916" semanticURI="urn:lsid:itis.gov:itis_tsn:25303" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Sanguisorba minor</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=25303</md:URI>
+</md:term>
+<md:term id="col66.ds2019210.param3803.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col66.ds2019210.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col66.ds2019210.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>San.m [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" format="####0" id="col67.ds2019211" source="data" type="numeric">
+<md:parameter id="col67.ds2019211.param5976">
+<md:name>Tamarix (Africa)</md:name>
+<md:shortName>Tam</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col67.ds2019211.param5976.term1061887" semanticURI="urn:lsid:marinespecies.org:taxname:416040" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Tamarix</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=416040</md:URI>
+</md:term>
+<md:term id="col67.ds2019211.param5976.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col67.ds2019211.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col67.ds2019211.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Tam [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" format="####0" id="col68.ds2019212" source="data" type="numeric">
+<md:parameter id="col68.ds2019212.param3095">
+<md:name>Tilia</md:name>
+<md:shortName>Til</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="5" fragment="1" id="col68.ds2019212.param3095.term1030727" semanticURI="urn:lsid:itis.gov:itis_tsn:21535" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Tilia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=21535</md:URI>
+</md:term>
+<md:term id="col68.ds2019212.param3095.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col68.ds2019212.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col68.ds2019212.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Til [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" format="####0" id="col69.ds2019213" source="data" type="numeric">
+<md:parameter id="col69.ds2019213.param5989">
+<md:name>Tribulus</md:name>
+<md:shortName>Tus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col69.ds2019213.param5989.term1062216" semanticURI="urn:lsid:marinespecies.org:taxname:395265" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Tribulus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=395265</md:URI>
+</md:term>
+<md:term id="col69.ds2019213.param5989.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col69.ds2019213.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col69.ds2019213.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Tus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" format="####0" id="col70.ds2019214" source="data" type="numeric">
+<md:parameter id="col70.ds2019214.param4072">
+<md:name>Typha angustifolia-type</md:name>
+<md:shortName>Typ.a-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="18" fragment="1" id="col70.ds2019214.param4072.term1032150" semanticURI="urn:lsid:itis.gov:itis_tsn:42325" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Typha angustifolia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=42325</md:URI>
+</md:term>
+<md:term id="col70.ds2019214.param4072.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col70.ds2019214.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col70.ds2019214.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Typ.a-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" format="####0" id="col71.ds2019215" source="data" type="numeric">
+<md:parameter id="col71.ds2019215.param4075">
+<md:name>Typha latifolia</md:name>
+<md:shortName>Typ.l</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="15" fragment="1" id="col71.ds2019215.param4075.term1032152" semanticURI="urn:lsid:itis.gov:itis_tsn:42326" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Typha latifolia</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=42326</md:URI>
+</md:term>
+<md:term id="col71.ds2019215.param4075.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col71.ds2019215.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col71.ds2019215.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Typ.l [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" format="####0" id="col72.ds2019216" source="data" type="numeric">
+<md:parameter id="col72.ds2019216.param3101">
+<md:name>Ulmus</md:name>
+<md:shortName>Ulm</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="5" fragment="1" id="col72.ds2019216.param3101.term1030742" semanticURI="urn:lsid:itis.gov:itis_tsn:19048" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Ulmus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=19048</md:URI>
+</md:term>
+<md:term id="col72.ds2019216.param3101.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col72.ds2019216.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col72.ds2019216.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Ulm [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="73" format="####0" id="col73.ds2019217" source="data" type="numeric">
+<md:parameter id="col73.ds2019217.param3942">
+<md:name>Urticaceae</md:name>
+<md:shortName>Urtae</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col73.ds2019217.param3942.term1062004" semanticURI="urn:lsid:marinespecies.org:taxname:414915" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Urticaceae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=414915</md:URI>
+</md:term>
+<md:term id="col73.ds2019217.param3942.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col73.ds2019217.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col73.ds2019217.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Urtae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="74" format="####0" id="col74.ds2019218" source="data" type="numeric">
+<md:parameter id="col74.ds2019218.param3959">
+<md:name>Veronica-type</md:name>
+<md:shortName>Ver-T</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col74.ds2019218.param3959.term1975338" semanticURI="urn:lsid:marinespecies.org:taxname:993896" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Veronica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=993896</md:URI>
+</md:term>
+<md:term id="col74.ds2019218.param3959.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col74.ds2019218.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col74.ds2019218.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Ver-T [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="75" format="####0" id="col75.ds2019219" source="data" type="numeric">
+<md:parameter id="col75.ds2019219.param4138">
+<md:name>Isoetes</md:name>
+<md:shortName>Iso</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col75.ds2019219.param4138.term1032277" semanticURI="urn:lsid:itis.gov:itis_tsn:17120" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Isoetes</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=17120</md:URI>
+</md:term>
+<md:term id="col75.ds2019219.param4138.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col75.ds2019219.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col75.ds2019219.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Iso [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="76" format="####0" id="col76.ds2019220" source="data" type="numeric">
+<md:parameter id="col76.ds2019220.param4490">
+<md:name>Pollen, total</md:name>
+<md:shortName>Pollen tot</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col76.ds2019220.param4490.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col76.ds2019220.method204">
+<md:name>Counting, palynology</md:name>
+</md:method>
+<md:PI id="col76.ds2019220.pi10673">
+<md:lastName>Dupont</md:lastName>
+<md:firstName>Lydie M</md:firstName>
+<md:eMail>dupont@uni-bremen.de</md:eMail>
+<md:URI>http://www.marum.de/en/Lydie_Dupont.html</md:URI>
+<md:orcid>0000-0001-9531-6793</md:orcid>
+</md:PI>
+<md:caption>Pollen tot [#]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10673</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22499</md:techKeyword>
+<md:techKeyword type="autoGenerated">author586</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis23</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign229</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391567</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10924</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">method204</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2965</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2972</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2979</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3015</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3034</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3039</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3046</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3078</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3080</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3095</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3101</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3127</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3143</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3146</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3158</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3192</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3301</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3328</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3529</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3689</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3719</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3755</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3780</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3803</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3942</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3959</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4072</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4075</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4138</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4490</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4879</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5560</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5563</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5574</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5588</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5592</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5593</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5594</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5595</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5626</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5638</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5641</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5646</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5657</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5669</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5689</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5711</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5712</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5713</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5714</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5717</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5722</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5725</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5740</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5745</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5746</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5753</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5757</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5773</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5779</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5781</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5832</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5834</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5888</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5889</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5893</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5894</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5915</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5921</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5924</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5931</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5976</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5989</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10673</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref10781</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1029959</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030117</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030149</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030175</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030646</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030692</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030695</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030715</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030727</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030742</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030850</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030871</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030873</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030906</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030970</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030978</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031293</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031402</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031570</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031585</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031701</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031707</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031905</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1031916</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032150</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032152</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032277</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032721</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032815</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032821</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032876</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1033106</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1033206</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1033210</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1033259</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1033345</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1039158</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1044420</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061865</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061877</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061887</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061899</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061901</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061911</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061919</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061932</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061935</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061951</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061972</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061986</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061987</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062004</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062116</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062117</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062123</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062183</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062189</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062194</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062208</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062212</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062216</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1194980</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1195286</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1823180</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1975338</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2653245</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:37:35Z"/>
+<md:entry key="lastModified" value="2010-04-21T15:35:40"/>
+<md:entry key="filename" value="GIK12310-4_Pollen"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-04-08T03:27:22"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,65 @@
+/* DATA DESCRIPTION:
+Citation:	Mohtadi, Mahyar; Hebbeln, Dierk (2005): Bulk components and planktonic foraminifera of sediment core GeoB3375-1 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.228737, 
+	In supplement to: Mohtadi, M; Hebbeln, D (2004): Mechanisms and variations of the paleoproductivity off northern Chile (24°S–33°S) during the last 40,000 years. Paleoceanography, 19(2), PA2023, https://doi.org/10.1029/2004PA001003
+Related to:	Mohtadi, Mahyar (2004): Reconstruction of upwelling and productivity in the southern part of the Peru-Chile Current: A multi parameter approach [dissertation]. Staats- und Universitätsbibliothek Bremen, Germany, urn:nbn:de:gbv:46-diss000008290
+Project(s):	Center for Marine Environmental Sciences (MARUM) (URI: https://www.marum.de/en/)
+Coverage:	LATITUDE: -27.466667 * LONGITUDE: -71.251667
+	DATE/TIME START: 1995-06-07T00:00:00 * DATE/TIME END: 1995-06-07T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.03 m * MAXIMUM DEPTH, sediment/rock: 1.98 m
+Event(s):	GeoB3375-1 * LATITUDE: -27.466667 * LONGITUDE: -71.251667 * DATE/TIME: 1995-06-07T00:00:00 * ELEVATION: -1947.0 m * RECOVERY: 4.89 m * LOCATION: South-East Pacific * CAMPAIGN: SO102/2 (CHIPAL) * BASIS: Sonne (URI: https://en.wikipedia.org/wiki/RV_Sonne) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Carbon, organic, total [%] (TOC) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Element analyser CHN-O Rapid, Heraeus
+	Calcium carbonate [%] (CaCO3) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Calculated, CaCO3=(TC-TOC)*8.333
+	Opal, biogenic silica [%] (bSiO2) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Opal, auto analysis (Müller & Schneider, 1993) (URI: https://doi.org/10.1016/0967-0637(93)90140-X)
+	Neogloboquadrina incompta [%] (N. incompta) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Counting >150 µm fraction
+	Neogloboquadrina pachyderma [%] (N. pachyderma) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Counting >150 µm fraction
+	Globigerina bulloides [%] (G. bulloides) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Counting >150 µm fraction
+	Globorotalia inflata [%] (G. inflata) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Counting >150 µm fraction
+	Globigerinita glutinata [%] (G. glutinata) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Counting >150 µm fraction
+	Neogloboquadrina dutertrei [%] (N. dutertrei) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Counting >150 µm fraction
+	Foraminifera [%] (Foram) * PI: Mohtadi, Mahyar (https://orcid.org/0000-0003-3306-0969, mmohtadi@marum.de) * METHOD/DEVICE: Counting >150 µm fraction * COMMENT: rest
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	380 data points
+*/
+Depth sed [m]	Age [ka BP]	TOC [%]	CaCO3 [%]	bSiO2 [%]	N. incompta [%]	N. pachyderma [%]	G. bulloides [%]	G. inflata [%]	G. glutinata [%]	N. dutertrei [%]	Foram [%]
+0.03	8.92	0.558	16.07	1.1	56.68	8.61	16.32	0.89	1.48	6.23	9.79
+0.08	9.99	0.561	17.61		54.90	9.15	16.56	0.44	1.31	9.80	7.84
+0.13	11.06	0.644	21.20	0.7	46.54	8.03	23.55	0.83	2.49	8.59	9.97
+0.18	12.13	0.632	22.50		44.47	9.83	29.73	3.19	2.21	1.72	8.85
+0.23	13.21	0.680	21.73	0.5	34.77	14.82	32.35	4.85	2.43	2.16	8.63
+0.28	14.28	0.795	18.95		27.92	16.79	40.69	2.74	1.64	2.19	8.03
+0.33	15.35	0.718	16.02	0.3	25.61	33.63	25.84	2.67	2.90	0.67	8.69
+0.38	15.75	0.702	14.40		16.53	48.37	20.82	2.65	2.45	0.20	8.98
+0.43	16.15	0.727	13.86	0.6	8.98	50.30	25.75	3.59	2.99	0.30	8.08
+0.48	16.55	0.649	12.91		9.58	50.00	28.74	2.80	2.57	0.00	6.31
+0.53	16.95	0.664	10.94	0.9	8.27	54.37	23.40	3.31	2.60	0.00	8.04
+0.58	17.35	0.628	10.30		4.95	66.48	14.01	4.67	1.92	0.00	7.97
+0.63	17.75	0.704	9.95	0.8	4.60	66.67	14.25	3.45	2.53	0.00	8.51
+0.68	18.15	0.647	9.77		5.18	61.89	14.63	6.10	3.35	0.00	8.84
+0.73	18.55	0.628	9.84	0.8	5.92	58.31	16.62	8.17	2.25	0.00	8.73
+0.78	18.95	0.699	10.12		5.94	59.08	13.53	5.94	3.96	0.00	11.55
+0.83	19.52	0.629	9.86	0.7	4.11	58.71	19.77	8.22	3.33	0.00	5.87
+0.88	20.09	0.665	9.97		3.57	47.48	25.63	11.76	4.41	0.00	7.14
+0.93	20.66	0.677	10.36	0.7	7.35	51.47	22.79	7.84	5.15	0.00	5.39
+0.98	21.23	0.653	10.51		4.52	49.25	22.36	14.57	2.01	0.00	7.29
+1.03	21.79	0.660	10.05	0.8	5.65	54.64	23.39	8.06	3.23	0.00	5.04
+1.08	22.36	0.628	9.28		5.13	54.42	25.36	7.69	3.70	0.00	3.70
+1.13	22.93	0.555	9.13	0.9	4.08	55.36	19.90	8.42	4.59	0.00	7.65
+1.18	23.50	0.585	9.65		4.75	53.30	21.90	9.23	3.17	0.00	7.65
+1.23	24.14	0.686	9.83	0.9	5.37	56.52	20.46	9.97	2.81	0.00	4.86
+1.28	24.77	0.902	11.60		5.99	58.47	20.87	9.71	1.86	0.00	3.10
+1.33	25.41	0.963	11.88	1.0	8.24	60.64	17.16	8.01	2.75	0.00	3.20
+1.38	26.07	1.007	10.79		6.59	53.65	18.82	14.35	2.35	0.00	4.24
+1.43	26.73	0.958	10.65	1.2	10.13	41.04	24.68	17.66	2.60	0.00	3.90
+1.48	27.40	0.921	11.67		11.75	39.62	23.77	17.21	3.28	0.00	4.37
+1.53	28.06	0.790	12.60	1.1	12.67	41.60	21.76	15.15	2.75	0.00	6.06
+1.58	28.72	0.892	15.69		10.20	38.49	25.66	15.79	3.62	0.00	6.25
+1.63	29.38	0.918	16.39	0.7	12.61	35.44	26.73	14.71	5.11	0.00	5.41
+1.68	31.71	1.007	17.28		13.99	41.19	24.35	12.18	4.15	0.00	4.15
+1.73	34.03	0.909	16.79	0.6	24.43	37.21	23.06	9.82	1.37	0.00	4.11
+1.78	36.36	0.738	18.71		27.83	29.36	24.16	12.23	2.45	0.00	3.98
+1.83	38.68	0.530	15.67	0.7	29.34	24.20	28.48	10.49	2.57	0.00	4.93
+1.88	39.09	0.526	16.32		28.65	21.88	32.81	7.03	2.86	0.00	6.77
+1.93	39.49	0.675	17.32	0.6	34.88	34.22	19.93	4.65	2.99	0.00	3.32
+1.98	39.90	0.761	15.49		29.26	32.57	24.68	5.09	2.04	0.00	6.36

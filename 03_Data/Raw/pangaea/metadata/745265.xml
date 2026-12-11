@@ -1,0 +1,322 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset745265">
+<md:author id="dataset.author20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:author>
+<md:author id="dataset.author24927">
+<md:lastName>King</md:lastName>
+<md:firstName>John W</md:firstName>
+<md:eMail>jking@gso.uri.edu</md:eMail>
+</md:author>
+<md:year>1989</md:year>
+<md:title>Rock-magnetic data of ODP Site 105-645 (Appendix)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.745265</md:URI>
+<md:supplementTo id="ref32471">
+<md:author id="ref32471.author20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:author>
+<md:author id="ref32471.author24927">
+<md:lastName>King</md:lastName>
+<md:firstName>John W</md:firstName>
+<md:eMail>jking@gso.uri.edu</md:eMail>
+</md:author>
+<md:year>1989</md:year>
+<md:title>Rock-magnetic stratigraphy of Site 645 (Baffin Bay) from ODP Leg 105</md:title>
+<md:type id="ref32471.reftype15">book chapter</md:type>
+<md:source>In: Srivastava, SP; Arthur, M; Clement, B; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>105</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.105.150.1989</md:URI>
+<md:pages>843-859</md:pages>
+</md:supplementTo>
+</md:citation>
+<md:abstract>We present the rock-magnetic stratigraphy for Ocean Drilling Program (ODP) Leg 105, Site 645 (Baffin Bay). Variations in magnetic mineral concentration (X) and particle size (XAKM/X) are used to correlate advanced piston corer (APC) cores from several holes at Site 645. Downsite variations in rock-magnetic parameters and carbonate content are placed within the framework of inferred changes in sedimentation. These results suggest an initiation of Northern Hemisphere ice rafting in Baffin Bay in the early-late Pliocene (approximately 3.4 Ma).</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-64.6548</md:westBoundLongitude>
+<md:eastBoundLongitude>-64.6548</md:eastBoundLongitude>
+<md:southBoundLatitude>70.45755</md:southBoundLatitude>
+<md:northBoundLatitude>70.45755</md:northBoundLatitude>
+<md:meanLongitude>-64.6548</md:meanLongitude>
+<md:meanLatitude>70.45755</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1985-09-03T00:00:00</md:minDateTime>
+<md:maxDateTime>1985-09-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.02</md:min>
+<md:max>1142.06</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2074620" typeName="Generic Event">
+<md:label>105-645</md:label>
+<md:latitude>70.45755</md:latitude>
+<md:longitude>-64.6548</md:longitude>
+<md:location id="event2074620.term20910">
+<md:name>Baffin Bay</md:name>
+</md:location>
+<md:elevation>-2018.1</md:elevation>
+<md:dateTime>1985-09-03T00:00:00</md:dateTime>
+<md:dateTime2>1985-09-28T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074620.campaign3375416" legacyId="event2074620.campaign77" typeName="Generic Campaign">
+<md:label>Leg105</md:label>
+<md:name warning="deprecated">Leg105</md:name>
+<md:dateTime>1985-08-23T00:00:00</md:dateTime>
+<md:start warning="deprecated">1985-08-23</md:start>
+<md:dateTime2>1985-10-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1985-10-27</md:end>
+<md:basis id="event2074620.campaign3375416.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Srivastava, Surat P</md:responsible>
+<md:chiefScientist warning="deprecated">Srivastava, Surat P</md:chiefScientist>
+<md:responsible>Arthur, Michael A</md:responsible>
+<md:chiefScientist warning="deprecated">Arthur, Michael A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.105.1987</md:attribute>
+</md:campaign>
+<md:basis id="event2074620.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074620.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">1980 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">850.8 m</md:attribute>
+<md:comment>139 cores; 1276.8 m cored; 0 m drilled; 66.6% recovery</md:comment>
+</md:event>
+<md:size unit="data points">4176</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11173716" source="data" type="string">
+<md:parameter id="col0.ds11173716.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11173716.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11173716.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="###0.00" id="col1.ds1391551" source="geocode" type="numeric">
+<md:parameter id="col1.ds1391551.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1391551.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1391551.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1391551.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1391551.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds11173718" source="data" type="numeric">
+<md:parameter id="col2.ds11173718.param4914">
+<md:name>Sample mass</md:name>
+<md:shortName>Samp m</md:shortName>
+<md:unit>g</md:unit>
+<md:term id="col2.ds11173718.param4914.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11173718.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>Samp m [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#####0" id="col3.ds11173719" source="data" type="numeric">
+<md:parameter id="col3.ds11173719.param1651">
+<md:name>Susceptibility, specific</md:name>
+<md:shortName>chi</md:shortName>
+<md:unit>10**-9 m**3/kg</md:unit>
+<md:term endOffset="14" fragment="1" id="col3.ds11173719.param1651.term2663714" semanticURI="urn:pangaea:obo:pato:syn:0_0001043" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>susceptibility</md:name>
+</md:term>
+<md:term endOffset="24" fragment="2" id="col3.ds11173719.param1651.term42085" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>specific</md:name>
+<md:URI>https://dictionary.cambridge.org/de/worterbuch/englisch/specific</md:URI>
+</md:term>
+<md:term id="col3.ds11173719.param1651.term43950" semanticURI="http://qudt.org/1.1/vocab/quantity#SpecificVolume" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Specific Volume</md:name>
+<md:optionalName>ν</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11173719.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>chi [10**-9 m**3/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#######0" id="col4.ds11173720" source="data" type="numeric">
+<md:parameter id="col4.ds11173720.param26031">
+<md:name>ARM, Susceptibility, per unit mass</md:name>
+<md:shortName>kappa (ARM)</md:shortName>
+<md:unit>10**-9 m**3/kg</md:unit>
+<md:term endOffset="19" fragment="1" id="col4.ds11173720.param26031.term2663714" semanticURI="urn:pangaea:obo:pato:syn:0_0001043" startOffset="5" terminologyId="14" terminologyLabel="PATO">
+<md:name>susceptibility</md:name>
+</md:term>
+<md:term id="col4.ds11173720.param26031.term43950" semanticURI="http://qudt.org/1.1/vocab/quantity#SpecificVolume" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Specific Volume</md:name>
+<md:optionalName>ν</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11173720.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>kappa (ARM) [10**-9 m**3/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0.00" id="col5.ds11173721" source="data" type="numeric">
+<md:parameter id="col5.ds11173721.param1655">
+<md:name>ARM, Susceptibility/susceptibility</md:name>
+<md:shortName>kappa (ARM)/kappa</md:shortName>
+<md:term endOffset="34" fragment="1" id="col5.ds11173721.param1655.term2663714" semanticURI="urn:pangaea:obo:pato:syn:0_0001043" startOffset="20" terminologyId="14" terminologyLabel="PATO">
+<md:name>susceptibility</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11173721.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>kappa (ARM)/kappa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.00" id="col6.ds11173722" source="data" type="numeric">
+<md:parameter id="col6.ds11173722.param91180">
+<md:name>Saturated isothermal remanent magnetization, per unit mass</md:name>
+<md:shortName>SIRM</md:shortName>
+<md:unit>mA/m/kg</md:unit>
+</md:parameter>
+<md:PI id="col6.ds11173722.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>SIRM [mA/m/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0.00" id="col7.ds11173723" source="data" type="numeric">
+<md:parameter id="col7.ds11173723.param91181">
+<md:name>Hard isothermal remanent magnetization, per unit mass</md:name>
+<md:shortName>HIRM</md:shortName>
+<md:unit>mA/m/kg</md:unit>
+</md:parameter>
+<md:PI id="col7.ds11173723.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>HIRM [mA/m/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds11173724" source="data" type="numeric">
+<md:parameter id="col8.ds11173724.param1569">
+<md:name>S-ratio (hematite/magnetite)</md:name>
+<md:shortName>S-r</md:shortName>
+<md:term endOffset="17" fragment="1" id="col8.ds11173724.param1569.term1073469" semanticURI="http://purl.obolibrary.org/obo/CHEBI_50818" startOffset="9" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>hematite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_50818</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col8.ds11173724.param1569.term1073543" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46726" startOffset="18" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>magnetite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46726</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11173724.pi20302">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Frank R</md:firstName>
+</md:PI>
+<md:caption>S-r</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">supplement</md:techKeyword>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20302</md:techKeyword>
+<md:techKeyword type="autoGenerated">author24927</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375416</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign77</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074620</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10895</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1569</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1651</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1655</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26031</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91180</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91181</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20302</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref32471</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073469</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073543</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20910</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663714</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42085</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43950</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:history datetime="2024-08-13T08:54:00">Remark: the unit mA/m/kg seems to be physically wrong, but was used like that in the linked report from Hall, FR et al. (1989)</md:history>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T03:57:59Z"/>
+<md:entry key="lastModified" value="2024-08-13T08:54:00"/>
+<md:entry key="filename" value="105-645_magnetic"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-10-13T01:07:08"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

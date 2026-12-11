@@ -1,0 +1,864 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset815432">
+<md:author id="dataset.author35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:author>
+<md:author id="dataset.author35319">
+<md:lastName>Chudaev</md:lastName>
+<md:firstName>Oleg V</md:firstName>
+</md:author>
+<md:author id="dataset.author22915">
+<md:lastName>Shevchenko</md:lastName>
+<md:firstName>Alla Ya</md:firstName>
+</md:author>
+<md:year>1983</md:year>
+<md:title>(Table 1) Mineral composition of sediments at DSDP Leg 70 Holes</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.815432</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.815436</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref59407" relationType="Related to" relationTypeId="12">
+<md:author id="ref59407.author35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:author>
+<md:author id="ref59407.author35319">
+<md:lastName>Chudaev</md:lastName>
+<md:firstName>Oleg V</md:firstName>
+</md:author>
+<md:author id="ref59407.author22915">
+<md:lastName>Shevchenko</md:lastName>
+<md:firstName>Alla Ya</md:firstName>
+</md:author>
+<md:year>1983</md:year>
+<md:title>Mineralogy and geochemistry of sediments from Galapagos hydrothermal mounds, Leg 70, Deep Sea Drilling Project</md:title>
+<md:type id="ref59407.reftype15">book chapter</md:type>
+<md:source>In: Honnorez, J; Von Herzen, RP; et al. (eds.), Initial Reports of the Deep Sea Drilling Project (U.S. Govt. Printing Office)</md:source>
+<md:volume>70</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.70.110.1983</md:URI>
+<md:pages>225-233</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.13220000000001</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.09000000000003</md:eastBoundLongitude>
+<md:southBoundLatitude>0.5667</md:southBoundLatitude>
+<md:northBoundLatitude>0.6077</md:northBoundLatitude>
+<md:meanLongitude>-86.1012</md:meanLongitude>
+<md:meanLatitude>0.5925499999999999</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1979-11-15T00:00:00</md:minDateTime>
+<md:maxDateTime>1979-11-27T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.42</md:min>
+<md:max>31.05</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12770" typeName="Generic Event">
+<md:label>70-506C</md:label>
+<md:latitude>0.6077</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12770.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2710.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12770.campaign3374938" legacyId="event12770.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12770.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12770.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12770.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12770.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">31.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">29.7 m</md:attribute>
+<md:comment>8 cores; 31.3 m cored; 0 m drilled; 95 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12771" typeName="Generic Event">
+<md:label>70-506D</md:label>
+<md:latitude>0.607</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12771.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2707.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12771.campaign3374938" legacyId="event12771.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12771.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12771.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12771.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12771.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">31.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">29.2 m</md:attribute>
+<md:comment>9 cores; 31.9 m cored; 0 m drilled; 91.6 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12781" typeName="Generic Event">
+<md:label>70-507D</md:label>
+<md:latitude>0.5667</md:latitude>
+<md:longitude>-86.09</md:longitude>
+<md:location id="event12781.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2689.0</md:elevation>
+<md:dateTime>1979-11-20T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12781.campaign3374938" legacyId="event12781.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12781.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12781.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12781.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12781.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">38.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">36.5 m</md:attribute>
+<md:comment>10 cores; 38.7 m cored; 0 m drilled; 94.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12795" typeName="Generic Event">
+<md:label>70-509B</md:label>
+<md:latitude>0.5888</md:latitude>
+<md:longitude>-86.1322</md:longitude>
+<md:location id="event12795.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2687.0</md:elevation>
+<md:dateTime>1979-11-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12795.campaign3374938" legacyId="event12795.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12795.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12795.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12795.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12795.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">33.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">32.5 m</md:attribute>
+<md:comment>8 cores; 33.8 m cored; 0 m drilled; 96.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">952</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Sediment depth is given in mbsf. # = nontronite-like minerals with numerous micaceous packets. A = abundant, M = moderate, - = not found, empty cells = no value.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1474875" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1474875" source="event" type="numeric">
+<md:parameter id="col1.ds1474875.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1474875" source="event" type="numeric">
+<md:parameter id="col2.ds1474875.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1474875" source="event" type="numeric">
+<md:parameter id="col3.ds1474875.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds12123925" source="data" type="string">
+<md:parameter id="col4.ds12123925.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds12123925.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds12123925.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="#0.00" id="col5.ds1474874" source="geocode" type="numeric">
+<md:parameter id="col5.ds1474874.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds1474874.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds1474874.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds1474874.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds1474874.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0" id="col6.ds12123927" source="data" type="numeric">
+<md:parameter id="col6.ds12123927.param86692">
+<md:name>Nontronite-like minerals</md:name>
+<md:shortName>Nontr-like</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col6.ds12123927.param86692.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds12123927.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col6.ds12123927.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;2 µm fraction</md:comment>
+<md:caption>Nontr-like [%] (&lt;2 µm fraction, see reference(s))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0" id="col7.ds12123928" source="data" type="numeric">
+<md:parameter id="col7.ds12123928.param86692">
+<md:name>Nontronite-like minerals</md:name>
+<md:shortName>Nontr-like</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col7.ds12123928.param86692.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds12123928.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col7.ds12123928.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>2-20 µm fraction</md:comment>
+<md:caption>Nontr-like [%] (2-20 µm fraction, see referen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0" id="col8.ds12123929" source="data" type="numeric">
+<md:parameter id="col8.ds12123929.param86692">
+<md:name>Nontronite-like minerals</md:name>
+<md:shortName>Nontr-like</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col8.ds12123929.param86692.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds12123929.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col8.ds12123929.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&gt;20 µm fraction</md:comment>
+<md:caption>Nontr-like [%] (&gt;20 µm fraction, see referenc...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0" id="col9.ds12123930" source="data" type="numeric">
+<md:parameter id="col9.ds12123930.param359">
+<md:name>Mica</md:name>
+<md:shortName>Mica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-6728.html</md:URI>
+<md:term endOffset="4" fragment="1" id="col9.ds12123930.param359.term1029793" semanticURI="urn:lsid:itis.gov:itis_tsn:593815" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Mica</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=593815</md:URI>
+</md:term>
+<md:term id="col9.ds12123930.param359.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds12123930.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col9.ds12123930.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;1 = trace, #1 = ?&lt;1; &lt;2 µm fraction</md:comment>
+<md:caption>Mica [%] (&lt;1 = trace, #1 = ?&lt;1; &lt;2 µm f...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0" id="col10.ds12123931" source="data" type="numeric">
+<md:parameter id="col10.ds12123931.param359">
+<md:name>Mica</md:name>
+<md:shortName>Mica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-6728.html</md:URI>
+<md:term endOffset="4" fragment="1" id="col10.ds12123931.param359.term1029793" semanticURI="urn:lsid:itis.gov:itis_tsn:593815" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Mica</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=593815</md:URI>
+</md:term>
+<md:term id="col10.ds12123931.param359.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds12123931.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col10.ds12123931.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;1 = trace; 2-20 µm fraction</md:comment>
+<md:caption>Mica [%] (&lt;1 = trace; 2-20 µm fraction,...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0" id="col11.ds12123932" source="data" type="numeric">
+<md:parameter id="col11.ds12123932.param359">
+<md:name>Mica</md:name>
+<md:shortName>Mica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-6728.html</md:URI>
+<md:term endOffset="4" fragment="1" id="col11.ds12123932.param359.term1029793" semanticURI="urn:lsid:itis.gov:itis_tsn:593815" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Mica</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=593815</md:URI>
+</md:term>
+<md:term id="col11.ds12123932.param359.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds12123932.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col11.ds12123932.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;1 = trace; &gt;20 µm fraction</md:comment>
+<md:caption>Mica [%] (&lt;1 = trace; &gt;20 µm fraction, ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0" id="col12.ds12123933" source="data" type="numeric">
+<md:parameter id="col12.ds12123933.param86691">
+<md:name>7 angstroem minerals</md:name>
+<md:shortName>7A-minerals</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col12.ds12123933.param86691.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds12123933.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col12.ds12123933.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;1 = trace; &lt;2 µm fraction</md:comment>
+<md:caption>7A-minerals [%] (&lt;1 = trace; &lt;2 µm fraction, s...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0" id="col13.ds12123934" source="data" type="numeric">
+<md:parameter id="col13.ds12123934.param86691">
+<md:name>7 angstroem minerals</md:name>
+<md:shortName>7A-minerals</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col13.ds12123934.param86691.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds12123934.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col13.ds12123934.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;1 = trace; &gt;20 µm fraction</md:comment>
+<md:caption>7A-minerals [%] (&lt;1 = trace; &gt;20 µm fraction, ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.0" id="col14.ds12123935" source="data" type="numeric">
+<md:parameter id="col14.ds12123935.param92423">
+<md:name>z</md:name>
+<md:shortName>z</md:shortName>
+</md:parameter>
+<md:method id="col14.ds12123935.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col14.ds12123935.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;2 µm fraction</md:comment>
+<md:caption>z (&lt;2 µm fraction, see reference(s))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.0" id="col15.ds12123936" source="data" type="numeric">
+<md:parameter id="col15.ds12123936.param92423">
+<md:name>z</md:name>
+<md:shortName>z</md:shortName>
+</md:parameter>
+<md:method id="col15.ds12123936.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col15.ds12123936.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>2-20 µm fraction</md:comment>
+<md:caption>z (2-20 µm fraction, see referen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.0" id="col16.ds12123937" source="data" type="numeric">
+<md:parameter id="col16.ds12123937.param92423">
+<md:name>z</md:name>
+<md:shortName>z</md:shortName>
+</md:parameter>
+<md:method id="col16.ds12123937.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col16.ds12123937.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&gt;20 µm fraction</md:comment>
+<md:caption>z (&gt;20 µm fraction, see referenc...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds12123938" source="data" type="string">
+<md:parameter id="col17.ds12123938.param18423">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:term endOffset="6" fragment="1" id="col17.ds12123938.param18423.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds12123938.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col17.ds12123938.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;2 µm fraction</md:comment>
+<md:caption>Qz (&lt;2 µm fraction, see reference(s))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds12123939" source="data" type="string">
+<md:parameter id="col18.ds12123939.param18423">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:term endOffset="6" fragment="1" id="col18.ds12123939.param18423.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds12123939.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col18.ds12123939.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>2-20 µm fraction</md:comment>
+<md:caption>Qz (2-20 µm fraction, see referen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds12123940" source="data" type="string">
+<md:parameter id="col19.ds12123940.param18423">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:term endOffset="6" fragment="1" id="col19.ds12123940.param18423.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds12123940.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col19.ds12123940.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&gt;20 µm fraction</md:comment>
+<md:caption>Qz (&gt;20 µm fraction, see referenc...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" id="col20.ds12123941" source="data" type="string">
+<md:parameter id="col20.ds12123941.param18424">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:term endOffset="8" fragment="1" id="col20.ds12123941.param18424.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds12123941.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col20.ds12123941.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;2 µm fraction</md:comment>
+<md:caption>Fsp (&lt;2 µm fraction, see reference(s))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds12123942" source="data" type="string">
+<md:parameter id="col21.ds12123942.param18424">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:term endOffset="8" fragment="1" id="col21.ds12123942.param18424.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds12123942.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col21.ds12123942.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>2-20 µm fraction</md:comment>
+<md:caption>Fsp (2-20 µm fraction, see referen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds12123943" source="data" type="string">
+<md:parameter id="col22.ds12123943.param45109">
+<md:name>Calcite</md:name>
+<md:shortName>Cal</md:shortName>
+<md:term endOffset="7" fragment="1" id="col22.ds12123943.param45109.term1073320" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46719" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46719</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds12123943.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col22.ds12123943.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;2 µm fraction</md:comment>
+<md:caption>Cal (&lt;2 µm fraction, see reference(s))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" id="col23.ds12123944" source="data" type="string">
+<md:parameter id="col23.ds12123944.param45109">
+<md:name>Calcite</md:name>
+<md:shortName>Cal</md:shortName>
+<md:term endOffset="7" fragment="1" id="col23.ds12123944.param45109.term1073320" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46719" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46719</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds12123944.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col23.ds12123944.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>2-20 µm fraction</md:comment>
+<md:caption>Cal (2-20 µm fraction, see referen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds12123945" source="data" type="string">
+<md:parameter id="col24.ds12123945.param45109">
+<md:name>Calcite</md:name>
+<md:shortName>Cal</md:shortName>
+<md:term endOffset="7" fragment="1" id="col24.ds12123945.param45109.term1073320" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46719" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46719</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds12123945.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col24.ds12123945.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&gt;20 µm fraction</md:comment>
+<md:caption>Cal (&gt;20 µm fraction, see referenc...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds12123946" source="data" type="string">
+<md:parameter id="col25.ds12123946.param15062">
+<md:name>Todorokite</md:name>
+<md:shortName>Tod</md:shortName>
+<md:term endOffset="10" fragment="1" id="col25.ds12123946.param15062.term40916" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>todorokite</md:name>
+<md:URI>http://www.mindat.org/min-3988.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds12123946.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col25.ds12123946.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;2 µm fraction</md:comment>
+<md:caption>Tod (&lt;2 µm fraction, see reference(s))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" id="col26.ds12123947" source="data" type="string">
+<md:parameter id="col26.ds12123947.param15062">
+<md:name>Todorokite</md:name>
+<md:shortName>Tod</md:shortName>
+<md:term endOffset="10" fragment="1" id="col26.ds12123947.param15062.term40916" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>todorokite</md:name>
+<md:URI>http://www.mindat.org/min-3988.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds12123947.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col26.ds12123947.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>2-20 µm fraction</md:comment>
+<md:caption>Tod (2-20 µm fraction, see referen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" id="col27.ds12123948" source="data" type="string">
+<md:parameter id="col27.ds12123948.param15062">
+<md:name>Todorokite</md:name>
+<md:shortName>Tod</md:shortName>
+<md:term endOffset="10" fragment="1" id="col27.ds12123948.param15062.term40916" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>todorokite</md:name>
+<md:URI>http://www.mindat.org/min-3988.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds12123948.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col27.ds12123948.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&gt;20 µm fraction</md:comment>
+<md:caption>Tod (&gt;20 µm fraction, see referenc...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" id="col28.ds12123949" source="data" type="string">
+<md:parameter id="col28.ds12123949.param15065">
+<md:name>Fairchildite</md:name>
+<md:shortName>Fairchildite</md:shortName>
+<md:term endOffset="12" fragment="1" id="col28.ds12123949.param15065.term41454" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>fairchildite</md:name>
+<md:URI>http://www.mindat.org/min-1442.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds12123949.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col28.ds12123949.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>?; &lt;2 µm fraction</md:comment>
+<md:caption>Fairchildite (?; &lt;2 µm fraction, see refere...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" id="col29.ds12123950" source="data" type="string">
+<md:parameter id="col29.ds12123950.param45151">
+<md:name>Phillipsite</md:name>
+<md:shortName>Php</md:shortName>
+<md:term endOffset="11" fragment="1" id="col29.ds12123950.param45151.term41314" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phillipsite</md:name>
+<md:URI>http://www.mindat.org/min-3192.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds12123950.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col29.ds12123950.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&lt;2 µm fraction</md:comment>
+<md:caption>Php (&lt;2 µm fraction, see reference(s))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" id="col30.ds12123951" source="data" type="string">
+<md:parameter id="col30.ds12123951.param45151">
+<md:name>Phillipsite</md:name>
+<md:shortName>Php</md:shortName>
+<md:term endOffset="11" fragment="1" id="col30.ds12123951.param45151.term41314" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phillipsite</md:name>
+<md:URI>http://www.mindat.org/min-3192.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds12123951.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col30.ds12123951.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>2-20 µm fraction</md:comment>
+<md:caption>Php (2-20 µm fraction, see referen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" id="col31.ds12123952" source="data" type="string">
+<md:parameter id="col31.ds12123952.param45151">
+<md:name>Phillipsite</md:name>
+<md:shortName>Php</md:shortName>
+<md:term endOffset="11" fragment="1" id="col31.ds12123952.param45151.term41314" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phillipsite</md:name>
+<md:URI>http://www.mindat.org/min-3192.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds12123952.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col31.ds12123952.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>&gt;20 µm fraction</md:comment>
+<md:caption>Php (&gt;20 µm fraction, see referenc...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22915</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35315</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35319</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign192</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374938</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12770</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12771</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12781</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12795</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method174</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15062</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18423</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18424</md:techKeyword>
+<md:techKeyword type="autoGenerated">param359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45109</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45151</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86691</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86692</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92423</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi35315</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref59407</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1029793</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073320</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40916</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41314</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41454</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:17:15Z"/>
+<md:entry key="lastModified" value="2015-04-10T10:49:25"/>
+<md:entry key="filename" value="Leg70_minerals"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-07-17T03:13:01"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

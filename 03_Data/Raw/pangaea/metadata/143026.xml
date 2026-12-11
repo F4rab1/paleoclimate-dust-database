@@ -1,0 +1,254 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset143026">
+<md:author id="dataset.author464">
+<md:lastName>Müller</md:lastName>
+<md:firstName>Peter J</md:firstName>
+</md:author>
+<md:year>2004</md:year>
+<md:title>Density and water content of sediment core GeoB3808-6</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst4" semanticURI="https://ror.org/04ers2y35" type="institution">Department of Geosciences, Bremen University</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.143026</md:URI>
+<md:dateTime>2004-04-07T08:24:00</md:dateTime>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-14.711666666667</md:westBoundLongitude>
+<md:eastBoundLongitude>-14.711666666667</md:eastBoundLongitude>
+<md:southBoundLatitude>-30.811666666667</md:southBoundLatitude>
+<md:northBoundLatitude>-30.811666666667</md:northBoundLatitude>
+<md:meanLongitude>-14.711666666667</md:meanLongitude>
+<md:meanLatitude>-30.811666666667</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1996-03-01T00:00:00</md:minDateTime>
+<md:maxDateTime>1996-03-01T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.03</md:min>
+<md:max>4.13</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project5" type="National institution">
+<md:label>GeoB</md:label>
+<md:name>Geosciences, University of Bremen</md:name>
+<md:URI>https://www.geo.uni-bremen.de/page.php?langid=EN</md:URI>
+<md:institution id="project5.inst4">
+<md:name>Department of Geosciences, Bremen University</md:name>
+<md:optionalName>GeoB</md:optionalName>
+<md:URI>http://www.geo.uni-bremen.de/page.php?langid=EN</md:URI>
+<md:ROR>https://ror.org/04ers2y35</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event49288" typeName="Generic Event">
+<md:label>GeoB3808-6</md:label>
+<md:latitude>-30.811666666667</md:latitude>
+<md:longitude>-14.711666666667</md:longitude>
+<md:location id="event49288.loc1.term20472">
+<md:name>Mid Atlantic Ridge</md:name>
+</md:location>
+<md:elevation>-3213.0</md:elevation>
+<md:dateTime>1996-03-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event49288.campaign3379853" legacyId="event49288.campaign955" typeName="Generic Campaign">
+<md:label>M34/3</md:label>
+<md:location id="event49288.campaign3379853.loc1.term77741">
+<md:name>Walvis Bay, Namibia</md:name>
+</md:location>
+<md:dateTime>1996-02-21T00:00:00</md:dateTime>
+<md:location2 id="event49288.campaign3379853.loc2.term77796">
+<md:name>Recife, Brazil</md:name>
+</md:location2>
+<md:dateTime2>1996-03-17T00:00:00</md:dateTime2>
+<md:basis id="event49288.campaign3379853.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:responsible>Wefer, Gerold</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_m34</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19960235</md:attribute>
+</md:campaign>
+<md:basis id="event49288.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:method id="event49288.method11108">
+<md:name>Gravity corer (Kiel type)</md:name>
+<md:optionalName>SL</md:optionalName>
+<md:term id="event49288.method11108.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">4.15 m</md:attribute>
+<md:comment>Geology</md:comment>
+</md:event>
+<md:size unit="data points">332</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.00" id="col0.ds1049468" source="geocode" type="numeric">
+<md:parameter id="col0.ds1049468.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1049468.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1049468.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1049468.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1049468.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="##0.00" id="col1.ds6595942" source="data" type="numeric">
+<md:parameter id="col1.ds6595942.param19">
+<md:name>Water content, wet mass</md:name>
+<md:shortName>Water wm</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="13" fragment="1" id="col1.ds6595942.param19.term40555" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>water content</md:name>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col1.ds6595942.param19.term38563" startOffset="15" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>wet mass</md:name>
+</md:term>
+<md:term id="col1.ds6595942.param19.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds6595942.method159">
+<md:name>Calculated from mass/volume</md:name>
+</md:method>
+<md:PI id="col1.ds6595942.pi464">
+<md:lastName>Müller</md:lastName>
+<md:firstName>Peter J</md:firstName>
+</md:PI>
+<md:caption>Water wm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds6595943" source="data" type="numeric">
+<md:parameter id="col2.ds6595943.param23">
+<md:name>Density, wet bulk</md:name>
+<md:shortName>WBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds6595943.param23.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds6595943.method159">
+<md:name>Calculated from mass/volume</md:name>
+</md:method>
+<md:PI id="col2.ds6595943.pi464">
+<md:lastName>Müller</md:lastName>
+<md:firstName>Peter J</md:firstName>
+</md:PI>
+<md:caption>WBD [g/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds6595944" source="data" type="numeric">
+<md:parameter id="col3.ds6595944.param22">
+<md:name>Density, dry bulk</md:name>
+<md:shortName>DBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds6595944.param22.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds6595944.method159">
+<md:name>Calculated from mass/volume</md:name>
+</md:method>
+<md:PI id="col3.ds6595944.pi464">
+<md:lastName>Müller</md:lastName>
+<md:firstName>Peter J</md:firstName>
+</md:PI>
+<md:caption>DBD [g/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.00" id="col4.ds6595945" source="data" type="numeric">
+<md:parameter id="col4.ds6595945.param26">
+<md:name>Porosity</md:name>
+<md:shortName>Poros</md:shortName>
+<md:unit>% vol</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Porosity</md:URI>
+<md:term endOffset="8" fragment="1" id="col4.ds6595945.param26.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds6595945.method159">
+<md:name>Calculated from mass/volume</md:name>
+</md:method>
+<md:PI id="col4.ds6595945.pi464">
+<md:lastName>Müller</md:lastName>
+<md:firstName>Peter J</md:firstName>
+</md:PI>
+<md:caption>Poros [% vol]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author464</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis2</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3379853</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign955</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49288</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst4</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11108</md:techKeyword>
+<md:techKeyword type="autoGenerated">method159</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19</md:techKeyword>
+<md:techKeyword type="autoGenerated">param22</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi464</md:techKeyword>
+<md:techKeyword type="autoGenerated">project5</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst4</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073159</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20472</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38563</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40555</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77796</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-06T14:32:53Z"/>
+<md:entry key="lastModified" value="2005-10-14T12:04:20"/>
+<md:entry key="filename" value="GeoB3808-6_water_density"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-02-12T08:47:24"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

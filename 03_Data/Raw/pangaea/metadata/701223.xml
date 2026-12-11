@@ -1,0 +1,593 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset701223">
+<md:author id="dataset.author32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:author>
+<md:year>1998</md:year>
+<md:title>(Table 2) Sr, Nd and Pb isotope parameters for DSDP basalts from the West Philippine Basin</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.701223</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.701225</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29040" relationType="Related to" relationTypeId="12">
+<md:author id="ref29040.author32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:author>
+<md:year>1998</md:year>
+<md:title>Origin of the Indian Ocean-type isotopic signature in basalts from Philippine Sea plate spreading centers: An assessment of local versus large-scale processes</md:title>
+<md:type id="ref29040.reftype1">journal article</md:type>
+<md:source id="ref29040.journal8824" type="journal">Journal of Geophysical Research: Solid Earth</md:source>
+<md:volume>103(B9)</md:volume>
+<md:URI>https://doi.org/10.1029/98JB02052</md:URI>
+<md:pages>20963-20979</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>124.6508</md:westBoundLongitude>
+<md:eastBoundLongitude>132.7748</md:eastBoundLongitude>
+<md:southBoundLatitude>12.8072</md:southBoundLatitude>
+<md:northBoundLatitude>24.7007</md:northBoundLatitude>
+<md:meanLongitude>129.197975</md:meanLongitude>
+<md:meanLatitude>18.97635</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1973-06-23T00:00:00</md:minDateTime>
+<md:maxDateTime>1978-01-18T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-5784.0</md:min>
+<md:max>-2943.0</md:max>
+</md:elevation>
+<md:topoType id="topotype5">profile series</md:topoType>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12405" typeName="Generic Event">
+<md:label>31-291</md:label>
+<md:latitude>12.8072</md:latitude>
+<md:longitude>127.8308</md:longitude>
+<md:location id="event12405.loc1.term20768">
+<md:name>North Pacific/Philippine Sea/TRENCH</md:name>
+</md:location>
+<md:elevation>-5217.0</md:elevation>
+<md:dateTime>1973-06-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12405.campaign3374877" legacyId="event12405.campaign153" typeName="Generic Campaign">
+<md:label>Leg31</md:label>
+<md:dateTime>1973-06-13T00:00:00</md:dateTime>
+<md:dateTime2>1973-08-04T00:00:00</md:dateTime2>
+<md:basis id="event12405.campaign3374877.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Karig, Daniel E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.31.1975</md:attribute>
+</md:campaign>
+<md:basis id="event12405.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12405.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12405.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">128 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">10.4 m</md:attribute>
+<md:comment>6 cores; 42.5 m cored; 0 m drilled; 24.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12407" typeName="Generic Event">
+<md:label>31-292</md:label>
+<md:latitude>15.8185</md:latitude>
+<md:longitude>124.6508</md:longitude>
+<md:location id="event12407.loc1.term20769">
+<md:name>North Pacific/Philippine Sea/CONT RISE</md:name>
+</md:location>
+<md:elevation>-2943.0</md:elevation>
+<md:dateTime>1973-06-26T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12407.campaign3374877" legacyId="event12407.campaign153" typeName="Generic Campaign">
+<md:label>Leg31</md:label>
+<md:dateTime>1973-06-13T00:00:00</md:dateTime>
+<md:dateTime2>1973-08-04T00:00:00</md:dateTime2>
+<md:basis id="event12407.campaign3374877.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Karig, Daniel E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.31.1975</md:attribute>
+</md:campaign>
+<md:basis id="event12407.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12407.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12407.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">443.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">242.8 m</md:attribute>
+<md:comment>46 cores; 434 m cored; 9.5 m drilled; 56 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12409" typeName="Generic Event">
+<md:label>31-294</md:label>
+<md:latitude>22.579</md:latitude>
+<md:longitude>131.5355</md:longitude>
+<md:location id="event12409.loc1.term20770">
+<md:name>North Pacific/Philippine Sea/BASIN</md:name>
+</md:location>
+<md:elevation>-5784.0</md:elevation>
+<md:dateTime>1973-07-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12409.campaign3374877" legacyId="event12409.campaign153" typeName="Generic Campaign">
+<md:label>Leg31</md:label>
+<md:dateTime>1973-06-13T00:00:00</md:dateTime>
+<md:dateTime2>1973-08-04T00:00:00</md:dateTime2>
+<md:basis id="event12409.campaign3374877.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Karig, Daniel E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.31.1975</md:attribute>
+</md:campaign>
+<md:basis id="event12409.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12409.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12409.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">118 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">23.2 m</md:attribute>
+<md:comment>6 cores; 48.5 m cored; 3 m drilled; 47.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12651" typeName="Generic Event">
+<md:label>58-446A</md:label>
+<md:latitude>24.7007</md:latitude>
+<md:longitude>132.7748</md:longitude>
+<md:location id="event12651.loc1.term20770">
+<md:name>North Pacific/Philippine Sea/BASIN</md:name>
+</md:location>
+<md:elevation>-4952.0</md:elevation>
+<md:dateTime>1978-01-18T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12651.campaign3374917" legacyId="event12651.campaign180" typeName="Generic Campaign">
+<md:label>Leg58</md:label>
+<md:dateTime>1977-12-04T00:00:00</md:dateTime>
+<md:dateTime2>1978-01-30T00:00:00</md:dateTime2>
+<md:basis id="event12651.campaign3374917.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Moore, David G</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.58.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12651.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12651.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12651.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">628.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">117.5 m</md:attribute>
+<md:comment>28 cores; 256.5 m cored; 0 m drilled; 45.8 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">349</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1358187" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="##0.0000" id="col1.ds1358187" source="event" type="numeric">
+<md:parameter id="col1.ds1358187.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1358187" source="event" type="numeric">
+<md:parameter id="col2.ds1358187.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0.0" id="col3.ds1358187" source="event" type="numeric">
+<md:parameter id="col3.ds1358187.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds10571961" source="data" type="string">
+<md:parameter id="col4.ds10571961.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds10571961.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds10571961.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds10571962" source="data" type="string">
+<md:parameter id="col5.ds10571962.param7059">
+<md:name>Sample type</md:name>
+<md:shortName>Samp type</md:shortName>
+</md:parameter>
+<md:PI id="col5.ds10571962.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>Samp type</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0.000000" id="col6.ds10571963" source="data" type="numeric">
+<md:parameter id="col6.ds10571963.param1666">
+<md:name>Strontium-87/Strontium-86 ratio</md:name>
+<md:shortName>87Sr/86Sr</md:shortName>
+<md:term endOffset="12" fragment="1" id="col6.ds10571963.param1666.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col6.ds10571963.param1666.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="3" id="col6.ds10571963.param1666.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="26" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds10571963.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col6.ds10571963.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds10571963.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds10571963.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>87Sr/86Sr</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0.000000" id="col7.ds10571964" source="data" type="numeric">
+<md:parameter id="col7.ds10571964.param2270">
+<md:name>Neodymium-143/Neodymium-144 ratio</md:name>
+<md:shortName>143Nd/144Nd</md:shortName>
+<md:term endOffset="33" fragment="2" id="col7.ds10571964.param2270.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="28" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds10571964.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col7.ds10571964.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds10571964.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds10571964.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>143Nd/144Nd</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="####0.000" id="col8.ds10571965" source="data" type="numeric">
+<md:parameter id="col8.ds10571965.param24668">
+<md:name>Rubidium-87/Strontium-86 ratio</md:name>
+<md:shortName>87Rb/86Sr</md:shortName>
+<md:term endOffset="24" fragment="1" id="col8.ds10571965.param24668.term40739" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+<md:term endOffset="30" fragment="2" id="col8.ds10571965.param24668.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="25" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds10571965.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col8.ds10571965.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds10571965.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds10571965.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>87Rb/86Sr</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="####0.000" id="col9.ds10571966" source="data" type="numeric">
+<md:parameter id="col9.ds10571966.param15441">
+<md:name>Samarium-147/Neodymium-144 ratio</md:name>
+<md:shortName>147Sm/144Nd</md:shortName>
+<md:term endOffset="12" fragment="1" id="col9.ds10571966.param15441.term40738" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>samarium-147</md:name>
+<md:optionalName>147Sm</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_samarium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="2" id="col9.ds10571966.param15441.term41205" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>neodymium-144</md:name>
+<md:optionalName>144Nd</md:optionalName>
+</md:term>
+<md:term endOffset="32" fragment="3" id="col9.ds10571966.param15441.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="27" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds10571966.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col9.ds10571966.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds10571966.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds10571966.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>147Sm/144Nd</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="####0.0" id="col10.ds10571967" source="data" type="numeric">
+<md:parameter id="col10.ds10571967.param55239">
+<md:name>ε-Neodymium (T)</md:name>
+<md:shortName>ε-Nd(T)</md:shortName>
+</md:parameter>
+<md:method id="col10.ds10571967.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col10.ds10571967.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds10571967.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds10571967.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>ε-Nd(T)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0.000" id="col11.ds10571968" source="data" type="numeric">
+<md:parameter id="col11.ds10571968.param5126">
+<md:name>Lead-206/Lead-204 ratio</md:name>
+<md:shortName>206Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col11.ds10571968.param5126.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds10571968.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col11.ds10571968.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col11.ds10571968.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds10571968.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>206Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="####0.000" id="col12.ds10571969" source="data" type="numeric">
+<md:parameter id="col12.ds10571969.param24196">
+<md:name>Lead-207/Lead-204 ratio</md:name>
+<md:shortName>207Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col12.ds10571969.param24196.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds10571969.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col12.ds10571969.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col12.ds10571969.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds10571969.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>207Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="####0.000" id="col13.ds10571970" source="data" type="numeric">
+<md:parameter id="col13.ds10571970.param24198">
+<md:name>Lead-208/Lead-204 ratio</md:name>
+<md:shortName>208Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col13.ds10571970.param24198.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds10571970.method200">
+<md:name>Mass spectrometer VG 354</md:name>
+<md:term id="col13.ds10571970.method200.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col13.ds10571970.method200.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col13.ds10571970.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>208Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="####0.00" id="col14.ds10571971" source="data" type="numeric">
+<md:parameter id="col14.ds10571971.param47528">
+<md:name>Uranium-238/Lead-204 ratio</md:name>
+<md:shortName>238U/204Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col14.ds10571971.param47528.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col14.ds10571971.param47528.term47764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-204</md:name>
+<md:optionalName>204Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col14.ds10571971.param47528.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds10571971.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col14.ds10571971.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>238U/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="####0.0" id="col15.ds10571972" source="data" type="numeric">
+<md:parameter id="col15.ds10571972.param77848">
+<md:name>Thorium-232/Lead-204 ratio</md:name>
+<md:shortName>232Th/204Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col15.ds10571972.param77848.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col15.ds10571972.param77848.term47764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-204</md:name>
+<md:optionalName>204Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col15.ds10571972.param77848.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds10571972.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col15.ds10571972.pi32875">
+<md:lastName>Hickey-Vargas</md:lastName>
+<md:firstName>Rosemary</md:firstName>
+</md:PI>
+<md:caption>232Th/204Pb</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author32875</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign153</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign180</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374877</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374917</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12405</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12407</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12409</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12651</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal8824</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method200</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15441</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1666</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2270</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24196</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24198</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24668</md:techKeyword>
+<md:techKeyword type="autoGenerated">param47528</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5126</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55239</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param77848</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi32875</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29040</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20768</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20769</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299515</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40738</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40739</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44325</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype5</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:25:25Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:23"/>
+<md:entry key="filename" value="Hickey-Vargas-1998_Tab2"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-08-07T01:08:09"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

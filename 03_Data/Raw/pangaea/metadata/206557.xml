@@ -1,0 +1,405 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset206557">
+<md:author id="dataset.author24870">
+<md:lastName>Newton</md:lastName>
+<md:firstName>Philip P</md:firstName>
+<md:orcid>0000-0002-7658-4204</md:orcid>
+</md:author>
+<md:author id="dataset.author20251">
+<md:lastName>Lampitt</md:lastName>
+<md:firstName>Richard Stephen</md:firstName>
+<md:eMail>rsl@noc.soton.ac.uk</md:eMail>
+</md:author>
+<md:year>2004</md:year>
+<md:title>Radionuclides measured on samples from sediment trap CD45_2104S#1</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.206557</md:URI>
+<md:dateTime>2004-09-27T11:40:52</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.859221</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref25950" relationType="Related to" relationTypeId="12">
+<md:author id="ref25950.author10826">
+<md:lastName>Lowry</md:lastName>
+<md:firstName>Roy K</md:firstName>
+<md:eMail>rkl@bodc.ac.uk</md:eMail>
+</md:author>
+<md:author id="ref25950.author22614">
+<md:lastName>Machin</md:lastName>
+<md:firstName>P</md:firstName>
+</md:author>
+<md:author id="ref25950.author21683">
+<md:lastName>Cramer</md:lastName>
+<md:firstName>Ray N</md:firstName>
+<md:eMail>Rnc@pol.ac.uk</md:eMail>
+</md:author>
+<md:year>1994</md:year>
+<md:title>BOFS North Atlantic Data Set. Oceanographic data collected during the North Atlantic cruises of the NERC Biogeochemical Ocean Flux Study (1989-1991): a UK contribution of JGOFS</md:title>
+<md:source>Natural Environmental Research Council, British Oceanographic Data Centre, Merseyside, United Kingdom</md:source>
+<md:volume>CD-ROM</md:volume>
+<md:URI>https://store.pangaea.de/Projects/BOFS/BOFS.iso</md:URI>
+</md:reference>
+<md:reference dataciteRelType="IsDocumentedBy" group="640" id="ref40792" relationType="Further details" relationTypeId="17">
+<md:title>Moored sediment traps</md:title>
+<md:type id="ref40792.reftype3">other</md:type>
+<md:URI>https://store.pangaea.de/Projects/JGOFS/United_Kingdom/BOFS_SEDTRAP.pdf</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-19.5</md:westBoundLongitude>
+<md:eastBoundLongitude>-19.5</md:eastBoundLongitude>
+<md:southBoundLatitude>47.7667</md:southBoundLatitude>
+<md:northBoundLatitude>47.7667</md:northBoundLatitude>
+<md:meanLongitude>-19.5</md:meanLongitude>
+<md:meanLatitude>47.7667</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1990-04-22T00:00:00</md:minDateTime>
+<md:maxDateTime>1990-09-02T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>3100.0</md:min>
+<md:max>4465.0</md:max>
+</md:elevation>
+<md:topoType id="topotype8">time series</md:topoType>
+</md:extent>
+<md:project id="project26" type="EU">
+<md:label>BOFS</md:label>
+<md:name>Biogeochemical Ocean Flux Study</md:name>
+<md:URI>https://www.bodc.ac.uk/resources/inventories/edmed/report/147/</md:URI>
+<md:institution id="project26.inst206">
+<md:name>British Oceanographic Data Center</md:name>
+<md:optionalName>BODC</md:optionalName>
+<md:URI>http://www.bodc.ac.uk/</md:URI>
+<md:ROR>https://ror.org/03102fn17</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project40" type="International">
+<md:label>JGOFS</md:label>
+<md:name>Joint Global Ocean Flux Study</md:name>
+<md:URI>https://usjgofs.whoi.edu/</md:URI>
+<md:institution id="project40.inst279">
+<md:name>Joint Global Ocean Flux Study, International Project Office, Bergen</md:name>
+<md:optionalName>JGOFS</md:optionalName>
+<md:URI>http://ads.smr.uib.no/jgofs/jgofs.htm</md:URI>
+<md:ROR>https://ror.org/03zga2b32</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2179608" typeName="Generic Event">
+<md:label>CD45_2104S#1</md:label>
+<md:optionalLabel>2104S#1</md:optionalLabel>
+<md:latitude>47.7667</md:latitude>
+<md:longitude>-19.5</md:longitude>
+<md:elevation>-4550.0</md:elevation>
+<md:dateTime>1990-04-20T00:00:00</md:dateTime>
+<md:latitude2>47.7667</md:latitude2>
+<md:longitude2>-19.5</md:longitude2>
+<md:elevation2>-4550.0</md:elevation2>
+<md:dateTime2>1990-09-20T23:59:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2179608.campaign3395486" legacyId="event2179608.campaign26987" typeName="Generic Campaign">
+<md:label>CD45</md:label>
+<md:name warning="deprecated">CD45</md:name>
+<md:dateTime>1990-04-20T00:00:00</md:dateTime>
+<md:start warning="deprecated">1990-04-20</md:start>
+<md:dateTime2>1990-04-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1990-04-27</md:end>
+<md:basis id="event2179608.campaign3395486.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:responsible>BODC</md:responsible>
+<md:chiefScientist warning="deprecated">BODC</md:chiefScientist>
+</md:campaign>
+<md:basis id="event2179608.basis43">
+<md:name>Charles Darwin</md:name>
+</md:basis>
+<md:method id="event2179608.method11727">
+<md:name>Trap, sediment</md:name>
+<md:optionalName>TRAPS</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">198</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>UEA, IOS Wormley. Authorship was originally taken from the JGOFS CDs (Lowry &amp; BODC) and was changed by request of the BODC.</md:comment>
+<md:matrixColumn behaviour="1" col="0" format="###0" id="col0.ds1067326" source="geocode" type="numeric">
+<md:parameter id="col0.ds1067326.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1067326.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col0.ds1067326.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col0.ds1067326.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="4" col="1" format="yyyy-MM-dd" id="col1.ds1067327" source="geocode" type="datetime">
+<md:parameter id="col1.ds1067327.geocode1599">
+<md:name>DATE/TIME</md:name>
+<md:shortName>Date/Time</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+<md:term endOffset="9" fragment="2" id="col1.ds1067327.geocode1599.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Date/Time</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="yyyy-MM-dd" id="col2.ds6949858" source="data" type="datetime">
+<md:parameter id="col2.ds6949858.param150986">
+<md:name>Date/time end</md:name>
+<md:shortName>Date/time end</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+</md:parameter>
+<md:PI id="col2.ds6949858.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>Date/time end</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0" id="col3.ds6949859" source="data" type="numeric">
+<md:parameter id="col3.ds6949859.param6754">
+<md:name>Duration, number of days</md:name>
+<md:shortName>Duration</md:shortName>
+<md:unit>days</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds6949859.param6754.term1080072" semanticURI="urn:obo:pato:term:0001309" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>duration</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001309</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col3.ds6949859.param6754.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="10" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term id="col3.ds6949859.param6754.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds6949859.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>Duration [days]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds6949860" source="data" type="string">
+<md:parameter id="col4.ds6949860.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds6949860.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds6949861" source="data" type="numeric">
+<md:parameter id="col5.ds6949861.param1553">
+<md:name>Thorium-230</md:name>
+<md:shortName>230Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds6949861.param1553.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds6949861.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col5.ds6949861.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>230Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds6949862" source="data" type="numeric">
+<md:parameter id="col6.ds6949862.param1554">
+<md:name>Thorium-230, standard deviation</md:name>
+<md:shortName>230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds6949862.param1554.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col6.ds6949862.param1554.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds6949862.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col6.ds6949862.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>230Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds6949863" source="data" type="numeric">
+<md:parameter id="col7.ds6949863.param107">
+<md:name>Lead-210</md:name>
+<md:shortName>210Pb</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="8" fragment="1" id="col7.ds6949863.param107.term40018" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-210</md:name>
+<md:optionalName>210Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds6949863.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col7.ds6949863.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>210Pb [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds6949864" source="data" type="numeric">
+<md:parameter id="col8.ds6949864.param108">
+<md:name>Lead-210, standard deviation</md:name>
+<md:shortName>210Pb std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col8.ds6949864.param108.term40018" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-210</md:name>
+<md:optionalName>210Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="28" fragment="2" id="col8.ds6949864.param108.term37764" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds6949864.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col8.ds6949864.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>210Pb std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds6949865" source="data" type="numeric">
+<md:parameter id="col9.ds6949865.param4949">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds6949865.param4949.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds6949865.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col9.ds6949865.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>232Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds6949866" source="data" type="numeric">
+<md:parameter id="col10.ds6949866.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds6949866.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col10.ds6949866.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds6949866.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col10.ds6949866.pi20022">
+<md:lastName>BODC</md:lastName>
+<md:eMail>enquiries@bodc.ac.uk</md:eMail>
+</md:PI>
+<md:caption>232Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term103" type="fromDatabase">JGOFSUK</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10826</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20251</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21683</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22614</md:techKeyword>
+<md:techKeyword type="autoGenerated">author24870</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis43</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign26987</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3395486</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2179608</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst206</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst279</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11727</md:techKeyword>
+<md:techKeyword type="autoGenerated">method57</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108</md:techKeyword>
+<md:techKeyword type="autoGenerated">param150986</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1553</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1554</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6754</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20022</md:techKeyword>
+<md:techKeyword type="autoGenerated">project26</md:techKeyword>
+<md:techKeyword type="autoGenerated">project40</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref25950</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref40792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term103</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1080072</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663481</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40018</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype8</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T17:16:17Z"/>
+<md:entry key="lastModified" value="2017-11-22T13:21:34"/>
+<md:entry key="filename" value="CD45_2104S1_radionuclides"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-01-30T03:45:58"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

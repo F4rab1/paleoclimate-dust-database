@@ -1,0 +1,544 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset527935">
+<md:author id="dataset.author2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:author>
+<md:author id="dataset.author26786">
+<md:lastName>Dominik</md:lastName>
+<md:firstName>Janusz</md:firstName>
+</md:author>
+<md:year>1978</md:year>
+<md:title>Uranium, Thorium and ionium content of the bulk samples and amount of EDTA extracted Th-isotopes in sediment core M22_48, Ionian Sea (Table1)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.527935</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.548463</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref24774" relationType="Related to" relationTypeId="12">
+<md:author id="ref24774.author2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:author>
+<md:author id="ref24774.author26786">
+<md:lastName>Dominik</md:lastName>
+<md:firstName>Janusz</md:firstName>
+</md:author>
+<md:year>1978</md:year>
+<md:title>Th230-excess EDTA extraction: A modification of the ionium method for high accumulation rate determinations</md:title>
+<md:source>Meteor Forschungsergebnisse, Deutsche Forschungsgemeinschaft, Reihe C Geologie und Geophysik, Gebrüder Bornträger, Berlin, Stuttgart</md:source>
+<md:volume>C29</md:volume>
+<md:pages>6-13</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>18.0</md:westBoundLongitude>
+<md:eastBoundLongitude>18.0</md:eastBoundLongitude>
+<md:southBoundLatitude>38.0</md:southBoundLatitude>
+<md:northBoundLatitude>38.0</md:northBoundLatitude>
+<md:meanLongitude>18.0</md:meanLongitude>
+<md:meanLatitude>38.0</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.025</md:min>
+<md:max>9.02</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event2459497" typeName="Generic Event">
+<md:label>M22_48</md:label>
+<md:optionalLabel>22M48</md:optionalLabel>
+<md:latitude>38.0</md:latitude>
+<md:longitude>18.0</md:longitude>
+<md:location id="event2459497.loc1.term21358">
+<md:name>Ionian Sea</md:name>
+</md:location>
+<md:campaign displayTypeName="Campaign" id="event2459497.campaign3391570" legacyId="event2459497.campaign10356" typeName="Generic Campaign">
+<md:label>M22</md:label>
+<md:dateTime>1971-01-12T00:00:00</md:dateTime>
+<md:dateTime2>1971-04-01T00:00:00</md:dateTime2>
+<md:basis id="event2459497.campaign3391570.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Closs, Hans</md:responsible>
+<md:responsible>Bungenstock, H</md:responsible>
+<md:responsible>Hinz, Karl</md:responsible>
+<md:responsible>Maucher, Albert</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28094.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730043</md:attribute>
+</md:campaign>
+<md:basis id="event2459497.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event2459497.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2459497.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:comment>Position uncertain</md:comment>
+</md:event>
+<md:size unit="data points">295</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.000" id="col0.ds1274276" source="geocode" type="numeric">
+<md:parameter id="col0.ds1274276.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1274276.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1274276.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1274276.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1274276.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.000" id="col1.ds9006994" source="data" type="numeric">
+<md:parameter id="col1.ds9006994.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds9006994.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col1.ds9006994.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds9006994.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.000" id="col2.ds9006995" source="data" type="numeric">
+<md:parameter id="col2.ds9006995.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds9006995.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col2.ds9006995.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col2.ds9006995.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds9006995.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.0" id="col3.ds9006996" source="data" type="numeric">
+<md:parameter id="col3.ds9006996.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col3.ds9006996.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col3.ds9006996.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds9006996.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material</md:comment>
+<md:caption>CaCO3 [%] (Bulk-material)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds9006997" source="data" type="numeric">
+<md:parameter id="col4.ds9006997.param16833">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col4.ds9006997.param16833.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds9006997.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material</md:comment>
+<md:caption>238U [mg/kg] (Bulk-material)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds9006998" source="data" type="numeric">
+<md:parameter id="col5.ds9006998.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds9006998.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col5.ds9006998.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds9006998.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material, ppm</md:comment>
+<md:caption>238U std dev [±] (Bulk-material, ppm)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds9007000" source="data" type="numeric">
+<md:parameter id="col6.ds9007000.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds9007000.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col6.ds9007000.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds9007000.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material, dpm/g</md:comment>
+<md:caption>238U std dev [±] (Bulk-material, dpm/g)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds9006999" source="data" type="numeric">
+<md:parameter id="col7.ds9006999.param103">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds9006999.param103.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds9006999.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material</md:comment>
+<md:caption>238U [dpm/g] (Bulk-material)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds9007001" source="data" type="numeric">
+<md:parameter id="col8.ds9007001.param97">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds9007001.param97.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds9007001.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material</md:comment>
+<md:caption>232Th [mg/kg] (Bulk-material)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds9007005" source="data" type="numeric">
+<md:parameter id="col9.ds9007005.param97">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds9007005.param97.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds9007005.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>EDTA extracted</md:comment>
+<md:caption>232Th [mg/kg] (EDTA extracted)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds9007002" source="data" type="numeric">
+<md:parameter id="col10.ds9007002.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds9007002.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col10.ds9007002.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds9007002.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material</md:comment>
+<md:caption>232Th std dev [±] (Bulk-material)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds9007006" source="data" type="numeric">
+<md:parameter id="col11.ds9007006.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col11.ds9007006.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col11.ds9007006.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds9007006.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>EDTA extracted</md:comment>
+<md:caption>232Th std dev [±] (EDTA extracted)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="###0.00" id="col12.ds9007003" source="data" type="numeric">
+<md:parameter id="col12.ds9007003.param1553">
+<md:name>Thorium-230</md:name>
+<md:shortName>230Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col12.ds9007003.param1553.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds9007003.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material, Ionium</md:comment>
+<md:caption>230Th [dpm/g] (Bulk-material, Ionium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0.00" id="col13.ds9007007" source="data" type="numeric">
+<md:parameter id="col13.ds9007007.param1553">
+<md:name>Thorium-230</md:name>
+<md:shortName>230Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col13.ds9007007.param1553.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds9007007.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>EDTA extracted, Ionium</md:comment>
+<md:caption>230Th [dpm/g] (EDTA extracted, Ionium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="###0.00" id="col14.ds9007004" source="data" type="numeric">
+<md:parameter id="col14.ds9007004.param1554">
+<md:name>Thorium-230, standard deviation</md:name>
+<md:shortName>230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col14.ds9007004.param1554.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col14.ds9007004.param1554.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds9007004.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Bulk-material, Ionium</md:comment>
+<md:caption>230Th std dev [±] (Bulk-material, Ionium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="###0.00" id="col15.ds9007008" source="data" type="numeric">
+<md:parameter id="col15.ds9007008.param1554">
+<md:name>Thorium-230, standard deviation</md:name>
+<md:shortName>230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col15.ds9007008.param1554.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col15.ds9007008.param1554.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds9007008.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>EDTA extracted, Ionium</md:comment>
+<md:caption>230Th std dev [±] (EDTA extracted, Ionium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds9007009" source="data" type="string">
+<md:parameter id="col16.ds9007009.param7055">
+<md:name>Description</md:name>
+<md:shortName>Description</md:shortName>
+<md:term endOffset="11" fragment="1" id="col16.ds9007009.param7055.term40710" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>description</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds9007009.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:comment>Extraction with EDTA/Calcium carbonate ratio</md:comment>
+<md:caption>Description (Extraction with EDTA/Calcium ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds9007010" source="data" type="string">
+<md:parameter id="col17.ds9007010.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col17.ds9007010.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds9007011" source="data" type="string">
+<md:parameter id="col18.ds9007011.param50822">
+<md:name>Comment 2 (continued)</md:name>
+<md:shortName>Comm 2</md:shortName>
+</md:parameter>
+<md:PI id="col18.ds9007011.pi2">
+<md:lastName>Mangini</md:lastName>
+<md:firstName>Augusto</md:firstName>
+<md:eMail>amangini@iup.uni-heidelberg.de</md:eMail>
+</md:PI>
+<md:caption>Comm 2</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author2</md:techKeyword>
+<md:techKeyword type="autoGenerated">author26786</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis23</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10356</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391570</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2459497</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10832</md:techKeyword>
+<md:techKeyword type="autoGenerated">param103</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1553</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1554</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16833</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50822</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi2</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref24774</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21358</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40710</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-09-14T10:32:37Z"/>
+<md:entry key="lastModified" value="2006-11-15T12:45:32"/>
+<md:entry key="filename" value="M22_48_uranium"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2006-11-07T02:01:07"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

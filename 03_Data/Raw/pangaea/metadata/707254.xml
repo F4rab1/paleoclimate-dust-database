@@ -1,0 +1,439 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset707254">
+<md:author id="dataset.author33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:author>
+<md:author id="dataset.author33247">
+<md:lastName>González</md:lastName>
+<md:firstName>Luis A</md:firstName>
+</md:author>
+<md:author id="dataset.author33248">
+<md:lastName>Reagan</md:lastName>
+<md:firstName>Mark K</md:firstName>
+</md:author>
+<md:author id="dataset.author33249">
+<md:lastName>Pickett</md:lastName>
+<md:firstName>David A</md:firstName>
+</md:author>
+<md:author id="dataset.author27729">
+<md:lastName>Murrell</md:lastName>
+<md:firstName>Michael T</md:firstName>
+</md:author>
+<md:author id="dataset.author33250">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Richard G</md:firstName>
+<md:eMail>dick-baker@uiowa.edu</md:eMail>
+</md:author>
+<md:year>2008</md:year>
+<md:title>(Table 1) Uranium and thorium mass spectrometric results for stalagmite 1s</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.707254</md:URI>
+<md:dateTime>2008-11-11T22:00:08</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.707291</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29320" relationType="Related to" relationTypeId="12">
+<md:author id="ref29320.author33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:author>
+<md:author id="ref29320.author33247">
+<md:lastName>González</md:lastName>
+<md:firstName>Luis A</md:firstName>
+</md:author>
+<md:author id="ref29320.author33248">
+<md:lastName>Reagan</md:lastName>
+<md:firstName>Mark K</md:firstName>
+</md:author>
+<md:author id="ref29320.author33249">
+<md:lastName>Pickett</md:lastName>
+<md:firstName>David A</md:firstName>
+</md:author>
+<md:author id="ref29320.author27729">
+<md:lastName>Murrell</md:lastName>
+<md:firstName>Michael T</md:firstName>
+</md:author>
+<md:author id="ref29320.author33250">
+<md:lastName>Baker</md:lastName>
+<md:firstName>Richard G</md:firstName>
+<md:eMail>dick-baker@uiowa.edu</md:eMail>
+</md:author>
+<md:year>1992</md:year>
+<md:title>A high-resolution record of Holocene climate change in speleothem calcite from Cold Water Cave, Northeast Iowa</md:title>
+<md:type id="ref29320.reftype1">journal article</md:type>
+<md:source id="ref29320.journal14481" relatedTermIds="34013" type="journal">Science</md:source>
+<md:volume>258(5088)</md:volume>
+<md:URI>https://doi.org/10.1126/science.258.5088.1626</md:URI>
+<md:pages>1626-1630</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-91.9666666666666</md:westBoundLongitude>
+<md:eastBoundLongitude>-91.9666666666666</md:eastBoundLongitude>
+<md:southBoundLatitude>43.4666666666666</md:southBoundLatitude>
+<md:northBoundLatitude>43.4666666666666</md:northBoundLatitude>
+<md:meanLongitude>-91.9666666666666</md:meanLongitude>
+<md:meanLatitude>43.4666666666666</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode2920" name="DISTANCE" unit="cm">
+<md:min>1.4</md:min>
+<md:max>14.6</md:max>
+</md:elevation>
+<md:topoType id="topotype4">horizontal profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event2571503" typeName="Generic Event">
+<md:label>Cold_Water_Cave</md:label>
+<md:latitude>43.466666666667</md:latitude>
+<md:longitude>-91.966666666667</md:longitude>
+<md:location id="event2571503.term27127">
+<md:name>Iowa, USA</md:name>
+</md:location>
+<md:method id="event2571503.method11566">
+<md:name>Sampling by hand</md:name>
+<md:optionalName>HAND</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">68</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="###0.00" id="col0.ds1532809" source="geocode" type="numeric">
+<md:parameter id="col0.ds1532809.geocode2920">
+<md:name>DISTANCE</md:name>
+<md:shortName>Distance</md:shortName>
+<md:unit>cm</md:unit>
+<md:term endOffset="8" fragment="1" id="col0.ds1532809.geocode2920.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term id="col0.ds1532809.geocode2920.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Distance [cm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds10662537" source="data" type="string">
+<md:parameter id="col1.ds10662537.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds10662537.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0" id="col2.ds10662539" source="data" type="numeric">
+<md:parameter id="col2.ds10662539.param14025">
+<md:name>Replicates</md:name>
+<md:shortName>Repl</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col2.ds10662539.param14025.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds10662539.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:comment>no of layers measured</md:comment>
+<md:caption>Repl [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.000" id="col3.ds10662540" source="data" type="numeric">
+<md:parameter id="col3.ds10662540.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds10662540.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds10662540.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0000000" id="col4.ds10662541" source="data" type="numeric">
+<md:parameter id="col4.ds10662541.param79714">
+<md:name>Uranium-234/Uranium-238 atomic ratio</md:name>
+<md:shortName>234U/238U atom</md:shortName>
+<md:term endOffset="11" fragment="1" id="col4.ds10662541.param79714.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col4.ds10662541.param79714.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="31" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds10662541.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>234U/238U atom</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.00" id="col5.ds10662542" source="data" type="numeric">
+<md:parameter id="col5.ds10662542.param79715">
+<md:name>Uranium-234/Uranium-238 atomic ratio, error, relative</md:name>
+<md:shortName>234U/238U atom e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds10662542.param79715.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col5.ds10662542.param79715.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="31" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="53" fragment="3" id="col5.ds10662542.param79715.term42421" startOffset="45" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col5.ds10662542.param79715.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds10662542.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>234U/238U atom e rel [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0000000" id="col6.ds10662543" source="data" type="numeric">
+<md:parameter id="col6.ds10662543.param79713">
+<md:name>Thorium-230/Thorium-232 atomic ratio</md:name>
+<md:shortName>230Th/232Th atom</md:shortName>
+<md:term endOffset="11" fragment="1" id="col6.ds10662543.param79713.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col6.ds10662543.param79713.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="31" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds10662543.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>230Th/232Th atom</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds10662544" source="data" type="numeric">
+<md:parameter id="col7.ds10662544.param56282">
+<md:name>Thorium-230/Uranium-238 ratio</md:name>
+<md:shortName>230Th/238U</md:shortName>
+<md:term endOffset="11" fragment="1" id="col7.ds10662544.param56282.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col7.ds10662544.param56282.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col7.ds10662544.param56282.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds10662544.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>230Th/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.00" id="col8.ds10662545" source="data" type="numeric">
+<md:parameter id="col8.ds10662545.param79712">
+<md:name>Thorium-230/Uranium-238 ratio, error, relative</md:name>
+<md:shortName>230Th/238U e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds10662545.param79712.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col8.ds10662545.param79712.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="40" fragment="3" id="col8.ds10662545.param79712.term42421" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col8.ds10662545.param79712.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds10662545.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>230Th/238U e rel [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.000" id="col9.ds10662548" source="data" type="numeric">
+<md:parameter id="col9.ds10662548.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col9.ds10662548.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col9.ds10662548.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds10662548.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>(234U/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#####0.000" id="col10.ds10662546" source="data" type="numeric">
+<md:parameter id="col10.ds10662546.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col10.ds10662546.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col10.ds10662546.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds10662546.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>Age dated [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#####0.000" id="col11.ds10662547" source="data" type="numeric">
+<md:parameter id="col11.ds10662547.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col11.ds10662547.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col11.ds10662547.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds10662547.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>Age dated std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="12" format="#####0.000" id="col12.ds1532808" source="geocode" type="numeric">
+<md:parameter id="col12.ds1532808.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col12.ds1532808.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col12.ds1532808.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.00" id="col13.ds10662550" source="data" type="numeric">
+<md:parameter id="col13.ds10662550.param79716">
+<md:name>Age, standard deviation</md:name>
+<md:shortName>Age std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col13.ds10662550.param79716.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col13.ds10662550.param79716.term37764" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds10662550.pi33246">
+<md:lastName>Dorale</md:lastName>
+<md:firstName>Jeffrey A</md:firstName>
+</md:PI>
+<md:caption>Age std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27729</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33246</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33247</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33248</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33249</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33250</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2571503</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2920</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal14481</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11566</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14025</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56282</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6165</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79712</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79713</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79714</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79715</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79716</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi33246</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29320</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term27127</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42421</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype4</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T04:28:31Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:24"/>
+<md:entry key="filename" value="stalagmite_1s_U-Th-ages"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-12-12T02:17:52"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,225 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset869904">
+<md:author id="dataset.author59807">
+<md:lastName>Papenfuß</md:lastName>
+<md:firstName>Thomas</md:firstName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>(Table 5) Age model and sedimentation rates of ODP Hole 108-658C</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.869904</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.869800</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref87770" relationType="Related to" relationTypeId="12">
+<md:author id="ref87770.author59807">
+<md:lastName>Papenfuß</md:lastName>
+<md:firstName>Thomas</md:firstName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>Glazial-Interglaziale Variation von Planktonproduktivität und Nährstoffgehalten im tropisch-subtropischen Ostatlantik im Abbild der Barium-Gehalte</md:title>
+<md:source id="ref87770.journal16568" type="journal">Berichte-Reports, Institut für Geowissenschaften, Universität Kiel</md:source>
+<md:volume>5</md:volume>
+<md:URI>https://doi.org/10.2312/reports-ifg.1999.5</md:URI>
+<md:pages>1-119</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-18.5808</md:westBoundLongitude>
+<md:eastBoundLongitude>-18.5808</md:eastBoundLongitude>
+<md:southBoundLatitude>20.7492</md:southBoundLatitude>
+<md:northBoundLatitude>20.7492</md:northBoundLatitude>
+<md:meanLongitude>-18.5808</md:meanLongitude>
+<md:meanLatitude>20.7492</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1986-03-08T00:45:00</md:minDateTime>
+<md:maxDateTime>1986-03-08T16:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>5.03</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project6" type="National institution">
+<md:label>GIK/IfG</md:label>
+<md:name>Institute for Geosciences, Christian Albrechts University, Kiel</md:name>
+<md:URI>https://www.ifg.uni-kiel.de/</md:URI>
+<md:institution id="project6.inst546">
+<md:name>Institut für Geowissenschaften, Christian-Albrechts-Universität, Kiel</md:name>
+<md:optionalName>IfG</md:optionalName>
+<md:URI>http://www.ifg.uni-kiel.de/</md:URI>
+<md:ROR>https://ror.org/04v76ef78</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13330" typeName="Generic Event">
+<md:label>108-658C</md:label>
+<md:latitude>20.7492</md:latitude>
+<md:longitude>-18.5808</md:longitude>
+<md:location id="event13330.loc1.term22477">
+<md:name>Canarias Sea</md:name>
+</md:location>
+<md:elevation>-2273.0</md:elevation>
+<md:dateTime>1986-03-08T00:45:00</md:dateTime>
+<md:dateTime2>1986-03-08T16:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13330.campaign3397797" legacyId="event13330.campaign80" typeName="Generic Campaign">
+<md:label>Leg108</md:label>
+<md:dateTime>1986-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1986-04-17T00:00:00</md:dateTime2>
+<md:basis id="event13330.campaign3397797.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Ruddiman, William F</md:responsible>
+<md:responsible>Sarnthein, Michael</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.108.1988</md:attribute>
+</md:campaign>
+<md:basis id="event13330.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13330.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13330.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">72.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">70.38 m</md:attribute>
+<md:comment>8 cores; 72.9 m cored; 0 m drilled; 96.5 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">31</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.000" id="col0.ds13071785" source="geocode" type="numeric">
+<md:parameter id="col0.ds13071785.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds13071785.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds13071785.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds13071785.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds13071785.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.00" id="col1.ds13071786" source="data" type="numeric">
+<md:parameter id="col1.ds13071786.param6">
+<md:name>Age model</md:name>
+<md:shortName>Age model</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col1.ds13071786.param6.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age model [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds13071787" source="data" type="numeric">
+<md:parameter id="col2.ds13071787.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col2.ds13071787.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:caption>SR [cm/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds13071788" source="data" type="string">
+<md:parameter id="col3.ds13071788.param643">
+<md:name>Age, comment</md:name>
+<md:shortName>Comm</md:shortName>
+<md:term endOffset="3" fragment="1" id="col3.ds13071788.param643.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Comm</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds13071789" source="data" type="string">
+<md:parameter id="col4.ds13071789.param16951">
+<md:name>Isotopic event</md:name>
+<md:shortName>Isotopic event</md:shortName>
+</md:parameter>
+<md:caption>Isotopic event</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author59807</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397797</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign80</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13330</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst546</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal16568</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16951</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6</md:techKeyword>
+<md:techKeyword type="autoGenerated">param643</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">project6</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref87770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:06:14Z"/>
+<md:entry key="lastModified" value="2018-02-13T07:59:12"/>
+<md:entry key="filename" value="108-658C_age_model"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2017-01-30T03:06:52"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

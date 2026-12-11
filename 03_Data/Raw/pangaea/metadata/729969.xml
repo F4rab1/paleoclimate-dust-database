@@ -1,0 +1,956 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset729969">
+<md:author id="dataset.author35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:author>
+<md:year>1982</md:year>
+<md:title>(Table 15) Mineral composition of sediments from the Galapagos hydrothermal Mound Field</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst2977" semanticURI="https://ror.org/009g8f974" type="institution">Far East Geological Institute, Far East Division, Russian Academy of Sciences</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.729969</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.730147</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref30655" relationType="Related to" relationTypeId="12">
+<md:author id="ref30655.author35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:author>
+<md:year>1982</md:year>
+<md:title>Glinistyye osadki glavnykh strukturnykh elementov okrain Tikhogo okeana (Clayey sediments from major structural elements of Pacific margins)</md:title>
+<md:type id="ref30655.reftype3">other</md:type>
+<md:source>Moscow, Nauka Publ.</md:source>
+<md:pages>224 pp.</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.13220000000001</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.09000000000003</md:eastBoundLongitude>
+<md:southBoundLatitude>0.5667</md:southBoundLatitude>
+<md:northBoundLatitude>0.6077</md:northBoundLatitude>
+<md:meanLongitude>-86.1012</md:meanLongitude>
+<md:meanLatitude>0.59255</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1979-11-15T00:00:00</md:minDateTime>
+<md:maxDateTime>1979-11-27T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.42</md:min>
+<md:max>31.05</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12770" typeName="Generic Event">
+<md:label>70-506C</md:label>
+<md:latitude>0.6077</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12770.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2710.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12770.campaign3374938" legacyId="event12770.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12770.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12770.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12770.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12770.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">31.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">29.7 m</md:attribute>
+<md:comment>8 cores; 31.3 m cored; 0 m drilled; 95 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12771" typeName="Generic Event">
+<md:label>70-506D</md:label>
+<md:latitude>0.607</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12771.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2707.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12771.campaign3374938" legacyId="event12771.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12771.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12771.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12771.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12771.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">31.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">29.2 m</md:attribute>
+<md:comment>9 cores; 31.9 m cored; 0 m drilled; 91.6 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12781" typeName="Generic Event">
+<md:label>70-507D</md:label>
+<md:latitude>0.5667</md:latitude>
+<md:longitude>-86.09</md:longitude>
+<md:location id="event12781.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2689.0</md:elevation>
+<md:dateTime>1979-11-20T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12781.campaign3374938" legacyId="event12781.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12781.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12781.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12781.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12781.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">38.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">36.5 m</md:attribute>
+<md:comment>10 cores; 38.7 m cored; 0 m drilled; 94.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12795" typeName="Generic Event">
+<md:label>70-509B</md:label>
+<md:latitude>0.5888</md:latitude>
+<md:longitude>-86.1322</md:longitude>
+<md:location id="event12795.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2687.0</md:elevation>
+<md:dateTime>1979-11-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12795.campaign3374938" legacyId="event12795.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12795.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12795.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12795.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12795.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">33.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">32.5 m</md:attribute>
+<md:comment>8 cores; 33.8 m cored; 0 m drilled; 96.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">221</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1380632" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="##0.0000" id="col1.ds1380632" source="event" type="numeric">
+<md:parameter id="col1.ds1380632.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1380632" source="event" type="numeric">
+<md:parameter id="col2.ds1380632.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1380632" source="event" type="numeric">
+<md:parameter id="col3.ds1380632.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds10915622" source="data" type="string">
+<md:parameter id="col4.ds10915622.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds10915622.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds10915622.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="#0.00" id="col5.ds1380631" source="geocode" type="numeric">
+<md:parameter id="col5.ds1380631.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds1380631.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds1380631.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds1380631.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds1380631.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0" id="col6.ds10915624" source="data" type="numeric">
+<md:parameter id="col6.ds10915624.param86692">
+<md:name>Nontronite-like minerals</md:name>
+<md:shortName>Nontr-like</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col6.ds10915624.param86692.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds10915624.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col6.ds10915624.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col6.ds10915624.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds10915624.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>Nontr-like [%] (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0" id="col7.ds10915625" source="data" type="numeric">
+<md:parameter id="col7.ds10915625.param86692">
+<md:name>Nontronite-like minerals</md:name>
+<md:shortName>Nontr-like</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col7.ds10915625.param86692.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds10915625.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col7.ds10915625.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col7.ds10915625.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds10915625.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction 0.002-0.02 mm</md:comment>
+<md:caption>Nontr-like [%] (in size fraction 0.002-0.02 m...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0" id="col8.ds10915626" source="data" type="numeric">
+<md:parameter id="col8.ds10915626.param86692">
+<md:name>Nontronite-like minerals</md:name>
+<md:shortName>Nontr-like</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col8.ds10915626.param86692.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds10915626.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col8.ds10915626.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col8.ds10915626.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds10915626.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &gt;0.02 mm</md:comment>
+<md:caption>Nontr-like [%] (in size fraction &gt;0.02 mm, X-...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds10915627" source="data" type="string">
+<md:parameter id="col9.ds10915627.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col9.ds10915627.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds10915628" source="data" type="string">
+<md:parameter id="col10.ds10915628.param83900">
+<md:name>Hydromica</md:name>
+<md:shortName>Hydromica</md:shortName>
+</md:parameter>
+<md:method id="col10.ds10915628.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col10.ds10915628.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col10.ds10915628.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds10915628.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>Hydromica (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds10915629" source="data" type="string">
+<md:parameter id="col11.ds10915629.param83900">
+<md:name>Hydromica</md:name>
+<md:shortName>Hydromica</md:shortName>
+</md:parameter>
+<md:method id="col11.ds10915629.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col11.ds10915629.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col11.ds10915629.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds10915629.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction 0.002-0.02 mm</md:comment>
+<md:caption>Hydromica (in size fraction 0.002-0.02 m...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds10915630" source="data" type="string">
+<md:parameter id="col12.ds10915630.param83900">
+<md:name>Hydromica</md:name>
+<md:shortName>Hydromica</md:shortName>
+</md:parameter>
+<md:method id="col12.ds10915630.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col12.ds10915630.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col12.ds10915630.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds10915630.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &gt;0.02 mm</md:comment>
+<md:caption>Hydromica (in size fraction &gt;0.02 mm, X-...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0" id="col13.ds10915631" source="data" type="numeric">
+<md:parameter id="col13.ds10915631.param86691">
+<md:name>7 angstroem minerals</md:name>
+<md:shortName>7A-minerals</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col13.ds10915631.param86691.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds10915631.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col13.ds10915631.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col13.ds10915631.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col13.ds10915631.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>7A-minerals [%] (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds10915632" source="data" type="string">
+<md:parameter id="col14.ds10915632.param86690">
+<md:name>7 angstroem mineral</md:name>
+<md:shortName>7A-min</md:shortName>
+</md:parameter>
+<md:method id="col14.ds10915632.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col14.ds10915632.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col14.ds10915632.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col14.ds10915632.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>7A-min (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds10915633" source="data" type="string">
+<md:parameter id="col15.ds10915633.param86690">
+<md:name>7 angstroem mineral</md:name>
+<md:shortName>7A-min</md:shortName>
+</md:parameter>
+<md:method id="col15.ds10915633.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col15.ds10915633.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col15.ds10915633.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col15.ds10915633.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &gt;0.02 mm</md:comment>
+<md:caption>7A-min (in size fraction &gt;0.02 mm, X-...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.0" id="col16.ds10915634" source="data" type="numeric">
+<md:parameter id="col16.ds10915634.param50534">
+<md:name>Ratio</md:name>
+<md:shortName>Ratio</md:shortName>
+<md:term endOffset="5" fragment="1" id="col16.ds10915634.param50534.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds10915634.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col16.ds10915634.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col16.ds10915634.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col16.ds10915634.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>of shoulders of 17Å reflex in size fraction &lt;0.002 mm</md:comment>
+<md:caption>Ratio (of shoulders of 17Å reflex in...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.0" id="col17.ds10915635" source="data" type="numeric">
+<md:parameter id="col17.ds10915635.param50534">
+<md:name>Ratio</md:name>
+<md:shortName>Ratio</md:shortName>
+<md:term endOffset="5" fragment="1" id="col17.ds10915635.param50534.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds10915635.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col17.ds10915635.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col17.ds10915635.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col17.ds10915635.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>of shoulders of 17Å reflex in size fraction 0.002-0.02 mm</md:comment>
+<md:caption>Ratio (of shoulders of 17Å reflex in...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.0" id="col18.ds10915636" source="data" type="numeric">
+<md:parameter id="col18.ds10915636.param50534">
+<md:name>Ratio</md:name>
+<md:shortName>Ratio</md:shortName>
+<md:term endOffset="5" fragment="1" id="col18.ds10915636.param50534.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds10915636.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col18.ds10915636.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col18.ds10915636.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col18.ds10915636.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>of shoulders of 17Å reflex in size fraction &gt;0.02 mm</md:comment>
+<md:caption>Ratio (of shoulders of 17Å reflex in...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds10915637" source="data" type="string">
+<md:parameter id="col19.ds10915637.param18423">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:term endOffset="6" fragment="1" id="col19.ds10915637.param18423.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds10915637.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col19.ds10915637.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col19.ds10915637.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col19.ds10915637.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>Qz (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" id="col20.ds10915638" source="data" type="string">
+<md:parameter id="col20.ds10915638.param18423">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:term endOffset="6" fragment="1" id="col20.ds10915638.param18423.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds10915638.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col20.ds10915638.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col20.ds10915638.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col20.ds10915638.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction 0.002-0.02 mm</md:comment>
+<md:caption>Qz (in size fraction 0.002-0.02 m...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds10915639" source="data" type="string">
+<md:parameter id="col21.ds10915639.param18423">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:term endOffset="6" fragment="1" id="col21.ds10915639.param18423.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds10915639.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col21.ds10915639.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col21.ds10915639.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col21.ds10915639.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &gt;0.02 mm</md:comment>
+<md:caption>Qz (in size fraction &gt;0.02 mm, X-...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds10915640" source="data" type="string">
+<md:parameter id="col22.ds10915640.param18424">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:term endOffset="8" fragment="1" id="col22.ds10915640.param18424.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds10915640.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col22.ds10915640.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col22.ds10915640.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col22.ds10915640.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>Fsp (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" id="col23.ds10915641" source="data" type="string">
+<md:parameter id="col23.ds10915641.param18424">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:term endOffset="8" fragment="1" id="col23.ds10915641.param18424.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds10915641.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col23.ds10915641.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col23.ds10915641.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col23.ds10915641.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction 0.002-0.02 mm</md:comment>
+<md:caption>Fsp (in size fraction 0.002-0.02 m...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds10915642" source="data" type="string">
+<md:parameter id="col24.ds10915642.param18424">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:term endOffset="8" fragment="1" id="col24.ds10915642.param18424.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds10915642.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col24.ds10915642.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col24.ds10915642.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col24.ds10915642.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &gt;0.02 mm</md:comment>
+<md:caption>Fsp (in size fraction &gt;0.02 mm, X-...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds10915643" source="data" type="string">
+<md:parameter id="col25.ds10915643.param45109">
+<md:name>Calcite</md:name>
+<md:shortName>Cal</md:shortName>
+<md:term endOffset="7" fragment="1" id="col25.ds10915643.param45109.term1073320" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46719" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46719</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds10915643.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col25.ds10915643.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col25.ds10915643.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col25.ds10915643.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>Cal (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" id="col26.ds10915644" source="data" type="string">
+<md:parameter id="col26.ds10915644.param45109">
+<md:name>Calcite</md:name>
+<md:shortName>Cal</md:shortName>
+<md:term endOffset="7" fragment="1" id="col26.ds10915644.param45109.term1073320" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46719" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46719</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds10915644.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col26.ds10915644.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col26.ds10915644.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col26.ds10915644.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction 0.002-0.02 mm</md:comment>
+<md:caption>Cal (in size fraction 0.002-0.02 m...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" id="col27.ds10915645" source="data" type="string">
+<md:parameter id="col27.ds10915645.param45109">
+<md:name>Calcite</md:name>
+<md:shortName>Cal</md:shortName>
+<md:term endOffset="7" fragment="1" id="col27.ds10915645.param45109.term1073320" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46719" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46719</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds10915645.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col27.ds10915645.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col27.ds10915645.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col27.ds10915645.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &gt;0.02 mm</md:comment>
+<md:caption>Cal (in size fraction &gt;0.02 mm, X-...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" id="col28.ds10915646" source="data" type="string">
+<md:parameter id="col28.ds10915646.param15062">
+<md:name>Todorokite</md:name>
+<md:shortName>Tod</md:shortName>
+<md:term endOffset="10" fragment="1" id="col28.ds10915646.param15062.term40916" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>todorokite</md:name>
+<md:URI>http://www.mindat.org/min-3988.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds10915646.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col28.ds10915646.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col28.ds10915646.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col28.ds10915646.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &lt;0.002 mm</md:comment>
+<md:caption>Tod (in size fraction &lt;0.002 mm, X...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" id="col29.ds10915647" source="data" type="string">
+<md:parameter id="col29.ds10915647.param15062">
+<md:name>Todorokite</md:name>
+<md:shortName>Tod</md:shortName>
+<md:term endOffset="10" fragment="1" id="col29.ds10915647.param15062.term40916" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>todorokite</md:name>
+<md:URI>http://www.mindat.org/min-3988.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds10915647.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col29.ds10915647.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col29.ds10915647.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col29.ds10915647.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction 0.002-0.02 mm</md:comment>
+<md:caption>Tod (in size fraction 0.002-0.02 m...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" id="col30.ds10915648" source="data" type="string">
+<md:parameter id="col30.ds10915648.param15062">
+<md:name>Todorokite</md:name>
+<md:shortName>Tod</md:shortName>
+<md:term endOffset="10" fragment="1" id="col30.ds10915648.param15062.term40916" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>todorokite</md:name>
+<md:URI>http://www.mindat.org/min-3988.html</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds10915648.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col30.ds10915648.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col30.ds10915648.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col30.ds10915648.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:comment>in size fraction &gt;0.02 mm</md:comment>
+<md:caption>Tod (in size fraction &gt;0.02 mm, X-...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35315</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign192</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374938</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12770</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12771</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12781</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12795</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method12</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15062</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18423</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18424</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45109</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50534</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param83900</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86690</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86691</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86692</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi35315</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref30655</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst2977</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073320</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299415</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40916</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67649</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:12:40Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:28"/>
+<md:entry key="filename" value="Kurnosov-1982_Table-15"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-01-13T02:09:11"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

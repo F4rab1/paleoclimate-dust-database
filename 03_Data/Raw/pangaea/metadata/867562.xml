@@ -1,0 +1,488 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset867562">
+<md:author id="dataset.author22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:author>
+<md:author id="dataset.author31221">
+<md:lastName>Omura</md:lastName>
+<md:firstName>Akiko</md:firstName>
+<md:eMail>a-omura@ori.u-tokyo.ac.jp</md:eMail>
+</md:author>
+<md:author id="dataset.author58910">
+<md:lastName>Chen</md:lastName>
+<md:firstName>P S</md:firstName>
+</md:author>
+<md:year>1972</md:year>
+<md:title>(Table 4, page 800) U, Th and Pa analyses for the top layers of a ferromanganese crust of the Pacific Ocean (Mn139)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.867562</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.867563</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref86915" relationType="Related to" relationTypeId="12">
+<md:author id="ref86915.author22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:author>
+<md:author id="ref86915.author31221">
+<md:lastName>Omura</md:lastName>
+<md:firstName>Akiko</md:firstName>
+<md:eMail>a-omura@ori.u-tokyo.ac.jp</md:eMail>
+</md:author>
+<md:author id="ref86915.author58910">
+<md:lastName>Chen</md:lastName>
+<md:firstName>P S</md:firstName>
+</md:author>
+<md:year>1979</md:year>
+<md:title>Be10 and U-series isotopes in manganese from the Central North Pacific</md:title>
+<md:type id="ref86915.reftype15">book chapter</md:type>
+<md:source>In: Bischoff, J.L., Piper, D.Z. (Eds.), Marine Geology and Oceanography of the Pacific Manganese Nodule Province. Marine Science, Plenum Publishing Corporation, New York, U.S.A.</md:source>
+<md:URI>https://doi.org/10.1007/978-1-4684-3518-4_26</md:URI>
+<md:pages>791-814</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-136.6</md:westBoundLongitude>
+<md:eastBoundLongitude>-136.6</md:eastBoundLongitude>
+<md:southBoundLatitude>20.016667</md:southBoundLatitude>
+<md:northBoundLatitude>20.016667</md:northBoundLatitude>
+<md:meanLongitude>-136.6</md:meanLongitude>
+<md:meanLatitude>20.016667</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1976-11-15T00:00:00</md:minDateTime>
+<md:maxDateTime>1976-11-15T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-3916.0</md:min>
+<md:max>-3916.0</md:max>
+</md:elevation>
+<md:topoType id="topotype2">point</md:topoType>
+</md:extent>
+<md:project id="project4198" type="International">
+<md:label>NOAA-MMS</md:label>
+<md:name>NOAA and MMS Marine Minerals Geochemical Database</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/NOAA-MMS</md:URI>
+</md:project>
+<md:event displayTypeName="Event" id="event2824828" typeName="Generic Event">
+<md:label>L1076HW-9A</md:label>
+<md:latitude>20.016667</md:latitude>
+<md:longitude>-136.6</md:longitude>
+<md:location id="event2824828.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3916.0</md:elevation>
+<md:dateTime>1976-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2824828.campaign3388822" legacyId="event2824828.campaign44324" typeName="Generic Campaign">
+<md:label>L-10-76-HW</md:label>
+<md:dateTime>1976-11-15T00:00:00</md:dateTime>
+<md:dateTime2>1976-11-15T00:00:00</md:dateTime2>
+<md:basis id="event2824828.campaign3388822.basis5260">
+<md:name>Samuel P. Lee</md:name>
+</md:basis>
+<md:responsible>Piper, David</md:responsible>
+</md:campaign>
+<md:basis id="event2824828.basis5260">
+<md:name>Samuel P. Lee</md:name>
+</md:basis>
+<md:method id="event2824828.method10654">
+<md:name>Dredge</md:name>
+<md:optionalName>DRG</md:optionalName>
+<md:term id="event2824828.method10654.term2299441" semanticURI="SDN:L05::24" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>benthos samplers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/24/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:size unit="data points">88</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Uranium, Thorium and Palladium measurements were done using an alpha-spectrometry technique described in : Ku, T.L., Broecker, W.S., 1969. Radiochemical studies on manganese nodules of deep-sea origin. Deep Sea Research and Oceanographic Abstracts 16, 625-637.
+From 1983 until 1989 NOAA-NCEI compiled the NOAA-MMS Marine Minerals Geochemical Database from journal articles, technical reports and unpublished sources from other institutions. At the time it was the most extended data compilation on ferromanganese deposits world wide. Initially published in a proprietary format incompatible with present day standards it was jointly decided by AWI and NOAA to transcribe this legacy data into PANGAEA. This transfer is augmented by a careful checking of the original sources when available and the encoding of ancillary information (sample description, method of analysis..) not present in the NOAA-MMS database.</md:comment>
+<md:matrixColumn col="0" id="col0.ds13041711" source="data" type="string">
+<md:parameter id="col0.ds13041711.param7056">
+<md:name>Identification</md:name>
+<md:shortName>ID</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13041711.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="#0" id="col1.ds13041712" source="geocode" type="numeric">
+<md:parameter id="col1.ds13041712.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds13041712.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds13041712.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds13041712.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds13041712.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds13041712.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="#0.000" id="col2.ds13041713" source="geocode" type="numeric">
+<md:parameter id="col2.ds13041713.geocode2920">
+<md:name>DISTANCE</md:name>
+<md:shortName>Distance</md:shortName>
+<md:unit>cm</md:unit>
+<md:term endOffset="8" fragment="1" id="col2.ds13041713.geocode2920.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term id="col2.ds13041713.geocode2920.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds13041713.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>Distance [cm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.0" id="col3.ds13041714" source="data" type="numeric">
+<md:parameter id="col3.ds13041714.param144378">
+<md:name>Distance, minimum</md:name>
+<md:shortName>Dist min</md:shortName>
+<md:unit>mm</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds13041714.param144378.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col3.ds13041714.param144378.term41019" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>minimum</md:name>
+</md:term>
+<md:term id="col3.ds13041714.param144378.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds13041714.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>Dist min [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds13041715" source="data" type="numeric">
+<md:parameter id="col4.ds13041715.param144379">
+<md:name>Distance, maximum</md:name>
+<md:shortName>Dist max</md:shortName>
+<md:unit>mm</md:unit>
+<md:term endOffset="8" fragment="1" id="col4.ds13041715.param144379.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col4.ds13041715.param144379.term38492" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximum</md:name>
+</md:term>
+<md:term id="col4.ds13041715.param144379.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds13041715.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>Dist max [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds13041716" source="data" type="numeric">
+<md:parameter id="col5.ds13041716.param103">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds13041716.param103.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds13041716.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>238U [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds13041717" source="data" type="numeric">
+<md:parameter id="col6.ds13041717.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds13041717.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col6.ds13041717.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds13041717.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds13041718" source="data" type="numeric">
+<md:parameter id="col7.ds13041718.param4949">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds13041718.param4949.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds13041718.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col7.ds13041718.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>232Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds13041719" source="data" type="numeric">
+<md:parameter id="col8.ds13041719.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds13041719.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col8.ds13041719.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds13041719.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>232Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds13041720" source="data" type="numeric">
+<md:parameter id="col9.ds13041720.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col9.ds13041720.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col9.ds13041720.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds13041720.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>(234U/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds13041721" source="data" type="numeric">
+<md:parameter id="col10.ds13041721.param794">
+<md:name>Uranium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234U/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds13041721.param794.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col10.ds13041721.param794.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col10.ds13041721.param794.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds13041721.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>(234U/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="####0.00" id="col11.ds13041722" source="data" type="numeric">
+<md:parameter id="col11.ds13041722.param791">
+<md:name>Thorium-230 excess</md:name>
+<md:shortName>230Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:PI id="col11.ds13041722.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>230Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="###0.00" id="col12.ds13041723" source="data" type="numeric">
+<md:parameter id="col12.ds13041723.param792">
+<md:name>Thorium-230 excess, standard deviation</md:name>
+<md:shortName>230Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="1" id="col12.ds13041723.param792.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds13041723.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>230Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.00" id="col13.ds13041724" source="data" type="numeric">
+<md:parameter id="col13.ds13041724.param4951">
+<md:name>Protactinium-231 excess</md:name>
+<md:shortName>231Pa xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:PI id="col13.ds13041724.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>231Pa xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds13041725" source="data" type="numeric">
+<md:parameter id="col14.ds13041725.param4952">
+<md:name>Protactinium-231 excess, standard deviation</md:name>
+<md:shortName>231Pa xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="43" fragment="1" id="col14.ds13041725.param4952.term37764" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds13041725.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>231Pa xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds13041726" source="data" type="string">
+<md:parameter id="col15.ds13041726.param144749">
+<md:name>Deposit type</md:name>
+<md:shortName>Deposit type</md:shortName>
+</md:parameter>
+<md:PI id="col15.ds13041726.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>Deposit type</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds13041727" source="data" type="string">
+<md:parameter id="col16.ds13041727.param7055">
+<md:name>Description</md:name>
+<md:shortName>Description</md:shortName>
+<md:term endOffset="11" fragment="1" id="col16.ds13041727.param7055.term40710" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>description</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds13041727.pi22262">
+<md:lastName>Ku</md:lastName>
+<md:firstName>Teh-Lung</md:firstName>
+</md:PI>
+<md:caption>Description</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22262</md:techKeyword>
+<md:techKeyword type="autoGenerated">author31221</md:techKeyword>
+<md:techKeyword type="autoGenerated">author58910</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5260</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3388822</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign44324</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2824828</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2920</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10654</md:techKeyword>
+<md:techKeyword type="autoGenerated">method57</md:techKeyword>
+<md:techKeyword type="autoGenerated">param103</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144378</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144749</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4951</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4952</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7056</md:techKeyword>
+<md:techKeyword type="autoGenerated">param791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param792</md:techKeyword>
+<md:techKeyword type="autoGenerated">param793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param794</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi22262</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4198</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref86915</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20898</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299441</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38492</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40710</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41019</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype2</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-10-14T14:53:33Z"/>
+<md:entry key="lastModified" value="2023-08-28T08:13:01"/>
+<md:entry key="filename" value="Ku_tab4"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2016-12-04T06:08:51"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

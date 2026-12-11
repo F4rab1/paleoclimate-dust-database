@@ -1,0 +1,396 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset140664">
+<md:author id="dataset.author39291">
+<md:lastName>Coppola</md:lastName>
+<md:firstName>Laurent</md:firstName>
+<md:eMail>coppola@obs-vlfr.fr</md:eMail>
+<md:orcid>0000-0003-0473-1129</md:orcid>
+</md:author>
+<md:author id="dataset.author10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:author>
+<md:year>2004</md:year>
+<md:title>Thorium radionuclides analysed at bottle station ANTARES-IV_039</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.140664</md:URI>
+<md:dateTime>2004-02-24T16:27:00</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref25412" relationType="Related to" relationTypeId="12">
+<md:author id="ref25412.author10568">
+<md:lastName>Tréguer</md:lastName>
+<md:firstName>Paul</md:firstName>
+<md:eMail>treguer@univ-brest.fr</md:eMail>
+</md:author>
+<md:author id="ref25412.author22440">
+<md:lastName>Le Fèvre</md:lastName>
+<md:firstName>Jacques</md:firstName>
+<md:eMail>lefevre@univ-brest.fr</md:eMail>
+</md:author>
+<md:author id="ref25412.author20351">
+<md:lastName>Denis</md:lastName>
+<md:firstName>Michel</md:firstName>
+<md:eMail>denis@com.univ-mrs.fr</md:eMail>
+</md:author>
+<md:year>1999</md:year>
+<md:title>Campagne ANTARES 4 à bord du Marion Dufresne, 4 janvier-23 février 1999, rapport campagne realisee avec le soutien du CNRS-INSU et de l'IFRTP</md:title>
+<md:source>Institut Universitaire Européen de la Mer, CNRS UMR 6539, Plouzané, France</md:source>
+<md:URI>hdl:10013/epic.40338.d001</md:URI>
+<md:pages>81 pp</md:pages>
+</md:reference>
+<md:reference dataciteRelType="IsDocumentedBy" group="640" id="ref40202" relationType="Further details" relationTypeId="17">
+<md:title>ANTARES IV - Metadonnees. TITRE DU PROJET: Th traceur de la production exportee</md:title>
+<md:type id="ref40202.reftype3">other</md:type>
+<md:URI>hdl:10013/epic.40338.d010</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>62.3293</md:westBoundLongitude>
+<md:eastBoundLongitude>62.3293</md:eastBoundLongitude>
+<md:southBoundLatitude>-44.2065</md:southBoundLatitude>
+<md:northBoundLatitude>-44.2065</md:northBoundLatitude>
+<md:meanLongitude>62.3293</md:meanLongitude>
+<md:meanLatitude>-44.2065</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1999-02-02T04:05:00</md:minDateTime>
+<md:maxDateTime>1999-02-02T04:05:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>10.0</md:min>
+<md:max>500.0</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4037" type="National">
+<md:label>PROOF</md:label>
+<md:name>Biogeochemical Processes in the Oceans and Fluxes</md:name>
+<md:URI>https://www.obs-vlfr.fr/proof/index_vt.htm</md:URI>
+<md:institution id="project4037.inst834">
+<md:name>Institut français de recherche pour l'exploitation de la mer - Siège social</md:name>
+<md:optionalName>IFREMER</md:optionalName>
+<md:URI>http://www.ifremer.fr/francais/implant/issy.htm</md:URI>
+<md:ROR>https://ror.org/044jxhp58</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project40" type="International">
+<md:label>JGOFS</md:label>
+<md:name>Joint Global Ocean Flux Study</md:name>
+<md:URI>https://usjgofs.whoi.edu/</md:URI>
+<md:institution id="project40.inst279">
+<md:name>Joint Global Ocean Flux Study, International Project Office, Bergen</md:name>
+<md:optionalName>JGOFS</md:optionalName>
+<md:URI>http://ads.smr.uib.no/jgofs/jgofs.htm</md:URI>
+<md:ROR>https://ror.org/03zga2b32</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2109684" typeName="Generic Event">
+<md:label>ANTARES-IV_039</md:label>
+<md:latitude>-44.2065</md:latitude>
+<md:longitude>62.3293</md:longitude>
+<md:dateTime>1999-02-02T04:05:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2109684.campaign3383152" legacyId="event2109684.campaign21339" typeName="Generic Campaign">
+<md:label>ANTARES-IV</md:label>
+<md:name warning="deprecated">ANTARES-IV</md:name>
+<md:dateTime>1999-01-04T00:00:00</md:dateTime>
+<md:start warning="deprecated">1999-01-04</md:start>
+<md:dateTime2>1999-02-23T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1999-02-23</md:end>
+<md:basis id="event2109684.campaign3383152.basis94">
+<md:name>Marion Dufresne (1995)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)</md:URI>
+<md:callSign>FNIN</md:callSign>
+<md:IMOnumber>9050814</md:IMOnumber>
+</md:basis>
+<md:responsible>Denis, Michel</md:responsible>
+<md:chiefScientist warning="deprecated">Denis, Michel</md:chiefScientist>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.40338.d001</md:attribute>
+<md:comment>MD113</md:comment>
+</md:campaign>
+<md:basis id="event2109684.basis94">
+<md:name>Marion Dufresne (1995)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)</md:URI>
+<md:callSign>FNIN</md:callSign>
+<md:IMOnumber>9050814</md:IMOnumber>
+</md:basis>
+<md:method id="event2109684.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2109684.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2109684.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2109684.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:size unit="data points">45</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0" id="col0.ds1048605" source="geocode" type="numeric">
+<md:parameter id="col0.ds1048605.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1048605.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col0.ds1048605.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col0.ds1048605.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="###0.000" id="col1.ds6543700" source="data" type="numeric">
+<md:parameter id="col1.ds6543700.param21537">
+<md:name>Thorium-234, dissolved</md:name>
+<md:shortName>234Th diss</md:shortName>
+<md:unit>dpm/l</md:unit>
+<md:term endOffset="22" fragment="2" id="col1.ds6543700.param21537.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds6543700.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:comment>fraction &lt; 0.6 µm</md:comment>
+<md:caption>234Th diss [dpm/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="###0.000" id="col2.ds6543701" source="data" type="numeric">
+<md:parameter id="col2.ds6543701.param21538">
+<md:name>Thorium-234, dissolved, standard deviation</md:name>
+<md:shortName>234Th diss std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="22" fragment="2" id="col2.ds6543701.param21538.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term endOffset="42" fragment="3" id="col2.ds6543701.param21538.term37764" startOffset="24" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds6543701.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:comment>1 sigma error</md:comment>
+<md:caption>234Th diss std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.000" id="col3.ds6543702" source="data" type="numeric">
+<md:parameter id="col3.ds6543702.param21539">
+<md:name>Thorium-234, particulate</md:name>
+<md:shortName>234Th part</md:shortName>
+<md:unit>dpm/l</md:unit>
+<md:term endOffset="24" fragment="2" id="col3.ds6543702.param21539.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds6543702.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:comment>fraction &gt; 0.6 µm</md:comment>
+<md:caption>234Th part [dpm/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.000" id="col4.ds6543703" source="data" type="numeric">
+<md:parameter id="col4.ds6543703.param21540">
+<md:name>Thorium-234, particulate, standard deviation</md:name>
+<md:shortName>234Th part std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="24" fragment="2" id="col4.ds6543703.param21540.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+<md:term endOffset="44" fragment="3" id="col4.ds6543703.param21540.term37764" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds6543703.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:comment>1 sigma error</md:comment>
+<md:caption>234Th part std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.000" id="col5.ds6543704" source="data" type="numeric">
+<md:parameter id="col5.ds6543704.param26085">
+<md:name>Thorium-234, total</md:name>
+<md:shortName>234Th tot</md:shortName>
+<md:unit>dpm/l</md:unit>
+<md:term endOffset="18" fragment="2" id="col5.ds6543704.param26085.term38253" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds6543704.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:caption>234Th tot [dpm/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.000" id="col6.ds6543705" source="data" type="numeric">
+<md:parameter id="col6.ds6543705.param26095">
+<md:name>Thorium-234, total, standard deviation</md:name>
+<md:shortName>234Th tot std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="18" fragment="2" id="col6.ds6543705.param26095.term38253" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="3" id="col6.ds6543705.param26095.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds6543705.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:comment>1 sigma error</md:comment>
+<md:caption>234Th tot std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0.000" id="col7.ds6543706" source="data" type="numeric">
+<md:parameter id="col7.ds6543706.param21536">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>dpm/l</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds6543706.param21536.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds6543706.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:caption>238U [dpm/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0.000" id="col8.ds6543707" source="data" type="numeric">
+<md:parameter id="col8.ds6543707.param21543">
+<md:name>Thorium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234Th/238U)</md:shortName>
+<md:term endOffset="38" fragment="2" id="col8.ds6543707.param21543.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds6543707.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:caption>(234Th/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0.000" id="col9.ds6543708" source="data" type="numeric">
+<md:parameter id="col9.ds6543708.param21544">
+<md:name>Thorium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234Th/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="2" id="col9.ds6543708.param21544.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col9.ds6543708.param21544.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds6543708.pi10647">
+<md:lastName>Jeandel</md:lastName>
+<md:firstName>Catherine</md:firstName>
+<md:eMail>jeandel@cnes.fr</md:eMail>
+</md:PI>
+<md:comment>1 sigma error</md:comment>
+<md:caption>(234Th/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term10" type="fromDatabase">JGOFSFrance</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10568</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10647</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20351</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22440</md:techKeyword>
+<md:techKeyword type="autoGenerated">author39291</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis94</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign21339</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383152</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2109684</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst279</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst834</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10923</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21536</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21537</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21538</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21539</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21540</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21543</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26085</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26095</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10647</md:techKeyword>
+<md:techKeyword type="autoGenerated">project40</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4037</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref25412</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref40202</md:techKeyword>
+<md:techKeyword type="autoGenerated">term10</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073493</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299371</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38338</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67626</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68026</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-31T12:16:13Z"/>
+<md:entry key="lastModified" value="2014-12-08T12:00:18"/>
+<md:entry key="filename" value="ANTARES-IV_039_thorium"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-02-12T10:58:00"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

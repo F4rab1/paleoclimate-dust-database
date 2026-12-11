@@ -1,0 +1,1722 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset810700">
+<md:author id="dataset.author23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>(Table 18) Benthic foraminifera in late Miocene sediments of DSDP Hole 90-593</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.810700</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.810705</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref54660" relationType="Related to" relationTypeId="12">
+<md:author id="ref54660.author23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>Biostratigraphy and biogeography of Tertiary bathyal benthic foraminifers: Tasman Sea, Coral Sea, and on the Chatham Rise (Deep Sea Drilling Project, Leg 90)</md:title>
+<md:type id="ref54660.reftype15">book chapter</md:type>
+<md:source>In: Kennett, JP; von der Borch, CC; et al. (eds.), Initial Reports of the Deep Sea Drilling Project, Washington (U.S. Govt. Printing Office)</md:source>
+<md:volume>90</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.90.120.1986</md:URI>
+<md:pages>961-1035</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6745</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6745</md:eastBoundLongitude>
+<md:southBoundLatitude>-40.5078</md:southBoundLatitude>
+<md:northBoundLatitude>-40.5078</md:northBoundLatitude>
+<md:meanLongitude>167.6745</md:meanLongitude>
+<md:meanLatitude>-40.5078</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1982-12-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>120.49</md:min>
+<md:max>369.14</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">4444</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Abundances: X = present, A = very abundant, - = absent.</md:comment>
+<md:matrixColumn col="0" id="col0.ds12043021" source="data" type="string">
+<md:parameter id="col0.ds12043021.param57648">
+<md:name>Planktic foraminifera zone</md:name>
+<md:shortName>Plank foram zone</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds12043021.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>Plank foram zone</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds1462661" source="geocode" type="numeric">
+<md:parameter id="col1.ds1462661.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1462661.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1462661.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1462661.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1462661.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds12043023" source="data" type="string">
+<md:parameter id="col2.ds12043023.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col2.ds12043023.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col2.ds12043023.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds12043024" source="data" type="string">
+<md:parameter id="col3.ds12043024.param9204">
+<md:name>Foraminifera, benthic preservation</md:name>
+<md:shortName>Foram benth preserv</md:shortName>
+<md:term endOffset="12" fragment="1" id="col3.ds12043024.param9204.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col3.ds12043024.param9204.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds12043024.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:comment>G = good, M = moderate, F = Fair, P = poor</md:comment>
+<md:caption>Foram benth preserv (G = good, M = moderate, F = F...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds12043025" source="data" type="string">
+<md:parameter id="col4.ds12043025.param12186">
+<md:name>Planulina renzi</md:name>
+<md:shortName>P. renzi</md:shortName>
+<md:term endOffset="15" fragment="1" id="col4.ds12043025.param12186.term1046813" semanticURI="urn:lsid:marinespecies.org:taxname:466495" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Planulina renzi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=466495</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds12043025.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. renzi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds12043026" source="data" type="string">
+<md:parameter id="col5.ds12043026.param12198">
+<md:name>Pleurostomella alternans</md:name>
+<md:shortName>P. alternans</md:shortName>
+<md:term endOffset="24" fragment="1" id="col5.ds12043026.param12198.term1045739" semanticURI="urn:lsid:marinespecies.org:taxname:113652" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella alternans</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113652</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds12043026.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. alternans</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds12043027" source="data" type="string">
+<md:parameter id="col6.ds12043027.param12235">
+<md:name>Pullenia quinqueloba</md:name>
+<md:shortName>P. quinqueloba</md:shortName>
+<md:term endOffset="20" fragment="1" id="col6.ds12043027.param12235.term1046319" semanticURI="urn:lsid:marinespecies.org:taxname:113112" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pullenia quinqueloba</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113112</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds12043027.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. quinqueloba</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds12043028" source="data" type="string">
+<md:parameter id="col7.ds12043028.param11777">
+<md:name>Cibicidoides cicatricosus</md:name>
+<md:shortName>C. cicatricosus</md:shortName>
+<md:term endOffset="25" fragment="1" id="col7.ds12043028.param11777.term1047228" semanticURI="urn:lsid:marinespecies.org:taxname:112880" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides cicatricosus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112880</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds12043028.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. cicatricosus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds12043029" source="data" type="string">
+<md:parameter id="col8.ds12043029.param45992">
+<md:name>Laticarinina altocamerata</md:name>
+<md:shortName>L. altocamerata</md:shortName>
+<md:term endOffset="25" fragment="1" id="col8.ds12043029.param45992.term1045235" semanticURI="urn:lsid:marinespecies.org:taxname:466416" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Laticarinina altocamerata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=466416</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds12043029.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>L. altocamerata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds12043030" source="data" type="string">
+<md:parameter id="col9.ds12043030.param12355">
+<md:name>Stilostomella subspinosa</md:name>
+<md:shortName>S. subspinosa</md:shortName>
+</md:parameter>
+<md:PI id="col9.ds12043030.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. subspinosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds12043031" source="data" type="string">
+<md:parameter id="col10.ds12043031.param41403">
+<md:name>Uvigerina striata</md:name>
+<md:shortName>U. striata</md:shortName>
+<md:term endOffset="17" fragment="1" id="col10.ds12043031.param41403.term1046939" semanticURI="urn:lsid:marinespecies.org:taxname:710260" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina striata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=710260</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds12043031.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. striata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds12043032" source="data" type="string">
+<md:parameter id="col11.ds12043032.param41276">
+<md:name>Textularia lythostrata</md:name>
+<md:shortName>T. lythostrata</md:shortName>
+</md:parameter>
+<md:PI id="col11.ds12043032.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>T. lythostrata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds12043033" source="data" type="string">
+<md:parameter id="col12.ds12043033.param40270">
+<md:name>Heterolepa kullenbergi</md:name>
+<md:shortName>H. kullenbergi</md:shortName>
+</md:parameter>
+<md:PI id="col12.ds12043033.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>H. kullenbergi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds12043034" source="data" type="string">
+<md:parameter id="col13.ds12043034.param40291">
+<md:name>Hopkinsina mioindex</md:name>
+<md:shortName>H. mioindex</md:shortName>
+<md:term endOffset="19" fragment="1" id="col13.ds12043034.param40291.term1048494" semanticURI="urn:lsid:marinespecies.org:taxname:735470" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Hopkinsina mioindex</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735470</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds12043034.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>H. mioindex</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds12043035" source="data" type="string">
+<md:parameter id="col14.ds12043035.param39697">
+<md:name>Cibicides wuellerstorfi</md:name>
+<md:shortName>C. wuellerstorfi</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418063</md:URI>
+<md:term endOffset="23" fragment="1" id="col14.ds12043035.param39697.term1045261" semanticURI="urn:lsid:marinespecies.org:taxname:418063" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicides wuellerstorfi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418063</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds12043035.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. wuellerstorfi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds12043036" source="data" type="string">
+<md:parameter id="col15.ds12043036.param11941">
+<md:name>Globocassidulina subglobosa</md:name>
+<md:shortName>G. subglobosa</md:shortName>
+<md:term endOffset="27" fragment="1" id="col15.ds12043036.param11941.term1045433" semanticURI="urn:lsid:marinespecies.org:taxname:113091" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globocassidulina subglobosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113091</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds12043036.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>G. subglobosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds12043037" source="data" type="string">
+<md:parameter id="col16.ds12043037.param12150">
+<md:name>Oridorsalis umbonatus</md:name>
+<md:shortName>O. umbonatus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=254690</md:URI>
+<md:term endOffset="21" fragment="1" id="col16.ds12043037.param12150.term1045461" semanticURI="urn:lsid:marinespecies.org:taxname:254690" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Oridorsalis umbonatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=254690</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds12043037.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>O. umbonatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds12043038" source="data" type="string">
+<md:parameter id="col17.ds12043038.param12024">
+<md:name>Karreriella bradyi</md:name>
+<md:shortName>K. bradyi</md:shortName>
+<md:term endOffset="18" fragment="1" id="col17.ds12043038.param12024.term1045291" semanticURI="urn:lsid:marinespecies.org:taxname:113941" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Karreriella bradyi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113941</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds12043038.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>K. bradyi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds12043039" source="data" type="string">
+<md:parameter id="col18.ds12043039.param11776">
+<md:name>Cibicidoides bradyi</md:name>
+<md:shortName>C. bradyi</md:shortName>
+<md:term endOffset="19" fragment="1" id="col18.ds12043039.param11776.term1045386" semanticURI="urn:lsid:marinespecies.org:taxname:183063" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides bradyi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=183063</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds12043039.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. bradyi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds12043040" source="data" type="string">
+<md:parameter id="col19.ds12043040.param12139">
+<md:name>Nuttallides umbonifera</md:name>
+<md:shortName>N. umbonifera</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=466429</md:URI>
+</md:parameter>
+<md:PI id="col19.ds12043040.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>N. umbonifera</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" id="col20.ds12043041" source="data" type="string">
+<md:parameter id="col20.ds12043041.param39486">
+<md:name>Brizalina silvestrina</md:name>
+<md:shortName>B. silvestrina</md:shortName>
+</md:parameter>
+<md:PI id="col20.ds12043041.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. silvestrina</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds12043042" source="data" type="string">
+<md:parameter id="col21.ds12043042.param29370">
+<md:name>Cibicides spp.</md:name>
+<md:shortName>Cibicides spp.</md:shortName>
+<md:term endOffset="9" fragment="1" id="col21.ds12043042.param29370.term1045415" semanticURI="urn:lsid:marinespecies.org:taxname:112082" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112082</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds12043042.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:comment>domed</md:comment>
+<md:caption>Cibicides spp. (domed)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds12043043" source="data" type="string">
+<md:parameter id="col22.ds12043043.param29370">
+<md:name>Cibicides spp.</md:name>
+<md:shortName>Cibicides spp.</md:shortName>
+<md:term endOffset="9" fragment="1" id="col22.ds12043043.param29370.term1045415" semanticURI="urn:lsid:marinespecies.org:taxname:112082" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112082</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds12043043.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:comment>eponid form</md:comment>
+<md:caption>Cibicides spp. (eponid form)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" id="col23.ds12043044" source="data" type="string">
+<md:parameter id="col23.ds12043044.param40385">
+<md:name>Laticarinina bullbrooki</md:name>
+<md:shortName>L. bullbrooki</md:shortName>
+</md:parameter>
+<md:PI id="col23.ds12043044.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>L. bullbrooki</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds12043045" source="data" type="string">
+<md:parameter id="col24.ds12043045.param40596">
+<md:name>Nodosaria consobrina</md:name>
+<md:shortName>N. consobrina</md:shortName>
+<md:term endOffset="20" fragment="1" id="col24.ds12043045.param40596.term1048561" semanticURI="urn:lsid:marinespecies.org:taxname:409651" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nodosaria consobrina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=409651</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds12043045.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>N. consobrina</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds12043046" source="data" type="string">
+<md:parameter id="col25.ds12043046.param11637">
+<md:name>Anomalinoides semicribratus</md:name>
+<md:shortName>A. semicribratus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=479267</md:URI>
+<md:term endOffset="27" fragment="1" id="col25.ds12043046.param11637.term1046783" semanticURI="urn:lsid:marinespecies.org:taxname:479267" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Anomalinoides semicribratus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=479267</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds12043046.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>A. semicribratus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" id="col26.ds12043047" source="data" type="string">
+<md:parameter id="col26.ds12043047.param40862">
+<md:name>Pleurostomella tenuis</md:name>
+<md:shortName>P. tenuis</md:shortName>
+<md:term endOffset="21" fragment="1" id="col26.ds12043047.param40862.term1046028" semanticURI="urn:lsid:marinespecies.org:taxname:720669" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurostomella tenuis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=720669</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col26.ds12043047.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. tenuis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" id="col27.ds12043048" source="data" type="string">
+<md:parameter id="col27.ds12043048.param39478">
+<md:name>Brizalina finlayi</md:name>
+<md:shortName>B. finlayi</md:shortName>
+</md:parameter>
+<md:PI id="col27.ds12043048.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. finlayi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" id="col28.ds12043049" source="data" type="string">
+<md:parameter id="col28.ds12043049.param12228">
+<md:name>Pullenia bulloides</md:name>
+<md:shortName>P. bulloides</md:shortName>
+<md:term endOffset="18" fragment="1" id="col28.ds12043049.param12228.term1045467" semanticURI="urn:lsid:marinespecies.org:taxname:113110" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pullenia bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113110</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds12043049.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. bulloides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" id="col29.ds12043050" source="data" type="string">
+<md:parameter id="col29.ds12043050.param39550">
+<md:name>Bulimina truncana</md:name>
+<md:shortName>B. truncana</md:shortName>
+<md:term endOffset="17" fragment="1" id="col29.ds12043050.param39550.term1045380" semanticURI="urn:lsid:marinespecies.org:taxname:466352" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Bulimina truncana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=466352</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col29.ds12043050.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. truncana</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" id="col30.ds12043051" source="data" type="string">
+<md:parameter id="col30.ds12043051.param40274">
+<md:name>Heterolepa rugosa</md:name>
+<md:shortName>H. rugosa</md:shortName>
+</md:parameter>
+<md:PI id="col30.ds12043051.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>H. rugosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" id="col31.ds12043052" source="data" type="string">
+<md:parameter id="col31.ds12043052.param39484">
+<md:name>Brizalina reticulata</md:name>
+<md:shortName>B. reticulata</md:shortName>
+</md:parameter>
+<md:PI id="col31.ds12043052.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. reticulata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" id="col32.ds12043053" source="data" type="string">
+<md:parameter id="col32.ds12043053.param12089">
+<md:name>Melonis affinis</md:name>
+<md:shortName>M. affinis</md:shortName>
+<md:term endOffset="15" fragment="1" id="col32.ds12043053.param12089.term1046804" semanticURI="urn:lsid:marinespecies.org:taxname:418046" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Melonis affinis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418046</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col32.ds12043053.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>M. affinis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" id="col33.ds12043054" source="data" type="string">
+<md:parameter id="col33.ds12043054.param96315">
+<md:name>Cibicidoides cf. ungerianus</md:name>
+<md:shortName>C. cf. ungerianus</md:shortName>
+<md:term endOffset="27" fragment="1" id="col33.ds12043054.param96315.term1045923" semanticURI="urn:lsid:marinespecies.org:taxname:112889" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides ungerianus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112889</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col33.ds12043054.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. cf. ungerianus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" id="col34.ds12043055" source="data" type="string">
+<md:parameter id="col34.ds12043055.param125519">
+<md:name>Gyroidinoides nitidula</md:name>
+<md:shortName>G. nitidula</md:shortName>
+</md:parameter>
+<md:PI id="col34.ds12043055.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>G. nitidula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" id="col35.ds12043056" source="data" type="string">
+<md:parameter id="col35.ds12043056.param40327">
+<md:name>Karreriella subrotunda</md:name>
+<md:shortName>K. subrotunda</md:shortName>
+</md:parameter>
+<md:PI id="col35.ds12043056.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>K. subrotunda</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" id="col36.ds12043057" source="data" type="string">
+<md:parameter id="col36.ds12043057.param40817">
+<md:name>Planulina harangensis</md:name>
+<md:shortName>P. harangensis</md:shortName>
+</md:parameter>
+<md:PI id="col36.ds12043057.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. harangensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" id="col37.ds12043058" source="data" type="string">
+<md:parameter id="col37.ds12043058.param12352">
+<md:name>Stilostomella lepidula</md:name>
+<md:shortName>S. lepidula</md:shortName>
+</md:parameter>
+<md:PI id="col37.ds12043058.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. lepidula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" id="col38.ds12043059" source="data" type="string">
+<md:parameter id="col38.ds12043059.param39475">
+<md:name>Brizalina anastamosa</md:name>
+<md:shortName>B. anastamosa</md:shortName>
+</md:parameter>
+<md:PI id="col38.ds12043059.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. anastamosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" id="col39.ds12043060" source="data" type="string">
+<md:parameter id="col39.ds12043060.param12308">
+<md:name>Sigmoilopsis schlumbergeri</md:name>
+<md:shortName>S. schlumbergeri</md:shortName>
+<md:term endOffset="26" fragment="1" id="col39.ds12043060.param12308.term1046041" semanticURI="urn:lsid:marinespecies.org:taxname:112704" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sigmoilopsis schlumbergeri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112704</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col39.ds12043060.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. schlumbergeri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" id="col40.ds12043061" source="data" type="string">
+<md:parameter id="col40.ds12043061.param40540">
+<md:name>Melonis barleeanus</md:name>
+<md:shortName>M. barleeanus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113563</md:URI>
+<md:term endOffset="18" fragment="1" id="col40.ds12043061.param40540.term1045453" semanticURI="urn:lsid:marinespecies.org:taxname:113563" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Melonis barleeanus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113563</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col40.ds12043061.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>M. barleeanus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" id="col41.ds12043062" source="data" type="string">
+<md:parameter id="col41.ds12043062.param12324">
+<md:name>Sphaeroidina bulloides</md:name>
+<md:shortName>S. bulloides</md:shortName>
+<md:term endOffset="22" fragment="1" id="col41.ds12043062.param12324.term1045482" semanticURI="urn:lsid:marinespecies.org:taxname:113099" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphaeroidina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113099</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col41.ds12043062.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. bulloides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" id="col42.ds12043063" source="data" type="string">
+<md:parameter id="col42.ds12043063.param40386">
+<md:name>Laticarinina halophora</md:name>
+<md:shortName>L. halophora</md:shortName>
+<md:term endOffset="22" fragment="1" id="col42.ds12043063.param40386.term1048523" semanticURI="urn:lsid:marinespecies.org:taxname:113161" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Laticarinina halophora</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113161</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col42.ds12043063.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>L. halophora</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" id="col43.ds12043064" source="data" type="string">
+<md:parameter id="col43.ds12043064.param39732">
+<md:name>Cibicidoides trincherasensis</md:name>
+<md:shortName>C. trincherasensis</md:shortName>
+</md:parameter>
+<md:PI id="col43.ds12043064.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. trincherasensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" id="col44.ds12043065" source="data" type="string">
+<md:parameter id="col44.ds12043065.param39638">
+<md:name>Chrysalogonium equisetiformis</md:name>
+<md:shortName>C. equisetiformis</md:shortName>
+<md:term endOffset="29" fragment="1" id="col44.ds12043065.param39638.term1046790" semanticURI="urn:lsid:marinespecies.org:taxname:711557" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chrysalogonium equisetiformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=711557</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col44.ds12043065.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. equisetiformis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" id="col45.ds12043066" source="data" type="string">
+<md:parameter id="col45.ds12043066.param41018">
+<md:name>Rectuvigerina ongelyi</md:name>
+<md:shortName>R. ongelyi</md:shortName>
+</md:parameter>
+<md:PI id="col45.ds12043066.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>R. ongelyi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" id="col46.ds12043067" source="data" type="string">
+<md:parameter id="col46.ds12043067.param11749">
+<md:name>Cassidulina laevigata</md:name>
+<md:shortName>C. laevigata</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113077</md:URI>
+<md:term endOffset="21" fragment="1" id="col46.ds12043067.param11749.term1045383" semanticURI="urn:lsid:marinespecies.org:taxname:113077" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cassidulina laevigata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113077</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col46.ds12043067.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. laevigata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" id="col47.ds12043068" source="data" type="string">
+<md:parameter id="col47.ds12043068.param40290">
+<md:name>Holmanella sp.</md:name>
+<md:shortName>Holmanella sp.</md:shortName>
+<md:term endOffset="10" fragment="1" id="col47.ds12043068.param40290.term1048493" semanticURI="urn:lsid:marinespecies.org:taxname:527978" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Holmanella</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=527978</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col47.ds12043068.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>Holmanella sp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" id="col48.ds12043069" source="data" type="string">
+<md:parameter id="col48.ds12043069.param41025">
+<md:name>Rectuvigerina spinea</md:name>
+<md:shortName>R. spinea</md:shortName>
+</md:parameter>
+<md:PI id="col48.ds12043069.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>R. spinea</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" id="col49.ds12043070" source="data" type="string">
+<md:parameter id="col49.ds12043070.param41240">
+<md:name>Stilostomella insecta</md:name>
+<md:shortName>S. insecta</md:shortName>
+</md:parameter>
+<md:PI id="col49.ds12043070.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. insecta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" id="col50.ds12043071" source="data" type="string">
+<md:parameter id="col50.ds12043071.param39166">
+<md:name>Alabamina haitiensis</md:name>
+<md:shortName>A. haitiensis</md:shortName>
+</md:parameter>
+<md:PI id="col50.ds12043071.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>A. haitiensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" id="col51.ds12043072" source="data" type="string">
+<md:parameter id="col51.ds12043072.param125520">
+<md:name>Cibicidoides cf. mundulus</md:name>
+<md:shortName>C. cf. mundulus</md:shortName>
+<md:term endOffset="25" fragment="1" id="col51.ds12043072.param125520.term1045249" semanticURI="urn:lsid:marinespecies.org:taxname:418067" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides mundulus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418067</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col51.ds12043072.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. cf. mundulus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" id="col52.ds12043073" source="data" type="string">
+<md:parameter id="col52.ds12043073.param125506">
+<md:name>Cibicidoides cf. subhaidingeri</md:name>
+<md:shortName>C. cf. subhaidingeri</md:shortName>
+</md:parameter>
+<md:PI id="col52.ds12043073.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. cf. subhaidingeri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" id="col53.ds12043074" source="data" type="string">
+<md:parameter id="col53.ds12043074.param11862">
+<md:name>Eggerella bradyi</md:name>
+<md:shortName>E. bradyi</md:shortName>
+<md:term endOffset="16" fragment="1" id="col53.ds12043074.param11862.term1045398" semanticURI="urn:lsid:marinespecies.org:taxname:113930" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Eggerella bradyi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113930</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col53.ds12043074.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>E. bradyi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" id="col54.ds12043075" source="data" type="string">
+<md:parameter id="col54.ds12043075.param12416">
+<md:name>Uvigerina proboscidea</md:name>
+<md:shortName>U. proboscidea</md:shortName>
+<md:term endOffset="21" fragment="1" id="col54.ds12043075.param12416.term1047135" semanticURI="urn:lsid:marinespecies.org:taxname:113775" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina proboscidea</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113775</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col54.ds12043075.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. proboscidea</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" id="col55.ds12043076" source="data" type="string">
+<md:parameter id="col55.ds12043076.param12409">
+<md:name>Uvigerina hispida</md:name>
+<md:shortName>U. hispida</md:shortName>
+<md:term endOffset="17" fragment="1" id="col55.ds12043076.param12409.term1045505" semanticURI="urn:lsid:marinespecies.org:taxname:113770" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina hispida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113770</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col55.ds12043076.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. hispida</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" id="col56.ds12043077" source="data" type="string">
+<md:parameter id="col56.ds12043077.param113689">
+<md:name>Cibicides cf. lobatulus</md:name>
+<md:shortName>C. cf. lobatulus</md:shortName>
+<md:term endOffset="23" fragment="1" id="col56.ds12043077.param113689.term1045157" semanticURI="urn:lsid:marinespecies.org:taxname:112874" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicides lobatulus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112874</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col56.ds12043077.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. cf. lobatulus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" id="col57.ds12043078" source="data" type="string">
+<md:parameter id="col57.ds12043078.param40597">
+<md:name>Nodosaria crassitesta</md:name>
+<md:shortName>N. crassitesta</md:shortName>
+<md:term endOffset="21" fragment="1" id="col57.ds12043078.param40597.term1048562" semanticURI="urn:lsid:marinespecies.org:taxname:711614" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nodosaria crassitesta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=711614</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col57.ds12043078.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>N. crassitesta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" id="col58.ds12043079" source="data" type="string">
+<md:parameter id="col58.ds12043079.param39466">
+<md:name>Bolivinopsis praelonga</md:name>
+<md:shortName>B. praelonga</md:shortName>
+</md:parameter>
+<md:PI id="col58.ds12043079.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. praelonga</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" id="col59.ds12043080" source="data" type="string">
+<md:parameter id="col59.ds12043080.param29370">
+<md:name>Cibicides spp.</md:name>
+<md:shortName>Cibicides spp.</md:shortName>
+<md:term endOffset="9" fragment="1" id="col59.ds12043080.param29370.term1045415" semanticURI="urn:lsid:marinespecies.org:taxname:112082" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112082</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col59.ds12043080.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:comment>coarsely punctate</md:comment>
+<md:caption>Cibicides spp. (coarsely punctate)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" id="col60.ds12043081" source="data" type="string">
+<md:parameter id="col60.ds12043081.param39466">
+<md:name>Bolivinopsis praelonga</md:name>
+<md:shortName>B. praelonga</md:shortName>
+</md:parameter>
+<md:PI id="col60.ds12043081.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. praelonga</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" id="col61.ds12043082" source="data" type="string">
+<md:parameter id="col61.ds12043082.param12361">
+<md:name>Textularia agglutinans</md:name>
+<md:shortName>T. agglutinans</md:shortName>
+<md:term endOffset="22" fragment="1" id="col61.ds12043082.param12361.term1046388" semanticURI="urn:lsid:marinespecies.org:taxname:114264" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Textularia agglutinans</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=114264</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col61.ds12043082.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>T. agglutinans</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" id="col62.ds12043083" source="data" type="string">
+<md:parameter id="col62.ds12043083.param17914">
+<md:name>Bulimina striata</md:name>
+<md:shortName>B. striata</md:shortName>
+<md:term endOffset="16" fragment="1" id="col62.ds12043083.param17914.term1045230" semanticURI="urn:lsid:marinespecies.org:taxname:113047" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Bulimina striata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113047</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col62.ds12043083.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. striata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" id="col63.ds12043084" source="data" type="string">
+<md:parameter id="col63.ds12043084.param44840">
+<md:name>Ehrenbergina amina</md:name>
+<md:shortName>E. amina</md:shortName>
+</md:parameter>
+<md:PI id="col63.ds12043084.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>E. amina</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" id="col64.ds12043085" source="data" type="string">
+<md:parameter id="col64.ds12043085.param39482">
+<md:name>Brizalina pusilla</md:name>
+<md:shortName>B. pusilla</md:shortName>
+</md:parameter>
+<md:PI id="col64.ds12043085.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:comment>long striae</md:comment>
+<md:caption>B. pusilla (long striae)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" id="col65.ds12043086" source="data" type="string">
+<md:parameter id="col65.ds12043086.param41077">
+<md:name>Rotalia translucens</md:name>
+<md:shortName>R. translucens</md:shortName>
+<md:term endOffset="19" fragment="1" id="col65.ds12043086.param41077.term1048218" semanticURI="urn:lsid:marinespecies.org:taxname:595989" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rotalia translucens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=595989</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col65.ds12043086.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>R. translucens</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" id="col66.ds12043087" source="data" type="string">
+<md:parameter id="col66.ds12043087.param125518">
+<md:name>Karreriella cf. baccata</md:name>
+<md:shortName>K. cf. baccata</md:shortName>
+<md:term endOffset="23" fragment="1" id="col66.ds12043087.param125518.term1046658" semanticURI="urn:lsid:marinespecies.org:taxname:525579" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Karreriella baccata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=525579</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col66.ds12043087.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>K. cf. baccata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" id="col67.ds12043088" source="data" type="string">
+<md:parameter id="col67.ds12043088.param39482">
+<md:name>Brizalina pusilla</md:name>
+<md:shortName>B. pusilla</md:shortName>
+</md:parameter>
+<md:PI id="col67.ds12043088.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. pusilla</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" id="col68.ds12043089" source="data" type="string">
+<md:parameter id="col68.ds12043089.param12256">
+<md:name>Quinqueloculina seminulum</md:name>
+<md:shortName>Q. seminulum</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112674</md:URI>
+<md:term endOffset="24" fragment="1" id="col68.ds12043089.param12256.term1045129" semanticURI="urn:lsid:marinespecies.org:taxname:112674" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Quinqueloculina seminula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112674</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col68.ds12043089.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>Q. seminulum</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" id="col69.ds12043090" source="data" type="string">
+<md:parameter id="col69.ds12043090.param17957">
+<md:name>Textularia sp.</md:name>
+<md:shortName>Textularia sp.</md:shortName>
+<md:term endOffset="10" fragment="1" id="col69.ds12043090.param17957.term1045215" semanticURI="urn:lsid:marinespecies.org:taxname:112394" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Textularia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112394</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col69.ds12043090.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:comment>sp. 1</md:comment>
+<md:caption>Textularia sp. (sp. 1)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" id="col70.ds12043091" source="data" type="string">
+<md:parameter id="col70.ds12043091.param39856">
+<md:name>Discorbis sp.</md:name>
+<md:shortName>Discorbis sp.</md:shortName>
+<md:term endOffset="9" fragment="1" id="col70.ds12043091.param39856.term1045650" semanticURI="urn:lsid:marinespecies.org:taxname:112144" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discorbis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112144</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col70.ds12043091.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>Discorbis sp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" id="col71.ds12043092" source="data" type="string">
+<md:parameter id="col71.ds12043092.param40088">
+<md:name>Gaudryina solida</md:name>
+<md:shortName>G. solida</md:shortName>
+</md:parameter>
+<md:PI id="col71.ds12043092.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>G. solida</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" id="col72.ds12043093" source="data" type="string">
+<md:parameter id="col72.ds12043093.param40744">
+<md:name>Orthomorphina perversa</md:name>
+<md:shortName>O. perversa</md:shortName>
+<md:term endOffset="22" fragment="1" id="col72.ds12043093.param40744.term1046671" semanticURI="urn:lsid:marinespecies.org:taxname:709050" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orthomorphina perversa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=709050</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col72.ds12043093.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>O. perversa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="73" id="col73.ds12043094" source="data" type="string">
+<md:parameter id="col73.ds12043094.param41250">
+<md:name>Stilostomella pomuligera</md:name>
+<md:shortName>S. pomuligera</md:shortName>
+</md:parameter>
+<md:PI id="col73.ds12043094.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. pomuligera</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="74" id="col74.ds12043095" source="data" type="string">
+<md:parameter id="col74.ds12043095.param44867">
+<md:name>Melonis nicobarensis</md:name>
+<md:shortName>M. nicobarensis</md:shortName>
+<md:term endOffset="20" fragment="1" id="col74.ds12043095.param44867.term1129962" semanticURI="urn:lsid:marinespecies.org:taxname:852171" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Melonis nicobarensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=852171</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col74.ds12043095.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>M. nicobarensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="75" id="col75.ds12043096" source="data" type="string">
+<md:parameter id="col75.ds12043096.param12247">
+<md:name>Pyrgo murrhina</md:name>
+<md:shortName>P. murrhina</md:shortName>
+<md:term endOffset="14" fragment="1" id="col75.ds12043096.param12247.term1045470" semanticURI="urn:lsid:marinespecies.org:taxname:112593" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pyrgo murrhina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112593</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col75.ds12043096.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. murrhina</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="76" id="col76.ds12043097" source="data" type="string">
+<md:parameter id="col76.ds12043097.param41019">
+<md:name>Rectuvigerina postprandia</md:name>
+<md:shortName>R. postprandia</md:shortName>
+<md:term endOffset="25" fragment="1" id="col76.ds12043097.param41019.term1048207" semanticURI="urn:lsid:marinespecies.org:taxname:735389" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rectuvigerina postprandia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735389</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col76.ds12043097.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>R. postprandia</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="77" id="col77.ds12043098" source="data" type="string">
+<md:parameter id="col77.ds12043098.param39273">
+<md:name>Anomalinoides pompilioides</md:name>
+<md:shortName>A. pompilioides</md:shortName>
+</md:parameter>
+<md:PI id="col77.ds12043098.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>A. pompilioides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="78" id="col78.ds12043099" source="data" type="string">
+<md:parameter id="col78.ds12043099.param12317">
+<md:name>Siphotextularia catenata</md:name>
+<md:shortName>S. catenata</md:shortName>
+<md:term endOffset="24" fragment="1" id="col78.ds12043099.param12317.term1046823" semanticURI="urn:lsid:marinespecies.org:taxname:736792" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Siphotextularia catenata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=736792</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col78.ds12043099.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. catenata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="79" id="col79.ds12043100" source="data" type="string">
+<md:parameter id="col79.ds12043100.param12154">
+<md:name>Osangularia culter</md:name>
+<md:shortName>O. culter</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112841</md:URI>
+<md:term endOffset="18" fragment="1" id="col79.ds12043100.param12154.term1045462" semanticURI="urn:lsid:marinespecies.org:taxname:112841" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Osangularia culter</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112841</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col79.ds12043100.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>O. culter</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="80" id="col80.ds12043101" source="data" type="string">
+<md:parameter id="col80.ds12043101.param96325">
+<md:name>Martinottiella variabilis</md:name>
+<md:shortName>M. variabilis</md:shortName>
+<md:term endOffset="25" fragment="1" id="col80.ds12043101.param96325.term1046660" semanticURI="urn:lsid:marinespecies.org:taxname:734774" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Martinottiella variabilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=734774</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col80.ds12043101.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>M. variabilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="81" id="col81.ds12043102" source="data" type="string">
+<md:parameter id="col81.ds12043102.param125498">
+<md:name>Cibicidoides cf. robertsonianus</md:name>
+<md:shortName>C. cf. robertsonianus</md:shortName>
+<md:term endOffset="31" fragment="1" id="col81.ds12043102.param125498.term2255404" semanticURI="urn:lsid:marinespecies.org:taxname:112887" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides robertsonianus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112887</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col81.ds12043102.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. cf. robertsonianus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="82" id="col82.ds12043103" source="data" type="string">
+<md:parameter id="col82.ds12043103.param39244">
+<md:name>Anomalina globulosa</md:name>
+<md:shortName>A. globulosa</md:shortName>
+<md:term endOffset="19" fragment="1" id="col82.ds12043103.param39244.term1045903" semanticURI="urn:lsid:marinespecies.org:taxname:112867" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Anomalina globulosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112867</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col82.ds12043103.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>A. globulosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="83" id="col83.ds12043104" source="data" type="string">
+<md:parameter id="col83.ds12043104.param40749">
+<md:name>Osangularia bengalensis</md:name>
+<md:shortName>O. bengalensis</md:shortName>
+<md:term endOffset="23" fragment="1" id="col83.ds12043104.param40749.term1046695" semanticURI="urn:lsid:marinespecies.org:taxname:466406" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Osangularia bengalensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=466406</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col83.ds12043104.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>O. bengalensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="84" id="col84.ds12043105" source="data" type="string">
+<md:parameter id="col84.ds12043105.param12410">
+<md:name>Uvigerina hispidocostata</md:name>
+<md:shortName>U. hispidocostata</md:shortName>
+<md:term endOffset="24" fragment="1" id="col84.ds12043105.param12410.term1045805" semanticURI="urn:lsid:marinespecies.org:taxname:417948" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina hispidocostata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=417948</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col84.ds12043105.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. hispidocostata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="85" id="col85.ds12043106" source="data" type="string">
+<md:parameter id="col85.ds12043106.param41382">
+<md:name>Uvigerina hornibrooki</md:name>
+<md:shortName>U. hornibrooki</md:shortName>
+</md:parameter>
+<md:PI id="col85.ds12043106.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. hornibrooki</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="86" id="col86.ds12043107" source="data" type="string">
+<md:parameter id="col86.ds12043107.param11747">
+<md:name>Cassidulina crassa</md:name>
+<md:shortName>C. crassa</md:shortName>
+<md:term endOffset="18" fragment="1" id="col86.ds12043107.param11747.term1045199" semanticURI="urn:lsid:marinespecies.org:taxname:113075" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cassidulina crassa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113075</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col86.ds12043107.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. crassa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="87" id="col87.ds12043108" source="data" type="string">
+<md:parameter id="col87.ds12043108.param90749">
+<md:name>Miliolidae</md:name>
+<md:shortName>Miliolidae</md:shortName>
+<md:term endOffset="10" fragment="1" id="col87.ds12043108.param90749.term1045303" semanticURI="urn:lsid:marinespecies.org:taxname:111898" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Miliolidae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=111898</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col87.ds12043108.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>Miliolidae</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="88" id="col88.ds12043109" source="data" type="string">
+<md:parameter id="col88.ds12043109.param39829">
+<md:name>Dentalina neugeboreni</md:name>
+<md:shortName>D. neugeboreni</md:shortName>
+<md:term endOffset="21" fragment="1" id="col88.ds12043109.param39829.term1048342" semanticURI="urn:lsid:marinespecies.org:taxname:710449" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Dentalina neugeboreni</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=710449</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col88.ds12043109.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>D. neugeboreni</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="89" id="col89.ds12043110" source="data" type="string">
+<md:parameter id="col89.ds12043110.param12422">
+<md:name>Uvigerina senticosa</md:name>
+<md:shortName>U. senticosa</md:shortName>
+<md:term endOffset="19" fragment="1" id="col89.ds12043110.param12422.term1045366" semanticURI="urn:lsid:marinespecies.org:taxname:417951" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina senticosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=417951</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col89.ds12043110.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. senticosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="90" id="col90.ds12043111" source="data" type="string">
+<md:parameter id="col90.ds12043111.param12086">
+<md:name>Martinottiella communis</md:name>
+<md:shortName>M. communis</md:shortName>
+<md:term endOffset="23" fragment="1" id="col90.ds12043111.param12086.term1045452" semanticURI="urn:lsid:marinespecies.org:taxname:113913" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Martinottiella communis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113913</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col90.ds12043111.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>M. communis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="91" id="col91.ds12043112" source="data" type="string">
+<md:parameter id="col91.ds12043112.param12420">
+<md:name>Uvigerina rugosa</md:name>
+<md:shortName>U. rugosa</md:shortName>
+<md:term endOffset="16" fragment="1" id="col91.ds12043112.param12420.term1048605" semanticURI="urn:lsid:marinespecies.org:taxname:595881" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina rugosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=595881</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col91.ds12043112.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. rugosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="92" id="col92.ds12043113" source="data" type="string">
+<md:parameter id="col92.ds12043113.param86898">
+<md:name>Ehrenbergina pacifica</md:name>
+<md:shortName>E. pacifica</md:shortName>
+<md:term endOffset="21" fragment="1" id="col92.ds12043113.param86898.term1045900" semanticURI="urn:lsid:marinespecies.org:taxname:479149" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ehrenbergina pacifica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=479149</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col92.ds12043113.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>E. pacifica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="93" id="col93.ds12043114" source="data" type="string">
+<md:parameter id="col93.ds12043114.param12246">
+<md:name>Pyrgo lucernula</md:name>
+<md:shortName>P. lucernula</md:shortName>
+<md:term endOffset="15" fragment="1" id="col93.ds12043114.param12246.term1045315" semanticURI="urn:lsid:marinespecies.org:taxname:112592" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pyrgo lucernula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112592</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col93.ds12043114.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. lucernula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="94" id="col94.ds12043115" source="data" type="string">
+<md:parameter id="col94.ds12043115.param39668">
+<md:name>Cibicides laurisae</md:name>
+<md:shortName>C. laurisae</md:shortName>
+</md:parameter>
+<md:PI id="col94.ds12043115.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>C. laurisae</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="95" id="col95.ds12043116" source="data" type="string">
+<md:parameter id="col95.ds12043116.param41161">
+<md:name>Siphotextularia solita</md:name>
+<md:shortName>S. solita</md:shortName>
+<md:term endOffset="22" fragment="1" id="col95.ds12043116.param41161.term2001793" semanticURI="urn:lsid:marinespecies.org:taxname:1348902" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Siphotextularia solita</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1348902</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col95.ds12043116.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>S. solita</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="96" id="col96.ds12043117" source="data" type="string">
+<md:parameter id="col96.ds12043117.param39508">
+<md:name>Bulimina consanguinea</md:name>
+<md:shortName>B. consanguinea</md:shortName>
+</md:parameter>
+<md:PI id="col96.ds12043117.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>B. consanguinea</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="97" id="col97.ds12043118" source="data" type="string">
+<md:parameter id="col97.ds12043118.param40015">
+<md:name>Fissurina capillosa</md:name>
+<md:shortName>F. capillosa</md:shortName>
+<md:term endOffset="19" fragment="1" id="col97.ds12043118.param40015.term1130220" semanticURI="urn:lsid:marinespecies.org:taxname:862712" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fissurina capillosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=862712</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col97.ds12043118.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>F. capillosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="98" id="col98.ds12043119" source="data" type="string">
+<md:parameter id="col98.ds12043119.param41361">
+<md:name>Uvigerina asperula</md:name>
+<md:shortName>U. asperula</md:shortName>
+<md:term endOffset="18" fragment="1" id="col98.ds12043119.param41361.term1045982" semanticURI="urn:lsid:marinespecies.org:taxname:525673" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina asperula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=525673</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col98.ds12043119.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>U. asperula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="99" id="col99.ds12043120" source="data" type="string">
+<md:parameter id="col99.ds12043120.param39846">
+<md:name>Discanomalina semiipunctata</md:name>
+<md:shortName>D. semiipunctata</md:shortName>
+</md:parameter>
+<md:PI id="col99.ds12043120.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>D. semiipunctata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="100" id="col100.ds12043121" source="data" type="string">
+<md:parameter id="col100.ds12043121.param40125">
+<md:name>Globocassidulina bicornis</md:name>
+<md:shortName>G. bicornis</md:shortName>
+</md:parameter>
+<md:PI id="col100.ds12043121.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>G. bicornis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="101" id="col101.ds12043122" source="data" type="string">
+<md:parameter id="col101.ds12043122.param40957">
+<md:name>Pyrgo comata</md:name>
+<md:shortName>P. comata</md:shortName>
+<md:term endOffset="12" fragment="1" id="col101.ds12043122.param40957.term1046042" semanticURI="urn:lsid:marinespecies.org:taxname:112586" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pyrgo comata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112586</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col101.ds12043122.pi23881">
+<md:lastName>Boersma</md:lastName>
+<md:firstName>Anne</md:firstName>
+</md:PI>
+<md:caption>P. comata</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term246" type="fromDatabase">Janus</md:techKeyword>
+<md:techKeyword type="autoGenerated">author23881</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param113689</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11637</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11747</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11749</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11776</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11777</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11862</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11941</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12024</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12086</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12089</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12139</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12150</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12154</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12186</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12198</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12228</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12235</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12246</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12247</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12256</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12308</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12317</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12324</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12352</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12355</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12361</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12409</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12410</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12416</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12420</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12422</md:techKeyword>
+<md:techKeyword type="autoGenerated">param125498</md:techKeyword>
+<md:techKeyword type="autoGenerated">param125506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param125518</md:techKeyword>
+<md:techKeyword type="autoGenerated">param125519</md:techKeyword>
+<md:techKeyword type="autoGenerated">param125520</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17957</md:techKeyword>
+<md:techKeyword type="autoGenerated">param29370</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39166</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39244</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39273</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39466</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39475</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39478</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39482</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39484</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39486</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39508</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39550</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39638</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39668</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39697</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39732</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39829</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39846</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39856</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40015</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40088</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40125</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40270</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40274</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40290</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40291</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40327</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40385</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40386</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40540</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40596</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40597</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40749</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40817</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40862</md:techKeyword>
+<md:techKeyword type="autoGenerated">param40957</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41018</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41019</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41025</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41077</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41161</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41240</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41250</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41276</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41361</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41382</md:techKeyword>
+<md:techKeyword type="autoGenerated">param41403</md:techKeyword>
+<md:techKeyword type="autoGenerated">param44840</md:techKeyword>
+<md:techKeyword type="autoGenerated">param44867</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45992</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57648</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86898</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90749</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9204</md:techKeyword>
+<md:techKeyword type="autoGenerated">param96315</md:techKeyword>
+<md:techKeyword type="autoGenerated">param96325</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi23881</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref54660</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045129</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045157</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045199</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045215</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045230</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045235</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045249</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045261</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045291</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045303</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045315</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045366</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045380</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045383</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045386</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045415</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045433</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045452</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045453</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045461</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045462</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045467</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045470</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045482</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045505</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045523</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045650</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045739</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045805</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045900</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045903</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045923</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046028</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046041</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046042</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046388</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046658</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046660</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046671</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046695</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046783</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046790</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046804</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046813</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046823</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1046939</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047228</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048207</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048218</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048342</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048493</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048494</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048523</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048562</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1048605</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1129962</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1130220</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1755587</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2001793</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2255404</md:techKeyword>
+<md:techKeyword type="autoGenerated">term246</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:22:16Z"/>
+<md:entry key="lastModified" value="2016-04-27T07:00:16"/>
+<md:entry key="filename" value="90-593_benth_foram_Mio_II"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-05-23T03:09:06"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,263 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset683886">
+<md:author id="dataset.author32195">
+<md:lastName>Dudley</md:lastName>
+<md:firstName>Walter C</md:firstName>
+</md:author>
+<md:author id="dataset.author866">
+<md:lastName>Nelson</md:lastName>
+<md:firstName>Campbell S</md:firstName>
+<md:orcid>0009-0006-5878-0902</md:orcid>
+</md:author>
+<md:year>1989</md:year>
+<md:title>(Table VI) Surface to bottom temperature gradients determined from stable oxygen isotope record of DSDP Hole 90-593 from the Challenger Plateau, South Tasman Sea</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.683886</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.683887</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref28565" relationType="Related to" relationTypeId="12">
+<md:author id="ref28565.author32195">
+<md:lastName>Dudley</md:lastName>
+<md:firstName>Walter C</md:firstName>
+</md:author>
+<md:author id="ref28565.author866">
+<md:lastName>Nelson</md:lastName>
+<md:firstName>Campbell S</md:firstName>
+<md:orcid>0009-0006-5878-0902</md:orcid>
+</md:author>
+<md:year>1989</md:year>
+<md:title>Quaternary surface-water stable isotope signal from calcareous nannofossils at DSDP Site 593, southern Tasman Sea</md:title>
+<md:type id="ref28565.reftype1">journal article</md:type>
+<md:source id="ref28565.journal10825" relatedTermIds="34030" type="journal">Marine Micropaleontology</md:source>
+<md:volume>13(4)</md:volume>
+<md:URI>https://doi.org/10.1016/0377-8398(89)90025-X</md:URI>
+<md:pages>353-373</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6745</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6745</md:eastBoundLongitude>
+<md:southBoundLatitude>-40.5078</md:southBoundLatitude>
+<md:northBoundLatitude>-40.5078</md:northBoundLatitude>
+<md:meanLongitude>167.6745</md:meanLongitude>
+<md:meanLatitude>-40.5078</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1982-12-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.31</md:min>
+<md:max>29.11</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">58</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Raw isotope data from Nelsen et al. (1986), doi:10.1594/PANGAEA.683884. Vital effect adjustment is calculated from raw delta18O data: d18O(vea) = d18O(raw) + Sigma f.</md:comment>
+<md:matrixColumn behaviour="1" col="0" format="#0.00" id="col0.ds1348359" source="geocode" type="numeric">
+<md:parameter id="col0.ds1348359.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1348359.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1348359.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1348359.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1348359.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="####0" id="col1.ds10288382" source="data" type="numeric">
+<md:parameter id="col1.ds10288382.param145964">
+<md:name>Marine isotopic stage</md:name>
+<md:shortName>MIS</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds10288382.pi32195">
+<md:lastName>Dudley</md:lastName>
+<md:firstName>Walter C</md:firstName>
+</md:PI>
+<md:comment>extreme of isotope stage</md:comment>
+<md:caption>MIS (extreme of isotope stage)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds10288383" source="data" type="string">
+<md:parameter id="col2.ds10288383.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds10288383.pi32195">
+<md:lastName>Dudley</md:lastName>
+<md:firstName>Walter C</md:firstName>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.0" id="col3.ds10288384" source="data" type="numeric">
+<md:parameter id="col3.ds10288384.param7152">
+<md:name>Temperature, difference</md:name>
+<md:shortName>delta T</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="11" fragment="1" id="col3.ds10288384.param7152.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds10288384.method760">
+<md:name>Calculated from stable oxygen isotopes</md:name>
+</md:method>
+<md:PI id="col3.ds10288384.pi32195">
+<md:lastName>Dudley</md:lastName>
+<md:firstName>Walter C</md:firstName>
+</md:PI>
+<md:comment>vertical temperature difference Vea nannos - benthic forams</md:comment>
+<md:caption>delta T [°C] (vertical temperature differen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.0" id="col4.ds10288385" source="data" type="numeric">
+<md:parameter id="col4.ds10288385.param7152">
+<md:name>Temperature, difference</md:name>
+<md:shortName>delta T</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="11" fragment="1" id="col4.ds10288385.param7152.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds10288385.method760">
+<md:name>Calculated from stable oxygen isotopes</md:name>
+</md:method>
+<md:PI id="col4.ds10288385.pi32195">
+<md:lastName>Dudley</md:lastName>
+<md:firstName>Walter C</md:firstName>
+</md:PI>
+<md:comment>vertical temperature differenceplanktonic foram - benthic forams</md:comment>
+<md:caption>delta T [°C] (vertical temperature differen...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0.0" id="col5.ds10288386" source="data" type="numeric">
+<md:parameter id="col5.ds10288386.param7152">
+<md:name>Temperature, difference</md:name>
+<md:shortName>delta T</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds10288386.param7152.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds10288386.method760">
+<md:name>Calculated from stable oxygen isotopes</md:name>
+</md:method>
+<md:PI id="col5.ds10288386.pi32195">
+<md:lastName>Dudley</md:lastName>
+<md:firstName>Walter C</md:firstName>
+</md:PI>
+<md:comment>vertical temperature difference Vea nannos - planktonic foram</md:comment>
+<md:caption>delta T [°C] (vertical temperature differen...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author32195</md:techKeyword>
+<md:techKeyword type="autoGenerated">author866</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal10825</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method760</md:techKeyword>
+<md:techKeyword type="autoGenerated">param145964</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7152</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi32195</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref28565</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43972</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:41:39Z"/>
+<md:entry key="lastModified" value="2015-11-25T21:01:27"/>
+<md:entry key="filename" value="90-593_temperature"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-03-27T02:06:52"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

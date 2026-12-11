@@ -1,0 +1,883 @@
+/* DATA DESCRIPTION:
+Citation:	Seiter, Katherina; Hensen, Christian; Zabel, Matthias (2005): Sedimentation rates of surface sediments, a compilation from different sources [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.227904, 
+	In supplement to: Seiter, K et al. (2005): Benthic carbon mineralization on a global scale. Global Biogeochemical Cycles, 19, GB1010, https://doi.org/10.1029/2004GB002225
+Further details:	Seiter, Katherina; Hensen, Christian; Zabel, Matthias (2005): Gridded data sets and figures from doi:10.1029/2004GB002225, doi:10.1594/PANGAEA.733691. hdl:10013/epic.38820.d004
+Project(s):	Center for Marine Environmental Sciences (MARUM) (URI: https://www.marum.de/en/)
+Coverage:	MEDIAN LATITUDE: 29.784344 * MEDIAN LONGITUDE: -5.440789 * SOUTH-BOUND LATITUDE: -60.088830 * WEST-BOUND LONGITUDE: -174.702833 * NORTH-BOUND LATITUDE: 82.398333 * EAST-BOUND LONGITUDE: 163.707000
+	DATE/TIME START: 1887-02-14T06:00:00 * DATE/TIME END: 1997-10-29T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.000 m * MAXIMUM DEPTH, sediment/rock: 0.000 m
+Event(s):	1BC1-2 * LATITUDE: 14.667310 * LONGITUDE: -17.834570 * ELEVATION: -1445.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	2B * LATITUDE: 46.058300 * LONGITUDE: -16.055600 * ELEVATION: -4200.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	2BC5-1 * LATITUDE: 14.687980 * LONGITUDE: -19.965420 * ELEVATION: -1520.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	3BC8-1 * LATITUDE: 14.684150 * LONGITUDE: -18.592230 * ELEVATION: -2983.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	4B * LATITUDE: 45.872200 * LONGITUDE: -16.227800 * ELEVATION: -4300.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	4BC14-2 * LATITUDE: 9.232330 * LONGITUDE: -16.995180 * ELEVATION: -1011.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	5B * LATITUDE: 45.058300 * LONGITUDE: -16.758300 * ELEVATION: -4325.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	6B * LATITUDE: 45.900000 * LONGITUDE: -16.866700 * ELEVATION: -4570.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	6BC20-2 * LATITUDE: 8.417630 * LONGITUDE: -17.582300 * ELEVATION: -4526.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	7BC26-1 * LATITUDE: 7.358430 * LONGITUDE: -18.394150 * ELEVATION: -4612.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	8B * LATITUDE: 45.847200 * LONGITUDE: -17.269400 * ELEVATION: -4725.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	8BC27-3 * LATITUDE: 4.962770 * LONGITUDE: -20.472720 * DATE/TIME: 1989-11-01T00:00:00 * ELEVATION: -2760.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	10BC35-2 * LATITUDE: 2.132500 * LONGITUDE: -19.664850 * DATE/TIME: 1989-11-01T00:00:00 * ELEVATION: -5036.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	10GC1 * LATITUDE: 1.086100 * LONGITUDE: -8.200000 * ELEVATION: -4956.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	11.5BC46-2 * LATITUDE: 0.936570 * LONGITUDE: -22.893070 * DATE/TIME: 1989-11-01T00:00:00 * ELEVATION: -4419.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	11B * LATITUDE: 46.019400 * LONGITUDE: -17.158300 * ELEVATION: -4725.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	11BC39 * LATITUDE: 1.954850 * LONGITUDE: -22.783050 * DATE/TIME: 1989-11-01T00:00:00 * ELEVATION: -4210.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	11TW1 * LATITUDE: -0.002000 * LONGITUDE: -12.322000 * DATE/TIME: 1976-05-01T00:00:00 * ELEVATION: -4980.0 m * METHOD/DEVICE: Trigger corer (TC)
+	12BC47-2 * LATITUDE: 0.006730 * LONGITUDE: -22.996770 * DATE/TIME: 1989-11-01T00:00:00 * ELEVATION: -3858.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	13B * LATITUDE: 46.086000 * LONGITUDE: -16.708300 * ELEVATION: -4700.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	15B * LATITUDE: 45.931100 * LONGITUDE: -16.502000 * ELEVATION: -4000.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	21B * LATITUDE: 47.055600 * LONGITUDE: -14.972200 * ELEVATION: -4787.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	22B * LATITUDE: 46.075000 * LONGITUDE: -16.038900 * ELEVATION: -4236.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	26B * LATITUDE: 46.413900 * LONGITUDE: -16.691700 * ELEVATION: -4540.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	28B * LATITUDE: 45.908300 * LONGITUDE: -17.194400 * ELEVATION: -4609.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	75-532_Site * LATITUDE: -19.743933 * LONGITUDE: 10.518800 * DATE/TIME: 1980-08-20T00:00:00 * ELEVATION: -1331.0 m * PENETRATION: 7.417 m * RECOVERY: 6.579 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg75 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 173 cores; 709.7 m cored; 32 m drilled; 92.7% recovery
+	104-642B * LATITUDE: 67.225000 * LONGITUDE: 2.928300 * DATE/TIME START: 1985-06-28T14:40:00 * DATE/TIME END: 1985-06-29T20:15:00 * ELEVATION: -1294.0 m * PENETRATION: 221.1 m * RECOVERY: 214.61 m * LOCATION: Norwegian Sea * CAMPAIGN: Leg104 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 25 cores; 221.1 m cored; 0 m drilled; 97.1 % recovery
+	104-643A * LATITUDE: 67.715000 * LONGITUDE: 1.033300 * DATE/TIME START: 1985-08-03T06:07:00 * DATE/TIME END: 1985-08-08T01:45:00 * ELEVATION: -2780.0 m * PENETRATION: 565.2 m * RECOVERY: 458.29 m * LOCATION: Norwegian Sea * CAMPAIGN: Leg104 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 62 cores; 565.2 m cored; 0 m drilled; 81.1 % recovery
+	104-644A * LATITUDE: 66.678300 * LONGITUDE: 4.576700 * DATE/TIME START: 1985-08-08T11:30:00 * DATE/TIME END: 1985-08-09T10:15:00 * ELEVATION: -1226.0 m * PENETRATION: 252.8 m * RECOVERY: 238.67 m * LOCATION: Norwegian Sea * CAMPAIGN: Leg104 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 34 cores; 252.8 m cored; 0 m drilled; 94.4 % recovery
+	105-646A * LATITUDE: 58.209300 * LONGITUDE: -48.369100 * DATE/TIME START: 1985-10-03T05:45:00 * DATE/TIME END: 1985-10-04T05:30:00 * ELEVATION: -3460.0 m * PENETRATION: 103.5 m * RECOVERY: 92.14 m * LOCATION: Labrador Sea * CAMPAIGN: Leg105 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 11 core; 103.5 m cored; 0 m drilled; 89 % recovery
+	108-663A * LATITUDE: -1.197800 * LONGITUDE: -11.878500 * DATE/TIME START: 1986-03-26T17:30:00 * DATE/TIME END: 1986-03-27T13:45:00 * ELEVATION: -3706.0 m * PENETRATION: 147.2 m * RECOVERY: 119.05 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg108 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 16 cores; 147.2 m cored; 0 m drilled; 80.9 % recovery
+	112-688 * LATITUDE: -11.537733 * LONGITUDE: -78.943100 * DATE/TIME START: 1986-12-05T00:00:00 * DATE/TIME END: 1986-12-18T00:00:00 * ELEVATION: -3829.8 m * PENETRATION: 2193.6 m * RECOVERY: 398.5 m * LOCATION: South Pacific Ocean * CAMPAIGN: Leg112 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 85 cores; 798.3 m cored; 0 m drilled; 49.9% recovery
+	117-723 * LATITUDE: 18.051800 * LONGITUDE: 57.608700 * DATE/TIME START: 1987-09-15T00:00:00 * DATE/TIME END: 1987-09-20T00:00:00 * ELEVATION: -816.3 m * PENETRATION: 938.1 m * RECOVERY: 676.3 m * LOCATION: Arabian Sea * CAMPAIGN: Leg117 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 98 cores; 909.2 m cored; 0 m drilled; 74.4% recovery
+	151-908A * LATITUDE: 78.385200 * LONGITUDE: 1.360600 * DATE/TIME START: 1993-08-12T02:21:00 * DATE/TIME END: 1993-08-15T03:41:00 * ELEVATION: -1285.0 m * PENETRATION: 344.6 m * RECOVERY: 313.96 m * LOCATION: North Greenland Sea * CAMPAIGN: Leg151 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 37 cores; 344.6 m cored; 0 m drilled; 91.1 % recovery
+	151-909A * LATITUDE: 78.584400 * LONGITUDE: 3.072900 * DATE/TIME START: 1993-08-15T17:30:00 * DATE/TIME END: 1993-08-16T00:00:00 * ELEVATION: -2530.0 m * PENETRATION: 92.5 m * RECOVERY: 94.78 m * LOCATION: North Greenland Sea * CAMPAIGN: Leg151 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 11 core; 92.5 m cored; 0 m drilled; 102.5 % recovery
+	159-959C * LATITUDE: 3.627700 * LONGITUDE: -2.735280 * DATE/TIME START: 1995-01-13T03:15:00 * DATE/TIME END: 1995-01-14T00:00:00 * ELEVATION: -2091.0 m * PENETRATION: 179.6 m * RECOVERY: 187.34 m * LOCATION: Gulf of Guinea * CAMPAIGN: Leg159 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 20 cores; 179.6 m cored; 0 m drilled; 104.3 % recovery
+	167-1011 * LATITUDE: 31.280333 * LONGITUDE: -117.609600 * DATE/TIME START: 1996-05-06T00:00:00 * DATE/TIME END: 1996-05-09T00:00:00 * ELEVATION: -2021.2 m * PENETRATION: 636.4 m * RECOVERY: 636.6 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg167 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 70 cores; 634.5 m cored; 0 m drilled; 100.3% recovery
+	167-1020 * LATITUDE: 41.008500 * LONGITUDE: -126.434000 * DATE/TIME START: 1996-06-08T00:00:00 * DATE/TIME END: 1996-06-12T00:00:00 * ELEVATION: -3039.0 m * PENETRATION: 678.2 m * RECOVERY: 678.2 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg167 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 73 cores; 678.2 m cored; 0 m drilled; 100% recovery
+	167-1021 * LATITUDE: 39.087433 * LONGITUDE: -127.783000 * DATE/TIME START: 1996-06-13T00:00:00 * DATE/TIME END: 1996-06-17T00:00:00 * ELEVATION: -4213.0 m * PENETRATION: 622.3 m * RECOVERY: 635.7 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg167 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 67 cores; 622.3 m cored; 0 m drilled; 102.2% recovery
+	175-1077B * LATITUDE: -5.179940 * LONGITUDE: 10.436360 * DATE/TIME START: 1997-08-30T11:30:00 * DATE/TIME END: 1997-08-31T04:55:00 * ELEVATION: -2381.4 m * PENETRATION: 205.1 m * RECOVERY: 211.45 m * LOCATION: Benguela Current, South Atlantic Ocean * CAMPAIGN: Leg175 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 22 cores; 205.1 m cored; 0 m drilled; 103.1 % recovery
+	A4/3_287 * LATITUDE: 81.676700 * LONGITUDE: 30.876700 * ELEVATION: -2671.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	A4/3_296 * LATITUDE: 81.791700 * LONGITUDE: 31.505000 * ELEVATION: -3004.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	A180-74 * LATITUDE: -0.050000 * LONGITUDE: -24.166667 * ELEVATION: -3329.0 m * RECOVERY: 4.8 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A210709-0131PG * LATITUDE START: -30.880000 * LONGITUDE START: 0.000000 * LATITUDE END: 0.000000 * LONGITUDE END: -38.048000 * ELEVATION START: 0.0 m * ELEVATION END: 0.0 m
+	ADS * LATITUDE: 39.752000 * LONGITUDE: -70.166600 * ELEVATION: -2850.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	AG94/08 * LATITUDE: 81.771500 * LONGITUDE: 67.457000 * ELEVATION: -617.0 m * LOCATION: St. Anna Trough, Kara Sea * CAMPAIGN: AG-1994 * BASIS: Akademik Golitsyn * METHOD/DEVICE: Gravity corer (GC)
+	AG94/60 * LATITUDE: 76.994800 * LONGITUDE: 70.062800 * ELEVATION: -572.0 m * LOCATION: St. Anna Trough, Kara Sea * CAMPAIGN: AG-1994 * BASIS: Akademik Golitsyn * METHOD/DEVICE: Gravity corer (GC)
+	AG94/64 * LATITUDE: 77.733500 * LONGITUDE: 67.903000 * ELEVATION: -484.0 m * LOCATION: St. Anna Trough, Kara Sea * CAMPAIGN: AG-1994 * BASIS: Akademik Golitsyn * METHOD/DEVICE: Gravity corer (GC)
+	BC713 * LATITUDE: 34.950000 * LONGITUDE: -68.280000 * ELEVATION: -5120.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	BIOTRANS * LATITUDE: 47.000000 * LONGITUDE: -19.000000 * ELEVATION: -4560.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	BNTH-3-CBC * LATITUDE: 1.055000 * LONGITUDE: -138.931700 * LOCATION: North Pacific Ocean * CAMPAIGN: MANOP * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	BNTH-3-SBC * LATITUDE: 10.998300 * LONGITUDE: -140.066700 * LOCATION: North Pacific Ocean * CAMPAIGN: MANOP * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	BT4 * LATITUDE: -4.000000 * LONGITUDE: 10.000000 * ELEVATION: -1000.0 m * LOCATION: South Atlantic Ocean * METHOD/DEVICE: Piston corer (PC)
+	Cap_Verde_AP * LATITUDE: 6.000000 * LONGITUDE: -19.000000 * ELEVATION: -4264.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	CD92A_N1500 * LATITUDE: 56.740000 * LONGITUDE: -9.420000 * DATE/TIME: 1995-04-07T00:00:00 * ELEVATION: -1545.0 m * CAMPAIGN: CD92A * BASIS: Charles Darwin * METHOD/DEVICE: MultiCorer (MUC)
+	CD92A_N2000 * LATITUDE: 57.000000 * LONGITUDE: -10.000000 * DATE/TIME: 1995-04-10T00:00:00 * ELEVATION: -2055.0 m * CAMPAIGN: CD92A * BASIS: Charles Darwin * METHOD/DEVICE: MultiCorer (MUC)
+	CD92A_R1000 * LATITUDE: 56.500000 * LONGITUDE: -9.300000 * DATE/TIME: 1995-04-09T00:00:00 * ELEVATION: -1010.0 m * CAMPAIGN: CD92A * BASIS: Charles Darwin * METHOD/DEVICE: MultiCorer (MUC)
+	CD92A_S700 * LATITUDE: 56.470000 * LONGITUDE: -9.160000 * DATE/TIME: 1995-04-10T00:00:00 * ELEVATION: -680.0 m * CAMPAIGN: CD92A * BASIS: Charles Darwin * METHOD/DEVICE: MultiCorer (MUC)
+	CH73-013 * ELEVATION START: -2209.0 m * ELEVATION END: 0.0 m * CAMPAIGN: CH7X * BASIS: Jean Charcot * METHOD/DEVICE: Piston corer (PC) * COMMENT: Position not given
+	CH75-03 * LATITUDE: 10.000000 * LONGITUDE: -57.000000 * ELEVATION: -3410.0 m * LOCATION: Atlantic Ocean * CAMPAIGN: CH7X * BASIS: Jean Charcot * METHOD/DEVICE: Piston corer (PC)
+	CH75-04 * LATITUDE: 10.000000 * LONGITUDE: -56.000000 * ELEVATION: -3820.0 m * LOCATION: Atlantic Ocean * CAMPAIGN: CH7X * BASIS: Jean Charcot * METHOD/DEVICE: Piston corer (PC)
+	CH182-36 * LATITUDE: 26.200000 * LONGITUDE: -77.600000 * ELEVATION: -650.0 m * LOCATION: North Atlantic Ocean * METHOD/DEVICE: Piston corer (PC)
+	DOS1 * LATITUDE: 39.753000 * LONGITUDE: -70.666000 * ELEVATION: -1840.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	DOS2 * LATITUDE: 31.300000 * LONGITUDE: -69.550000 * ELEVATION: -3630.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	EN066-21PG (0021PG) * LATITUDE: 4.233000 * LONGITUDE: -20.625000 * DATE/TIME: 1981-05-27T00:00:00 * ELEVATION: -3792.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-24PG * LATITUDE: 3.847000 * LONGITUDE: -20.367000 * DATE/TIME: 1981-05-28T00:00:00 * ELEVATION: -4504.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-26PG (0026PG) * LATITUDE: 3.085000 * LONGITUDE: -20.015000 * DATE/TIME: 1981-05-28T00:00:00 * ELEVATION: -4745.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-29PG (0029PG) * LATITUDE: 2.460000 * LONGITUDE: -19.762000 * DATE/TIME: 1981-05-29T00:00:00 * ELEVATION: -5105.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-32PG (0032PG) * LATITUDE: 2.472000 * LONGITUDE: -19.733000 * DATE/TIME: 1981-05-29T00:00:00 * ELEVATION: -4998.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-34PG * LATITUDE: 2.953000 * LONGITUDE: -19.833000 * DATE/TIME: 1981-05-30T00:00:00 * ELEVATION: -4713.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-36PG (0036PG) * LATITUDE: 4.305000 * LONGITUDE: -20.212000 * DATE/TIME: 1981-05-30T00:00:00 * ELEVATION: -4095.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-38PG (0038PG) * LATITUDE: 4.918000 * LONGITUDE: -20.498000 * DATE/TIME: 1981-05-31T00:00:00 * ELEVATION: -2937.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-39GGC * LATITUDE: 5.072000 * LONGITUDE: -20.867000 * DATE/TIME: 1981-05-31T00:00:00 * ELEVATION: -2818.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-44PG (0044PG) * LATITUDE: 5.263000 * LONGITUDE: -21.712000 * DATE/TIME: 1981-06-01T00:00:00 * ELEVATION: -3423.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-45PG * LATITUDE: 5.302000 * LONGITUDE: -21.927000 * DATE/TIME: 1981-06-01T00:00:00 * ELEVATION: -3656.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-47PG * LATITUDE: 5.313000 * LONGITUDE: -22.197000 * DATE/TIME: 1981-06-01T00:00:00 * ELEVATION: -3951.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	EN066-51PG * LATITUDE: 5.418000 * LONGITUDE: -22.693000 * DATE/TIME: 1981-06-01T00:00:00 * ELEVATION: -4262.0 m * CAMPAIGN: EN06601 * BASIS: Endeavor * METHOD/DEVICE: Gravity corer (GC)
+	ERDC-077BX * LATITUDE: 4.850000 * LONGITUDE: 156.058000 * DATE/TIME: 1975-04-10T00:00:00 * ELEVATION: -3585.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-079BX * LATITUDE: 2.785000 * LONGITUDE: 156.230000 * DATE/TIME: 1975-04-11T00:00:00 * ELEVATION: -2766.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-083BX * LATITUDE: 1.402000 * LONGITUDE: 157.310000 * DATE/TIME: 1975-04-12T00:00:00 * ELEVATION: -2373.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-092BX * LATITUDE: -2.225000 * LONGITUDE: 156.998000 * DATE/TIME: 1975-04-19T00:00:00 * ELEVATION: -1598.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-108BX * LATITUDE: -1.747000 * LONGITUDE: 160.800000 * DATE/TIME: 1975-04-23T00:00:00 * ELEVATION: -3383.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-112BX * LATITUDE: -1.625000 * LONGITUDE: 159.235000 * DATE/TIME: 1975-04-24T00:00:00 * ELEVATION: -2168.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-120BX * LATITUDE: -0.017000 * LONGITUDE: 158.693000 * DATE/TIME: 1975-04-25T00:00:00 * ELEVATION: -2247.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-123BX * LATITUDE: -0.022000 * LONGITUDE: 160.415000 * DATE/TIME: 1975-04-26T00:00:00 * ELEVATION: -2946.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-125BX * LATITUDE: -0.003000 * LONGITUDE: 160.998000 * DATE/TIME: 1975-04-27T00:00:00 * ELEVATION: -3368.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-128BX * LATITUDE: -0.005000 * LONGITUDE: 161.427000 * DATE/TIME: 1975-04-28T00:00:00 * ELEVATION: -3732.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-129BX * LATITUDE: -0.007000 * LONGITUDE: 161.975000 * DATE/TIME: 1975-04-28T00:00:00 * ELEVATION: -4169.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-131BX * LATITUDE: -0.027000 * LONGITUDE: 162.702000 * DATE/TIME: 1975-04-29T00:00:00 * ELEVATION: -4441.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-135BX * LATITUDE: 0.875000 * LONGITUDE: 160.993000 * DATE/TIME: 1975-04-30T00:00:00 * ELEVATION: -3509.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-136BX * LATITUDE: 1.100000 * LONGITUDE: 161.605000 * DATE/TIME: 1975-05-01T00:00:00 * ELEVATION: -3848.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-139BX * LATITUDE: 1.362000 * LONGITUDE: 162.393000 * DATE/TIME: 1975-05-01T00:00:00 * ELEVATION: -4118.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	ERDC-141BX * LATITUDE: 2.362000 * LONGITUDE: 163.707000 * DATE/TIME: 1975-05-02T00:00:00 * ELEVATION: -4325.0 m * CAMPAIGN: ERDC * BASIS: Thomas Washington * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	EW9209-1JPC * LATITUDE: 5.906700 * LONGITUDE: -44.195000 * ELEVATION START: -4056.0 m * ELEVATION END: 0.0 m * RECOVERY: 6 m * METHOD/DEVICE: Piston corer (PC)
+	EW9504-17PC * LATITUDE: 42.230000 * LONGITUDE: -125.810000 * ELEVATION: -2671.0 m * METHOD/DEVICE: Piston corer (PC)
+	FA-527-3 * LATITUDE: 36.816700 * LONGITUDE: -33.250000 * ELEVATION: -2705.0 m
+	FL-124 * LATITUDE: 78.225000 * LONGITUDE: -174.702833 * ELEVATION: -1517.0 m * RECOVERY: 1.52 m * LOCATION: Amerasian Basin * CAMPAIGN: T-3 * BASIS: Sampling/drilling ice * METHOD/DEVICE: Gravity corer (GC)
+	GeoB1008-3 * LATITUDE: -6.582350 * LONGITUDE: 10.318650 * DATE/TIME: 1988-02-21T00:00:00 * ELEVATION: -3124.0 m * PENETRATION: 18 m * RECOVERY: 12.04 m * LOCATION: Angola Basin * CAMPAIGN: M6/6 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: cc: Ton, blaugrau, H2S
+	GeoB1028-5 * LATITUDE: -20.104000 * LONGITUDE: 9.185833 * DATE/TIME: 1988-03-02T00:00:00 * ELEVATION: -2209.0 m * PENETRATION: 12 m * RECOVERY: 10.79 m * LOCATION: Walvis Ridge, Southeast Atlantic Ocean * CAMPAIGN: M6/6 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: Karb.-schl., sandig, For.
+	GeoB1113-4 * LATITUDE: -5.745000 * LONGITUDE: -11.036660 * DATE/TIME: 1989-03-02T00:00:00 * ELEVATION: -2374.0 m * RECOVERY: 10.7 m * LOCATION: Equatorial Atlantic * CAMPAIGN: M9/4 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: offset to GeoB1113-5 = 12 cm
+	GeoB1117-2 * LATITUDE: -3.815000 * LONGITUDE: -14.896660 * DATE/TIME: 1989-03-05T00:00:00 * ELEVATION: -3984.0 m * PENETRATION: 16 m * RECOVERY: 15.3 m * LOCATION: Brazil Basin * CAMPAIGN: M9/4 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: cc: Karbonatschlamm, Foram.
+	GeoB1118-3 * LATITUDE: -3.560000 * LONGITUDE: -16.428330 * DATE/TIME: 1989-03-06T00:00:00 * ELEVATION: -4671.0 m * RECOVERY: 12.2 m * LOCATION: Brazil Basin * CAMPAIGN: M9/4 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: cc: Karbonatschlamm
+	GeoB1209-2 * LATITUDE: -24.508333 * LONGITUDE: 7.293333 * DATE/TIME: 1990-03-20T00:00:00 * ELEVATION: -3357.0 m * RECOVERY: 10.05 m * LOCATION: Cape Basin * CAMPAIGN: M12/1 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GeoB1401-4 * LATITUDE: -6.926167 * LONGITUDE: 9.005667 * DATE/TIME: 1991-03-29T00:00:00 * ELEVATION: -3952.0 m * RECOVERY: 15.75 m * LOCATION: Congo Fan * CAMPAIGN: M16/1 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GeoB1408-2 * LATITUDE: -12.818333 * LONGITUDE: -6.181667 * DATE/TIME: 1991-04-14T00:00:00 * ELEVATION: -1847.0 m * RECOVERY: 4.79 m * LOCATION: Cardno Seamount * CAMPAIGN: M16/1 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC ausgespült
+	GeoB1515-1 * LATITUDE: 4.238333 * LONGITUDE: -43.666667 * DATE/TIME: 1991-05-15T00:00:00 * ELEVATION: -3129.0 m * RECOVERY: 6.58 m * LOCATION: Amazon Fan * CAMPAIGN: M16/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GeoB1523-1 * LATITUDE: 3.831667 * LONGITUDE: -41.621667 * DATE/TIME: 1991-05-17T00:00:00 * ELEVATION: -3292.0 m * RECOVERY: 6.65 m * LOCATION: Amazon Fan * CAMPAIGN: M16/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GeoB1706-2 * LATITUDE: -19.561667 * LONGITUDE: 11.175000 * DATE/TIME: 1992-01-08T00:00:00 * ELEVATION: -980.0 m * RECOVERY: 11.2 m * LOCATION: Walvis Ridge * CAMPAIGN: M20/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: Tonschlamm, olivgrün, Forams, H2S
+	GeoB1707-1 * LATITUDE: -19.690000 * LONGITUDE: 10.656667 * DATE/TIME: 1992-01-08T00:00:00 * ELEVATION: -1232.0 m * RECOVERY: 11.26 m * LOCATION: Walvis Ridge * CAMPAIGN: M20/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: Tonschlamm, olivgrün, Forams, H2S
+	GeoB1711-4 (GeoB1711) * LATITUDE: -23.315000 * LONGITUDE: 12.376667 * DATE/TIME: 1992-01-11T00:00:00 * ELEVATION: -1967.0 m * RECOVERY: 10.66 m * LOCATION: Namibia continental slope * CAMPAIGN: M20/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: Tonschl., olive, H2S, Foram.
+	GeoB1719-7 * LATITUDE: -28.926667 * LONGITUDE: 14.178333 * DATE/TIME: 1992-01-16T00:00:00 * ELEVATION: -1010.0 m * RECOVERY: 10.67 m * LOCATION: Namibia continental slope * CAMPAIGN: M20/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: Tonschl., oliv, wenig Foram.
+	GeoB1720-2 * LATITUDE: -28.995000 * LONGITUDE: 13.835000 * DATE/TIME: 1992-01-16T00:00:00 * ELEVATION: -1997.0 m * RECOVERY: 8.85 m * LOCATION: Namibia continental slope * CAMPAIGN: M20/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: Karbonatschlamm, weißgrün, Forams
+	GeoB1721-7 * LATITUDE: -29.168333 * LONGITUDE: 13.081667 * DATE/TIME: 1992-01-17T00:00:00 * ELEVATION: -3044.0 m * RECOVERY: 9.98 m * LOCATION: Namibia continental slope * CAMPAIGN: M20/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: Karbonatschl., grünweiß, Forams
+	GeoB1722-1 * LATITUDE: -29.450000 * LONGITUDE: 11.750000 * DATE/TIME: 1992-01-18T00:00:00 * ELEVATION: -3973.0 m * RECOVERY: 10.32 m * LOCATION: Namibia continental slope * CAMPAIGN: M20/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: Karbo.Schl., beige, Foram.
+	GeoB2202-4 * LATITUDE: -8.198333 * LONGITUDE: -34.265000 * DATE/TIME: 1993-03-21T00:00:00 * ELEVATION: -1156.0 m * RECOVERY: 0.25 m * LOCATION: Brazil Basin * CAMPAIGN: M23/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: weight in sediment
+	GeoB2810-2 * LATITUDE: -35.980000 * LONGITUDE: -51.978333 * DATE/TIME: 1994-07-20T00:00:00 * ELEVATION: -2909.0 m * RECOVERY: 0.37 m * LOCATION: Uruguay continental margin * CAMPAIGN: M29/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: MultiCorer (MUC) * COMMENT: core recovery 10 / 10
+	GeoB2811-1 * LATITUDE: -35.753333 * LONGITUDE: -52.270000 * DATE/TIME: 1994-07-20T00:00:00 * ELEVATION: -1789.0 m * RECOVERY: 0.35 m * LOCATION: Uruguay continental margin * CAMPAIGN: M29/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: MultiCorer (MUC) * COMMENT: core recovery 10 / 10
+	GeoB2812-3 * LATITUDE: -35.601667 * LONGITUDE: -52.386667 * DATE/TIME: 1994-07-20T00:00:00 * ELEVATION: -1041.0 m * RECOVERY: 0.4 m * LOCATION: Uruguay continental margin * CAMPAIGN: M29/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: MultiCorer (MUC) * COMMENT: core recovery 10 / 10
+	GeoB3302-1 (SO101/3_2-1) * LATITUDE: -33.218333 * LONGITUDE: -72.090000 * DATE/TIME: 1995-04-26T00:00:00 * ELEVATION: -1498.0 m * RECOVERY: 4.12 m * LOCATION: South-East Pacific * CAMPAIGN: SO101 (CONDOR-Ia) * BASIS: Sonne (URI: https://en.wikipedia.org/wiki/RV_Sonne) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GeoB3606-1 * LATITUDE: -25.466667 * LONGITUDE: 13.083333 * DATE/TIME: 1996-01-15T00:00:00 * ELEVATION: -1785.0 m * RECOVERY: 10.74 m * LOCATION: Northern Cape Basin * CAMPAIGN: M34/1 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: CC: olive green mud. Forams. Pellets
+	GeoB3718-10 * LATITUDE: -24.895000 * LONGITUDE: 13.161667 * DATE/TIME: 1996-02-11T00:00:00 * ELEVATION: -1350.0 m * RECOVERY: 13.74 m * LOCATION: Northern Cape Basin * CAMPAIGN: M34/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: FGB
+	GeoB3720-3 * LATITUDE: -25.068333 * LONGITUDE: 12.666667 * DATE/TIME: 1996-02-13T00:00:00 * ELEVATION: -2517.0 m * RECOVERY: 13.61 m * LOCATION: Northern Cape Basin * CAMPAIGN: M34/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: FGB
+	GeoB3722-2 * LATITUDE: -25.250000 * LONGITUDE: 12.021667 * DATE/TIME: 1996-02-14T00:00:00 * ELEVATION: -3506.0 m * RECOVERY: 12.96 m * LOCATION: Northern Cape Basin * CAMPAIGN: M34/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: FGB
+	GIK10127-2 * LATITUDE: 13.695000 * LONGITUDE: -151.655000 * DATE/TIME: 1973-07-06T00:00:00 * ELEVATION: -5686.0 m * RECOVERY: 0.45 m * LOCATION: Pacific * CAMPAIGN: VA-05/4 * BASIS: Valdivia (1961) (URI: https://de.wikipedia.org/wiki/Valdivia_(Schiff,_1961)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK10132-1 * LATITUDE: 6.220000 * LONGITUDE: -148.955000 * DATE/TIME: 1973-07-13T00:00:00 * ELEVATION: -5004.0 m * RECOVERY: 4.84 m * LOCATION: Pacific * CAMPAIGN: VA-05/4 * BASIS: Valdivia (1961) (URI: https://de.wikipedia.org/wiki/Valdivia_(Schiff,_1961)) * METHOD/DEVICE: Kasten corer 15 cm (KAL15)
+	GIK10140-1 * LATITUDE: 9.250000 * LONGITUDE: -148.741667 * DATE/TIME: 1974-03-23T00:00:00 * ELEVATION: -5144.0 m * RECOVERY: 0.4 m * LOCATION: Pacific * CAMPAIGN: VA-08/1 * BASIS: Valdivia (1961) (URI: https://de.wikipedia.org/wiki/Valdivia_(Schiff,_1961)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK10141-1 * LATITUDE: 9.108333 * LONGITUDE: -148.778333 * DATE/TIME: 1974-03-25T00:00:00 * ELEVATION: -5189.0 m * RECOVERY: 0.38 m * LOCATION: Pacific * CAMPAIGN: VA-08/1 * BASIS: Valdivia (1961) (URI: https://de.wikipedia.org/wiki/Valdivia_(Schiff,_1961)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK10145-1 * LATITUDE: 3.991667 * LONGITUDE: -144.821667 * DATE/TIME: 1974-03-30T00:00:00 * ELEVATION: -4599.0 m * RECOVERY: 0.32 m * LOCATION: Pacific * CAMPAIGN: VA-08/1 * BASIS: Valdivia (1961) (URI: https://de.wikipedia.org/wiki/Valdivia_(Schiff,_1961)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK10147-1 * LATITUDE: 3.836667 * LONGITUDE: -145.028333 * DATE/TIME: 1974-03-31T00:00:00 * ELEVATION: -4609.0 m * RECOVERY: 0.32 m * LOCATION: Pacific * CAMPAIGN: VA-08/1 * BASIS: Valdivia (1961) (URI: https://de.wikipedia.org/wiki/Valdivia_(Schiff,_1961)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK10175-1 * LATITUDE: 9.316700 * LONGITUDE: -146.016700 * ELEVATION: -5164.0 m * CAMPAIGN: VA-08/1 * BASIS: Valdivia (1961) (URI: https://de.wikipedia.org/wiki/Valdivia_(Schiff,_1961)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12310-3 * LATITUDE: 23.498333 * LONGITUDE: -18.716667 * DATE/TIME: 1971-11-02T00:00:00 * ELEVATION: -3076.0 m * RECOVERY: 0.4 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12327-4 * LATITUDE: 23.131667 * LONGITUDE: -17.735000 * DATE/TIME: 1971-11-06T00:00:00 * ELEVATION: -2037.0 m * RECOVERY: 0.4 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12328-4 * LATITUDE: 21.145000 * LONGITUDE: -18.573333 * DATE/TIME: 1971-11-08T00:00:00 * ELEVATION: -2798.0 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12329-4 * LATITUDE: 19.371700 * LONGITUDE: -19.930000 * DATE/TIME: 1971-11-09T00:00:00 * ELEVATION: -3315.0 m * RECOVERY: 0.3 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12336-1 * LATITUDE: 16.238333 * LONGITUDE: -20.425000 * DATE/TIME: 1971-11-13T00:00:00 * ELEVATION: -3645.0 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12337-4 * LATITUDE: 15.953333 * LONGITUDE: -18.133333 * DATE/TIME: 1971-11-14T00:00:00 * ELEVATION: -3094.0 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12344-3 * LATITUDE: 15.443333 * LONGITUDE: -17.306667 * DATE/TIME: 1971-01-01T00:00:00 * ELEVATION: -711.0 m * LOCATION: Atlantic Ocean * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12345-4 * LATITUDE: 15.480000 * LONGITUDE: -17.360000 * DATE/TIME: 1971-11-17T00:00:00 * ELEVATION: -966.0 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12347-1 * LATITUDE: 15.825000 * LONGITUDE: -17.861667 * DATE/TIME: 1971-11-17T00:00:00 * ELEVATION: -2710.0 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Box corer (Reineck) (BCR) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK12392-1 (M12392-1) * LATITUDE: 25.171667 * LONGITUDE: -16.845000 * DATE/TIME: 1971-12-03T00:00:00 * ELEVATION: -2575.0 m * RECOVERY: 9.5 m * LOCATION: East Atlantic * CAMPAIGN: M25 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Kasten corer (KAL)
+	GIK13519-1 * LATITUDE: 5.670000 * LONGITUDE: -19.851667 * DATE/TIME: 1979-03-01T00:00:00 * ELEVATION: -2862.0 m * RECOVERY: 10.7 m * LOCATION: Atlantic Ocean * CAMPAIGN: M51 (FGGE-Equator 79 - First GARP Global Experiment) * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GIK13521-1 * LATITUDE: 3.020000 * LONGITUDE: -22.031660 * DATE/TIME: 1975-01-01T00:00:00 * ELEVATION START: -4504.0 m * ELEVATION END: 0.0 m * RECOVERY: 9.3 m * LOCATION: Atlantic Ocean * CAMPAIGN: M39 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GIK15612-2 * LATITUDE: 44.360000 * LONGITUDE: -26.543333 * DATE/TIME: 1981-08-20T00:00:00 * ELEVATION: -3050.0 m * PENETRATION: 13 m * RECOVERY: 4.93 m * LOCATION: North Atlantic Ocean * CAMPAIGN: M57 * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Piston corer (Kiel type) (KOL)
+	GIK16408-2 * LATITUDE: 9.013330 * LONGITUDE: -21.456660 * DATE/TIME: 1983-07-21T00:00:00 * ELEVATION START: -4239.0 m * ELEVATION END: 0.0 m * LOCATION: Atlantic Ocean * CAMPAIGN: M65 (GEOTROPEX 83, NOAMP I) * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK16415-1 * LATITUDE: 9.566667 * LONGITUDE: -19.106667 * DATE/TIME: 1983-07-25T00:00:00 * ELEVATION START: -3841.0 m * ELEVATION END: 0.0 m * RECOVERY: 0.55 m * LOCATION: Atlantic Ocean * CAMPAIGN: M65 (GEOTROPEX 83, NOAMP I) * BASIS: Meteor (1964) (URI: https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK16453-2 * LATITUDE: 4.733333 * LONGITUDE: -20.941667 * DATE/TIME: 1985-10-20T00:00:00 * ELEVATION START: -2675.0 m * ELEVATION END: 0.0 m * PENETRATION: 0.31 m * LOCATION: Equatorial Atlantic * CAMPAIGN: ANT-IV/1c (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK16455-1 * LATITUDE: 5.270000 * LONGITUDE: -22.865000 * DATE/TIME: 1985-10-20T00:00:00 * ELEVATION START: -4160.0 m * ELEVATION END: 0.0 m * PENETRATION: 10.5 m * LOCATION: Equatorial Atlantic * CAMPAIGN: ANT-IV/1c (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK16457-1 * LATITUDE: 5.391667 * LONGITUDE: -21.720000 * DATE/TIME: 1985-10-22T00:00:00 * ELEVATION: -3291.0 m * PENETRATION: 0.38 m * LOCATION: Equatorial Atlantic * CAMPAIGN: ANT-IV/1c (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK16458-2 * LATITUDE: 5.335000 * LONGITUDE: -22.055000 * DATE/TIME: 1985-10-22T00:00:00 * ELEVATION: -3518.0 m * PENETRATION: 0.37 m * LOCATION: Equatorial Atlantic * CAMPAIGN: ANT-IV/1c (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK16459-1 * LATITUDE: 7.276667 * LONGITUDE: -26.186667 * DATE/TIME: 1985-10-25T00:00:00 * ELEVATION: -4835.0 m * PENETRATION: 16 m * RECOVERY: 13.3 m * LOCATION: Equatorial Atlantic * CAMPAIGN: ANT-IV/1c (PS08) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GIK16771-2 * LATITUDE: 0.816667 * LONGITUDE: -15.510000 * DATE/TIME: 1988-01-20T00:00:00 * ELEVATION: -2764.0 m * RECOVERY: 5.63 m * LOCATION: eastern Romanche Fracture Zone * CAMPAIGN: M6/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GIK16772-1 * LATITUDE: -1.340000 * LONGITUDE: -11.973333 * DATE/TIME: 1988-01-21T00:00:00 * ELEVATION: -3911.0 m * RECOVERY: 0.33 m * LOCATION: eastern Romanche Fracture Zone * CAMPAIGN: M6/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK16773-1 * LATITUDE: -0.971667 * LONGITUDE: -9.443333 * DATE/TIME: 1988-01-22T00:00:00 * ELEVATION: -4662.0 m * RECOVERY: 15.53 m * LOCATION: Sierra Leone Basin/Guinea Basin * CAMPAIGN: M6/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Piston corer (Kiel type) (KOL)
+	GIK16856-2 * LATITUDE: 4.805000 * LONGITUDE: 3.401667 * DATE/TIME: 1988-02-07T00:00:00 * ELEVATION: -2861.0 m * RECOVERY: 17 m * LOCATION: off Nigeria * CAMPAIGN: M6/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Piston corer (Kiel type) (KOL)
+	GIK16867-1 * LATITUDE: -2.203333 * LONGITUDE: 5.100167 * DATE/TIME: 1988-02-10T00:00:00 * ELEVATION: -3891.0 m * RECOVERY: 0.25 m * LOCATION: off Gabun * CAMPAIGN: M6/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK17728-1 * LATITUDE: 76.520000 * LONGITUDE: 3.958333 * DATE/TIME: 1990-08-09T00:00:00 * ELEVATION: -2473.0 m * PENETRATION: 0.34 m * RECOVERY: 0.31 m * LOCATION: Norwegian Sea * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23062-1 * LATITUDE: 68.728333 * LONGITUDE: 0.168330 * DATE/TIME: 1986-07-08T00:00:00 * ELEVATION: -2244.0 m * RECOVERY: 1.7 m * LOCATION: Norwegian Sea * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Kasten corer (KAL)
+	GIK23065-2 * LATITUDE: 68.495000 * LONGITUDE: 0.831660 * DATE/TIME: 1986-07-09T00:00:00 * ELEVATION: -2804.0 m * LOCATION: Norwegian Sea * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23068-3 * LATITUDE: 67.833333 * LONGITUDE: 1.505000 * DATE/TIME: 1986-07-11T00:00:00 * ELEVATION: -2230.0 m * PENETRATION: 8.5 m * RECOVERY: 4.6 m * LOCATION: Norwegian Sea * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Kasten corer (KAL)
+	GIK23071-2 * LATITUDE: 67.085000 * LONGITUDE: 2.906660 * DATE/TIME: 1986-07-12T00:00:00 * ELEVATION: -1306.0 m * LOCATION: Norwegian Sea * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23256-1 * LATITUDE: 73.171667 * LONGITUDE: 10.943333 * DATE/TIME: 1988-07-10T00:00:00 * ELEVATION: -2061.0 m * PENETRATION: 12.75 m * RECOVERY: 9.6 m * LOCATION: Arctic Ocean * CAMPAIGN: M7/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Piston corer (Kiel type) (KOL)
+	GIK23259-2 * LATITUDE: 72.030000 * LONGITUDE: 9.265000 * DATE/TIME: 1988-07-21T00:00:00 * ELEVATION: -2518.0 m * PENETRATION: 14.75 m * RECOVERY: 7.51 m * LOCATION: Arctic Ocean * CAMPAIGN: M7/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Piston corer (Kiel type) (KOL)
+	GIK23342-3 * LATITUDE: 71.631667 * LONGITUDE: -8.413333 * DATE/TIME: 1988-09-10T00:00:00 * ELEVATION: -1907.0 m * LOCATION: Arctic Ocean * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23352-2 * LATITUDE: 70.008333 * LONGITUDE: -12.425000 * DATE/TIME: 1988-09-16T00:00:00 * ELEVATION: -1773.0 m * LOCATION: Arctic Ocean * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23400-3 * LATITUDE: 72.351667 * LONGITUDE: -7.803333 * DATE/TIME: 1991-08-01T00:00:00 * ELEVATION: -2628.0 m * RECOVERY: 0.48 m * LOCATION: Norwegian-Greenland Sea * CAMPAIGN: M17/1 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23411-5 * LATITUDE: 65.798333 * LONGITUDE: 3.510000 * DATE/TIME: 1991-08-17T00:00:00 * ELEVATION: -2908.0 m * PENETRATION: 0.37 m * RECOVERY: 0.38 m * LOCATION: Norwegian Sea * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23414-6 (M23414) * LATITUDE: 53.536667 * LONGITUDE: -20.290000 * DATE/TIME: 1991-08-22T00:00:00 * ELEVATION: -2201.0 m * PENETRATION: 0.34 m * RECOVERY: 0.32 m * LOCATION: Norwegian Sea * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	GIK23414-7 (M23414) * LATITUDE: 53.538333 * LONGITUDE: -20.288333 * DATE/TIME: 1991-08-22T00:00:00 * ELEVATION: -2201.0 m * PENETRATION: 0.19 m * RECOVERY: 13.25 m * LOCATION: Norwegian Sea * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Gravity corer (Kiel type) (SL)
+	GIK23414-9 (M23414) * LATITUDE: 53.536660 * LONGITUDE: -20.288330 * DATE/TIME: 1991-08-22T00:00:00 * ELEVATION: -2196.0 m * PENETRATION: 10.5 m * RECOVERY: 9.08 m * LOCATION: Northeast Atlantic * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Kasten corer (KAL)
+	GIK23424-3 * LATITUDE: 70.035667 * LONGITUDE: -0.065833 * DATE/TIME: 1992-06-10T00:00:00 * ELEVATION: -3291.0 m * PENETRATION: 0.65 m * RECOVERY: 0.65 m * LOCATION: Norwegian-Greenland Sea * CAMPAIGN: M21/4 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Goban_Spur * LATITUDE: 49.000000 * LONGITUDE: -12.000000 * ELEVATION: -1200.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	HU91-045-090 * LATITUDE: 50.389800 * LONGITUDE: -45.260000 * ELEVATION: -3448.0 m * METHOD/DEVICE: Piston corer (PC) * COMMENT: De Vernal, A. et al, Geology 20,1992,pp527-530
+	INMD-097BX * LATITUDE: 16.653000 * LONGITUDE: -46.127000 * DATE/TIME: 1978-10-04T00:00:00 * ELEVATION: -3619.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	INMD-101BX * LATITUDE: 6.947000 * LONGITUDE: -26.445000 * DATE/TIME: 1978-10-10T00:00:00 * ELEVATION: -4093.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	INMD-104BX * LATITUDE: 4.245000 * LONGITUDE: -21.923000 * DATE/TIME: 1978-10-12T00:00:00 * ELEVATION: -3279.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	INMD-109BX * LATITUDE: -5.465000 * LONGITUDE: -15.958000 * DATE/TIME: 1978-10-16T00:00:00 * ELEVATION: -3895.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	INMD-110BX * LATITUDE: -10.038000 * LONGITUDE: -13.390000 * DATE/TIME: 1978-10-18T00:00:00 * ELEVATION: -1959.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	INMD-111BX * LATITUDE: -12.642000 * LONGITUDE: -13.847000 * DATE/TIME: 1978-10-18T00:00:00 * ELEVATION: -3069.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	INMD-113BX * LATITUDE: -15.257000 * LONGITUDE: -14.960000 * DATE/TIME: 1978-10-19T00:00:00 * ELEVATION: -3471.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	INMD-115BX * LATITUDE: -17.638000 * LONGITUDE: -16.212000 * DATE/TIME: 1978-10-20T00:00:00 * ELEVATION: -3427.0 m * CAMPAIGN: INMD * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Island_Becken * LATITUDE: 59.000000 * LONGITUDE: -21.000000 * ELEVATION: -2900.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_D * LATITUDE: 50.220000 * LONGITUDE: -42.180000 * ELEVATION: -4204.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_E * LATITUDE: 51.730000 * LONGITUDE: -42.930000 * ELEVATION: -4123.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_F * LATITUDE: 52.900000 * LONGITUDE: -41.020000 * ELEVATION: -3813.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_G * LATITUDE: 53.680000 * LONGITUDE: -39.980000 * ELEVATION: -3294.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_H * LATITUDE: 52.680000 * LONGITUDE: -37.750000 * ELEVATION: -3694.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_I * LATITUDE: 52.720000 * LONGITUDE: -35.500000 * ELEVATION: -3732.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_J * LATITUDE: 52.530000 * LONGITUDE: -32.370000 * ELEVATION: -3657.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_K * LATITUDE: 50.250000 * LONGITUDE: -32.680000 * ELEVATION: -3899.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_L * LATITUDE: 47.770000 * LONGITUDE: -35.800000 * ELEVATION: -4326.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K51_M * LATITUDE: 45.270000 * LONGITUDE: -35.080000 * ELEVATION: -4190.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K90_I(2) * LATITUDE: 41.514000 * LONGITUDE: -63.386000 * ELEVATION: -5100.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	K708-007 * LATITUDE: 53.933300 * LONGITUDE: -24.083300 * ELEVATION: -3502.0 m * METHOD/DEVICE: Piston corer (PC)
+	KN11002-0043 * ELEVATION START: 0.0 m * ELEVATION END: 0.0 m * METHOD/DEVICE: Piston corer (PC) * COMMENT: reconstructed
+	KNR110-50 (0050PG) * LATITUDE: 4.865000 * LONGITUDE: -43.205000 * DATE/TIME: 1984-11-04T00:00:00 * ELEVATION: -3995.0 m * CAMPAIGN: KN11002 * BASIS: Knorr * METHOD/DEVICE: Gravity corer (GC)
+	KNR110-55 (0055PG) * LATITUDE: 4.948000 * LONGITUDE: -42.892000 * DATE/TIME: 1984-11-05T00:00:00 * ELEVATION: -4556.0 m * CAMPAIGN: KN11002 * BASIS: Knorr * METHOD/DEVICE: Gravity corer (GC)
+	KNR110-58 (0058PG) * LATITUDE: 4.792000 * LONGITUDE: -43.038000 * DATE/TIME: 1984-11-05T00:00:00 * ELEVATION: -4341.0 m * CAMPAIGN: KN11002 * BASIS: Knorr * METHOD/DEVICE: Gravity corer (GC)
+	KNR110-66 (0066PG) * LATITUDE: 4.563000 * LONGITUDE: -43.382000 * DATE/TIME: 1984-11-06T00:00:00 * ELEVATION: -3547.0 m * CAMPAIGN: KN11002 * BASIS: Knorr * METHOD/DEVICE: Gravity corer (GC)
+	KNR110-71 (0071PG) * LATITUDE: 4.363000 * LONGITUDE: -43.697000 * DATE/TIME: 1984-11-07T00:00:00 * ELEVATION: -3164.0 m * CAMPAIGN: KN11002 * BASIS: Knorr * METHOD/DEVICE: Gravity corer (GC)
+	KNR110-75 (0075PG) * LATITUDE: 4.342000 * LONGITUDE: -43.408000 * DATE/TIME: 1984-11-07T00:00:00 * ELEVATION: -3063.0 m * CAMPAIGN: KN11002 * BASIS: Knorr * METHOD/DEVICE: Gravity corer (GC)
+	KNR110-91 (0091PG) * LATITUDE: 4.760000 * LONGITUDE: -43.307000 * DATE/TIME: 1984-11-09T00:00:00 * ELEVATION: -3810.0 m * CAMPAIGN: KN11002 * BASIS: Knorr * METHOD/DEVICE: Gravity corer (GC)
+	LGC02 * LATITUDE: 35.338000 * LONGITUDE: -60.847000 * ELEVATION: -4595.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	LGC05 * LATITUDE: 34.830000 * LONGITUDE: -61.600000 * ELEVATION: -4621.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Lofoten * LATITUDE: 68.000000 * LONGITUDE: 0.000000 * ELEVATION: -3000.0 m
+	M2/1_66 * LATITUDE: 67.651700 * LONGITUDE: 5.800000 * ELEVATION: -1426.0 m * LOCATION: Voering Plateau/Lofoten Basin * CAMPAIGN: M2/1 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M2/1_91 * LATITUDE: 67.656700 * LONGITUDE: 5.790000 * ELEVATION: -1428.0 m * LOCATION: Voering Plateau/Lofoten Basin * CAMPAIGN: M2/1 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M2/2_103 * LATITUDE: 67.656700 * LONGITUDE: 5.791700 * ELEVATION: -1426.0 m * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M2/2_108 * LATITUDE: 70.305000 * LONGITUDE: 3.123300 * ELEVATION: -2281.0 m * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M2/2_111 * LATITUDE: 68.726700 * LONGITUDE: 0.161700 * ELEVATION: -2238.0 m * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M2/2_114 * LATITUDE: 68.500000 * LONGITUDE: 0.823300 * ELEVATION: -2797.0 m * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M2/2_117 * LATITUDE: 67.833300 * LONGITUDE: 1.495000 * ELEVATION: -2240.0 m * CAMPAIGN: M2/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_400 * LATITUDE: 71.438300 * LONGITUDE: 0.668300 * ELEVATION: -2867.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_402 * LATITUDE: 73.166700 * LONGITUDE: -0.811700 * ELEVATION: -2755.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_413 * LATITUDE: 72.038300 * LONGITUDE: -0.615000 * ELEVATION: -2697.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_415 * LATITUDE: 72.060000 * LONGITUDE: -0.221700 * ELEVATION: -3099.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_431 * LATITUDE: 72.376700 * LONGITUDE: 1.800000 * ELEVATION: -3309.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_434 * LATITUDE: 72.393300 * LONGITUDE: 1.513300 * ELEVATION: -3177.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_437 * LATITUDE: 72.621700 * LONGITUDE: -6.591700 * ELEVATION: -2574.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_439 * LATITUDE: 72.366700 * LONGITUDE: -10.595000 * ELEVATION: -2224.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_444 * LATITUDE: 70.011700 * LONGITUDE: 0.080000 * ELEVATION: -3295.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_448 * LATITUDE: 67.781700 * LONGITUDE: 6.008300 * ELEVATION: -1305.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_449 * LATITUDE: 67.661700 * LONGITUDE: 5.810000 * ELEVATION: -1437.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_450 * LATITUDE: 67.006700 * LONGITUDE: 7.758300 * ELEVATION: -981.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_452 * LATITUDE: 67.656700 * LONGITUDE: 5.791700 * ELEVATION: -1427.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/3_460 * LATITUDE: 67.655000 * LONGITUDE: 5.790000 * ELEVATION: -1423.0 m * CAMPAIGN: M7/3 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_549 (GIK23341-1) * LATITUDE: 70.956700 * LONGITUDE: -5.540000 * DATE/TIME: 1988-09-09T00:00:00 * ELEVATION: -1735.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_552 * LATITUDE: 71.625000 * LONGITUDE: -8.418300 * DATE/TIME: 1988-09-10T00:00:00 * ELEVATION: -1964.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_554 * LATITUDE: 72.211700 * LONGITUDE: -12.975000 * DATE/TIME: 1988-09-11T00:00:00 * ELEVATION: -2409.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_556 * LATITUDE: 71.735000 * LONGITUDE: -15.583300 * DATE/TIME: 1988-09-12T00:00:00 * ELEVATION: -1094.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_564 * LATITUDE: 70.438300 * LONGITUDE: -16.078300 * DATE/TIME: 1988-09-14T00:00:00 * ELEVATION: -1229.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_568 * LATITUDE: 70.961100 * LONGITUDE: -5.544400 * DATE/TIME: 1988-09-15T00:00:00 * ELEVATION: -1735.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_574 * LATITUDE: 70.568300 * LONGITUDE: -12.728300 * DATE/TIME: 1988-09-17T00:00:00 * ELEVATION: -1398.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_576 * LATITUDE: 70.335000 * LONGITUDE: -10.630000 * DATE/TIME: 1988-09-18T00:00:00 * ELEVATION: -1754.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M7/5_579 * LATITUDE: 70.956700 * LONGITUDE: -5.548300 * DATE/TIME: 1988-09-19T00:00:00 * ELEVATION: -1735.0 m * CAMPAIGN: M7/5 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_543 * LATITUDE: 74.995000 * LONGITUDE: 14.703300 * ELEVATION: -1334.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_547 * LATITUDE: 74.996700 * LONGITUDE: 14.000000 * ELEVATION: -1762.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_562 * LATITUDE: 75.000000 * LONGITUDE: 0.000000 * ELEVATION: -3370.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_576 * LATITUDE: 67.766700 * LONGITUDE: 5.970000 * ELEVATION: -1275.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_586 * LATITUDE: 67.780000 * LONGITUDE: 5.765000 * ELEVATION: -1321.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_593 * LATITUDE: 67.785000 * LONGITUDE: 5.963300 * ELEVATION: -1294.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_596 * LATITUDE: 67.778300 * LONGITUDE: 5.740000 * ELEVATION: -1323.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M13/2_598 * LATITUDE: 67.650000 * LONGITUDE: 5.791700 * ELEVATION: -1424.0 m * CAMPAIGN: M13/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M17/2_533 * LATITUDE: 54.831700 * LONGITUDE: -18.385000 * ELEVATION: -1052.0 m * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M17/2_538 * LATITUDE: 53.538300 * LONGITUDE: -20.288300 * ELEVATION: -2181.0 m * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M17/2_541 * LATITUDE: 53.328300 * LONGITUDE: -19.146700 * ELEVATION: -2475.0 m * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M17/2_548 * LATITUDE: 51.566700 * LONGITUDE: -20.013300 * ELEVATION: -3628.0 m * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M17/2_551 * LATITUDE: 52.500000 * LONGITUDE: -20.335000 * ELEVATION: -2842.0 m * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M17/2_554 * LATITUDE: 54.961700 * LONGITUDE: -19.755000 * ELEVATION: -1488.0 m * CAMPAIGN: M17/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M26/2_D2 * LATITUDE: 57.424600 * LONGITUDE: -28.225900 * ELEVATION: -2568.0 m * CAMPAIGN: M26/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M26/2_E2 * LATITUDE: 54.358200 * LONGITUDE: -25.888900 * ELEVATION: -3109.0 m * CAMPAIGN: M26/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	M26/2_L1 * LATITUDE: 33.331900 * LONGITUDE: -21.968300 * ELEVATION: -5309.0 m * CAMPAIGN: M26/2 * BASIS: Meteor (1986) (URI: https://en.wikipedia.org/wiki/RV_Meteor_(1986)) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	MD84-551 * LATITUDE: -55.008300 * LONGITUDE: 73.281700 * DATE/TIME: 1984-01-01T00:00:00 * ELEVATION: -2230.0 m * RECOVERY: 7.68 m * LOCATION: South Indian Ocean * CAMPAIGN: MD38 (APSARA2) * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD88-770 * LATITUDE: -46.022000 * LONGITUDE: 96.460667 * DATE/TIME: 1988-02-01T00:00:00 * ELEVATION: -3290.0 m * RECOVERY: 16.8 m * LOCATION: South Pacific Ocean * CAMPAIGN: APSARA4 * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD95-2011 (MD952011) * LATITUDE: 66.969660 * LONGITUDE: 7.639330 * DATE/TIME: 1995-06-08T00:00:00 * ELEVATION: -1048.0 m * RECOVERY: 17 m * LOCATION: Voring Plateau * CAMPAIGN: MD101__Campaign (IMAGES I) (URI: https://doi.org/10.17600/95200110) * BASIS: Marion Dufresne (1995) (URI: https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)) * METHOD/DEVICE: Calypso Corer (CALYPSO) * COMMENT: XII Sections, Site location wrong, slumps. Bent core; liner imploded in the middle of the core; 30 cm of sediment of the top recovered in a 1/2 liner
+	MD95-2012 (MD952012) * LATITUDE: 72.151000 * LONGITUDE: 11.434330 * DATE/TIME: 1995-06-09T00:00:00 * ELEVATION: -2094.0 m * RECOVERY: 20 m * LOCATION: Bear Island Fan * CAMPAIGN: MD101__Campaign (IMAGES I) (URI: https://doi.org/10.17600/95200110) * BASIS: Marion Dufresne (1995) (URI: https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)) * METHOD/DEVICE: Calypso Corer (CALYPSO) * COMMENT: XV Sections, trigger release jam, first touch without releasing; sent second messenger-> double touch. Bent core; broken liner; liner overlaped in section VI;between 1702-1976 cm, sediments extruded in the core and recovered in a liner
+	MD95-2039 (MD952039) * LATITUDE: 40.578500 * LONGITUDE: -10.348500 * DATE/TIME: 1995-07-07T00:00:00 * ELEVATION: -3381.0 m * RECOVERY: 36 m * LOCATION: Porto Seamount * CAMPAIGN: MD101__Campaign (IMAGES I) (URI: https://doi.org/10.17600/95200110) * BASIS: Marion Dufresne (1995) (URI: https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)) * METHOD/DEVICE: Calypso Corer (CALYPSO) * COMMENT: XXIV Sections
+	MM * LATITUDE: 34.708000 * LONGITUDE: -66.491000 * ELEVATION: -4105.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_451 * LATITUDE: 23.683300 * LONGITUDE: 66.033300 * DATE/TIME: 1992-10-04T15:48:00 * ELEVATION: -495.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_452 * LATITUDE: 22.933300 * LONGITUDE: 65.466700 * DATE/TIME: 1992-10-05T04:28:00 * ELEVATION: -2001.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_453 * LATITUDE: 23.233300 * LONGITUDE: 65.733300 * DATE/TIME: 1992-10-05T14:35:00 * ELEVATION: -1555.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_454 * LATITUDE: 23.450000 * LONGITUDE: 65.866700 * DATE/TIME: 1992-10-06T03:12:00 * ELEVATION: -1254.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_455 * LATITUDE: 23.550000 * LONGITUDE: 65.950000 * DATE/TIME: 1992-10-06T08:40:00 * ELEVATION: -998.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_463 * LATITUDE: 22.550000 * LONGITUDE: 64.050000 * DATE/TIME: 1992-10-14T11:45:00 * ELEVATION: -970.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_464 * LATITUDE: 22.250000 * LONGITUDE: 63.583300 * DATE/TIME: 1992-10-15T03:33:00 * ELEVATION: -1511.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NIOP-D2_466 * LATITUDE: 23.600000 * LONGITUDE: 63.800000 * DATE/TIME: 1992-10-16T04:20:00 * ELEVATION: -1960.0 m * CAMPAIGN: NIOP-D2 * BASIS: Tyro * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	NN * LATITUDE: 33.933000 * LONGITUDE: -65.851000 * ELEVATION: -5090.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PACFLUX-I_PFSC-1 * LATITUDE: 5.070000 * LONGITUDE: -136.110000 * METHOD/DEVICE: Soil combustion (SC)
+	PLDS-066BX * LATITUDE: 0.943000 * LONGITUDE: -104.102000 * DATE/TIME: 1976-07-22T00:00:00 * ELEVATION: -3496.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-068BX * LATITUDE: 1.028000 * LONGITUDE: -105.498000 * DATE/TIME: 1976-07-23T00:00:00 * ELEVATION: -3650.0 m * LOCATION: Eastern Equatorial Pacific * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-070BX * LATITUDE: 1.058000 * LONGITUDE: -107.215000 * DATE/TIME: 1976-07-23T00:00:00 * ELEVATION: -3694.0 m * LOCATION: Eastern Equatorial Pacific * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-072BX * LATITUDE: 1.013000 * LONGITUDE: -109.260000 * DATE/TIME: 1976-07-24T00:00:00 * ELEVATION: -3626.0 m * LOCATION: Eastern Equatorial Pacific * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-074BX * LATITUDE: 1.002000 * LONGITUDE: -113.658000 * DATE/TIME: 1976-07-25T00:00:00 * ELEVATION: -3945.0 m * LOCATION: Eastern Equatorial Pacific * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-077BX * LATITUDE: 1.060000 * LONGITUDE: -119.930000 * DATE/TIME: 1976-07-27T00:00:00 * ELEVATION: -4366.0 m * LOCATION: Eastern Equatorial Pacific * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-079BX * LATITUDE: 1.077000 * LONGITUDE: -122.248000 * DATE/TIME: 1976-07-28T00:00:00 * ELEVATION: -4542.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-081BX * LATITUDE: 1.028000 * LONGITUDE: -124.622000 * DATE/TIME: 1976-07-29T00:00:00 * ELEVATION: -4773.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-083BX * LATITUDE: 0.943000 * LONGITUDE: -126.628000 * DATE/TIME: 1976-07-30T00:00:00 * ELEVATION: -4531.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-085BX * LATITUDE: 0.972000 * LONGITUDE: -128.462000 * DATE/TIME: 1976-07-31T00:00:00 * ELEVATION: -4385.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-089BX * LATITUDE: 0.972000 * LONGITUDE: -131.657000 * DATE/TIME: 1976-08-02T00:00:00 * ELEVATION: -4407.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-090BX * LATITUDE: 0.987000 * LONGITUDE: -135.080000 * DATE/TIME: 1976-08-03T00:00:00 * ELEVATION: -4297.0 m * LOCATION: Eastern Equatorial Pacific * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-092BX * LATITUDE: 3.953000 * LONGITUDE: -135.978000 * DATE/TIME: 1976-08-05T00:00:00 * ELEVATION: -4515.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLDS-107BX * LATITUDE: 6.157000 * LONGITUDE: -138.277000 * DATE/TIME: 1976-08-09T00:00:00 * ELEVATION: -4849.0 m * CAMPAIGN: PLDS-3 (Pleiades) (URI: https://doi.org/10.6075/J04B2ZT7) * BASIS: Melville * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLTO-003HBC * LATITUDE: 6.533000 * LONGITUDE: -92.833000 * ELEVATION: -3420.0 m * CAMPAIGN: PLTO * BASIS: New Horizon * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PLTO-003MBC * LATITUDE: 8.800000 * LONGITUDE: -104.000000 * ELEVATION: -3100.0 m * CAMPAIGN: PLTO * BASIS: New Horizon * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Porcupine_AP * LATITUDE: 49.000000 * LONGITUDE: -19.000000 * ELEVATION: -4850.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	POS137_186 (GIK16365-1) * LATITUDE: 67.617830 * LONGITUDE: 5.822670 * DATE/TIME: 1887-02-14T06:00:00 * ELEVATION: -1436.0 m * LOCATION: Norwegian Sea * CAMPAIGN: POS137 * BASIS: Poseidon (URI: https://www2.bsh.de/aktdat/dod/fahrtplanung/Poseidon.htm) * METHOD/DEVICE: Multiple investigations (MULT) * COMMENT: Mooring VP-3 deployed, time in CET
+	POS142_1184 (GIK16067) * LATITUDE: 67.655000 * LONGITUDE: 5.791700 * DATE/TIME: 1987-11-06T00:00:00 * ELEVATION: -1424.0 m * LOCATION: Atlantic Ocean * CAMPAIGN: POS142 (PO142A) * BASIS: Poseidon (URI: https://www2.bsh.de/aktdat/dod/fahrtplanung/Poseidon.htm) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS1113-1 (GIK23199-1 PS03/199) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1113-stationcard.pdf) * LATITUDE: 68.375500 * LONGITUDE: 5.224700 * DATE/TIME: 1983-08-18T00:00:00 * ELEVATION: -1968.0 m * PENETRATION: 8.5 m * RECOVERY: 6.36 m * LOCATION: Voering Plateau * CAMPAIGN: ARK-I/3 (PS03) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 7 core sections: 0-1, 1-2, 2-2.61, 2.61-3.61, 3.61-4.61, 4.61-5.61, 5.61-6.36 m
+	PS1243-1 (GIK23243-1 PS05/431) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1243-stationcard.pdf) * LATITUDE: 69.371800 * LONGITUDE: -6.553000 * DATE/TIME: 1984-09-03T00:00:00 * ELEVATION: -2711.0 m * PENETRATION: 12 m * RECOVERY: 7.67 m * LOCATION: Norwegian Sea * CAMPAIGN: ARK-II/5 (PS05) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 8 core sections: 0-0.77, 0.77-1.77, 1.77-2.77, 2.77-3.77, 3.77-4.77, 4.77-5.77, 5.77-6.77, 6.77-7.67 m
+	PS1244-2 (GIK23244-2 PS05/449) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1244-stationcard.pdf) * LATITUDE: 69.365200 * LONGITUDE: -8.657000 * DATE/TIME: 1984-09-13T00:00:00 * ELEVATION: -2127.0 m * PENETRATION: 8 m * RECOVERY: 6.68 m * LOCATION: Iceland Sea * CAMPAIGN: ARK-II/5 (PS05) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 7 core sections: 0-0.83, 0.83-1.83, 1.83-2.83, 2.83-3.83, 3.83-4.83, 4.83-5.83, 5.83-6.68 m
+	PS1245-1 (GIK23245-1 PS05/450) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1245-stationcard.pdf) * LATITUDE: 69.383000 * LONGITUDE: -10.789600 * DATE/TIME: 1984-09-14T00:00:00 * ELEVATION: -1766.0 m * PENETRATION: 11 m * RECOVERY: 6.17 m * LOCATION: Iceland Sea * CAMPAIGN: ARK-II/5 (PS05) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 7 core sections: 0-0.34, 0.34-1.34, 1.34-2.34, 2.34-3.34, 3.34-4.34, 4.34-5.34, 5.34-6.17 m
+	PS1294-4 (GIK21294-4 PS07/584) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1294-stationcard.pdf) * LATITUDE: 78.001600 * LONGITUDE: 5.346700 * DATE/TIME: 1985-07-31T00:00:00 * ELEVATION: -2677.0 m * PENETRATION: 9.15 m * RECOVERY: 6.16 m * LOCATION: Fram Strait (URI: http://en.wikipedia.org/wiki/Fram_Strait) * CAMPAIGN: ARK-III/3 (PS07) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 7 core sections: 0-1, 1-2, 2-3, 3-4, 4-5, 5-5.65, 5.65-6.16 m
+	PS1295-4 (GIK21295-4 PS07/586) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1295-stationcard.pdf) * LATITUDE: 77.998200 * LONGITUDE: 2.468200 * DATE/TIME: 1985-08-01T00:00:00 * ELEVATION: -3112.0 m * PENETRATION: 0.45 m * RECOVERY: 0.45 m * LOCATION: Fram Strait (URI: http://en.wikipedia.org/wiki/Fram_Strait) * CAMPAIGN: ARK-III/3 (PS07) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS1295-5 (GIK21295-5 PS07/586) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1295-stationcard.pdf) * LATITUDE: 77.998200 * LONGITUDE: 2.468200 * DATE/TIME: 1985-08-01T00:00:00 * ELEVATION: -3112.0 m * PENETRATION: 10 m * RECOVERY: 5.63 m * LOCATION: Fram Strait (URI: http://en.wikipedia.org/wiki/Fram_Strait) * CAMPAIGN: ARK-III/3 (PS07) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 6 core sections: 0-0.79, 0.79-1.78, 1.78-2.79, 2.79-3.79, 3.79-4.79, 4.79-5.63 m
+	PS1297-4 (GIK21297-4 PS07/588) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1297-stationcard.pdf) * LATITUDE: 77.995000 * LONGITUDE: -1.053300 * DATE/TIME: 1985-08-01T00:00:00 * ELEVATION: -3050.0 m * RECOVERY: 5.4 m * LOCATION: Fram Strait (URI: http://en.wikipedia.org/wiki/Fram_Strait) * CAMPAIGN: ARK-III/3 (PS07) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 6 core sections: 0-1, 1-1.98, 1.98-2.98, 2.98-3.98, 3.98-4.7, 4.7-5.4 m
+	PS1311-4 (GIK21311-4 PS07/605) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1311-stationcard.pdf) * LATITUDE: 79.970000 * LONGITUDE: 0.200000 * DATE/TIME: 1985-08-06T00:00:00 * ELEVATION: -2628.0 m * RECOVERY: 5.19 m * LOCATION: Fram Strait (URI: http://en.wikipedia.org/wiki/Fram_Strait) * CAMPAIGN: ARK-III/3 (PS07) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 6 core sections: 0-0.1, 0.1-1.1, 1.1-2.1, 2.1-3.1, 3.1-4.1, 4.1-4.95 m
+	PS1320-2 (GIK21320-2 PS07/620) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1320-stationcard.pdf) * LATITUDE: 77.993300 * LONGITUDE: 0.558300 * DATE/TIME: 1985-08-14T00:00:00 * ELEVATION: -3112.0 m * PENETRATION: 13.5 m * RECOVERY: 8.8 m * LOCATION: Fram Strait (URI: http://en.wikipedia.org/wiki/Fram_Strait) * CAMPAIGN: ARK-III/3 (PS07) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Piston corer (BGR type) (KL) * COMMENT: 9 core sections: 0-1, 1-2, 2-3, 3-3.75, 3.75-4.75, 4.75-5.75, 5.75-6.75, 6.75-7.75, 7.75-8.68 m
+	PS1533-3 (GIK21533-3 PS11/412) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1533-stationcard.pdf) * LATITUDE: 82.031660 * LONGITUDE: 15.190830 * DATE/TIME: 1987-08-16T00:00:00 * ELEVATION: -2026.0 m * PENETRATION: 7.5 m * RECOVERY: 4.87 m * LOCATION: Antarctic Ocean * CAMPAIGN: ARK-IV/3 (PS11) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 5 core sections: 0-1, 1-2, 2-3, 3-4, 4-4.87 m
+	PS1745-5 (GIK21745-5 PS15/054-5) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1745-stationcard.pdf) * LATITUDE: 77.750000 * LONGITUDE: -1.001700 * DATE/TIME: 1989-05-31T00:00:00 * ELEVATION: -3075.0 m * PENETRATION: 0.4 m * RECOVERY: 0.4 m * LOCATION: Greenland Sea * CAMPAIGN: ARK-VI/2 (PS15) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS1754-1 (PS16/278) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1754-stationcard.pdf) * LATITUDE: -46.771000 * LONGITUDE: 7.612330 * DATE/TIME: 1989-11-06T15:58:00 * ELEVATION: -2519.0 m * RECOVERY: 3.52 m * LOCATION: Meteor Rise * CAMPAIGN: ANT-VIII/3 (PS16) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 4 core sections: 0-0.52, 0.52-1.52, 1.52-2.52, 2.52-3.52 m
+	PS1754-2 (PS16/278) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1754-stationcard.pdf) * LATITUDE: -46.766667 * LONGITUDE: 7.594000 * DATE/TIME: 1989-11-06T17:29:00 * ELEVATION: -2534.0 m * PENETRATION: 0.4 m * RECOVERY: 0.33 m * LOCATION: Meteor Rise * CAMPAIGN: ANT-VIII/3 (PS16) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer) * COMMENT: +FS-CTD
+	PS1756-6 (PS16/284) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1756-stationcard.pdf) * LATITUDE: -48.896000 * LONGITUDE: 6.729000 * DATE/TIME: 1989-11-08T02:45:00 * ELEVATION: -3832.0 m * PENETRATION: 0.27 m * RECOVERY: 0.27 m * LOCATION: Meteor Rise * CAMPAIGN: ANT-VIII/3 (PS16) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS1768-1 (PS16/311) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1768-stationcard.pdf) * LATITUDE: -52.589000 * LONGITUDE: 4.465000 * DATE/TIME: 1989-11-11T10:05:00 * ELEVATION: -3331.0 m * PENETRATION: 0.34 m * RECOVERY: 0.34 m * LOCATION: Shona Ridge * CAMPAIGN: ANT-VIII/3 (PS16) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS1768-8 (PS16/311) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1768-stationcard.pdf) * LATITUDE: -52.593000 * LONGITUDE: 4.476000 * DATE/TIME: 1989-11-11T21:40:00 * ELEVATION: -3299.0 m * RECOVERY: 8.96 m * LOCATION: Shona Ridge * CAMPAIGN: ANT-VIII/3 (PS16) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 10 core sections: 0-0.44, 0.44-1.06, 1.06-2.06, 2.06-3.06, 3.06-4.06, 4.06-5.04, 5.04-6.04, 6.04-7.04, 7.04-8.04, 8.04-8.96 m
+	PS1906-1 (GIK21906-1 PS17/081) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1906-stationcard.pdf) * LATITUDE: 76.846300 * LONGITUDE: -2.150500 * DATE/TIME: 1990-07-04T07:10:00 * ELEVATION: -2901.0 m * PENETRATION: 0.37 m * RECOVERY: 0.37 m * LOCATION: Greenland Sea * CAMPAIGN: ARK-VII/1 (PS17) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS1906-2 (GIK21906-2 PS17/081) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1906-stationcard.pdf) * LATITUDE: 76.846300 * LONGITUDE: -2.150500 * DATE/TIME: 1990-07-04T09:29:00 * ELEVATION: -2901.0 m * PENETRATION: 6.8 m * RECOVERY: 6.52 m * LOCATION: Greenland Sea * CAMPAIGN: ARK-VII/1 (PS17) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Kasten corer (KAL)
+	PS1911-1 (GIK21911-1 PS17/086) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS1911-stationcard.pdf) * LATITUDE: 75.058000 * LONGITUDE: 2.976500 * DATE/TIME: 1990-07-05T22:47:00 * ELEVATION: -2360.0 m * PENETRATION: 0.37 m * RECOVERY: 0.37 m * LOCATION: Greenland Sea * CAMPAIGN: ARK-VII/1 (PS17) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2082-1 (PS18/238) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2082-stationcard.pdf) * LATITUDE: -43.220160 * LONGITUDE: 11.738330 * DATE/TIME: 1991-04-03T16:03:00 * ELEVATION: -4610.0 m * PENETRATION: 15 m * RECOVERY: 13.91 m * LOCATION: Agulhas Basin * CAMPAIGN: ANT-IX/4 (PS18) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 14 core sections: 0.04-0.96, 0.96-1.96, 1.96-2.96, 2.96-3.96, 3.96-4.95, 4.95-5.95, 5.95-6.95, 6.95-7.95, 7.95-8.95, 8.95-9.91, 9.91-10.91, 10.91-11.91, 11.91-12.91, 12.91-13.91 m; 15 m Lot, 0-4 cm missing
+	PS2125-1 (PS19/091) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2125-stationcard.pdf) * LATITUDE: 80.047833 * LONGITUDE: 12.252500 * DATE/TIME: 1991-07-08T18:59:00 * ELEVATION: -94.0 m * PENETRATION: 0.3 m * RECOVERY: 0.3 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2127-1 (PS19/094) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2127-stationcard.pdf) * LATITUDE: 81.027833 * LONGITUDE: 18.497500 * DATE/TIME: 1991-07-09T15:45:00 * ELEVATION: -195.0 m * PENETRATION: 0.15 m * RECOVERY: 0.15 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2129-2 (PS19/100) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2129-stationcard.pdf) * LATITUDE: 81.376833 * LONGITUDE: 17.341667 * DATE/TIME: 1991-07-11T12:57:00 * ELEVATION: -888.0 m * PENETRATION: 0.36 m * RECOVERY: 0.36 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2137-1 (PS19/111) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2137-stationcard.pdf) * LATITUDE: 81.575333 * LONGITUDE: 30.693333 * DATE/TIME: 1991-07-18T04:53:00 * ELEVATION: -1394.0 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MiniCorer (MIC) (URI: hdl:10013/epic.38973.d002)
+	PS2138-1 (PS19/112) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2138-stationcard.pdf) * LATITUDE: 81.537667 * LONGITUDE: 30.876167 * DATE/TIME: 1991-07-18T21:03:00 * ELEVATION: -862.0 m * PENETRATION: 10 m * RECOVERY: 6.34 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: Lot 10m
+	PS2139-1 (PS19/113) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2139-stationcard.pdf) * LATITUDE: 81.508300 * LONGITUDE: 30.906700 * DATE/TIME: 1991-07-18T00:00:00 * ELEVATION: -752.0 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MiniCorer (MIC) (URI: hdl:10013/epic.38973.d002)
+	PS2140-1 (PS19/114) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2140-stationcard.pdf) * LATITUDE: 81.465000 * LONGITUDE: 31.276700 * DATE/TIME: 1991-07-18T00:00:00 * ELEVATION: -461.0 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MiniCorer (MIC) (URI: hdl:10013/epic.38973.d002)
+	PS2143-1 (PS19/117) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2143-stationcard.pdf) * LATITUDE: 80.811700 * LONGITUDE: 30.120000 * DATE/TIME: 1991-07-19T00:00:00 * ELEVATION: -197.0 m * PENETRATION: 0.35 m * RECOVERY: 0.35 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/2 (PS19 EPOS II) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2157-3 (PS19/150) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2157-stationcard.pdf) * LATITUDE: 81.755300 * LONGITUDE: 29.915300 * DATE/TIME: 1991-08-06T00:00:00 * ELEVATION: -2874.0 m * PENETRATION: 0.35 m * RECOVERY: 0.35 m * LOCATION: Svalbard * CAMPAIGN: ARK-VIII/3 (PS19 ARCTIC91) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2212-6 (PS19/245) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2212-stationcard.pdf) * LATITUDE: 82.023700 * LONGITUDE: 15.672300 * DATE/TIME: 1991-09-29T00:00:00 * ELEVATION: -2531.0 m * PENETRATION: 0.4 m * RECOVERY: 0.4 m * LOCATION: Yermak Plateau * CAMPAIGN: ARK-VIII/3 (PS19 ARCTIC91) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC) * COMMENT: 8 Rohre
+	PS2213-4 (PS19/246) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2213-stationcard.pdf) * LATITUDE: 80.473000 * LONGITUDE: 8.205200 * DATE/TIME: 1991-09-30T00:00:00 * ELEVATION: -897.0 m * PENETRATION: 0.3 m * RECOVERY: 0.3 m * LOCATION: Yermak Plateau * CAMPAIGN: ARK-VIII/3 (PS19 ARCTIC91) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC) * COMMENT: 8 Rohre
+	PS2214-1 (PS19/249) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2214-stationcard.pdf) * LATITUDE: 80.268700 * LONGITUDE: 6.626800 * DATE/TIME: 1991-10-01T00:00:00 * ELEVATION: -552.0 m * PENETRATION: 0.34 m * RECOVERY: 0.34 m * LOCATION: Yermak Plateau * CAMPAIGN: ARK-VIII/3 (PS19 ARCTIC91) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2215-1 (PS19/252) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2215-stationcard.pdf) * LATITUDE: 79.694800 * LONGITUDE: 5.340500 * DATE/TIME: 1991-10-02T00:00:00 * ELEVATION: -2045.0 m * PENETRATION: 0.3 m * RECOVERY: 0.3 m * LOCATION: Yermak Plateau * CAMPAIGN: ARK-VIII/3 (PS19 ARCTIC91) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC) * COMMENT: 8 Rohre
+	PS2316-4 (PS22/814) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2316-stationcard.pdf) * LATITUDE: -59.483160 * LONGITUDE: -41.322000 * DATE/TIME: 1992-09-13T01:37:00 * ELEVATION: -3631.0 m * PENETRATION: 18 m * RECOVERY: 12.42 m * LOCATION: South Atlantic Ocean * CAMPAIGN: ANT-X/5 (PS22 06AQANTX_5) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 14 core sections: 0-0.67, 0.67-1.49, 1.49-2.41, 2.41-3.41, 3.41-4.41, 4.41-5.35, 5.35-6.35, 6.35-7.35, 7.35-8.35, 8.35-9.34, 9.34-9.84, 9.84-10.42, 10.42-11.42, 11.42-12.42 m
+	PS2319-1 (PS22/817) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2319-stationcard.pdf) * LATITUDE: -59.788330 * LONGITUDE: -42.683330 * DATE/TIME: 1992-09-13T18:24:00 * ELEVATION: -4323.0 m * PENETRATION: 18 m * RECOVERY: 11.54 m * LOCATION: Scotia Sea * CAMPAIGN: ANT-X/5 (PS22 06AQANTX_5) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 12 core sections: 0-0.46, 0.46-1.46, 1.46-2.46, 2.46-3.46, 3.46-4.46, 4.46-5.46, 5.46-6.46, 6.46-7.46, 7.46-8.46, 8.46-9.47, 9.47-10.47, 10.47-11.47 m
+	PS2320-3 (PS22/818) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2320-stationcard.pdf) * LATITUDE: -60.088830 * LONGITUDE: -44.881330 * DATE/TIME: 1992-09-14T10:43:00 * ELEVATION: -5265.0 m * PENETRATION: 18 m * RECOVERY: 12.86 m * LOCATION: South Atlantic Ocean * CAMPAIGN: ANT-X/5 (PS22 06AQANTX_5) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 13 core sections: 0-0.85, 0.85-1.85, 1.85-2.85, 2.85-3.85, 3.85-4.85, 4.85-5.86, 5.86-6.86, 6.86-7.86, 7.86-8.86, 8.86-9.86, 9.86-10.86, 10.86-11.86, 11.86-12.86 m
+	PS2328-4 (PS22/826) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2328-stationcard.pdf) * LATITUDE: -59.921500 * LONGITUDE: -46.108500 * DATE/TIME: 1992-09-16T18:07:00 * ELEVATION: -4615.0 m * PENETRATION: 18 m * RECOVERY: 5.73 m * LOCATION: South Atlantic Ocean * CAMPAIGN: ANT-X/5 (PS22 06AQANTX_5) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Gravity corer (Kiel type) (SL) * COMMENT: 6 core sections: 0-0.75, 0.75-1.75, 1.75-2.75, 2.75-3.73, 3.73-4.73, 4.73-5.73 m
+	PS2446-2 (PS27/020) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2446-stationcard.pdf) * LATITUDE: 82.398333 * LONGITUDE: 40.893333 * DATE/TIME: 1993-08-19T00:00:00 * ELEVATION: -2026.0 m * PENETRATION: 0.29 m * RECOVERY: 0.29 m * LOCATION: Barents Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2446-4 (PS27/020) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2446-stationcard.pdf) * LATITUDE: 82.396667 * LONGITUDE: 40.908333 * DATE/TIME: 1993-08-19T00:00:00 * ELEVATION: -2022.0 m * PENETRATION: 7.5 m * RECOVERY: 6.55 m * LOCATION: Barents Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Kasten corer (KAL)
+	PS2447-3 (PS27/024) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2447-stationcard.pdf) * LATITUDE: 82.165000 * LONGITUDE: 42.038333 * DATE/TIME: 1993-08-20T00:00:00 * ELEVATION: -1024.0 m * PENETRATION: 0.3 m * RECOVERY: 0.3 m * LOCATION: Barents Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2448-3 (PS27/025) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2448-stationcard.pdf) * LATITUDE: 82.123333 * LONGITUDE: 42.538333 * DATE/TIME: 1993-08-21T00:00:00 * ELEVATION: -534.0 m * PENETRATION: 0.6 m * RECOVERY: 0.62 m * LOCATION: Barents Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2453-2 (PS27/031) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2453-stationcard.pdf) * LATITUDE: 76.508333 * LONGITUDE: 133.355000 * DATE/TIME: 1993-09-01T00:00:00 * ELEVATION: -38.0 m * PENETRATION: 0.41 m * RECOVERY: 0.58 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2455-2 (PS27/033) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2455-stationcard.pdf) * LATITUDE: 79.648333 * LONGITUDE: 130.580000 * DATE/TIME: 1993-09-03T00:00:00 * ELEVATION: -3425.0 m * PENETRATION: 0.33 m * RECOVERY: 0.33 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2456-1 (PS27/034) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2456-stationcard.pdf) * LATITUDE: 78.485000 * LONGITUDE: 132.915000 * DATE/TIME: 1993-09-04T00:00:00 * ELEVATION: -2534.0 m * PENETRATION: 0.32 m * RECOVERY: 0.32 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2458-2 (PS27/038) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2458-stationcard.pdf) * LATITUDE: 78.135000 * LONGITUDE: 133.318333 * DATE/TIME: 1993-09-05T00:00:00 * ELEVATION: -769.0 m * PENETRATION: 0.31 m * RECOVERY: 0.31 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2459-1 (PS27/039) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2459-stationcard.pdf) * LATITUDE: 78.105000 * LONGITUDE: 133.525000 * DATE/TIME: 1993-09-05T00:00:00 * ELEVATION: -532.0 m * PENETRATION: 0.31 m * RECOVERY: 0.31 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2460-2 (PS27/040) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2460-stationcard.pdf) * LATITUDE: 78.073333 * LONGITUDE: 133.581667 * DATE/TIME: 1993-09-06T00:00:00 * ELEVATION: -215.0 m * PENETRATION: 0.19 m * RECOVERY: 0.19 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2462-2 (PS27/043) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2462-stationcard.pdf) * LATITUDE: 77.405000 * LONGITUDE: 133.553333 * DATE/TIME: 1993-09-06T00:00:00 * ELEVATION: -54.0 m * PENETRATION: 0.15 m * RECOVERY: 0.15 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2480-2 (PS27/067) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2480-stationcard.pdf) * LATITUDE: 78.261667 * LONGITUDE: 109.245000 * DATE/TIME: 1993-09-20T00:00:00 * ELEVATION: -51.0 m * PENETRATION: 0.15 m * RECOVERY: 0.15 m * LOCATION: Laptev Sea, Taymyr Island * CAMPAIGN: ARK-IX/4 (PS27) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2515-3 (PS28/378) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2515-stationcard.pdf) * LATITUDE: -53.545000 * LONGITUDE: -45.291660 * DATE/TIME: 1994-01-05T13:45:00 * ELEVATION: -3467.0 m * PENETRATION: 17 m * RECOVERY: 13.07 m * LOCATION: Scotia Sea, southwest Atlantic * CAMPAIGN: ANT-XI/2 (PS28) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Piston corer (BGR type) (KL) * COMMENT: 14 core sections: 0-0.12, 0.12-1.1, 1.1-2.1, 2.1-3.1, 3.1-4.08, 4.08-5.08, 5.08-6.08, 6.08-7.08, 7.08-8.08, 8.08-9.07, 9.07-10.07, 10.07-11.07, 11.07-12.07, 12.07-13.07 m, Pilotcorer 60 cm
+	PS2723-4 (PS36/007) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2723-stationcard.pdf) * LATITUDE: 79.458000 * LONGITUDE: 148.112500 * DATE/TIME: 1995-07-26T00:00:00 * ELEVATION: -224.0 m * RECOVERY: 0.44 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2731-6 (PS36/018) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2731-stationcard.pdf) * LATITUDE: 77.600000 * LONGITUDE: 130.041600 * DATE/TIME: 1995-08-01T00:00:00 * ELEVATION: -91.0 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2732-5 (PS36/019) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2732-stationcard.pdf) * LATITUDE: 77.620800 * LONGITUDE: 130.041600 * DATE/TIME: 1995-08-01T00:00:00 * ELEVATION: -277.0 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2733-5 (PS36/020) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2733-stationcard.pdf) * LATITUDE: 77.703300 * LONGITUDE: 130.039800 * DATE/TIME: 1995-08-02T00:00:00 * ELEVATION: -514.0 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2734-4 (PS36/021) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2734-stationcard.pdf) * LATITUDE: 77.849000 * LONGITUDE: 130.042500 * DATE/TIME: 1995-08-02T00:00:00 * ELEVATION: -1126.0 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2735-5 (PS36/022) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2735-stationcard.pdf) * LATITUDE: 77.932000 * LONGITUDE: 130.040600 * DATE/TIME: 1995-08-02T00:00:00 * ELEVATION: -1736.0 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2736-5 (PS36/023) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2736-stationcard.pdf) * LATITUDE: 78.180000 * LONGITUDE: 129.991600 * DATE/TIME: 1995-08-03T00:00:00 * ELEVATION: -2326.0 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2737-4 (PS36/024) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2737-stationcard.pdf) * LATITUDE: 79.215300 * LONGITUDE: 131.481500 * DATE/TIME: 1995-08-04T00:00:00 * ELEVATION: -3155.0 m * RECOVERY: 0.43 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2747-7 (PS36/040a) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2747-stationcard.pdf) * LATITUDE: 78.511600 * LONGITUDE: 133.731600 * DATE/TIME: 1995-08-15T00:00:00 * ELEVATION: -1970.0 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2748-2 (PS36/042) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2748-stationcard.pdf) * LATITUDE: 78.697800 * LONGITUDE: 134.607500 * DATE/TIME: 1995-08-16T00:00:00 * ELEVATION: -2122.0 m * RECOVERY: 0.38 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2749-3 (PS36/044) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2749-stationcard.pdf) * LATITUDE: 79.126600 * LONGITUDE: 135.113300 * DATE/TIME: 1995-08-17T00:00:00 * ELEVATION: -2783.0 m * RECOVERY: 0.36 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2750-6 (PS36/045) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2750-stationcard.pdf) * LATITUDE: 79.988600 * LONGITUDE: 135.039100 * DATE/TIME: 1995-08-18T00:00:00 * ELEVATION: -3353.0 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2752-8 (PS36/047) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2752-stationcard.pdf) * LATITUDE: 80.934600 * LONGITUDE: 131.364000 * DATE/TIME: 1995-08-20T00:00:00 * ELEVATION: -3823.0 m * RECOVERY: 0.29 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2753-1 (PS36/048a) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2753-stationcard.pdf) * LATITUDE: 80.966600 * LONGITUDE: 134.455000 * DATE/TIME: 1995-08-21T00:00:00 * ELEVATION: -3628.0 m * RECOVERY: 0.38 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2755-5 (PS36/050) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2755-stationcard.pdf) * LATITUDE: 81.055100 * LONGITUDE: 138.251000 * DATE/TIME: 1995-08-23T00:00:00 * ELEVATION: -2033.0 m * RECOVERY: 0.38 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2756-6 (PS36/051) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2756-stationcard.pdf) * LATITUDE: 81.141600 * LONGITUDE: 138.701600 * DATE/TIME: 1995-08-23T00:00:00 * ELEVATION: -1802.0 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2757-6 (PS36/052) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2757-stationcard.pdf) * LATITUDE: 81.189500 * LONGITUDE: 140.044500 * DATE/TIME: 1995-08-24T00:00:00 * ELEVATION: -1290.0 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: MultiCorer (MUC)
+	PS2758-2 (PS36/053) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2758-stationcard.pdf) * LATITUDE: 81.163300 * LONGITUDE: 141.855000 * DATE/TIME: 1995-08-25T00:00:00 * ELEVATION: -937.0 m * RECOVERY: 0.31 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2759-7 (PS36/055) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2759-stationcard.pdf) * LATITUDE: 81.221600 * LONGITUDE: 143.450000 * DATE/TIME: 1995-08-25T00:00:00 * ELEVATION: -1610.0 m * RECOVERY: 0.39 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2760-5 (PS36/056) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2760-stationcard.pdf) * LATITUDE: 81.227100 * LONGITUDE: 144.799500 * DATE/TIME: 1995-08-26T00:00:00 * ELEVATION: -2044.0 m * RECOVERY: 0.37 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2761-8 (PS36/057) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2761-stationcard.pdf) * LATITUDE: 81.193300 * LONGITUDE: 150.421600 * DATE/TIME: 1995-08-26T00:00:00 * ELEVATION: -2590.0 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2762-4 (PS36/059) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2762-stationcard.pdf) * LATITUDE: 80.492500 * LONGITUDE: 150.261500 * DATE/TIME: 1995-08-28T00:00:00 * ELEVATION: -1997.0 m * RECOVERY: 0.38 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2763-8 (PS36/060) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2763-stationcard.pdf) * LATITUDE: 80.280500 * LONGITUDE: 150.455800 * DATE/TIME: 1995-08-28T00:00:00 * ELEVATION: -1588.0 m * RECOVERY: 0.41 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2764-7 (PS36/062) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2764-stationcard.pdf) * LATITUDE: 80.068300 * LONGITUDE: 149.810000 * DATE/TIME: 1995-08-29T00:00:00 * ELEVATION: -1001.0 m * RECOVERY: 0.23 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2765-6 (PS36/064) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2765-stationcard.pdf) * LATITUDE: 79.880000 * LONGITUDE: 149.781600 * DATE/TIME: 1995-08-30T00:00:00 * ELEVATION: -557.0 m * RECOVERY: 0.32 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2767-6 (PS36/066) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2767-stationcard.pdf) * LATITUDE: 79.740100 * LONGITUDE: 143.989600 * DATE/TIME: 1995-08-31T00:00:00 * ELEVATION: -557.0 m * RECOVERY: 0.37 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2768-3 (PS36/067) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2768-stationcard.pdf) * LATITUDE: 79.816600 * LONGITUDE: 143.091600 * DATE/TIME: 1995-08-31T00:00:00 * ELEVATION: -984.0 m * RECOVERY: 0.45 m * LOCATION: Arctic Ocean * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2770-6 (PS36/071) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2770-stationcard.pdf) * LATITUDE: 78.350000 * LONGITUDE: 135.195000 * DATE/TIME: 1995-09-01T00:00:00 * ELEVATION: -531.0 m * RECOVERY: 0.36 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	PS2771-5 (PS36/072) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2771-stationcard.pdf) * LATITUDE: 78.327000 * LONGITUDE: 135.392600 * DATE/TIME: 1995-09-02T00:00:00 * ELEVATION: -214.0 m * RECOVERY: 0.32 m * LOCATION: Laptev Sea * CAMPAIGN: ARK-XI/1 (PS36) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	RC08-18 * LATITUDE: -24.070000 * LONGITUDE: -15.120000 * DATE/TIME: 1963-12-18T00:00:00 * ELEVATION: -3977.0 m * RECOVERY: 7.5 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-210 * LATITUDE: 1.817000 * LONGITUDE: -140.100000 * DATE/TIME: 1967-09-08T00:00:00 * ELEVATION: -4420.0 m * RECOVERY: 14.05 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-184 * LATITUDE: 3.860000 * LONGITUDE: -43.310000 * DATE/TIME: 1970-08-11T00:00:00 * ELEVATION: -3446.0 m * RECOVERY: 8.11 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-189 * LATITUDE: 1.863000 * LONGITUDE: -30.000000 * DATE/TIME: 1970-08-20T00:00:00 * ELEVATION: -3233.0 m * RECOVERY: 10.72 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-228 * LATITUDE: -22.330000 * LONGITUDE: 11.198000 * DATE/TIME: 1970-10-08T00:00:00 * ELEVATION: -3204.0 m * RECOVERY: 11.2 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-229 * LATITUDE: -25.490000 * LONGITUDE: 11.307000 * DATE/TIME: 1970-10-10T00:00:00 * ELEVATION: -4191.0 m * RECOVERY: 16.37 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC15-93 * LATITUDE: -46.100000 * LONGITUDE: -13.230000 * DATE/TIME: 1972-01-19T00:00:00 * ELEVATION: -2714.0 m * RECOVERY: 12.84 m * CAMPAIGN: RC15 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC16-66 * LATITUDE: -0.755000 * LONGITUDE: -36.620000 * DATE/TIME: 1972-11-09T00:00:00 * ELEVATION: -4424.0 m * RECOVERY: 10.68 m * CAMPAIGN: RC16 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-177 * LATITUDE: 1.755000 * LONGITUDE: 159.450000 * DATE/TIME: 1974-10-27T00:00:00 * ELEVATION: -2600.0 m * RECOVERY: 11.1 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC24-1 * LATITUDE: 0.563000 * LONGITUDE: -13.650000 * DATE/TIME: 1983-03-19T00:00:00 * ELEVATION: -3850.0 m * RECOVERY: 7.68 m * CAMPAIGN: RC24 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC) * COMMENT: depth uncertain
+	RC24-7 * LATITUDE: -1.342000 * LONGITUDE: -11.920000 * DATE/TIME: 1983-03-22T00:00:00 * ELEVATION: -3899.0 m * RECOVERY: 8.16 m * CAMPAIGN: RC24 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC) * COMMENT: depth uncertain
+	RC24-12 * LATITUDE: -3.007000 * LONGITUDE: -11.420000 * DATE/TIME: 1983-03-24T00:00:00 * ELEVATION: -3486.0 m * RECOVERY: 7.42 m * CAMPAIGN: RC24 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC24-27 * LATITUDE: -5.412000 * LONGITUDE: -0.363000 * DATE/TIME: 1983-04-03T00:00:00 * ELEVATION: -3718.0 m * RECOVERY: 9.75 m * CAMPAIGN: RC24 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	Reimers_G-255_BC (G-255) * LATITUDE: 36.081660 * LONGITUDE: -122.607300 * DATE/TIME: 1988-07-29T00:00:00 * ELEVATION: -3344.0 m * LOCATION: North Pacific/Gulf of California/SLOPE * CAMPAIGN: TT183 * BASIS: Thomas G. Thompson (1964) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Reimers_H-238_BC (H-238) * LATITUDE: 35.956160 * LONGITUDE: -122.988000 * DATE/TIME: 1988-07-25T00:00:00 * ELEVATION: -3571.0 m * LOCATION: North Pacific/Gulf of California/SLOPE * CAMPAIGN: TT183 * BASIS: Thomas G. Thompson (1964) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Reimers_J-208_BC (J-208) * LATITUDE: 35.634833 * LONGITUDE: -121.606830 * DATE/TIME: 1988-07-16T00:00:00 * ELEVATION: -781.0 m * LOCATION: North Pacific/Gulf of California/SLOPE * CAMPAIGN: TT183 * BASIS: Thomas G. Thompson (1964) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Reimers_K-218_BC (K-218) * LATITUDE: 35.624833 * LONGITUDE: -121.841500 * DATE/TIME: 1988-07-18T00:00:00 * ELEVATION: -998.0 m * LOCATION: North Pacific/Gulf of California/SLOPE * CAMPAIGN: TT183 * BASIS: Thomas G. Thompson (1964) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Reimers_M-231_BC (M-231) * LATITUDE: 35.432300 * LONGITUDE: -122.355000 * DATE/TIME: 1988-07-23T00:00:00 * ELEVATION: -3728.0 m * LOCATION: North Pacific/Gulf of California/SLOPE * CAMPAIGN: TT183 * BASIS: Thomas G. Thompson (1964) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	Slope9102079 * LATITUDE: 47.500000 * LONGITUDE: -46.600000 * ELEVATION: -1140.0 m * METHOD/DEVICE: Piston corer (PC)
+	SU81-14 * LATITUDE: 36.460000 * LONGITUDE: -9.510000 * DATE/TIME: 1981-01-01T00:00:00 * ELEVATION: -2795.0 m * RECOVERY: 4.28 m * LOCATION: Atlantic Ocean * CAMPAIGN: CEPAG * BASIS: Le Suroît * METHOD/DEVICE: Piston corer (PC)
+	SU81-18 * LATITUDE: 37.767000 * LONGITUDE: -10.183000 * DATE/TIME: 1981-01-01T00:00:00 * ELEVATION: -3155.0 m * RECOVERY: 7 m * LOCATION: Atlantic Ocean * CAMPAIGN: CEPAG * BASIS: Le Suroît * METHOD/DEVICE: Piston corer (PC)
+	T78-42 * LATITUDE: -8.610000 * LONGITUDE: 8.800000 * ELEVATION: -4470.0 m * LOCATION: Congo Fan * CAMPAIGN: NIOZ78 * BASIS: Tyro * METHOD/DEVICE: Gravity corer (GC)
+	T78-46 * LATITUDE: -6.840000 * LONGITUDE: 10.760000 * ELEVATION: -2100.0 m * LOCATION: Congo Fan * CAMPAIGN: NIOZ78 * BASIS: Tyro * METHOD/DEVICE: Gravity corer (GC)
+	T80-11 * LATITUDE: -5.930000 * LONGITUDE: 9.330000 * ELEVATION: -3453.0 m * LOCATION: Congo Fan * CAMPAIGN: NIOZ80 * BASIS: Tyro * METHOD/DEVICE: Gravity corer (GC)
+	TC05 * LATITUDE: 35.311000 * LONGITUDE: -60.555000 * ELEVATION: -4629.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	TGT013-#058 * LATITUDE: 0.110000 * LONGITUDE: -139.723300 * DATE/TIME: 1992-11-16T14:00:00 * ELEVATION: -4301.0 m * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: MultiCorer (MUC)
+	TGT013-#063 * LATITUDE: -0.865500 * LONGITUDE: -139.831700 * DATE/TIME: 1992-11-17T21:15:00 * ELEVATION: -4276.0 m * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: MultiCorer (MUC)
+	TGT013-#066 * LATITUDE: 0.102700 * LONGITUDE: -139.733000 * DATE/TIME: 1992-11-18T10:07:00 * ELEVATION: -4309.0 m * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: MultiCorer (MUC)
+	TGT013-#088 * LATITUDE: 0.815000 * LONGITUDE: -139.916700 * DATE/TIME: 1992-11-23T05:30:00 * ELEVATION: -4415.0 m * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: MultiCorer (MUC)
+	TGT013-#093 * LATITUDE: 2.055000 * LONGITUDE: -140.143300 * DATE/TIME: 1992-11-24T05:08:00 * ELEVATION: -4411.0 m * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: MultiCorer (MUC)
+	TGT013-#104 * LATITUDE: 5.078300 * LONGITUDE: -139.636700 * DATE/TIME: 1992-11-27T07:42:00 * ELEVATION: -4416.0 m * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: MultiCorer (MUC)
+	TGT013-#113 * LATITUDE: 4.041300 * LONGITUDE: -139.850800 * DATE/TIME: 1992-11-29T08:27:00 * ELEVATION: -4431.0 m * CAMPAIGN: TT013 * BASIS: Thomas G. Thompson * METHOD/DEVICE: MultiCorer (MUC)
+	TR163-31 * LATITUDE: -3.616700 * LONGITUDE: -83.966700 * ELEVATION: -3210.0 m * METHOD/DEVICE: Piston corer (PC)
+	TT154-5 * LATITUDE: -10.050000 * LONGITUDE: -111.050000 * ELEVATION: -3225.0 m * CAMPAIGN: TTXXX * BASIS: Thomas G. Thompson (1964) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	TT154-10 * LATITUDE: -10.283300 * LONGITUDE: -111.333300 * ELEVATION: -3225.0 m * CAMPAIGN: TTXXX * BASIS: Thomas G. Thompson (1964) * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	V15-141 * LATITUDE: -45.730000 * LONGITUDE: -50.750000 * DATE/TIME: 1959-03-30T00:00:00 * ELEVATION: -5945.0 m * RECOVERY: 11.85 m * CAMPAIGN: V15 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V15-142 * LATITUDE: -44.900000 * LONGITUDE: -51.530000 * DATE/TIME: 1959-03-31T00:00:00 * ELEVATION: -5856.0 m * RECOVERY: 11.3 m * CAMPAIGN: V15 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-188 * LATITUDE: 6.867000 * LONGITUDE: 60.667000 * DATE/TIME: 1963-08-15T00:00:00 * ELEVATION: -3356.0 m * RECOVERY: 4.6 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-108 * LATITUDE: -43.180000 * LONGITUDE: -3.250000 * DATE/TIME: 1966-04-05T00:00:00 * ELEVATION: -4171.0 m * RECOVERY: 9.73 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-174 * LATITUDE: -10.070000 * LONGITUDE: -12.820000 * DATE/TIME: 1966-05-13T00:00:00 * ELEVATION: -2630.0 m * RECOVERY: 15.66 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-81 * LATITUDE: 54.250000 * LONGITUDE: -16.830000 * DATE/TIME: 1966-10-18T00:00:00 * ELEVATION: -2393.0 m * RECOVERY: 9.78 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-56 * LATITUDE: -3.550000 * LONGITUDE: -35.230000 * DATE/TIME: 1968-02-24T00:00:00 * ELEVATION: -3512.0 m * RECOVERY: 7.35 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-122 (also published as VM28-122) * LATITUDE: 11.933000 * LONGITUDE: -78.680000 * DATE/TIME: 1971-01-01T00:00:00 * ELEVATION: -3623.0 m * RECOVERY: 8.2 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-238 * LATITUDE: 1.017000 * LONGITUDE: 160.480000 * DATE/TIME: 1971-05-08T00:00:00 * ELEVATION: -3120.0 m * RECOVERY: 16.09 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-135 * LATITUDE: -19.700000 * LONGITUDE: 8.883000 * DATE/TIME: 1972-05-12T00:00:00 * ELEVATION: -2675.0 m * RECOVERY: 11.04 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-40 * LATITUDE: -0.200000 * LONGITUDE: -23.150000 * DATE/TIME: 1973-02-15T00:00:00 * ELEVATION: -3706.0 m * RECOVERY: 7.55 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-51 * LATITUDE: 19.867000 * LONGITUDE: -19.920000 * DATE/TIME: 1973-03-06T00:00:00 * ELEVATION: -3409.0 m * RECOVERY: 0.85 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V32-8 * LATITUDE: 34.780000 * LONGITUDE: -32.420000 * DATE/TIME: 1974-12-08T00:00:00 * ELEVATION: -3252.0 m * RECOVERY: 6.79 m * CAMPAIGN: V32 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V33-88 * LATITUDE: 2.700000 * LONGITUDE: 127.830000 * DATE/TIME: 1976-08-08T00:00:00 * ELEVATION: -3237.0 m * RECOVERY: 9.03 m * CAMPAIGN: V33/4-14 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V35-5 * LATITUDE: 7.195000 * LONGITUDE: 112.080000 * DATE/TIME: 1978-05-30T00:00:00 * ELEVATION: -1953.0 m * RECOVERY: 16.25 m * CAMPAIGN: V35 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	Voering_Plateau * LATITUDE: 68.000000 * LONGITUDE: 7.000000 * ELEVATION: -1300.0 m * LOCATION: Voering Plateau * METHOD/DEVICE: Multiple investigations (MULT)
+	W7610B-08 * LATITUDE: 44.600000 * LONGITUDE: -126.333300 * DATE/TIME: 1997-10-29T00:00:00 * ELEVATION: -2060.0 m * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	W8803B-T-9 * LATITUDE: -14.900000 * LONGITUDE: -133.900000 * ELEVATION: -4312.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-23 * LATITUDE: -5.980000 * LONGITUDE: -135.000000 * ELEVATION: -4590.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-31 * LATITUDE: -2.970000 * LONGITUDE: -135.000000 * ELEVATION: -4570.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-36 * LATITUDE: -1.970000 * LONGITUDE: -132.900000 * ELEVATION: -4440.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-42 * LATITUDE: -0.980000 * LONGITUDE: -133.500000 * ELEVATION: -4230.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-47 * LATITUDE: 0.500000 * LONGITUDE: -133.300000 * ELEVATION: -4330.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-52 * LATITUDE: 1.260000 * LONGITUDE: -133.600000 * ELEVATION: -4410.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-57 * LATITUDE: 2.050000 * LONGITUDE: -133.600000 * ELEVATION: -4580.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-62 * LATITUDE: 4.230000 * LONGITUDE: -133.500000 * ELEVATION: -4550.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	W8803B-T-68 * LATITUDE: 5.830000 * LONGITUDE: -135.000000 * ELEVATION: -4535.0 m * CAMPAIGN: W8803B * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC) * COMMENT: Tetrahedron cores
+	Y74-2-22 * LATITUDE: 23.730000 * LONGITUDE: -112.438000 * DATE/TIME: 1974-11-06T00:00:00 * ELEVATION: -3054.0 m * CAMPAIGN: Y74-2 * BASIS: Yaquina * METHOD/DEVICE: Piston corer (PC)
+Parameter(s):	Event label (Event)
+	Latitude of event (Latitude)
+	Longitude of event (Longitude)
+	Elevation of event [m] (Elevation)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Age, minimum/young [ka] (Age min) * METHOD/DEVICE: see reference(s)
+	Age, maximum/old [ka] (Age max) * METHOD/DEVICE: see reference(s)
+	Age, comment (Comm) * METHOD/DEVICE: see reference(s)
+	Method comment (Method comm) * METHOD/DEVICE: see reference(s)
+	Sedimentation rate [cm/ka] (SR) * METHOD/DEVICE: see reference(s) * COMMENT: mean sedimentation rate
+	Reference/source (Reference) * PI: Seiter, Katherina (https://orcid.org/0000-0002-4235-6692, k.seiter@gdfb.de) * METHOD/DEVICE: see reference(s)
+	Sample code/label (Sample label) * METHOD/DEVICE: see reference(s)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	2348 data points
+*/
+Event	Latitude	Longitude	Elevation [m]	Depth sed [m]	Age [ka BP]	Age min [ka]	Age max [ka]	Comm	Method comm	SR [cm/ka]	Reference	Sample label
+104-642B	67.2250	2.9283	-1294	0.000	8.000	8.000	8.000		calculated; see reference	4.85	Wolf (1991)	104-642B
+104-643A	67.7150	1.0333	-2780	0.000	7.000	5.000	9.000		calculated; see reference	4.30	Wolf (1991)	104-643A
+104-644A	66.6783	4.5767	-1226	0.000	4.600	2.000	8.000		calculated; see reference	13.51	Wolf (1991)	104-644A
+105-646A	58.2093	-48.3691	-3460	0.000	6.400	3.000	9.000		calculated; see reference	10.08	Wolf (1991)	105-646A
+108-663A	-1.1978	-11.8785	-3706	0.000	4.725	0.000	9.660		Ages, correlations to site 108-677A d18O chronology (Shackleton et al, 1980)	3.38	DeMenocal et al. (1993)	108-663A
+10BC35-2	2.1325	-19.6649	-5036	0.000				holocene	calculated; see reference	1.00	Jahnke et al. (1989)	10BC35-2
+10GC1	1.0861	-8.2000	-4956	0.000				holocene	calculated; see reference	4.00	Goloway and Bender (1982)	10GC1
+11.5BC46-2	0.9366	-22.8931	-4419	0.000				holocene	calculated; see reference	1.00	Jahnke et al. (1989)	11.5BC46-2
+112-688	-11.5377	-78.9431	-3830	0.000					calculated; see reference	10.00	Morse & Emeis (1990)	112-688_site
+117-723	18.0518	57.6087	-816	0.000					calculated; see reference	18.70	Morse & Emeis (1990)	117-723_site
+11B	46.0194	-17.1583	-4725	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	11B
+11BC39	1.9548	-22.7830	-4210	0.000				holocene	calculated; see reference	1.00	Jahnke et al. (1989)	11BC39
+11TW1	-0.0020	-12.3220	-4980	0.000				holocene	calculated; see reference	4.00	Jahnke et al. (1989)	11TW1
+12BC47-2	0.0067	-22.9968	-3858	0.000				holocene	calculated; see reference	1.00	Jahnke et al. (1989)	12BC47-2
+13B	46.0860	-16.7083	-4700	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	13B
+151-908A	78.3852	1.3606	-1285	0.000	2.000	2.000	2.000		Ages based on paleomagnetic	4.42	Winkler (1999)	151-908A
+151-909A	78.5844	3.0729	-2530	0.000	6.000	2.000	10.000		Ages based on paleomagnetic	4.69	Winkler (1999)	151-909A
+159-959C	3.6277	-2.7353	-2091	0.000	2.500	0.000	5.000		calculated; see reference	1.90	Mascle et al. (1996)	159-959C
+15B	45.9311	-16.5020	-4000	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	15B
+167-1011	31.2803	-117.6096	-2021	0.000	0.210	0.210	0.210		calculated; see reference	7.02	Lyle et al (2000)	167-1011_Site
+167-1020	41.0085	-126.4340	-3039	0.000	1.999	1.999	1.999		calculated; see reference	15.46	Lyle et al. (2000)	167-1020_Site
+167-1021	39.0874	-127.7830	-4213	0.000	1.670	1.670	1.670		calculated; see reference	3.30	Lyle et al (2000)	167-1021_Site
+175-1077B	-5.1799	10.4364	-2381	0.000	2.533	0.300	4.800		calculated; see reference	17.86	Uliana (2002)	175-1077B
+1BC1-2	14.6673	-17.8346	-1445	0.000				holocene	calculated; see reference	10.00	Jahnke et al. (1989)	1BC1-2
+21B	47.0556	-14.9722	-4787	0.000				holocene	calculated; see reference	5.00	Rutgers van der Loeff (1990)	21B
+22B	46.0750	-16.0389	-4236	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	22B
+26B	46.4139	-16.6917	-4540	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	26B
+28B	45.9083	-17.1944	-4609	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	28B
+2B	46.0583	-16.0556	-4200	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	2B
+2BC5-1	14.6880	-19.9654	-1520	0.000				holocene	calculated; see reference	10.00	Jahnke et al. (1989)	2BC5-1
+3BC8-1	14.6842	-18.5922	-2983	0.000				holocene	calculated; see reference	10.00	Jahnke et al. (1989)	3BC8-1
+4B	45.8722	-16.2278	-4300	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	4B
+4BC14-2	9.2323	-16.9952	-1011	0.000				holocene	calculated; see reference	5.00	Jahnke et al. (1989)	4BC14-2
+5B	45.0583	-16.7583	-4325	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	5B
+6B	45.9000	-16.8667	-4570	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	6B
+6BC20-2	8.4176	-17.5823	-4526	0.000				holocene	calculated; see reference	5.00	Jahnke et al. (1989)	6BC20-2
+75-532_Site	-19.7439	10.5188	-1331	0.000					calculated; see reference	4.30	Morse & Emeis (1990)	75-532_site
+7BC26-1	7.3584	-18.3941	-4612	0.000				holocene	calculated; see reference	5.00	Jahnke et al. (1989)	7BC26-1
+8B	45.8472	-17.2694	-4725	0.000				holocene	calculated; see reference	4.00	Rutgers van der Loeff (1990)	8B
+8BC27-3	4.9628	-20.4727	-2760	0.000				holocene	calculated; see reference	1.00	Jahnke et al. (1989)	8BC27-3
+A180-74	-0.0500	-24.1667	-3329	0.000	3.630	0.000	3.630	average age = max. age	Age, C14 AMS	1.60	Broecker et al. (1991)	A180-074
+A210709-0131PG	-30.8800	0.0000	0	0.000	5.500	0.000	11.000		calculated; see reference	1.50	Imbrie et al. (1984)	A210709-0131PG
+A4/3_287	81.6767	30.8767	-2671	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	A4/3_287
+A4/3_296	81.7917	31.5050	-3004	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	A4/3_296
+ADS	39.7520	-70.1666	-2850	0.000				holocene	calculated; see reference	6.00	Christensen & Rowe (1984)	ADS
+AG94/08	81.7715	67.4570	-617	0.000	10.000	0.000	10.000	average age= max. age	Age, 14C benzol synthesis	4.00	Kukina (2000)	AG94/08
+AG94/60	76.9948	70.0628	-572	0.000	7.060	2.180	7.060	average age= max. age	Age, 14C benzol synthesis	4.00	Kukina (2000)	AG94/60
+AG94/64	77.7335	67.9030	-484	0.000	10.000	0.000	10.000	average age= max. age	Age, 14C benzol synthesis	36.00	Kukina (2000)	AG94/64
+BC713	34.9500	-68.2800	-5120	0.000				holocene	calculated; see reference	6.00	Christensen & Rowe (1984)	?713
+BIOTRANS	47.0000	-19.0000	-4560	0.000				holocene	calculated; see reference	5.00	Pfannkuche (1993)	BIOTRANS
+BNTH-3-CBC	1.0550	-138.9317		0.000					calculated; see reference	1.50	Berelson et al. (1990)	BNTH-3-CBC
+BNTH-3-SBC	10.9983	-140.0667		0.000					calculated; see reference	0.07	Emerson et al. (1985); Emerson et al. (1982)	BNTH-3-SBC
+BT4	-4.0000	10.0000	-1000	0.000	8.400	7.000	9.800		calculated; see reference	5.00	Sarnthein et al. (1994)	BT4
+Cap_Verde_AP	6.0000	-19.0000	-4264	0.000				holocene	calculated; see reference	3.00	Pfannkuche (1993)	Cap_Verde_AP
+CD92A_N1500	56.7400	-9.4200	-1545	0.000				holocene	calculated; see reference	3.70	PI: Graham Shimmield see www. Pangaea.de	CD92A_N1500
+CD92A_N2000	57.0000	-10.0000	-2055	0.000				holocene	calculated; see reference	3.70	PI: Graham Shimmield see www. Pangaea.de	CD92A_N2000
+CD92A_R1000	56.5000	-9.3000	-1010	0.000				holocene	calculated; see reference	3.70	PI: Graham Shimmield see www. Pangaea.de	CD92A_R1000
+CD92A_S700	56.4700	-9.1600	-680	0.000				holocene	calculated; see reference	3.70	PI: Graham Shimmield see www. Pangaea.de	CD92A_S700
+CH182-36	26.2000	-77.6000	-650	0.000	1.270	0.000	1.270	average age = max. age	Age, C14 AMS	2.90	Broecker et al. (1991)	CH182-036
+CH73-013			-2209	0.000	1.370	0.000	1.370	average age = max. age	Age, C14 AMS	12.00	Broecker et al. (1991)	CH73-013
+CH75-03	10.0000	-57.0000	-3410	0.000	1.350	0.000	4.000		calculated; see reference	3.20	Curry et al. (1988)	CH75-03
+CH75-04	10.0000	-56.0000	-3820	0.000	2.000	0.000	4.000		calculated; see reference	3.12	Curry et al. (1988)	CH75-04
+DOS1	39.7530	-70.6660	-1840	0.000				holocene	calculated; see reference	6.00	Christensen & Rowe (1984)	DOS1
+DOS2	31.3000	-69.5500	-3630	0.000				holocene	calculated; see reference	6.00	Christensen & Rowe (1984)	DOS2
+EN066-21PG	4.2330	-20.6250	-3792	0.000	4.500	0.000	4.500	average age = max. age	Age, C14 AMS	1.40	Broecker et al. (1991)	EN06601-0021PG
+EN066-24PG	3.8470	-20.3670	-4504	0.000	3.840	0.000	3.840	average age = max. age	Age, C14 AMS	1.30	Broecker et al. (1991)	EN06601-0024PG
+EN066-26PG	3.0850	-20.0150	-4745	0.000	6.765	3.730	9.800		calculated; see reference	1.65	Sarnthein et al. (1994)	EN06601-0026PG
+EN066-29PG	2.4600	-19.7620	-5105	0.000	3.900	0.000	3.900	average age = max. age	Age, C14 AMS	1.50	Broecker et al. (1991)	EN06601-0029PG
+EN066-32PG	2.4720	-19.7330	-4998	0.000	3.440	0.000	3.440	average age = max. age	Age, C14 AMS	1.80	Broecker et al. (1991)	EN06601-0032PG
+EN066-34PG	2.9530	-19.8330	-4713	0.000	3.780	0.000	3.780	average age = max. age	Age, C14 AMS	1.60	Broecker et al. (1991)	EN06601-0034PG
+EN066-36PG	4.3050	-20.2120	-4095	0.000	8.950	8.100	9.800		calculated; see reference	2.35	Sarnthein et al. (1994)	EN06601-0036PG
+EN066-38PG	4.9180	-20.4980	-2937	0.000	7.200	4.600	9.800		calculated; see reference	1.15	Sarnthein et al. (1994)	EN06601-0038PG
+EN066-39GGC	5.0720	-20.8670	-2818	0.000	3.990	0.000	3.990	average age = max. age	Age, C14 AMS	1.30	Broecker et al. (1991)	EN06601-0039PG
+EN066-44PG	5.2630	-21.7120	-3423	0.000	8.500	7.200	9.800		calculated; see reference	1.53	Sarnthein et al. (1994)	EN06601-0044PG
+EN066-45PG	5.3020	-21.9270	-3656	0.000	4.065	0.000	4.065	average age = max. age	Age, C14 AMS	1.20	Broecker et al. (1991)	EN06601-0045PG
+EN066-47PG	5.3130	-22.1970	-3951	0.000	3.805	0.000	3.805	average age = max. age	Age, C14 AMS	1.30	Broecker et al. (1991)	EN06601-0047PG
+EN066-51PG	5.4180	-22.6930	-4262	0.000	4.510	0.000	4.510	average age = max. age	Age, C14 AMS	1.50	Broecker et al. (1991)	EN06601-0051PG
+ERDC-077BX	4.8500	156.0580	-3585	0.000	6.500	0.000	6.500	average age = max. age	Age, C14 AMS	1.20	Broecker et al. (1991)	ERDC-077BX
+ERDC-079BX	2.7850	156.2300	-2766	0.000	4.400	0.000	4.400	average age = max. age	Age, C14 AMS	2.20	Broecker et al. (1991)	ERDC-079BX
+ERDC-083BX	1.4020	157.3100	-2373	0.000	3.700	0.000	3.700	average age = max. age	Age, C14 AMS	2.50	Broecker et al. (1991)	ERDC-083BX
+ERDC-092BX	-2.2250	156.9980	-1598	0.000	4.230	0.000	4.230	average age = max. age	Age, C14 AMS	1.80	Broecker et al. (1991)	ERDC-092BX
+ERDC-108BX	-1.7470	160.8000	-3383	0.000	4.680	0.000	4.680	average age = max. age	Age, C14 AMS	1.90	Broecker et al. (1991)	ERDC-108BX
+ERDC-112BX	-1.6250	159.2350	-2168	0.000	4.340	0.000	4.340	average age = max. age	Age, C14 AMS	2.30	Broecker et al. (1991)	ERDC-112BX
+ERDC-120BX	-0.0170	158.6930	-2247	0.000	3.940	0.000	3.940	average age = max. age	Age, C14 AMS	2.30	Broecker et al. (1991)	ERDC-120BX
+ERDC-123BX	-0.0220	160.4150	-2946	0.000	3.200	0.000	3.200	average age = max. age	Age, C14 AMS	2.00	Broecker et al. (1991)	ERDC-123BX
+ERDC-125BX	-0.0030	160.9980	-3368	0.000	3.410	0.000	3.410	average age = max. age	Age, C14 AMS	2.20	Broecker et al. (1991)	ERDC-125BX
+ERDC-128BX	-0.0050	161.4270	-3732	0.000	4.010	0.000	4.010	average age = max. age	Age, C14 AMS	1.90	Broecker et al. (1991)	ERDC-128BX
+ERDC-129BX	-0.0070	161.9750	-4169	0.000	5.030	0.000	5.030	average age = max. age	Age, C14 AMS	0.80	Broecker et al. (1991)	ERDC-129BX
+ERDC-131BX	-0.0270	162.7020	-4441	0.000	6.270	0.000	6.270	average age = max. age	Age, C14 AMS	1.10	Broecker et al. (1991)	ERDC-131BX
+ERDC-135BX	0.8750	160.9930	-3509	0.000	4.540	0.000	4.540	average age = max. age	Age, C14 AMS	1.40	Broecker et al. (1991)	ERDC-135BX
+ERDC-136BX	1.1000	161.6050	-3848	0.000	4.250	0.000	4.250	average age = max. age	Age, C14 AMS	1.60	Broecker et al. (1991)	ERDC-136BX
+ERDC-139BX	1.3620	162.3930	-4118	0.000	5.590	0.000	5.590	average age = max. age	Age, C14 AMS	1.10	Broecker et al. (1991)	ERDC-139BX
+ERDC-141BX	2.3620	163.7070	-4325	0.000	7.500	0.000	7.500	average age = max. age	Age, C14 AMS	0.60	Broecker et al. (1991)	ERDC-141BX
+EW9209-1JPC	5.9067	-44.1950	-4056	0.000	3.410	2.990	3.830		calculated; see reference	2.40	Curry & Oppo, 1997	EW9209-1JPC
+EW9504-17PC	42.2300	-125.8100	-2671	0.000	0.080	0.080	0.080		calculated; see reference	12.30	Lyle et al (2000)	EW9504-17PC
+FA-527-3	36.8167	-33.2500	-2705	0.000	2.100	0.000	2.100	average age = max. age	Age, C14 AMS	2.90	Broecker et al. (1991)	FA-527-3
+FL-124	78.2250	-174.7028	-1517	0.000	9.130	0.000	9.130	average age = max. age	Age, C14 AMS	0.15	Broecker et al. (1991)	FL-124
+GeoB1008-3	-6.5823	10.3186	-3124	0.000	2.850	0.400	5.300		calculated; see reference	7.10	Schneider (1991)	GeoB1008-3
+GeoB1028-5	-20.1040	9.1858	-2209	0.000	4.650	3.300	6.000		calculated; see reference	5.60	Mollenhauer et al. (2004)	GeoB1028-5
+GeoB1113-4	-5.7450	-11.0367	-2374	0.000	5.020	0.000	10.040		calculated; see reference	2.76	Sarnthein et al. (1994)	GeoB1113-4
+GeoB1117-2	-3.8150	-14.8967	-3984	0.000	3.250	2.600	3.900		calculated; see reference	3.80	Bickert (1992)	GeoB1117-2
+GeoB1118-3	-3.5600	-16.4283	-4671	0.000	3.200	2.300	4.100		calculated; see reference	2.70	Bickert (1992)	GeoB1118-3
+GeoB1209-2	-24.5083	7.2933	-3357	0.000	3.000	0.000	6.000		calculated; see reference	2.00	Thießen (1993)	GeoB1209-2
+GeoB1401-4	-6.9262	9.0057	-3952	0.000	2.500	0.000	5.000		calculated; see reference	8.00	Gingele et al. (1998)	GeoB1401-4
+GeoB1408-2	-12.8183	-6.1817	-1847	0.000	3.000	0.000	6.000		calculated; see reference	2.20	Meinecke (1992)	GeoB1408-2
+GeoB1515-1	4.2383	-43.6667	-3129	0.000	5.200	2.900	7.500		calculated; see reference	2.20	´Rühlemann (1996); Rühlemann et al. (1996)´	GeoB1515-1
+GeoB1523-1	3.8317	-41.6217	-3292	0.000	5.000	1.000	9.000		calculated; see reference	1.90	´Rühlemann (1996); Rühlemann et al. (1996)´	GeoB1523-1
+GeoB1706-2	-19.5617	11.1750	-980	0.000	6.000	4.300	7.700		Age, C14 AMS	9.00	Mollenhauer et al. (2004)	GeoB1706-2
+GeoB1707-1	-19.6900	10.6567	-1232	0.000	6.250	4.000	8.100		Age, C14 AMS	9.40	Mollenhauer et al. (2004)	GeoB1707-1
+GeoB1711-4	-23.3150	12.3767	-1967	0.000	6.500	2.000	11.000		Age, C14 AMS	10.00	Kirst et al. (1999)	GeoB1711-4
+GeoB1719-7	-28.9267	14.1783	-1010	0.000	5.800	4.800	7.200		Age, C14 AMS	6.50	Mollenhauer et al. (2004)	GeoB1719-7
+GeoB1720-2	-28.9950	13.8350	-1997	0.000	6.000	6.000	6.000		calculated; see reference	4.00	Mollenhauer et al. (2004)	GeoB1720-2
+GeoB1721-7	-29.1683	13.0817	-3044	0.000	5.750	4.000	7.500		Age, C14 AMS	2.90	Mollenhauer et al. (2004)	GeoB1721-7
+GeoB1722-1	-29.4500	11.7500	-3973	0.000	5.650	4.300	7.000		Age, C14 AMS	1.90	Mollenhauer et al. (2004)	GeoB1722-1
+GeoB2202-4	-8.1983	-34.2650	-1156	0.000	4.125	3.000	5.250		calculated; see reference	6.70	Mollenhauer et al. (2004)	GeoB2202-4
+GeoB2810-2	-35.9800	-51.9783	-2909	0.000				holocene	calculated; see reference	25.00	Haese et al. (1997)	GeoB2810
+GeoB2811-1	-35.7533	-52.2700	-1789	0.000				holocene	calculated; see reference	35.00	Haese et al. (1997)	GeoB2811
+GeoB2812-3	-35.6017	-52.3867	-1041	0.000				holocene	calculated; see reference	50.00	Haese et al. (1997)	GeoB2812
+GeoB3302-1	-33.2183	-72.0900	-1498	0.000	9.790	9.790	9.790		correlation of d18O isotop record to core GIK17748-2	4.92	Lamy et al. (1999)	GeoB3302-1
+GeoB3606-1	-25.4667	13.0833	-1785	0.000	7.300	7.300	7.900		Age, C14 AMS	18.00	Mollenhauer et al. (2004)	GeoB3606-1
+GeoB3718-10	-24.8950	13.1617	-1350	0.000	5.950	4.300	7.600		Age, C14 AMS	7.70	Mollenhauer et al. (2004)	GeoB3718-10
+GeoB3720-3	-25.0683	12.6667	-2517	0.000	6.100	4.400	7.800		Age, C14 AMS	10.50	Mollenhauer et al. (2004)	GeoB3720-3
+GeoB3722-2	-25.2500	12.0217	-3506	0.000	6.200	2.755	6.200		Age, C14 AMS	5.20	Mollenhauer et al. (2004)	GeoB3722-2
+GIK10127-2	13.6950	-151.6550	-5686	0.000					calculated; see reference	0.19	Schulze-Westrum (1973)	GIK10127-2
+GIK10132-1	6.2200	-148.9550	-5004	0.000					calculated; see reference	0.58	Beiersdorf et al. (1974)	GIK10132-1
+GIK10140-1	9.2500	-148.7417	-5144	0.000					calculated; see reference	0.41	Beiersdorf et al. (1974)	GIK10140-1
+GIK10141-1	9.1083	-148.7783	-5189	0.000					calculated; see reference	0.36	Beiersdorf et al. (1974)	GIK10141-1
+GIK10145-1	3.9917	-144.8217	-4599	0.000					calculated; see reference	0.32	Beiersdorf et al. (1974)	GIK10145-1
+GIK10147-1	3.8367	-145.0283	-4609	0.000					calculated; see reference	0.43	Beiersdorf et al. (1974)	GIK10147-1
+GIK10175-1	9.3167	-146.0167	-5164	0.000					calculated; see reference	0.23	Beiersdorf et al. (1974)	GIK10175-1
+GIK12310-3	23.4983	-18.7167	-3076	0.000					calculated; see reference	2.50	Seibold (1972)	GIK12310-3
+GIK12327-4	23.1317	-17.7350	-2037	0.000					calculated; see reference	6.00	Seibold (1972)	GIK12327-4
+GIK12328-4	21.1450	-18.5733	-2798	0.000					calculated; see reference	12.70	Seibold (1972)	GIK12328-4
+GIK12329-4	19.3717	-19.9300	-3315	0.000					calculated; see reference	2.00	Seibold (1972)	GIK12329-4
+GIK12336-1	16.2383	-20.4250	-3645	0.000					calculated; see reference	2.20	Seibold (1972)	GIK12336-1
+GIK12337-4	15.9533	-18.1333	-3094	0.000					calculated; see reference	4.00	Seibold (1972)	GIK12337-4
+GIK12344-3	15.4433	-17.3067	-711	0.000					calculated; see reference	7.30	Seibold (1972)	GIK12344-3
+GIK12345-4	15.4800	-17.3600	-966	0.000					calculated; see reference	7.30	Seibold (1972)	GIK12345-4
+GIK12347-1	15.8250	-17.8617	-2710	0.000					calculated; see reference	9.10	Seibold (1972)	GIK12347-1
+GIK12392-1	25.1717	-16.8450	-2575	0.000					calculated; see reference	4.70	Seibold (1972)	GIK12392-1
+GIK13519-1	5.6700	-19.8517	-2862	0.000	4.900	0.000	9.800		calculated; see reference	1.38	Sarnthein et al. (1994)	GIK13519-1
+GIK13521-1	3.0200	-22.0317	-4504	0.000	7.900	6.000	9.800		calculated; see reference	2.76	Sarnthein et al. (1994)	GIK13521-1
+GIK15612-2	44.3600	-26.5433	-3050	0.000	4.600	4.600	5.950		Age, 14C AMS	3.70	Vogelsang et al. (2001)	GIK15612-2
+GIK16408-2	9.0133	-21.4567	-4239	0.000	4.900	0.000	9.800		calculated; see reference	2.09	Sarnthein et al. (1994)	GIK16408-2
+GIK16415-1	9.5667	-19.1067	-3841	0.000	2.215	0.000	4.430		calculated; see reference	1.80	Vogelsang et al. (2001)	GIK16415-1
+GIK16453-2	4.7333	-20.9417	-2675	0.000	4.900	0.000	9.800		calculated; see reference	0.80	Sarnthein et al. (1994)	GIK16453-2
+GIK16455-1	5.2700	-22.8650	-4160	0.000	4.900	0.000	9.800		calculated; see reference	1.28	Sarnthein et al. (1994)	GIK16455-1
+GIK16457-1	5.3917	-21.7200	-3291	0.000	4.900	0.000	9.800		calculated; see reference	1.43	Sarnthein et al. (1994)	GIK16457-1
+GIK16458-2	5.3350	-22.0550	-3518	0.000	4.900	0.000	9.800		calculated; see reference	1.00	Sarnthein et al. (1994)	GIK16458-2
+GIK16459-1	7.2767	-26.1867	-4835	0.000	6.415	3.030	9.800		calculated; see reference	1.92	Sarnthein et al. (1994)	GIK16459-1
+GIK16771-2	0.8167	-15.5100	-2764	0.000	5.635	1.470	9.800		calculated; see reference	2.04	Sarnthein et al. (1994)	GIK16771-2
+GIK16772-1	-1.3400	-11.9733	-3911	0.000	5.010	0.220	9.800		calculated; see reference	3.44	Sarnthein et al. (1994)	GIK16772-1
+GIK16773-1	-0.9717	-9.4433	-4662	0.000	4.900	0.000	9.800		calculated; see reference	2.55	Sarnthein et al. (1994)	GIK16773-1
+GIK16856-2	4.8050	3.4017	-2861	0.000	7.935	6.070	9.800		calculated; see reference	4.29	Sarnthein et al. (1994)	GIK16856-2
+GIK16867-1	-2.2033	5.1002	-3891	0.000	4.085	0.330	7.840		calculated; see reference	3.10	Sarnthein et al. (1994)	GIK16867-1
+GIK17728-1	76.5200	3.9583	-2473	0.000	3.988	1.315	8.150		calculated; see reference	0.83	Wagner (1993)	GIK17728-1
+GIK23062-1	68.7283	0.1683	-2244	0.000	4.114	3.029	5.200		calculated; see reference	2.16	Wagner (1993)	GIK23062-1
+GIK23065-2	68.4950	0.8317	-2804	0.000	6.062	2.550	9.280		calculated; see reference	2.59	Wagner (1993)	GIK23065-2
+GIK23068-3	67.8333	1.5050	-2230	0.000	2.246	0.405	3.600		calculated; see reference	2.71	Wagner (1993)	GIK23068-3
+GIK23071-2	67.0850	2.9067	-1306	0.000	3.265	1.733	5.350		calculated; see reference	5.49	Wagner (1993)	GIK23071-2
+GIK23256-1	73.1717	10.9433	-2061	0.000	9.607	9.415	9.800		calculated; see reference	2.69	Wagner (1993)	GIK23256-1
+GIK23259-2	72.0300	9.2650	-2518	0.000	0.470	0.000	0.967		calculated; see reference	5.43	Wagner (1993)	GIK23259-2
+GIK23342-3	71.6317	-8.4133	-1907	0.000	3.900	2.500	5.300		calculated; see reference	4.29	Wagner (1993)	GIK23342-3
+GIK23352-2	70.0083	-12.4250	-1773	0.000	3.500	2.500	4.500		calculated; see reference	6.00	Wagner (1993)	GIK23352-2
+GIK23400-3	72.3517	-7.8033	-2628	0.000	1.296	0.529	2.165		calculated; see reference	3.81	Wagner (1993)	GIK23400-3
+GIK23411-5	65.7983	3.5100	-2908	0.000	2.351	1.733	2.782		calculated; see reference	4.29	Wagner (1993)	GIK23411-5
+GIK23414-6	53.5367	-20.2900	-2201	0.000	4.270	1.470	7.070		calculated; see reference	3.57	Wagner (1993)	GIK23414-6
+GIK23414-7	53.5383	-20.2883	-2201	0.000	0.140	0.000	0.280		calculated; see reference	3.57	Wagner (1993)	GIK23414-7
+GIK23414-9	53.5367	-20.2883	-2196	0.000	3.360	1.400	4.900		calculated; see reference	3.57	Wagner (1993)	GIK23414-9
+GIK23424-3	70.0357	-0.0658	-3291	0.000	0.433	0.000	0.917		calculated; see reference	5.82	Wagner (1993)	GIK23424-3
+Goban_Spur	49.0000	-12.0000	-1200	0.000				holocene	calculated; see reference	6.00	Pfannkuche (1993)	Goban_Spur
+HU91-045-090	50.3898	-45.2600	-3448	0.000	5.930	1.360	5.930	average age= max. age	Age, 14C AMS	12.70	Vogelsang et al. (2001)	HU91-045-090
+INMD-097BX	16.6530	-46.1270	-3619	0.000	4.910	0.000	4.910	average age = max. age	Age, C14 AMS	1.80	Broecker et al. (1991)	INMD-097BX
+INMD-101BX	6.9470	-26.4450	-4093	0.000	3.890	0.000	3.890	average age = max. age	Age, C14 AMS	1.80	Broecker et al. (1991)	INMD-101BX
+INMD-104BX	4.2450	-21.9230	-3279	0.000	3.430	0.000	3.430	average age = max. age	Age, C14 AMS	1.60	Broecker et al. (1991)	INMD-104BX
+INMD-109BX	-5.4650	-15.9580	-3895	0.000	2.960	0.000	2.960	average age = max. age	Age, C14 AMS	2.70	Broecker et al. (1991)	INMD-109BX
+INMD-110BX	-10.0380	-13.3900	-1959	0.000	4.890	0.000	4.890	average age = max. age	Age, C14 AMS	1.10	Broecker et al. (1991)	INMD-110BX
+INMD-111BX	-12.6420	-13.8470	-3069	0.000	3.940	0.000	3.940	average age = max. age	Age, C14 AMS	1.30	Broecker et al. (1991)	INMD-111BX
+INMD-113BX	-15.2570	-14.9600	-3471	0.000	4.900	0.000	4.900	average age = max. age	Age, C14 AMS	1.30	Broecker et al. (1991)	INMD-113BX
+INMD-115BX	-17.6380	-16.2120	-3427	0.000	4.850	0.000	4.850	average age = max. age	Age, C14 AMS	1.20	Broecker et al. (1991)	INMD-115BX
+Island_Becken	59.0000	-21.0000	-2900	0.000				holocene	calculated; see reference	4.00	Pfannkuche (1993)	Island_Becken
+K51_D	50.2200	-42.1800	-4204	0.000				holocene	calculated; see reference	5.00	Sayles & Curry (1988)	K51_D
+K51_E	51.7300	-42.9300	-4123	0.000				holocene	calculated; see reference	3.00	Sayles & Curry (1988)	K51_E
+K51_F	52.9000	-41.0200	-3813	0.000				holocene	calculated; see reference	3.00	Sayles & Curry (1988)	K51_F
+K51_G	53.6800	-39.9800	-3294	0.000				holocene	calculated; see reference	1.00	Sayles & Curry (1988)	K51_G
+K51_H	52.6800	-37.7500	-3694	0.000				holocene	calculated; see reference	2.00	Sayles & Curry (1988)	K51_H
+K51_I	52.7200	-35.5000	-3732	0.000				holocene	calculated; see reference	1.00	Sayles & Curry (1988)	K51_I
+K51_J	52.5300	-32.3700	-3657	0.000				holocene	calculated; see reference	1.00	Sayles & Curry (1988)	K51_J
+K51_K	50.2500	-32.6800	-3899	0.000				holocene	calculated; see reference	1.00	Sayles & Curry (1988)	K51_K
+K51_L	47.7700	-35.8000	-4326	0.000				holocene	calculated; see reference	3.00	Sayles & Curry (1988)	K51_L
+K51_M	45.2700	-35.0800	-4190	0.000				holocene	calculated; see reference	2.00	Sayles & Curry (1988)	K51_M
+K708-007	53.9333	-24.0833	-3502	0.000					based on d18O stratigraphy	2.20	Ruddiman & McIntyre (1984)	K708-007
+K90_I(2)	41.5140	-63.3860	-5100	0.000				holocene	calculated; see reference	6.00	Sayles & Curry (1988)	K90_I
+KN11002-0043			0	0.000	5.000	8.000	2.000		calculated; see reference	4.25	Curry & Crowley (1987)	KN11002-0043PC
+KNR110-50	4.8650	-43.2050	-3995	0.000	3.150	1.800	4.500		calculated; see reference	1.10	Curry et al. (1988)	KN11002-0050PG
+KNR110-55	4.9480	-42.8920	-4556	0.000	3.000	2.400	3.600		calculated; see reference	2.50	Curry et al. (1988)	KN11002-0055PG
+KNR110-58	4.7920	-43.0380	-4341	0.000	1.000	0.000	2.000		calculated; see reference	5.00	Curry et al. (1988)	KN11002-0058PG
+KNR110-66	4.5630	-43.3820	-3547	0.000	0.700	0.000	1.400		calculated; see reference	5.00	Curry et al. (1988)	KN11002-0066PG
+KNR110-71	4.3630	-43.6970	-3164	0.000	5.250	3.500	7.000		calculated; see reference	0.90	Curry et al. (1988)	KN11002-0071PG
+KNR110-75	4.3420	-43.4080	-3063	0.000	3.800	2.500	5.100		calculated; see reference	1.20	Curry et al. (1988)	KN11002-0075PG
+KNR110-91	4.7600	-43.3070	-3810	0.000	2.700	1.900	3.500		calculated; see reference	1.90	Curry et al. (1988)	KN11002-0091PG
+LGC02	35.3380	-60.8470	-4595	0.000				holocene		6.00	Goloway and Bender (1982)	LGC02
+LGC05	34.8300	-61.6000	-4621	0.000				holocene		5.00	Goloway and Bender (1982)	LGC05
+Lofoten	68.0000	0.0000	-3000	0.000				holocene		1.00	Pfannkuche (1993)	Lofoten_Becken
+M13/2_543	74.9950	14.7033	-1334	0.000				holocene		3.00	Kreutz (1998)	M13/2_543
+M13/2_547	74.9967	14.0000	-1762	0.000				holocene		3.00	Kreutz (1998)	M13/2_547
+M13/2_562	75.0000	0.0000	-3370	0.000				holocene		1.00	Kreutz (1998)	M13/2_562
+M13/2_576	67.7667	5.9700	-1275	0.000				holocene		3.00	Kreutz (1998)	M13/2_576
+M13/2_586	67.7800	5.7650	-1321	0.000				holocene		3.00	Kreutz (1998)	M13/2_586
+M13/2_593	67.7850	5.9633	-1294	0.000				holocene		3.00	Kreutz (1998)	M13/2_593
+M13/2_596	67.7783	5.7400	-1323	0.000				holocene		3.00	Kreutz (1998)	M13/2_596
+M13/2_598	67.6500	5.7917	-1424	0.000				holocene		3.00	Kreutz (1998)	M13/2_598
+M17/2_533	54.8317	-18.3850	-1052	0.000				holocene		5.00	Kreutz (1998)	M17/2_533
+M17/2_538	53.5383	-20.2883	-2181	0.000				holocene		5.00	Kreutz (1998)	M17/2_538
+M17/2_541	53.3283	-19.1467	-2475	0.000				holocene		5.00	Kreutz (1998)	M17/2_541
+M17/2_548	51.5667	-20.0133	-3628	0.000				holocene		4.00	Kreutz (1998)	M17/2_548
+M17/2_551	52.5000	-20.3350	-2842	0.000				holocene		4.00	Kreutz (1998)	M17/2_551
+M17/2_554	54.9617	-19.7550	-1488	0.000				holocene		5.00	Kreutz (1998)	M17/2_554
+M2/1_66	67.6517	5.8000	-1426	0.000				holocene		3.00	Balzer et al. (1989)	M2/1_66
+M2/1_91	67.6567	5.7900	-1428	0.000				holocene		3.00	Balzer et al. (1989)	M2/1_91
+M2/2_103	67.6567	5.7917	-1426	0.000				holocene		3.00	Balzer et al. (1989)	M2/2_103
+M2/2_108	70.3050	3.1233	-2281	0.000				holocene		1.00	Balzer et al. (1989)	M2/2_108
+M2/2_111	68.7267	0.1617	-2238	0.000				holocene		1.00	Balzer et al. (1989)	M2/2_111
+M2/2_114	68.5000	0.8233	-2797	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M2/2_114
+M2/2_117	67.8333	1.4950	-2240	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M2/2_117
+M26/2_D2	57.4246	-28.2259	-2568	0.000				holocene	calculated; see reference	2.00	Kreutz (1998)	M26/2_D2
+M26/2_E2	54.3582	-25.8889	-3109	0.000				holocene	calculated; see reference	3.00	Kreutz (1998)	M26/2_E2
+M26/2_L1	33.3319	-21.9683	-5309	0.000				holocene	calculated; see reference	2.00	Kreutz (1998)	M26/2_L1
+M7/3_400	71.4383	0.6683	-2867	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M7/3_400
+M7/3_402	73.1667	-0.8117	-2755	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M7/3_402
+M7/3_413	72.0383	-0.6150	-2697	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M7/3_413
+M7/3_415	72.0600	-0.2217	-3099	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M7/3_415
+M7/3_431	72.3767	1.8000	-3309	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M7/3_431
+M7/3_434	72.3933	1.5133	-3177	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M7/3_434
+M7/3_437	72.6217	-6.5917	-2574	0.000				holocene	calculated; see reference	2.00	Balzer et al. (1989)	M7/3_437
+M7/3_439	72.3667	-10.5950	-2224	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/3_439
+M7/3_444	70.0117	0.0800	-3295	0.000				holocene	calculated; see reference	1.00	Balzer et al. (1989)	M7/3_444
+M7/3_448	67.7817	6.0083	-1305	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/3_448
+M7/3_449	67.6617	5.8100	-1437	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/3_449
+M7/3_450	67.0067	7.7583	-981	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/3_450
+M7/3_452	67.6567	5.7917	-1427	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/3_452
+M7/3_460	67.6550	5.7900	-1423	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/3_460
+M7/5_549	70.9567	-5.5400	-1735	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/5_549
+M7/5_552	71.6250	-8.4183	-1964	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/5_552
+M7/5_554	72.2117	-12.9750	-2409	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/5_554
+M7/5_556	71.7350	-15.5833	-1094	0.000				holocene	calculated; see reference	6.00	Balzer et al. (1989)	M7/5_556
+M7/5_564	70.4383	-16.0783	-1229	0.000				holocene	calculated; see reference	6.00	Balzer et al. (1989)	M7/5_564
+M7/5_568	70.9611	-5.5444	-1735	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/5_568
+M7/5_574	70.5683	-12.7283	-1398	0.000				holocene	calculated; see reference	6.00	Balzer et al. (1989)	M7/5_574
+M7/5_576	70.3350	-10.6300	-1754	0.000				holocene	calculated; see reference	6.00	Balzer et al. (1989)	M7/5_576
+M7/5_579	70.9567	-5.5483	-1735	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	M7/5_579
+MD84-551	-55.0083	73.2817	-2230	0.000	3.310	3.300	3.320		Age model in radio carbon 14C ages	11.50	Bareille et al. (1994)	MD84-551
+MD88-770	-46.0220	96.4607	-3290	0.000	3.000	0.000	6.000		Age model in radio carbon 14C ages	3.30	Bareille et al. (1994)	MD88-770
+MD95-2011	66.9697	7.6393	-1048	0.000	1.990	0.550	4.410		calculated; see reference	97.01	Dreger (1999)	MD95-2011
+MD95-2012	72.1510	11.4343	-2094	0.000	7.850	7.500	8.200		calculated; see reference	24.46	Dreger (1999)	MD95-2012
+MD95-2039	40.5785	-10.3485	-3381	0.000	3.316	0.330	6.410		calculated; see reference	8.13	Thomson et al. (2000)	MD95-2039
+MM	34.7080	-66.4910	-4105	0.000				holocene	calculated; see reference	6.00	Christensen & Rowe (1984)	MM
+NIOP-D2_451	23.6833	66.0333	-495	0.000	2.290	2.290			Age, C14 AMS ages	23.20	Weijden van der (1999)	BC_451
+NIOP-D2_452	22.9333	65.4667	-2001	0.000	7.240				Age, C14 AMS ages	4.70	Weijden van der (1999)	BC_452
+NIOP-D2_453	23.2333	65.7333	-1555	0.000	3.900				Age, C14 AMS ages	7.70	Weijden van der (1999)	BC_453
+NIOP-D2_454	23.4500	65.8667	-1254	0.000	3.200				Age, C14 AMS ages	11.30	Weijden van der (1999)	BC_454
+NIOP-D2_455	23.5500	65.9500	-998	0.000	2.100				Age, C14 AMS ages	15.90	Weijden van der (1999)	BC_455
+NIOP-D2_463	22.5500	64.0500	-970	0.000	1.360				Age, C14 AMS ages	16.70	Weijden van der (1999)	BC_463
+NIOP-D2_464	22.2500	63.5833	-1511	0.000	2.776				Age, C14 AMS ages	8.40	Weijden van der (1999)	BC_464
+NIOP-D2_466	23.6000	63.8000	-1960	0.000	2.598				Age, C14 AMS ages	8.60	Weijden van der (1999)	BC_466
+NN	33.9330	-65.8510	-5090	0.000				holocene	calculated; see reference	6.00	Christensen & Rowe (1984)	NN
+PACFLUX-I_PFSC-1	5.0700	-136.1100		0.000					calculated; see reference	1.40	Berelson et al. (1990)	PACFLUX_I_PFSC
+PLDS-066BX	0.9430	-104.1020	-3496	0.000	3.740	0.000	3.740	average age = max. age	Age, C14 AMS	2.40	Broecker et al. (1991)	PLDS-066BX
+PLDS-068BX	1.0280	-105.4980	-3650	0.000	4.050	0.000	4.050	average age = max. age	Age, C14 AMS	2.50	Broecker et al. (1991)	PLDS-068BX
+PLDS-070BX	1.0580	-107.2150	-3694	0.000	4.130	0.000	4.130	average age = max. age	Age, C14 AMS	2.40	Broecker et al. (1991)	PLDS-070BX
+PLDS-072BX	1.0130	-109.2600	-3626	0.000	3.990	0.000	3.990	average age = max. age	Age, C14 AMS	2.80	Broecker et al. (1991)	PLDS-072BX
+PLDS-074BX	1.0020	-113.6580	-3945	0.000	4.360	0.000	4.360	average age = max. age	Age, C14 AMS	2.50	Broecker et al. (1991)	PLDS-074BX
+PLDS-077BX	1.0600	-119.9300	-4366	0.000	7.000	0.000	7.000	average age = max. age	Age, C14 AMS	1.70	Broecker et al. (1991)	PLDS-077BX
+PLDS-079BX	1.0770	-122.2480	-4542	0.000	6.230	0.000	6.230	average age = max. age	Age, C14 AMS	2.10	Broecker et al. (1991)	PLDS-079BX
+PLDS-081BX	1.0280	-124.6220	-4773	0.000	6.300	0.000	6.300	average age = max. age	Age, C14 AMS	1.80	Broecker et al. (1991)	PLDS-081BX
+PLDS-083BX	0.9430	-126.6280	-4531	0.000	5.800	0.000	5.800	average age = max. age	Age, C14 AMS	1.90	Broecker et al. (1991)	PLDS-083BX
+PLDS-085BX	0.9720	-128.4620	-4385	0.000	4.850	0.000	4.850	average age = max. age	Age, C14 AMS	1.90	Broecker et al. (1991)	PLDS-085BX
+PLDS-089BX	0.9720	-131.6570	-4407	0.000	5.520	0.000	5.520	average age = max. age	Age, C14 AMS	2.00	Broecker et al. (1991)	PLDS-089BX
+PLDS-090BX	0.9870	-135.0800	-4297	0.000	5.675	0.000	5.675	average age = max. age	Age, C14 AMS	1.70	Broecker et al. (1991)	PLDS-090BX
+PLDS-092BX	3.9530	-135.9780	-4515	0.000	9.400	0.000	9.400	average age = max. age	Age, C14 AMS	0.80	Broecker et al. (1991)	PLDS-092BX
+PLDS-107BX	6.1570	-138.2770	-4849	0.000	13.710	0.000	13.710	average age = max. age	Age, C14 AMS	0.50	Broecker et al. (1991)	PLDS-107BX
+PLTO-003HBC	6.5330	-92.8330	-3420	0.000					calculated; see reference	>1.00	Emerson et al. (1985)	PLTO-3-HBC
+PLTO-003MBC	8.8000	-104.0000	-3100	0.000					calculated; see reference	>1.00	´Emerson et al. (1985); Emerson et al. (1982)´	PLTO-3-MBC
+POS137_186	67.6178	5.8227	-1436	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	PO137_186
+POS142_1184	67.6550	5.7917	-1424	0.000				holocene	calculated; see reference	3.00	Balzer et al. (1989)	PO142_1184
+Porcupine_AP	49.0000	-19.0000	-4850	0.000				holocene	calculated; see reference	5.00	Pfannkuche (1993)	Porcupine_AP
+PS1113-1	68.3755	5.2247	-1968	0.000	4.730	2.163	7.200		calculated; see reference	3.08	Baumann (1990)	PS1113-1
+PS1243-1	69.3718	-6.5530	-2711	0.000	2.454	0.000	3.501		calculated; see reference	2.13	Birgisdottir (1991)	PS1243-1
+PS1244-2	69.3652	-8.6570	-2127	0.000	1.088	0.000	1.942		calculated; see reference	2.37	Birgisdottir (1991)	PS1244-2
+PS1245-1	69.3830	-10.7896	-1766	0.000	1.164	0.000	2.739		calculated; see reference	5.55	Birgisdottir (1991)	PS1245-1
+PS1294-4	78.0016	5.3467	-2677	0.000	4.716	1.000	7.760		calculated; see reference	2.21	Hebbeln (1991)	PS1294-4
+PS1295-4	77.9982	2.4682	-3112	0.000	0.520	0.000	0.520	average age = max. age	Age, C14 AMS	2.60	Broecker et al. (1991)	PS1295-4
+PS1295-5	77.9982	2.4682	-3112	0.000	6.820	4.000	9.850		calculated; see reference	2.39	Hebbeln (1991)	PS1295-5
+PS1297-4	77.9950	-1.0533	-3050	0.000	5.785	4.000	7.570		calculated; see reference	1.40	Hebbeln (1991)	PS1297-4
+PS1311-4	79.9700	0.2000	-2628	0.000	4.900	1.500	8.000		calculated; see reference	3.00	Hebbeln (1991)	PS1311-4
+PS1320-2	77.9933	0.5583	-3112	0.000	7.412	5.000	10.000		calculated; see reference	2.57	Hebbeln (1991)	PS1320-2
+PS1533-3	82.0317	15.1908	-2026	0.000	3.275	0.172	6.575		calculated; see reference	3.67	Pagels (1991)	PS1533-3
+PS1745-5	77.7500	-1.0017	-3075	0.000	5.665	0.586	9.962		calculated; see reference	1.71	Magnus (2000)	PS1745-5
+PS1754-1	-46.7710	7.6123	-2519	0.000	6.200	4.100	8.300		calculated; see reference	1.70	Frank et al. (2000)	PS1754-1
+PS1754-2	-46.7667	7.5940	-2534	0.000	4.100	2.600	5.600		calculated; see reference	1.70	Frank et al. (2000)	PS1754-2
+PS1756-6	-48.8960	6.7290	-3832	0.000	2.120	0.000	4.240		calculated; see reference	1.20	Frank et al. (2000)	PS1756-6
+PS1768-1	-52.5890	4.4650	-3331	0.000	1.650	0.500	2.700		calculated; see reference	11.01	Frank et al. (2000)	PS1768-1
+PS1768-8	-52.5930	4.4760	-3299	0.000	6.750	5.100	8.400		calculated; see reference	7.35	Frank et al. (2000)	PS1768-8
+PS1906-1	76.8463	-2.1505	-2901	0.000	0.700	0.700	0.700		calculated; see reference	1.25	Wagner (1993)	PS1906-1
+PS1906-2	76.8463	-2.1505	-2901	0.000	2.775	0.700	5.600		calculated; see reference	0.69	Wagner (1993)	PS1906-2
+PS1911-1	75.0580	2.9765	-2360	0.000	6.940	4.720	9.160		calculated; see reference	2.25	Wagner (1993)	PS1911-1
+PS2082-1	-43.2202	11.7383	-4610	0.000	0.650	0.000	1.300		calculated; see reference	2.50	Mollenhauer et al. (2004)	PS2082-1
+PS2125-1	80.0478	12.2525	-94	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2125-1
+PS2127-1	81.0278	18.4975	-195	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2127-1
+PS2129-2	81.3768	17.3417	-888	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2129-2
+PS2137-1	81.5753	30.6933	-1394	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2137-1
+PS2138-1	81.5377	30.8762	-862	0.000	1.926	0.000	3.700		calculated; see reference	5.40	Vogelsang et al. (2001)	PS2138-1
+PS2139-1	81.5083	30.9067	-752	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2139-1
+PS2140-1	81.4650	31.2767	-461	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2140-1
+PS2143-1	80.8117	30.1200	-197	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2143-1
+PS2157-3	81.7553	29.9153	-2874	0.000				holocene	calculated; see reference	0.80	Wollenburg et al. (2000)	PS2157-3
+PS2212-6	82.0237	15.6723	-2531	0.000				holocene	calculated; see reference	1.90	Wollenburg et al. (2000)	PS2212-6
+PS2213-4	80.4730	8.2052	-897	0.000				holocene	calculated; see reference	1.90	Wollenburg et al. (2000)	PS2213-4
+PS2214-1	80.2687	6.6268	-552	0.000				holocene	calculated; see reference	1.90	Wollenburg et al. (2000)	PS2214-1
+PS2215-1	79.6948	5.3405	-2045	0.000				holocene	calculated; see reference	1.90	Wollenburg et al. (2000)	PS2215-1
+PS2316-4	-59.4832	-41.3220	-3631	0.000	0.014	0.000	0.033		calculated; see reference	41.71	Hoffmann (1999)	PS2316-4
+PS2319-1	-59.7883	-42.6833	-4323	0.000	0.073	0.000	0.181		calculated; see reference	12.79	Hoffmann (1999)	PS2319-1
+PS2320-3	-60.0888	-44.8813	-5265	0.000	1.747	0.000	4.349		calculated; see reference	76.19	Hoffmann (1999)	PS2320-3
+PS2328-4	-59.9215	-46.1085	-4615	0.000	0.190	0.000	0.465		calculated; see reference	4.16	Hoffmann (1999)	PS2328-4
+PS2446-2	82.3983	40.8933	-2026	0.000				holocene	calculated; see reference	10.00	Wollenburg et al. (2000)	PS2446-2
+PS2446-4	82.3967	40.9083	-2022	0.000	1.424	0.648	2.907		calculated; see reference	9.10	Vogelsang et al. (2001)	PS2446-4
+PS2447-3	82.1650	42.0383	-1024	0.000				holocene	calculated; see reference	10.00	Wollenburg et al. (2000)	PS2447-3
+PS2448-3	82.1233	42.5383	-534	0.000				holocene	calculated; see reference	10.00	Wollenburg et al. (2000)	PS2448-3
+PS2453-2	76.5083	133.3550	-38	0.000				holocene	calculated; see reference	50.00	Wollenburg et al. (2000)	PS2453-2
+PS2455-2	79.6483	130.5800	-3425	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2455-2
+PS2456-1	78.4850	132.9150	-2534	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2456-1
+PS2458-2	78.1350	133.3183	-769	0.000				holocene	calculated; see reference	40.00	Wollenburg et al. (2000)	PS2458-2
+PS2459-1	78.1050	133.5250	-532	0.000				holocene	calculated; see reference	40.00	Wollenburg et al. (2000)	PS2459-1
+PS2460-2	78.0733	133.5817	-215	0.000				holocene	calculated; see reference	40.00	Wollenburg et al. (2000)	PS2460-2
+PS2462-2	77.4050	133.5533	-54	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2462-2
+PS2480-2	78.2617	109.2450	-51	0.000				holocene	calculated; see reference	20.00	Wollenburg et al. (2000)	PS2480-2
+PS2515-3	-53.5450	-45.2917	-3467	0.000	0.668	0.000	1.336		calculated; see reference	2.99	Hoffmann (1999)	PS2515-3
+PS2723-4	79.4580	148.1125	-224	0.000				holocene	calculated; see reference	9.00	Wollenburg et al. (2000)	PS2723-4
+PS2731-6	77.6000	130.0416	-91	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2731-6
+PS2732-5	77.6208	130.0416	-277	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2732-5
+PS2733-5	77.7033	130.0398	-514	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2733-5
+PS2734-4	77.8490	130.0425	-1126	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2734-4
+PS2735-5	77.9320	130.0406	-1736	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2735-5
+PS2736-5	78.1800	129.9916	-2326	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2736-5
+PS2737-4	79.2153	131.4815	-3155	0.000				holocene	calculated; see reference	2.00	Wollenburg et al. (2000)	PS2737-4
+PS2747-7	78.5116	133.7316	-1970	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2747-7
+PS2748-2	78.6978	134.6075	-2122	0.000				holocene	calculated; see reference	19.00	Wollenburg et al. (2000)	PS2748-2
+PS2749-3	79.1266	135.1133	-2783	0.000				holocene	calculated; see reference	7.00	Wollenburg et al. (2000)	PS2749-3
+PS2750-6	79.9886	135.0391	-3353	0.000				holocene	calculated; see reference	2.00	Wollenburg et al. (2000)	PS2750-6
+PS2752-8	80.9346	131.3640	-3823	0.000				holocene	calculated; see reference	2.00	Wollenburg et al. (2000)	PS2752-8
+PS2753-1	80.9666	134.4550	-3628	0.000				holocene	calculated; see reference	2.00	Wollenburg et al. (2000)	PS2753-1
+PS2755-5	81.0551	138.2510	-2033	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2755-5
+PS2756-6	81.1416	138.7016	-1802	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2756-6
+PS2757-6	81.1895	140.0445	-1290	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2757-6
+PS2758-2	81.1633	141.8550	-937	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2758-2
+PS2759-7	81.2216	143.4500	-1610	0.000				holocene	calculated; see reference	5.00	Wollenburg et al. (2000)	PS2759-7
+PS2760-5	81.2271	144.7995	-2044	0.000				holocene	calculated; see reference	3.50	Wollenburg et al. (2000)	PS2760-5
+PS2761-8	81.1933	150.4216	-2590	0.000				holocene	calculated; see reference	2.00	Wollenburg et al. (2000)	PS2761-8
+PS2762-4	80.4925	150.2615	-1997	0.000				holocene	calculated; see reference	5.50	Wollenburg et al. (2000)	PS2762-4
+PS2763-8	80.2805	150.4558	-1588	0.000				holocene	calculated; see reference	9.00	Wollenburg et al. (2000)	PS2763-8
+PS2764-7	80.0683	149.8100	-1001	0.000				holocene	calculated; see reference	9.00	Wollenburg et al. (2000)	PS2764-7
+PS2765-6	79.8800	149.7816	-557	0.000				holocene	calculated; see reference	9.00	Wollenburg et al. (2000)	PS2765-6
+PS2767-6	79.7401	143.9896	-557	0.000				holocene	calculated; see reference	9.00	Wollenburg et al. (2000)	PS2767-6
+PS2768-3	79.8166	143.0916	-984	0.000				holocene	calculated; see reference	9.00	Wollenburg et al. (2000)	PS2768-3
+PS2770-6	78.3500	135.1950	-531	0.000				holocene	calculated; see reference	40.00	Wollenburg et al. (2000)	PS2770-6
+PS2771-5	78.3270	135.3926	-214	0.000				holocene	calculated; see reference	40.00	Wollenburg et al. (2000)	PS2771-5
+RC08-18	-24.0700	-15.1200	-3977	0.000	1.700	0.000	3.400		calculated; see reference	3.60	Imbrie et al. (1984)	RC08-18
+RC11-210	1.8170	-140.1000	-4420	0.000	6.000					1.20	Rea et al. (1991)	RC11-210
+RC13-184	3.8600	-43.3100	-3446	0.000	4.000	2.000	6.000		calculated; see reference	2.00	Mix et al. (1986)	RC13-184
+RC13-189	1.8630	-30.0000	-3233	0.000	2.860	0.000	2.860	average age = max. age	Age, C14 AMS	2.80	Broecker et al. (1991)	RC13-189
+RC13-228	-22.3300	11.1980	-3204	0.000	5.175	0.550	9.800		calculated; see reference	5.60	Sarnthein et al. (1994)	RC13-228
+RC13-229	-25.4900	11.3070	-4191	0.000	7.600	5.400	9.800		based on d18O stratigraphy	3.30	Sarnthein et al. (1994)	RC13-229
+RC15-93	-46.1000	-13.2300	-2714	0.000	8.500	8.000	9.000		calculated; see reference	5.00	Charles et al. (1991)	RC15-93
+RC16-66	-0.7550	-36.6200	-4424	0.000	2.350	0.000	4.700		calculated; see reference	2.10	Verardo & McIntyre (1994)	RC16-66
+RC17-177	1.7550	159.4500	-2600	0.000	3.300	0.000	3.300		based on d18O stratigraphy	1.50	Shackleton (1987)	RC17-177
+RC24-1	0.5630	-13.6500	-3850	0.000	3.460	0.000	3.460	average age = max. age	Age, C14 AMS	2.20	Broecker et al. (1991)	RC24-1
+RC24-12	-3.0070	-11.4200	-3486	0.000	3.850	1.500	6.200		calculated; see reference	6.92	Verardo & McIntyre (1994)	RC24-12
+RC24-27	-5.4120	-0.3630	-3718	0.000	3.750	1.500	6.000		calculated; see reference	5.30	Mix et al. (1986)	RC24-27
+RC24-7	-1.3420	-11.9200	-3899	0.000	2.550	0.000	2.550	average age = max. age	Age, C14 AMS	4.10	Broecker et al. (1991)	RC24-7
+Reimers_G-255_BC	36.0817	-122.6073	-3344	0.000	3.650				Age, C14	4.90	Reimers et al. (1992)	Reimers_G-255_BC
+Reimers_H-238_BC	35.9562	-122.9880	-3571	0.000	4.760				Age, C14	4.80	Reimers et al. (1992)	Reimers_H-238_BC
+Reimers_J-208_BC	35.6348	-121.6068	-781	0.000	2.850				Age, C14	13.00	Reimers et al. (1992)	Reimers_J-208_BC
+Reimers_K-218_BC	35.6248	-121.8415	-998	0.000	2.700				Age, C14	8.00	Reimers et al. (1992)	Reimers_K-218_BC
+Reimers_M-231_BC	35.4323	-122.3550	-3728	0.000	3.400				Age, C14	19.00	Reimers et al. (1992)	Reimers_M-231_BC
+Slope9102079	47.5000	-46.6000	-1140	0.000					calculated; see reference	30.00	Cranston (1997)	slope9102079
+SU81-14	36.4600	-9.5100	-2795	0.000	0.350	0.000	0.350	average age = max. age	Age, C14 AMS	9.20	Broecker et al. (1991)	SU81-14
+SU81-18	37.7670	-10.1830	-3155	0.000	1.040	0.000	1.040	average age = max. age	Age, C14 AMS	16.00	Broecker et al. (1991)	SU81-18
+T78-42	-8.6100	8.8000	-4470	0.000	4.550	2.400	6.700		calculated; see reference	1.60	Jansen et al. (1984)	T78-42
+T78-46	-6.8400	10.7600	-2100	0.000	3.000	4.100	5.900		calculated; see reference	18.00	Jansen et al. (1984)	T78-46
+T80-11	-5.9300	9.3300	-3453	0.000	6.000	1.000	11.000		calculated; see reference	4.00	Jansen et al. (1984)	T80-11
+TC05	35.3110	-60.5550	-4629	0.000				holocene	calculated; see reference	4.00	Goloway and Bender (1982)	TC05
+TGT013-#058	0.1100	-139.7233	-4301	0.000					Age, C14 AMS	3.40	Murray & Leinen (1996)	TGT013-#058
+TGT013-#063	-0.8655	-139.8317	-4276	0.000					Age, C14 AMS	3.25	Murray & Leinen (1996)	TGT013-#063
+TGT013-#066	0.1027	-139.7330	-4309	0.000					Age, C14 AMS	3.40	Murray & Leinen (1996)	TGT013-#066
+TGT013-#088	0.8150	-139.9167	-4415	0.000					Age, C14 AMS	2.49	Murray & Leinen (1996)	TGT013-#088
+TGT013-#093	2.0550	-140.1433	-4411	0.000					Age, C14 AMS	1.42	Murray & Leinen (1996)	TGT013-#093
+TGT013-#104	5.0783	-139.6367	-4416	0.000					Age, C14 AMS	1.24	Murray & Leinen (1996)	TGT013-#104
+TGT013-#113	4.0413	-139.8508	-4431	0.000					Age, C14 AMS	2.02	Murray & Leinen (1996)	TGT013-#113
+TR163-31	-3.6167	-83.9667	-3210	0.000	4.940	0.000	4.940	average age = max. age	Age, C14 AMS	5.00	Broecker et al. (1991)	TR163-31
+TT154-10	-10.2833	-111.3333	-3225	0.000	4.700	0.000	4.700	average age = max. age	Age, C14 AMS	1.80	Broecker et al. (1991)	Event73160
+TT154-5	-10.0500	-111.0500	-3225	0.000	9.600	0.000	9.600	average age = max. age	Age, C14 AMS	0.80	Broecker et al. (1991)	Event74089
+V15-141	-45.7300	-50.7500	-5945	0.000	0.000	0.000	0.000		calculated; see reference	3.30	Müller & Suess (1979)	V15-141
+V15-142	-44.9000	-51.5300	-5856	0.000	0.000	0.000	0.000		calculated; see reference	3.80	Müller & Suess (1979)	V15-142
+V19-188	6.8670	60.6670	-3356	0.000	2.960	0.000	2.960	average age = max. age	Age, C14 AMS	2.00	Broecker et al. (1991)	V19-188
+V22-108	-43.1800	-3.2500	-4171	0.000	6.100	5.000	7.200		calculated; see reference	4.50	Charles et al. (1991)	V22-108
+V22-174	-10.0700	-12.8200	-2630	0.000	7.365	0.000	7.365	average age = max. age	convential 14C	1.70	´Vogelsang et al. (2001); Climap (1984); Shackleton (1977)´	V22-174
+V23-81	54.2500	-16.8300	-2393	0.000	1.670	0.000	1.670	average age = max. age	Age, C14 AMS	14.00	Broecker et al. (1991)	V23-81
+V25-56	-3.5500	-35.2300	-3512	0.000	2.750	0.000	2.750	average age = max. age	Age, C14 AMS	3.50	Broecker et al. (1991)	V25-56
+V28-122	11.9330	-78.6800	-3623	0.000	2.600	0.000	2.600	average age = max. age	Age, C14 AMS	5.00	Broecker et al. (1991)	V28-122
+V28-238	1.0170	160.4800	-3120	0.000	4.240	0.000	4.240	average age = max. age	Age, C14 AMS	1.90	Broecker et al. (1991)	V28-238
+V29-135	-19.7000	8.8830	-2675	0.000	4.950	4.950	4.950		calculated; see reference	5.10	Sarnthein et al. (1994)	V29-135
+V30-40	-0.2000	-23.1500	-3706	0.000	2.420	0.000	2.420	average age = max. age	Age, C14 AMS	3.00	Broecker et al. (1991)	V30-40
+V30-51	19.8670	-19.9200	-3409	0.000	1.770	0.000	1.770	average age = max. age	Age, C14 AMS	3.00	Broecker et al. (1991)	V30-51
+V32-8	34.7800	-32.4200	-3252	0.000	4.520	0.000	4.520	average age = max. age	Age, C14 AMS	4.00	Broecker et al. (1991)	V32-8
+V33-88	2.7000	127.8300	-3237	0.000	1.300	0.000	1.300	average age = max. age	Age, C14 AMS	10.00	Broecker et al. (1991)	V33-88
+V35-5	7.1950	112.0800	-1953	0.000	0.290	0.000	0.290	average age = max. age	Age, C14 AMS	12.00	Broecker et al. (1991)	V35-5
+Voering_Plateau	68.0000	7.0000	-1300	0.000				holocene	calculated; see reference	4.00	Pfannkuche (1993)	Voering_Plateau
+W7610B-08	44.6000	-126.3333	-2060	0.000					calculated from profiles	10.00	Mueller & Suess (1979)	7610-8
+W8803B-T-23	-5.9800	-135.0000	-4590	0.000					calculated; see reference	0.53	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-23
+W8803B-T-31	-2.9700	-135.0000	-4570	0.000					calculated; see reference	1.33	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-31
+W8803B-T-36	-1.9700	-132.9000	-4440	0.000					calculated; see reference	1.58	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-36
+W8803B-T-42	-0.9800	-133.5000	-4230	0.000					calculated; see reference	2.67	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-42
+W8803B-T-47	0.5000	-133.3000	-4330	0.000					calculated; see reference	1.75	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-47
+W8803B-T-52	1.2600	-133.6000	-4410	0.000					calculated; see reference	1.44	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-52
+W8803B-T-57	2.0500	-133.6000	-4580	0.000					calculated; see reference	1.21	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-57
+W8803B-T-62	4.2300	-133.5000	-4550	0.000					calculated; see reference	1.58	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-62
+W8803B-T-68	5.8300	-135.0000	-4535	0.000					calculated; see reference	0.83	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-68
+W8803B-T-9	-14.9000	-133.9000	-4312	0.000					calculated; see reference	0.17	´McManus (1995); Murray & Leinen (1996)´	W8803-B-T-9
+Y74-2-22	23.7300	-112.4380	-3054	0.000	0.210	0.210	0.210		calculated; see reference	1.54	Lyle et al (2000)	Y74-2-22P

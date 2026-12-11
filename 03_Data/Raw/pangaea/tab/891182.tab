@@ -1,0 +1,87 @@
+/* DATA DESCRIPTION:
+Citation:	Hoogakker, Babette A A; Lu, Zunli; Umling, Natalie E; Jones, Luke; Zhou, Xiaoli; Rickaby, Rosalind E M; Thunell, Robert C; Cartapanis, Olivier; Galbraith, Eric Douglas (2018): Record of oxygen and carbon stable isotopes and reconstructed oxygen concentrations in benthic foraminifera for sediment core TR163-25 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.891182, 
+	In supplement to: Hoogakker, BAA et al. (2018): Glacial expansion of oxygen-depleted seawater in the eastern tropical Pacific. Nature, 562(7727), 410-413, https://doi.org/10.1038/s41586-018-0589-x
+Related to:	Stern, Joseph V; Lisiecki, Lorraine E (2014): Termination 1 timing in radiocarbon-dated regional benthic δ18O stacks. Paleoceanography, 29(12), 1127-1142, https://doi.org/10.1002/2014PA002700
+Further details:	Stern, Joseph V; Lisiecki, Lorraine E (2018): Regional benthic δ¹⁸O stacks and their δ¹⁸O uncertainties [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.891137
+Coverage:	LATITUDE: -1.650000 * LONGITUDE: -88.450000
+	MINIMUM DEPTH, sediment/rock: 0.005 m * MAXIMUM DEPTH, sediment/rock: 2.005 m
+Event(s):	TR163-25 * LATITUDE: -1.650000 * LONGITUDE: -88.450000 * ELEVATION: -2650.0 m * LOCATION: East Pacific * METHOD/DEVICE: Sediment corer (SEDCO)
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk)
+	AGE [ka BP] (Age) * GEOCODE * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * COMMENT: this study
+	Cibicides wuellerstorfi, δ13C [‰ PDB] (C. wuellerstorfi δ13C) * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * COMMENT: VPBD
+	Cibicides wuellerstorfi, δ18O [‰ PDB] (C. wuellerstorfi δ18O) * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * COMMENT: VPBD
+	Cibicides wuellerstorfi, δ18O [‰ PDB] (C. wuellerstorfi δ18O) * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * COMMENT: +0.64
+	Globobulimina affinis, δ13C [‰ PDB] (G. affinis δ13C) * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * COMMENT: VPBD
+	Globobulimina affinis, δ18O [‰ PDB] (G. affinis δ18O) * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * COMMENT: VPBD
+	Δδ13C [‰ PDB] (Δδ13C) * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * COMMENT: C. wuellerstorfi-G. affinis
+	Oxygen [µmol/kg] (O2) * PI: Hoogakker, Babette A A (https://orcid.org/0000-0002-8171-9679, b.hoogakker@hw.ac.uk) * METHOD/DEVICE: Reconstructed
+License:	Creative Commons Attribution-ShareAlike 3.0 Unported (CC-BY-SA-3.0) (URI: https://creativecommons.org/licenses/by-sa/3.0/)
+Size:	314 data points
+*/
+Depth sed [m]	Age [ka BP] (this study)	C. wuellerstorfi δ13C [‰ PDB] (VPBD)	C. wuellerstorfi δ18O [‰ PDB] (VPBD)	C. wuellerstorfi δ18O [‰ PDB] (+0.64)	G. affinis δ13C [‰ PDB] (VPBD)	G. affinis δ18O [‰ PDB] (VPBD)	Δδ13C [‰ PDB] (C. wuellerstorfi-G. affinis)	O2 [µmol/kg]
+0.005	3.757	0.136	2.798	3.438	-1.55	3.51	1.69	165
+0.005	3.757				-1.47	3.67		
+0.050	4.204	0.240	2.691	3.331	-1.38	3.93	1.62	156
+0.050	4.204	-0.077			-1.46	3.73	1.38	125
+0.150	5.201	0.079	2.579	3.219				
+0.200	5.708	-0.034	2.724	3.364				
+0.250	6.206	0.046	2.754	3.394	-1.22	3.56	1.27	110
+0.250	6.707				-1.32	3.63		
+0.250	6.707				-1.25	3.60		
+0.300	7.206	-0.040	2.912	3.552	-1.28	3.70	1.24	107
+0.350	7.712	0.020	3.275	3.915				
+0.400	8.367	0.022	3.253	3.893	-1.28	4.04	1.30	115
+0.450	9.030	-0.093	2.890	3.530				
+0.450	9.030	0.032	2.890	3.530				
+0.500	9.701				-1.26	4.20		
+0.600	11.031	0.010	3.164	3.804	-1.36	4.37	1.37	124
+0.600	11.031	0.020	3.326	3.966	-1.28	4.58		
+0.650	11.698	-0.076	3.367	4.007	-1.52	4.15	1.44	133
+0.650	11.698				-1.49	4.07		
+0.700	12.368	-0.048	3.542	4.182	-1.70	4.62	1.66	161
+0.750	12.368	-0.104	3.630	4.270	-1.37	4.54	1.27	111
+0.800	13.033	-0.208	3.801	4.441	-1.29	4.32	1.08	87
+0.850	13.535	-0.167	3.889	4.529				
+0.875	13.777	-0.265	4.032	4.672	-1.36	4.62	1.09	88
+0.900	14.020	-0.295	4.145	4.785	-1.21	4.65	1.27	110
+0.925	14.267				-0.78	4.20		
+0.950	14.514	-0.340	4.045	4.685	-1.03	4.32		
+0.950	14.514				-1.18	3.96		
+0.975	14.760	-0.352	3.772	4.412				
+1.000	15.011	-0.345	4.167	4.807	-0.96	4.97	0.62	26
+1.025	15.331	-0.370	4.187	4.827	-1.18	4.69	0.81	51
+1.025	15.331							
+1.050	15.669	-0.363	4.242	4.882	-1.20	4.84	0.84	55
+1.075	16.006	-0.560	3.978	4.618	-1.17	5.38	0.61	25
+1.100	16.342	-0.428	4.376	5.016	-1.11	5.38	0.68	34
+1.100	16.342				-1.23	5.33		
+1.125	16.681	-0.380	4.480	5.120	-1.11	5.26	0.74	42
+1.150	17.020	-0.389	4.258	4.898	-1.10	5.00	0.71	39
+1.200	17.697							
+1.250	18.369	-0.387	4.401	5.041	-1.09	5.04	0.70	38
+1.250	18.369				-1.18	5.39		
+1.300	19.047	-0.367	4.062	4.702	-1.30	5.31	0.93	67
+1.350	19.717	-0.313	4.377	5.017	-1.33	5.20	1.01	77
+1.350	19.717				-1.30	5.11		
+1.350	19.717				-1.20	5.23		
+1.400	20.384	-0.353	4.327	4.967	-1.09	4.79	0.74	42
+1.400	20.384				-1.11	5.16		
+1.400	20.384				-1.09	5.09		
+1.450	21.055	-0.357	4.237	4.877	-1.11	4.41	0.76	44
+1.500	21.579				-1.28	5.13		
+1.500	21.579				-1.19	4.80		
+1.555	22.140	-0.304	4.181	4.821	-1.06	4.99	0.76	45
+1.555	22.140				-1.04	5.21		
+1.605	22.651	-0.319	4.291	4.931	-1.36	5.01	1.04	81
+1.605	22.651				-1.44	5.05		
+1.655	23.155	-0.210	4.232	4.872	-1.30	5.18	1.09	88
+1.705	23.660	-0.292	4.178	4.818	-1.17	4.83	0.88	60
+1.755	24.166	-0.409	3.990	4.630	-1.25	4.95	0.84	56
+1.805	24.677	-0.271	4.183	4.823	-1.11	4.79	0.84	55
+1.805	24.677				-1.51	4.87		
+1.855	25.182	-0.209	4.081	4.721	-1.38	5.03	1.17	98
+1.855	25.182				-1.19	4.98		
+1.855	25.182				-1.42	5.09		
+1.905	25.689	-0.197	4.117	4.757	-1.33	4.90	1.13	93
+1.955	26.201	-0.226	4.131	4.771	-1.22	4.63	1.00	75
+2.005	26.709	-0.234	4.139	4.779	-1.17	5.06	0.93	67

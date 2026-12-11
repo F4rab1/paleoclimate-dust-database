@@ -1,0 +1,837 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset973809">
+<md:author id="dataset.author88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:author>
+<md:year>2024</md:year>
+<md:title>Apatite U-Th/He thermochronology of a set of samples across Adelaide Island, Graham Land and the Trinity Peninsula on the Antarctic Peninsula</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.973809</md:URI>
+<md:dateTime>2024-12-02T07:37:18</md:dateTime>
+</md:citation>
+<md:abstract>Data was collected to constrain the timing of uplift of the region of the Northern Antarctic Peninsula and determine if the formation of a slab window beneath the region influences the formation of the mountain ranges in the region. Rock samples were collected during Antarctic expeditions between 1973 and 2001 and were stored in the British Antarctic Survey rock archive until requested in 2019. Samples form three transects across Alexander Island, Adelaide Island and the Antarctic Peninsula from 70.0°W to 57.4°W and 69.6°S to 62.7°S. Data contains Helium, Uranium, Thorium and Samarium levels from individual Apatite grains for a set of samples as well as the size of each grain. Dataset contains calculated raw age and age corrected for alpha ejection. Corrected ages range from 8.9 Ma to 77.2 Ma. Analyses were made on the Python Mass Spectroscopy  (PyMS) system at the Birkbeck/UCL London Geochronology Centre. Four to eight whole inclusion- and fracture-free grains were analysed per sample. Grains were hand-picked using a binocular microscope and selected grains further assessed under higher magnification using a Zeiss Axioplan microscope and Zeiss Zen Core application running on a computer connected to the microscope. Individual grains were packed into a platinum tube were heated with a Nd:YAG 808/1064nm laser running at 30% power to 900-1000°C for three minutes, in order to degas the crystal for 4He measurement using a Pfeiffer Prisma 100 with Quadstar QS422 software. Gas volumes were determined by isotope dilution using two 5800 cc vacuum tanks with gas pipettes for delivering known aliquots of helium. The 4He Standard Tank (Q Tank), pipette volume 0.3222 cc contains isotopically pure 4He that is used as the gas standard against which samples and blanks are determined. The 3He Spike Tank, pipette volume 0.2258 cc contains isotopically pure 3He and is used for isotope dilution of samples and blanks. Following extraction, the Pt tubes were removed and placed in vials for dissolution. Tube ends were prised open to ensure solutions could get into the tube and dissolve the apatite grain. A 50μl spike with a known concentration of 235U, 230Th and 149Sm, which included HNO3, was added to each vial and left for 24-36 hours at room temperature to dissolve the apatite grains. After this, vials were topped up with 1500 μl of water ready for measurement on an Agilent 7900x ICP-MS. Each solution run included spike, acid and water blanks plus Durango age standards. Spike solutions were re-calibrated for each session. Errors on ages use the reproducibility of the Durango age standard which at the time of analysis was 5.9%.</md:abstract>
+<md:reference dataciteRelType="References" group="210" id="ref130676" relationType="Related to" relationTypeId="12">
+<md:author id="ref130676.author88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:author>
+<md:author id="ref130676.author27272">
+<md:lastName>et al.</md:lastName>
+</md:author>
+<md:prepubStatus>in review</md:prepubStatus>
+<md:title>Thermal History of the Antarctic Peninsula in the Cenozoic</md:title>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-70.08332999999999</md:westBoundLongitude>
+<md:eastBoundLongitude>-57.375</md:eastBoundLongitude>
+<md:southBoundLatitude>-69.63111</md:southBoundLatitude>
+<md:northBoundLatitude>-62.65</md:northBoundLatitude>
+<md:meanLongitude>-65.18607742979196</md:meanLongitude>
+<md:meanLatitude>-66.89417637799998</md:meanLatitude>
+</md:geographic>
+</md:extent>
+<md:event displayTypeName="Event" id="event3200093" typeName="Generic Event">
+<md:label>BR.64.2</md:label>
+<md:latitude>-63.29711</md:latitude>
+<md:longitude>-58.6679</md:longitude>
+<md:method id="event3200093.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Diorite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200094" typeName="Generic Event">
+<md:label>D.3840.1</md:label>
+<md:latitude>-63.583056</md:latitude>
+<md:longitude>-58.616667</md:longitude>
+<md:method id="event3200094.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Laminated Siltstone</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200095" typeName="Generic Event">
+<md:label>D.4469.1</md:label>
+<md:latitude>-63.8</md:latitude>
+<md:longitude>-58.85</md:longitude>
+<md:method id="event3200095.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Quartz Diorite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200097" typeName="Generic Event">
+<md:label>D.8322.1</md:label>
+<md:latitude>-64.28333</md:latitude>
+<md:longitude>-57.375</md:longitude>
+<md:method id="event3200097.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Silty Very Fine Sandstone</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200096" typeName="Generic Event">
+<md:label>DJ.185.1</md:label>
+<md:latitude>-63.9</md:latitude>
+<md:longitude>-57.81667</md:longitude>
+<md:method id="event3200096.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Sandstone</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200105" typeName="Generic Event">
+<md:label>E.3200.9</md:label>
+<md:latitude>-67.67</md:latitude>
+<md:longitude>-67.6508</md:longitude>
+<md:method id="event3200105.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Microgranite, Dyke Rock</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200107" typeName="Generic Event">
+<md:label>E.3729.1</md:label>
+<md:latitude>-67.85</md:latitude>
+<md:longitude>-66.725</md:longitude>
+<md:method id="event3200107.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Gneiss, Granitic</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200108" typeName="Generic Event">
+<md:label>E.3732.1</md:label>
+<md:latitude>-67.875</md:latitude>
+<md:longitude>-66.83333</md:longitude>
+<md:method id="event3200108.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Gneiss, Quartz Diorite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200110" typeName="Generic Event">
+<md:label>E.4659.2</md:label>
+<md:latitude>-68.18333</md:latitude>
+<md:longitude>-65.21667</md:longitude>
+<md:method id="event3200110.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Dolerite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200103" typeName="Generic Event">
+<md:label>J6.221.1</md:label>
+<md:latitude>-67.55936333</md:latitude>
+<md:longitude>-68.74048167</md:longitude>
+<md:method id="event3200103.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Granodiorite, Medium</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200104" typeName="Generic Event">
+<md:label>J6.258.1</md:label>
+<md:latitude>-67.55955167</md:latitude>
+<md:longitude>-68.73022167</md:longitude>
+<md:method id="event3200104.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Gabbroic, Medium</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200100" typeName="Generic Event">
+<md:label>J6.296.1</md:label>
+<md:latitude>-67.44305667</md:latitude>
+<md:longitude>-68.70714667</md:longitude>
+<md:method id="event3200100.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Granodiorite, Medium</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200101" typeName="Generic Event">
+<md:label>J6.310.1</md:label>
+<md:latitude>-67.52258667</md:latitude>
+<md:longitude>-68.69931</md:longitude>
+<md:method id="event3200101.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Diorite, Medium</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200098" typeName="Generic Event">
+<md:label>J6.379.1</md:label>
+<md:latitude>-67.38794</md:latitude>
+<md:longitude>-68.43124167</md:longitude>
+<md:method id="event3200098.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Diorite, Medium</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200117" typeName="Generic Event">
+<md:label>KG.1965.2</md:label>
+<md:latitude>-69.60833</md:latitude>
+<md:longitude>-69.53333</md:longitude>
+<md:method id="event3200117.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Sandstone</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200115" typeName="Generic Event">
+<md:label>KG.3785.1</md:label>
+<md:latitude>-69.55</md:latitude>
+<md:longitude>-70.08333</md:longitude>
+<md:method id="event3200115.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Greywacke</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200091" typeName="Generic Event">
+<md:label>P.1874.1</md:label>
+<md:latitude>-62.65</md:latitude>
+<md:longitude>-60.35</md:longitude>
+<md:method id="event3200091.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Sandstone</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200092" typeName="Generic Event">
+<md:label>P.2071.4</md:label>
+<md:latitude>-62.6608</md:latitude>
+<md:longitude>-60.375</md:longitude>
+<md:method id="event3200092.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Sandstone</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200099" typeName="Generic Event">
+<md:label>R.1537.1</md:label>
+<md:latitude>-67.40833</md:latitude>
+<md:longitude>-68.125</md:longitude>
+<md:method id="event3200099.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Quartz-Diorite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200114" typeName="Generic Event">
+<md:label>R.5632.6</md:label>
+<md:latitude>-69.53333</md:latitude>
+<md:longitude>-68.06667</md:longitude>
+<md:method id="event3200114.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Granite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200112" typeName="Generic Event">
+<md:label>R.5636.1</md:label>
+<md:latitude>-69.51666</md:latitude>
+<md:longitude>-67.93333</md:longitude>
+<md:method id="event3200112.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Granodiorite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200111" typeName="Generic Event">
+<md:label>R.5640.1</md:label>
+<md:latitude>-69.5</md:latitude>
+<md:longitude>-68.38333</md:longitude>
+<md:method id="event3200111.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Granodiorite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200116" typeName="Generic Event">
+<md:label>R.5887.8</md:label>
+<md:latitude>-69.58667</md:latitude>
+<md:longitude>-68.00389</md:longitude>
+<md:method id="event3200116.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Andesite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200113" typeName="Generic Event">
+<md:label>R.5889.6</md:label>
+<md:latitude>-69.52944</md:latitude>
+<md:longitude>-68.52861</md:longitude>
+<md:method id="event3200113.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Granodiorite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200118" typeName="Generic Event">
+<md:label>R.5894.1</md:label>
+<md:latitude>-69.63111</md:latitude>
+<md:longitude>-68.44361</md:longitude>
+<md:method id="event3200118.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Gneiss</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200102" typeName="Generic Event">
+<md:label>T.67.1</md:label>
+<md:latitude>-67.53333</md:latitude>
+<md:longitude>-68.21667</md:longitude>
+<md:method id="event3200102.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Intrusion Breccia</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200109" typeName="Generic Event">
+<md:label>TL.600.1</md:label>
+<md:latitude>-67.9247</md:latitude>
+<md:longitude>-65.5606</md:longitude>
+<md:method id="event3200109.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Pink Granite</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3200106" typeName="Generic Event">
+<md:label>Y.796.3</md:label>
+<md:latitude>-67.7322</md:latitude>
+<md:longitude>-66.7592</md:longitude>
+<md:method id="event3200106.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>Gabbroic Dyke</md:comment>
+</md:event>
+<md:size unit="data points">4053</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds15365898" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds15365898.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>SampleID</md:comment>
+<md:caption>Event (SampleID)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="0.000" id="col1.ds15365899" source="geocode" type="numeric">
+<md:parameter id="col1.ds15365899.geocode1600">
+<md:name>LATITUDE</md:name>
+<md:shortName>Latitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col1.ds15365899.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="0.000" id="col2.ds15365900" source="geocode" type="numeric">
+<md:parameter id="col2.ds15365900.geocode1601">
+<md:name>LONGITUDE</md:name>
+<md:shortName>Longitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col2.ds15365900.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds15365901" source="data" type="string">
+<md:parameter id="col3.ds15365901.param14536">
+<md:name>Rock type</md:name>
+<md:shortName>Rock</md:shortName>
+<md:term endOffset="4" fragment="1" id="col3.ds15365901.param14536.term41056" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds15365901.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Rock</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds15365902" source="data" type="string">
+<md:parameter id="col4.ds15365902.param507984">
+<md:name>Aliquot</md:name>
+<md:shortName>Aliquot</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds15365902.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Aliquot</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds15365903" source="data" type="string">
+<md:parameter id="col5.ds15365903.param14535">
+<md:name>Mineral name</md:name>
+<md:shortName>Mineral</md:shortName>
+</md:parameter>
+<md:PI id="col5.ds15365903.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Mineral</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0.000" id="col6.ds15365904" source="data" type="numeric">
+<md:parameter id="col6.ds15365904.param120634">
+<md:name>Helium-4</md:name>
+<md:shortName>4He</md:shortName>
+<md:unit>10**-9 cm**3</md:unit>
+<md:term endOffset="8" fragment="1" id="col6.ds15365904.param120634.term41005" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>helium-4</md:name>
+<md:optionalName>4He</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_helium</md:URI>
+</md:term>
+<md:term id="col6.ds15365904.param120634.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds15365904.method17349">
+<md:name>Python Mass Spectroscopy (PyMS)</md:name>
+</md:method>
+<md:PI id="col6.ds15365904.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>ncc</md:comment>
+<md:caption>4He [10**-9 cm**3] (ncc, Python Mass Spectroscopy...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="0.000E00" id="col7.ds15365905" source="data" type="numeric">
+<md:parameter id="col7.ds15365905.param509337">
+<md:name>Helium-4</md:name>
+<md:shortName>4He</md:shortName>
+<md:unit>nmol</md:unit>
+<md:term endOffset="8" fragment="1" id="col7.ds15365905.param509337.term41005" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>helium-4</md:name>
+<md:optionalName>4He</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_helium</md:URI>
+</md:term>
+<md:term id="col7.ds15365905.param509337.term43762" semanticURI="http://qudt.org/1.1/vocab/quantity#AmountOfSubstance" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Amount of Substance</md:name>
+<md:optionalName>N</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Amount_of_substance</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds15365905.method17349">
+<md:name>Python Mass Spectroscopy (PyMS)</md:name>
+</md:method>
+<md:PI id="col7.ds15365905.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>4He [nmol] (Python Mass Spectroscopy (PyMS))</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="0.000E00" id="col8.ds15365906" source="data" type="numeric">
+<md:parameter id="col8.ds15365906.param53778">
+<md:name>Mass</md:name>
+<md:shortName>Mass</md:shortName>
+<md:unit>g</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Mass</md:URI>
+<md:term endOffset="4" fragment="1" id="col8.ds15365906.param53778.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds15365906.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Mass [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="0.000" id="col9.ds15365907" source="data" type="numeric">
+<md:parameter id="col9.ds15365907.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col9.ds15365907.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds15365907.method17352">
+<md:name>ICP-MS, Agilent 7900x</md:name>
+<md:term id="col9.ds15365907.method17352.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds15365907.method17352.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds15365907.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>ppm</md:comment>
+<md:caption>U [mg/kg] (ppm, ICP-MS, Agilent 7900x)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="0.000" id="col10.ds15365908" source="data" type="numeric">
+<md:parameter id="col10.ds15365908.param1546">
+<md:name>Thorium</md:name>
+<md:shortName>Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col10.ds15365908.param1546.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds15365908.method17352">
+<md:name>ICP-MS, Agilent 7900x</md:name>
+<md:term id="col10.ds15365908.method17352.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds15365908.method17352.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds15365908.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>ppm</md:comment>
+<md:caption>Th [mg/kg] (ppm, ICP-MS, Agilent 7900x)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="0.000" id="col11.ds15365909" source="data" type="numeric">
+<md:parameter id="col11.ds15365909.param688">
+<md:name>Samarium</md:name>
+<md:shortName>Sm</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col11.ds15365909.param688.term38532" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33374" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>samarium</md:name>
+<md:optionalName>Sm</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33374</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds15365909.method17352">
+<md:name>ICP-MS, Agilent 7900x</md:name>
+<md:term id="col11.ds15365909.method17352.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col11.ds15365909.method17352.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds15365909.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>ppm</md:comment>
+<md:caption>Sm [mg/kg] (ppm, ICP-MS, Agilent 7900x)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="0.00" id="col12.ds15365910" source="data" type="numeric">
+<md:parameter id="col12.ds15365910.param509334">
+<md:name>Grain, length</md:name>
+<md:shortName>Grain l</md:shortName>
+<md:unit>µm</md:unit>
+<md:term endOffset="10" fragment="2" id="col12.ds15365910.param509334.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="6" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="3" id="col12.ds15365910.param509334.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" startOffset="7" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds15365910.method17351">
+<md:name>Microscope, Zeiss, Axioplan; Zeiss Zen Core software</md:name>
+</md:method>
+<md:PI id="col12.ds15365910.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Grain l [µm] (Microscope, Zeiss, Axioplan; ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="0.00" id="col13.ds15365911" source="data" type="numeric">
+<md:parameter id="col13.ds15365911.param509335">
+<md:name>Grain, width</md:name>
+<md:shortName>Grain w</md:shortName>
+<md:unit>µm</md:unit>
+<md:term endOffset="10" fragment="2" id="col13.ds15365911.param509335.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="6" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="3" id="col13.ds15365911.param509335.term1073290" semanticURI="urn:obo:pato:term:0000921" startOffset="7" terminologyId="14" terminologyLabel="PATO">
+<md:name>width</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000921</md:URI>
+</md:term>
+<md:term id="col13.ds15365911.param509335.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds15365911.method17351">
+<md:name>Microscope, Zeiss, Axioplan; Zeiss Zen Core software</md:name>
+</md:method>
+<md:PI id="col13.ds15365911.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Grain w [µm] (Microscope, Zeiss, Axioplan; ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="0.00" id="col14.ds15365912" source="data" type="numeric">
+<md:parameter id="col14.ds15365912.param191483">
+<md:name>Sphere equivalent radius</md:name>
+<md:shortName>Rs</md:shortName>
+<md:unit>µm</md:unit>
+<md:term id="col14.ds15365912.param191483.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds15365912.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col14.ds15365912.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Rs [µm] (Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="0.000" id="col15.ds15365913" source="data" type="numeric">
+<md:parameter id="col15.ds15365913.param184293">
+<md:name>alpha-ejection correction</md:name>
+<md:shortName>Ft</md:shortName>
+<md:URI>https://doi.org/10.1016/j.gca.2003.10.021</md:URI>
+</md:parameter>
+<md:PI id="col15.ds15365913.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Ft</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="0.000" id="col16.ds15365914" source="data" type="numeric">
+<md:parameter id="col16.ds15365914.param502940">
+<md:name>Age</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col16.ds15365914.param502940.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds15365914.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>Raw</md:comment>
+<md:caption>Age [Ma] (Raw)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="0.000" id="col17.ds15365915" source="data" type="numeric">
+<md:parameter id="col17.ds15365915.param502940">
+<md:name>Age</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col17.ds15365915.param502940.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds15365915.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>Corrected</md:comment>
+<md:caption>Age [Ma] (Corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="0.000" id="col18.ds15365916" source="data" type="numeric">
+<md:parameter id="col18.ds15365916.param120633">
+<md:name>Uranium, effective</md:name>
+<md:shortName>e U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col18.ds15365916.param120633.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds15365916.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:comment>proxy for  radiation damage</md:comment>
+<md:caption>e U [mg/kg] (proxy for radiation damage)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds15365917" source="data" type="string">
+<md:parameter id="col19.ds15365917.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col19.ds15365917.pi88062">
+<md:lastName>Twinn</md:lastName>
+<md:firstName>Gary</md:firstName>
+<md:eMail>g.twinn@ucl.ac.uk</md:eMail>
+<md:orcid>0000-0003-4133-5926</md:orcid>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term75049" type="fromDatabase">Adelaide Island</md:keyword>
+<md:keyword id="keywords.term48461" type="fromDatabase">Antarctic Peninsula</md:keyword>
+<md:keyword id="keywords.term50206" type="fromDatabase">Apatite</md:keyword>
+<md:keyword id="keywords.term70381" type="fromDatabase">Apatite (U-Th)/He thermochronology</md:keyword>
+<md:keyword id="keywords.term75048" type="fromDatabase">Graham Land</md:keyword>
+<md:keyword id="keywords.term75050" type="fromDatabase">Trinity Peninsula</md:keyword>
+<md:techKeyword type="autoGenerated">author27272</md:techKeyword>
+<md:techKeyword type="autoGenerated">author88062</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200091</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200092</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200093</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200094</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200095</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200096</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200097</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200098</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200099</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200100</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200101</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200102</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200103</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200104</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200105</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200106</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200107</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200108</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200109</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200110</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200111</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200112</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200113</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200114</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200115</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200116</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200117</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3200118</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11547</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17349</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17351</md:techKeyword>
+<md:techKeyword type="autoGenerated">method17352</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">param120633</md:techKeyword>
+<md:techKeyword type="autoGenerated">param120634</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14535</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14536</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1546</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param184293</md:techKeyword>
+<md:techKeyword type="autoGenerated">param191483</md:techKeyword>
+<md:techKeyword type="autoGenerated">param502940</md:techKeyword>
+<md:techKeyword type="autoGenerated">param507984</md:techKeyword>
+<md:techKeyword type="autoGenerated">param509334</md:techKeyword>
+<md:techKeyword type="autoGenerated">param509335</md:techKeyword>
+<md:techKeyword type="autoGenerated">param509337</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53778</md:techKeyword>
+<md:techKeyword type="autoGenerated">param688</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi88062</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref130676</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073290</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38532</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43762</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43984</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48461</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50206</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term70381</md:techKeyword>
+<md:techKeyword type="autoGenerated">term75048</md:techKeyword>
+<md:techKeyword type="autoGenerated">term75049</md:techKeyword>
+<md:techKeyword type="autoGenerated">term75050</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T21:04:01Z"/>
+<md:entry key="lastModified" value="2025-03-31T00:02:39"/>
+<md:entry key="filename" value="TwinnG_2024"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2024-12-31T01:12:46"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

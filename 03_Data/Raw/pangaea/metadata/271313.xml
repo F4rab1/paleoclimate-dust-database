@@ -1,0 +1,880 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset271313">
+<md:author id="dataset.author331">
+<md:lastName>Mayer</md:lastName>
+<md:firstName>Larry A</md:firstName>
+<md:eMail>larry@atlantic.cs.unb.ca</md:eMail>
+<md:orcid>0000-0003-1846-5140</md:orcid>
+</md:author>
+<md:author id="dataset.author313">
+<md:lastName>Pisias</md:lastName>
+<md:firstName>Nicklas G</md:firstName>
+<md:eMail>pisias@oce.orst.edu</md:eMail>
+<md:orcid>0009-0004-5378-5670</md:orcid>
+</md:author>
+<md:author id="dataset.author20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:author>
+<md:year>2005</md:year>
+<md:title>X-ray fluorescence on samples of ODP Hole 138-848B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.271313</md:URI>
+<md:dateTime>2005-05-19T14:57:41</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref190" relationType="Related to" relationTypeId="12">
+<md:author id="ref190.author61133">
+<md:lastName>Mayer</md:lastName>
+<md:firstName>L</md:firstName>
+</md:author>
+<md:author id="ref190.author313">
+<md:lastName>Pisias</md:lastName>
+<md:firstName>Nicklas G</md:firstName>
+<md:eMail>pisias@oce.orst.edu</md:eMail>
+<md:orcid>0009-0004-5378-5670</md:orcid>
+</md:author>
+<md:author id="ref190.author508">
+<md:lastName>Janecek</md:lastName>
+<md:firstName>Thomas R</md:firstName>
+<md:eMail>curator@gly.fsu.edu</md:eMail>
+</md:author>
+<md:author id="ref190.author27272">
+<md:lastName>et al.</md:lastName>
+</md:author>
+<md:year>1992</md:year>
+<md:title>Proceedings of the Ocean Drilling Program, 138 Initial Reports</md:title>
+<md:type id="ref190.reftype2">report</md:type>
+<md:source>Proceedings of the Ocean Drilling Program, Ocean Drilling Program</md:source>
+<md:volume>138</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.ir.138.1992</md:URI>
+<md:pages>1462 pp</md:pages>
+</md:reference>
+<md:reference dataciteRelType="References" group="210" id="ref22526" relationType="Related to" relationTypeId="12">
+<md:author id="ref22526.author25082">
+<md:lastName>ODP/TAMU</md:lastName>
+</md:author>
+<md:year>2005</md:year>
+<md:title>JANUS Database</md:title>
+<md:source>Ocean Drilling Program, Texas A&amp;M University, College Station TX 77845-9547, USA; (data copied from Janus 2005-02 to 2005-06)</md:source>
+<md:URI>https://www-odp.tamu.edu:443/database/</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-110.47985</md:westBoundLongitude>
+<md:eastBoundLongitude>-110.47985</md:eastBoundLongitude>
+<md:southBoundLatitude>-2.9939</md:southBoundLatitude>
+<md:northBoundLatitude>-2.9939</md:northBoundLatitude>
+<md:meanLongitude>-110.47985</md:meanLongitude>
+<md:meanLatitude>-2.9939</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1991-06-04T15:35:00</md:minDateTime>
+<md:maxDateTime>1991-06-05T11:41:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>90.5</md:min>
+<md:max>90.5</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31259" typeName="Generic Event">
+<md:label>138-848B</md:label>
+<md:latitude>-2.9939</md:latitude>
+<md:longitude>-110.47985</md:longitude>
+<md:location id="event31259.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3855.6</md:elevation>
+<md:dateTime>1991-06-04T15:35:00</md:dateTime>
+<md:dateTime2>1991-06-05T11:41:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31259.campaign3383403" legacyId="event31259.campaign110" typeName="Generic Campaign">
+<md:label>Leg138</md:label>
+<md:dateTime>1991-05-06T00:00:00</md:dateTime>
+<md:dateTime2>1991-07-05T00:00:00</md:dateTime2>
+<md:basis id="event31259.campaign3383403.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Mayer, Larry A</md:responsible>
+<md:responsible>Pisias, Nicklas G</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.138.1992</md:attribute>
+</md:campaign>
+<md:basis id="event31259.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31259.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31259.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">93.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">97.75 m</md:attribute>
+<md:comment>12 cores; 93.8 m cored; 0 m drilled; 104.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">30</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="###0.00" id="col0.ds1098042" source="geocode" type="numeric">
+<md:parameter id="col0.ds1098042.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1098042.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1098042.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1098042.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1098042.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="###0.00" id="col1.ds7444406" source="data" type="numeric">
+<md:parameter id="col1.ds7444406.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds7444406.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col1.ds7444406.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds7444406.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds7444407" source="data" type="string">
+<md:parameter id="col2.ds7444407.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col2.ds7444407.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col2.ds7444407.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds7444408" source="data" type="string">
+<md:parameter id="col3.ds7444408.param18011">
+<md:name>Sample comment</md:name>
+<md:shortName>Sample comment</md:shortName>
+</md:parameter>
+<md:method id="col3.ds7444408.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col3.ds7444408.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col3.ds7444408.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col3.ds7444408.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Sample comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.00" id="col4.ds7444409" source="data" type="numeric">
+<md:parameter id="col4.ds7444409.param2208">
+<md:name>Loss on ignition</md:name>
+<md:shortName>LOI</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Loss_on_ignition</md:URI>
+<md:term endOffset="4" fragment="1" id="col4.ds7444409.param2208.term41092" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>loss</md:name>
+</md:term>
+<md:term id="col4.ds7444409.param2208.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds7444409.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col4.ds7444409.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col4.ds7444409.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds7444409.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:comment>Bead_loi</md:comment>
+<md:caption>LOI [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0.00" id="col5.ds7444410" source="data" type="numeric">
+<md:parameter id="col5.ds7444410.param702">
+<md:name>Silicon dioxide</md:name>
+<md:shortName>SiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Silicon_dioxide</md:URI>
+<md:term endOffset="15" fragment="1" id="col5.ds7444410.param702.term1073224" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30563" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>silicon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30563</md:URI>
+</md:term>
+<md:term id="col5.ds7444410.param702.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds7444410.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col5.ds7444410.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col5.ds7444410.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds7444410.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>SiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0.00" id="col6.ds7444411" source="data" type="numeric">
+<md:parameter id="col6.ds7444411.param703">
+<md:name>Titanium dioxide</md:name>
+<md:shortName>TiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Titanium_dioxide</md:URI>
+<md:term endOffset="16" fragment="1" id="col6.ds7444411.param703.term1074190" semanticURI="http://purl.obolibrary.org/obo/CHEBI_32234" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>titanium dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_32234</md:URI>
+</md:term>
+<md:term id="col6.ds7444411.param703.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds7444411.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col6.ds7444411.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col6.ds7444411.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds7444411.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>TiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0.00" id="col7.ds7444412" source="data" type="numeric">
+<md:parameter id="col7.ds7444412.param704">
+<md:name>Aluminium oxide</md:name>
+<md:shortName>Al2O3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col7.ds7444412.param704.term1074034" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30187" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>aluminium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30187</md:URI>
+</md:term>
+<md:term id="col7.ds7444412.param704.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds7444412.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col7.ds7444412.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col7.ds7444412.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds7444412.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Al2O3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0.00" id="col8.ds7444413" source="data" type="numeric">
+<md:parameter id="col8.ds7444413.param705">
+<md:name>Iron oxide, Fe2O3</md:name>
+<md:shortName>Fe2O3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col8.ds7444413.param705.term1073388" semanticURI="http://purl.obolibrary.org/obo/CHEBI_50816" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>iron oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_50816</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col8.ds7444413.param705.term40802" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>ferric oxide</md:name>
+<md:optionalName>Fe2O3</md:optionalName>
+</md:term>
+<md:term id="col8.ds7444413.param705.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds7444413.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col8.ds7444413.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col8.ds7444413.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds7444413.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Fe2O3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0.00" id="col9.ds7444414" source="data" type="numeric">
+<md:parameter id="col9.ds7444414.param706">
+<md:name>Manganese oxide</md:name>
+<md:shortName>MnO</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col9.ds7444414.param706.term40753" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese oxide</md:name>
+</md:term>
+<md:term id="col9.ds7444414.param706.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds7444414.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col9.ds7444414.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col9.ds7444414.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds7444414.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>MnO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="###0.00" id="col10.ds7444415" source="data" type="numeric">
+<md:parameter id="col10.ds7444415.param708">
+<md:name>Calcium oxide</md:name>
+<md:shortName>CaO</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Calcium_oxide</md:URI>
+<md:term endOffset="13" fragment="1" id="col10.ds7444415.param708.term1074050" semanticURI="http://purl.obolibrary.org/obo/CHEBI_31344" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_31344</md:URI>
+</md:term>
+<md:term id="col10.ds7444415.param708.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds7444415.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col10.ds7444415.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col10.ds7444415.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds7444415.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>CaO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0.00" id="col11.ds7444416" source="data" type="numeric">
+<md:parameter id="col11.ds7444416.param709">
+<md:name>Phosphorus pentoxide</md:name>
+<md:shortName>P2O5</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="16" fragment="1" id="col11.ds7444416.param709.term1074191" semanticURI="http://purl.obolibrary.org/obo/CHEBI_37349" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>phosphorus oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_37349</md:URI>
+</md:term>
+<md:term id="col11.ds7444416.param709.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds7444416.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col11.ds7444416.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col11.ds7444416.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds7444416.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>P2O5 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#####0" id="col12.ds7444417" source="data" type="numeric">
+<md:parameter id="col12.ds7444417.param681">
+<md:name>Niobium</md:name>
+<md:shortName>Nb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col12.ds7444417.param681.term41181" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>niobium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds7444417.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col12.ds7444417.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col12.ds7444417.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds7444417.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Nb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#####0" id="col13.ds7444418" source="data" type="numeric">
+<md:parameter id="col13.ds7444418.param680">
+<md:name>Zirconium</md:name>
+<md:shortName>Zr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col13.ds7444418.param680.term40752" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>zirconium</md:name>
+<md:optionalName>Zr</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds7444418.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col13.ds7444418.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col13.ds7444418.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col13.ds7444418.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Zr [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#####0" id="col14.ds7444419" source="data" type="numeric">
+<md:parameter id="col14.ds7444419.param679">
+<md:name>Yttrium</md:name>
+<md:shortName>Y</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col14.ds7444419.param679.term42027" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>yttrium</md:name>
+<md:optionalName>Y</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds7444419.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col14.ds7444419.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col14.ds7444419.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col14.ds7444419.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Y [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#####0" id="col15.ds7444420" source="data" type="numeric">
+<md:parameter id="col15.ds7444420.param81">
+<md:name>Strontium</md:name>
+<md:shortName>Sr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col15.ds7444420.param81.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds7444420.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col15.ds7444420.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col15.ds7444420.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col15.ds7444420.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Sr [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#####0" id="col16.ds7444421" source="data" type="numeric">
+<md:parameter id="col16.ds7444421.param678">
+<md:name>Rubidium</md:name>
+<md:shortName>Rb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col16.ds7444421.param678.term41045" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rubidium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds7444421.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col16.ds7444421.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col16.ds7444421.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col16.ds7444421.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Rb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#####0" id="col17.ds7444422" source="data" type="numeric">
+<md:parameter id="col17.ds7444422.param675">
+<md:name>Zinc</md:name>
+<md:shortName>Zn</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="4" fragment="1" id="col17.ds7444422.param675.term41047" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>zinc</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds7444422.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col17.ds7444422.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col17.ds7444422.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col17.ds7444422.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Zn [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#####0" id="col18.ds7444423" source="data" type="numeric">
+<md:parameter id="col18.ds7444423.param86">
+<md:name>Copper</md:name>
+<md:shortName>Cu</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col18.ds7444423.param86.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds7444423.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col18.ds7444423.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col18.ds7444423.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col18.ds7444423.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Cu [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#####0" id="col19.ds7444424" source="data" type="numeric">
+<md:parameter id="col19.ds7444424.param84">
+<md:name>Nickel</md:name>
+<md:shortName>Ni</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col19.ds7444424.param84.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds7444424.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col19.ds7444424.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col19.ds7444424.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col19.ds7444424.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Ni [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#####0" id="col20.ds7444425" source="data" type="numeric">
+<md:parameter id="col20.ds7444425.param87">
+<md:name>Chromium</md:name>
+<md:shortName>Cr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col20.ds7444425.param87.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds7444425.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col20.ds7444425.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col20.ds7444425.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col20.ds7444425.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Cr [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#####0" id="col21.ds7444426" source="data" type="numeric">
+<md:parameter id="col21.ds7444426.param817">
+<md:name>Vanadium</md:name>
+<md:shortName>V</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col21.ds7444426.param817.term41084" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>vanadium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds7444426.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col21.ds7444426.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col21.ds7444426.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col21.ds7444426.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>V [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#####0" id="col22.ds7444427" source="data" type="numeric">
+<md:parameter id="col22.ds7444427.param685">
+<md:name>Cerium</md:name>
+<md:shortName>Ce</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col22.ds7444427.param685.term1073359" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33369" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>cerium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33369</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds7444427.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col22.ds7444427.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col22.ds7444427.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col22.ds7444427.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Ce [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#####0" id="col23.ds7444428" source="data" type="numeric">
+<md:parameter id="col23.ds7444428.param82">
+<md:name>Barium</md:name>
+<md:shortName>Ba</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col23.ds7444428.param82.term40966" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds7444428.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col23.ds7444428.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col23.ds7444428.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col23.ds7444428.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Ba [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds7444429" source="data" type="string">
+<md:parameter id="col24.ds7444429.param7059">
+<md:name>Sample type</md:name>
+<md:shortName>Samp type</md:shortName>
+</md:parameter>
+<md:method id="col24.ds7444429.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col24.ds7444429.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col24.ds7444429.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col24.ds7444429.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Samp type</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds7444430" source="data" type="string">
+<md:parameter id="col25.ds7444430.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:method id="col25.ds7444430.method36">
+<md:name>X-ray fluorescence (XRF)</md:name>
+<md:term id="col25.ds7444430.method36.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col25.ds7444430.method36.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col25.ds7444430.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">author25082</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27272</md:techKeyword>
+<md:techKeyword type="autoGenerated">author313</md:techKeyword>
+<md:techKeyword type="autoGenerated">author331</md:techKeyword>
+<md:techKeyword type="autoGenerated">author508</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61133</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign110</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383403</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31259</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method36</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18011</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2208</md:techKeyword>
+<md:techKeyword type="autoGenerated">param675</md:techKeyword>
+<md:techKeyword type="autoGenerated">param678</md:techKeyword>
+<md:techKeyword type="autoGenerated">param679</md:techKeyword>
+<md:techKeyword type="autoGenerated">param680</md:techKeyword>
+<md:techKeyword type="autoGenerated">param681</md:techKeyword>
+<md:techKeyword type="autoGenerated">param685</md:techKeyword>
+<md:techKeyword type="autoGenerated">param702</md:techKeyword>
+<md:techKeyword type="autoGenerated">param703</md:techKeyword>
+<md:techKeyword type="autoGenerated">param704</md:techKeyword>
+<md:techKeyword type="autoGenerated">param705</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param706</md:techKeyword>
+<md:techKeyword type="autoGenerated">param708</md:techKeyword>
+<md:techKeyword type="autoGenerated">param709</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param81</md:techKeyword>
+<md:techKeyword type="autoGenerated">param817</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86</md:techKeyword>
+<md:techKeyword type="autoGenerated">param87</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref190</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref22526</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073224</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073359</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073388</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074050</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074190</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074191</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299416</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40559</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40663</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40752</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40753</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40802</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40848</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40966</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41045</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41047</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41084</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41092</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41181</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67649</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:16:05Z"/>
+<md:entry key="lastModified" value="2012-10-09T20:35:39"/>
+<md:entry key="filename" value="138-848B_xrfdat"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-06-16T01:48:14"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

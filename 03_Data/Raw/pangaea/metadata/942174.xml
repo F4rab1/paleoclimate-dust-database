@@ -1,0 +1,1323 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset942174">
+<md:author id="dataset.author64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:author>
+<md:year>2022</md:year>
+<md:title>Meiofauna counts from multi corer samples from a dredge-experiment in the German License area during SONNE cruise SO268/2, Clarion-Clipperton Zone</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.942174</md:URI>
+<md:dateTime>2022-03-10T10:09:53</md:dateTime>
+</md:citation>
+<md:abstract>Overview of higher meiofauna taxa and total counts from samples (0-5 cm) collected during a dredge-experiment in the German License Area (BGR-area) in the Clarion Clipperton Zone on board of the German vessel SONNE during the SO268 expedition in 2019. Samples are categorized per impact type: pre-impact, post-impact (track, thick sediment cover and thin sediment cover).</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-117.0140667</md:westBoundLongitude>
+<md:eastBoundLongitude>-117.01168330000002</md:eastBoundLongitude>
+<md:southBoundLatitude>11.86215</md:southBoundLatitude>
+<md:northBoundLatitude>11.86321667</md:northBoundLatitude>
+<md:meanLongitude>-117.01284333000004</md:meanLongitude>
+<md:meanLatitude>11.862870000000001</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2019-04-07T19:48:44</md:minDateTime>
+<md:maxDateTime>2019-05-16T10:39:25</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.025</md:min>
+<md:max>0.025</md:max>
+</md:elevation>
+<md:topoType id="topotype2">point</md:topoType>
+</md:extent>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2913242" typeName="Generic Event">
+<md:label>SO268/2_106-1</md:label>
+<md:optionalLabel>MUC-22</md:optionalLabel>
+<md:latitude>11.86288333</md:latitude>
+<md:longitude>-117.0123333</md:longitude>
+<md:location id="event2913242.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4122.3</md:elevation>
+<md:dateTime>2019-04-07T19:48:44</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913242.campaign3390190" legacyId="event2913242.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913242.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913242.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913242.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913242.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913242.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913243" typeName="Generic Event">
+<md:label>SO268/2_107-1</md:label>
+<md:optionalLabel>MUC-23</md:optionalLabel>
+<md:latitude>11.86215</md:latitude>
+<md:longitude>-117.0140667</md:longitude>
+<md:location id="event2913243.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4120.8</md:elevation>
+<md:dateTime>2019-04-07T23:09:16</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913243.campaign3390190" legacyId="event2913243.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913243.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913243.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913243.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913243.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913243.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913258" typeName="Generic Event">
+<md:label>SO268/2_122-1</md:label>
+<md:optionalLabel>MUC-24</md:optionalLabel>
+<md:latitude>11.86288333</md:latitude>
+<md:longitude>-117.0131667</md:longitude>
+<md:location id="event2913258.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4123.7</md:elevation>
+<md:dateTime>2019-04-12T10:51:48</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913258.campaign3390190" legacyId="event2913258.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913258.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913258.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913258.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913258.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913258.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913262" typeName="Generic Event">
+<md:label>SO268/2_125-2</md:label>
+<md:optionalLabel>MUC-26</md:optionalLabel>
+<md:latitude>11.86321667</md:latitude>
+<md:longitude>-117.0132833</md:longitude>
+<md:location id="event2913262.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4120.3</md:elevation>
+<md:dateTime>2019-04-13T11:57:31</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913262.campaign3390190" legacyId="event2913262.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913262.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913262.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913262.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913262.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913262.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913321" typeName="Generic Event">
+<md:label>SO268/2_184-1</md:label>
+<md:optionalLabel>MUC-35</md:optionalLabel>
+<md:latitude>11.86308333</md:latitude>
+<md:longitude>-117.0116833</md:longitude>
+<md:location id="event2913321.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4116.1</md:elevation>
+<md:dateTime>2019-05-11T11:18:07</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913321.campaign3390190" legacyId="event2913321.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913321.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913321.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913321.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913321.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913321.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913322" typeName="Generic Event">
+<md:label>SO268/2_185-1</md:label>
+<md:optionalLabel>MUC-36</md:optionalLabel>
+<md:latitude>11.8629</md:latitude>
+<md:longitude>-117.0126667</md:longitude>
+<md:location id="event2913322.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4121.4</md:elevation>
+<md:dateTime>2019-05-12T01:22:43</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913322.campaign3390190" legacyId="event2913322.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913322.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913322.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913322.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913322.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913322.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913323" typeName="Generic Event">
+<md:label>SO268/2_186-1</md:label>
+<md:optionalLabel>MUC-37</md:optionalLabel>
+<md:latitude>11.86321667</md:latitude>
+<md:longitude>-117.01245</md:longitude>
+<md:location id="event2913323.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4116.5</md:elevation>
+<md:dateTime>2019-05-12T04:47:29</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913323.campaign3390190" legacyId="event2913323.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913323.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913323.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913323.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913323.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913323.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913336" typeName="Generic Event">
+<md:label>SO268/2_199-1</md:label>
+<md:optionalLabel>MUC-39</md:optionalLabel>
+<md:latitude>11.86251667</md:latitude>
+<md:longitude>-117.0126833</md:longitude>
+<md:location id="event2913336.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4120.0</md:elevation>
+<md:dateTime>2019-05-15T08:45:50</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913336.campaign3390190" legacyId="event2913336.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913336.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913336.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913336.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913336.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913336.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913337" typeName="Generic Event">
+<md:label>SO268/2_200-1</md:label>
+<md:optionalLabel>MUC-40</md:optionalLabel>
+<md:latitude>11.86268333</md:latitude>
+<md:longitude>-117.01295</md:longitude>
+<md:location id="event2913337.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4128.5</md:elevation>
+<md:dateTime>2019-05-15T12:05:16</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913337.campaign3390190" legacyId="event2913337.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913337.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913337.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913337.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913337.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913337.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913345" typeName="Generic Event">
+<md:label>SO268/2_207-1</md:label>
+<md:optionalLabel>MUC-41</md:optionalLabel>
+<md:latitude>11.86316667</md:latitude>
+<md:longitude>-117.01315</md:longitude>
+<md:location id="event2913345.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4117.8</md:elevation>
+<md:dateTime>2019-05-16T10:39:25</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913345.campaign3390190" legacyId="event2913345.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913345.campaign3390190.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913345.campaign3390190.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913345.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913345.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913345.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:size unit="data points">390</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds14482463" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14482463.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="7" col="1" id="col1.ds14482463" source="event" type="string">
+<md:parameter>
+<md:name>Campaign of event</md:name>
+<md:shortName>Campaign</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds14482463.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Campaign</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds14482464" source="data" type="string">
+<md:parameter id="col2.ds14482464.param102005">
+<md:name>Station label</md:name>
+<md:shortName>Station</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds14482464.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Station</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds14482465" source="data" type="string">
+<md:parameter id="col3.ds14482465.param508913">
+<md:name>Deployment number</md:name>
+<md:shortName>Deploy no</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds14482465.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:comment>Multi corer (MUC)</md:comment>
+<md:caption>Deploy no</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds14482466" source="data" type="string">
+<md:parameter id="col4.ds14482466.param48492">
+<md:name>Core</md:name>
+<md:shortName>Core</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds14482466.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Core</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="5" format="###0.0000" id="col5.ds14482463" source="event" type="numeric">
+<md:parameter id="col5.ds14482463.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col5.ds14482463.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="6" format="###0.0000" id="col6.ds14482463" source="event" type="numeric">
+<md:parameter id="col6.ds14482463.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col6.ds14482463.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="7" format="####0" id="col7.ds14482463" source="event" type="numeric">
+<md:parameter id="col7.ds14482463.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:PI id="col7.ds14482463.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds14482471" source="data" type="string">
+<md:parameter id="col8.ds14482471.param48494">
+<md:name>Type</md:name>
+<md:shortName>Type</md:shortName>
+<md:term endOffset="4" fragment="1" id="col8.ds14482471.param48494.term49506" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>type</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds14482471.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:comment>impact type</md:comment>
+<md:caption>Type</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds14482472" source="data" type="string">
+<md:parameter id="col9.ds14482472.param15373">
+<md:name>Area/locality</md:name>
+<md:shortName>Area</md:shortName>
+<md:term endOffset="4" fragment="1" id="col9.ds14482472.param15373.term43770" semanticURI="http://qudt.org/1.1/vocab/quantity#Area" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Area</md:name>
+<md:URI>http://dbpedia.org/resource/Area</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds14482472.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Area</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="10" format="#0.000" id="col10.ds14482467" source="geocode" type="numeric">
+<md:parameter id="col10.ds14482467.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col10.ds14482467.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col10.ds14482467.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col10.ds14482467.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col10.ds14482467.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds14482467.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0" id="col11.ds14482468" source="data" type="numeric">
+<md:parameter id="col11.ds14482468.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col11.ds14482468.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col11.ds14482468.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds14482468.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds14482469" source="data" type="numeric">
+<md:parameter id="col12.ds14482469.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col12.ds14482469.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col12.ds14482469.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col12.ds14482469.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds14482469.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds14482470" source="data" type="string">
+<md:parameter id="col13.ds14482470.param16090">
+<md:name>Depth comment</md:name>
+<md:shortName>Depth comm</md:shortName>
+</md:parameter>
+<md:PI id="col13.ds14482470.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:comment>sediment depth (cm)</md:comment>
+<md:caption>Depth comm</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0" id="col14.ds14482473" source="data" type="numeric">
+<md:parameter id="col14.ds14482473.param509171">
+<md:name>Volume, sediment</md:name>
+<md:shortName>Vol sed</md:shortName>
+<md:unit>ml</md:unit>
+<md:term endOffset="6" fragment="1" id="col14.ds14482473.param509171.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col14.ds14482473.param509171.term1073132" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002007" startOffset="8" terminologyId="15" terminologyLabel="ENVO">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds14482473.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Vol sed [ml]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="###0" id="col15.ds14482474" source="data" type="numeric">
+<md:parameter id="col15.ds14482474.param52890">
+<md:name>Meiofauna, abundance</md:name>
+<md:shortName>Meiofauna</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="20" fragment="1" id="col15.ds14482474.param52890.term38538" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>abundance</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/abundance</md:URI>
+</md:term>
+<md:term id="col15.ds14482474.param52890.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds14482474.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:comment>total counts</md:comment>
+<md:caption>Meiofauna [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="###0" id="col16.ds14482475" source="data" type="numeric">
+<md:parameter id="col16.ds14482475.param52203">
+<md:name>Nematoda</md:name>
+<md:shortName>Nematoda</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=799</md:URI>
+<md:term endOffset="8" fragment="1" id="col16.ds14482475.param52203.term1055008" semanticURI="urn:lsid:marinespecies.org:taxname:799" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nematoda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=799</md:URI>
+</md:term>
+<md:term id="col16.ds14482475.param52203.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds14482475.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Nematoda [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="##0" id="col17.ds14482476" source="data" type="numeric">
+<md:parameter id="col17.ds14482476.param52204">
+<md:name>Copepoda</md:name>
+<md:shortName>Copepoda</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1080</md:URI>
+<md:term endOffset="8" fragment="1" id="col17.ds14482476.param52204.term1053629" semanticURI="urn:lsid:marinespecies.org:taxname:1080" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Copepoda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1080</md:URI>
+</md:term>
+<md:term id="col17.ds14482476.param52204.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds14482476.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Copepoda [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0" id="col18.ds14482477" source="data" type="numeric">
+<md:parameter id="col18.ds14482477.param52782">
+<md:name>Kinorhyncha</md:name>
+<md:shortName>Kinorhyncha</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=101060</md:URI>
+<md:term endOffset="11" fragment="1" id="col18.ds14482477.param52782.term1063848" semanticURI="urn:lsid:marinespecies.org:taxname:162561" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Kinorhyncha</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162561</md:URI>
+</md:term>
+<md:term id="col18.ds14482477.param52782.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds14482477.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Kinorhyncha [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0" id="col19.ds14482478" source="data" type="numeric">
+<md:parameter id="col19.ds14482478.param52210">
+<md:name>Amphipoda</md:name>
+<md:shortName>Amphipoda</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1135</md:URI>
+<md:term endOffset="9" fragment="1" id="col19.ds14482478.param52210.term1054261" semanticURI="urn:lsid:marinespecies.org:taxname:1135" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Amphipoda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1135</md:URI>
+</md:term>
+<md:term id="col19.ds14482478.param52210.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds14482478.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Amphipoda [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0" id="col20.ds14482479" source="data" type="numeric">
+<md:parameter id="col20.ds14482479.param72305">
+<md:name>Aplacophora</md:name>
+<md:shortName>Aplacophora</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=411</md:URI>
+<md:term endOffset="11" fragment="1" id="col20.ds14482479.param72305.term1056043" semanticURI="urn:lsid:marinespecies.org:taxname:411" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Aplacophora</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=411</md:URI>
+</md:term>
+<md:term id="col20.ds14482479.param72305.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds14482479.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Aplacophora [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0" id="col21.ds14482480" source="data" type="numeric">
+<md:parameter id="col21.ds14482480.param52209">
+<md:name>Bivalvia</md:name>
+<md:shortName>Bivalvia</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=105</md:URI>
+<md:term endOffset="8" fragment="1" id="col21.ds14482480.param52209.term1052484" semanticURI="urn:lsid:marinespecies.org:taxname:105" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Bivalvia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=105</md:URI>
+</md:term>
+<md:term id="col21.ds14482480.param52209.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds14482480.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Bivalvia [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0" id="col22.ds14482481" source="data" type="numeric">
+<md:parameter id="col22.ds14482481.param72299">
+<md:name>Cnidaria</md:name>
+<md:shortName>Cnidaria</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1267</md:URI>
+<md:term endOffset="8" fragment="1" id="col22.ds14482481.param72299.term1057581" semanticURI="urn:lsid:marinespecies.org:taxname:1267" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cnidaria</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1267</md:URI>
+</md:term>
+<md:term id="col22.ds14482481.param72299.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds14482481.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Cnidaria [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0" id="col23.ds14482482" source="data" type="numeric">
+<md:parameter id="col23.ds14482482.param52208">
+<md:name>Cumacea</md:name>
+<md:shortName>Cumacea</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1137</md:URI>
+<md:term endOffset="7" fragment="1" id="col23.ds14482482.param52208.term1054227" semanticURI="urn:lsid:marinespecies.org:taxname:1137" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cumacea</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1137</md:URI>
+</md:term>
+<md:term id="col23.ds14482482.param52208.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds14482482.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Cumacea [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0" id="col24.ds14482483" source="data" type="numeric">
+<md:parameter id="col24.ds14482483.param54466">
+<md:name>Gastropoda</md:name>
+<md:shortName>Gastropoda</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=101</md:URI>
+<md:term endOffset="10" fragment="1" id="col24.ds14482483.param54466.term1052486" semanticURI="urn:lsid:marinespecies.org:taxname:101" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gastropoda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=101</md:URI>
+</md:term>
+<md:term id="col24.ds14482483.param54466.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds14482483.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Gastropoda [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0" id="col25.ds14482484" source="data" type="numeric">
+<md:parameter id="col25.ds14482484.param52207">
+<md:name>Halacarida</md:name>
+<md:shortName>Halacarida</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col25.ds14482484.param52207.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds14482484.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Halacarida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0" id="col26.ds14482485" source="data" type="numeric">
+<md:parameter id="col26.ds14482485.param72304">
+<md:name>Isopoda</md:name>
+<md:shortName>Isopoda</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1131</md:URI>
+<md:term endOffset="7" fragment="1" id="col26.ds14482485.param72304.term1054241" semanticURI="urn:lsid:marinespecies.org:taxname:1131" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Isopoda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1131</md:URI>
+</md:term>
+<md:term id="col26.ds14482485.param72304.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col26.ds14482485.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Isopoda [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0" id="col27.ds14482486" source="data" type="numeric">
+<md:parameter id="col27.ds14482486.param52211">
+<md:name>Loricifera</md:name>
+<md:shortName>Loricifera</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=101061</md:URI>
+<md:term endOffset="10" fragment="1" id="col27.ds14482486.param52211.term1065075" semanticURI="urn:lsid:marinespecies.org:taxname:162562" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Loricifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162562</md:URI>
+</md:term>
+<md:term id="col27.ds14482486.param52211.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col27.ds14482486.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Loricifera [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0" id="col28.ds14482487" source="data" type="numeric">
+<md:parameter id="col28.ds14482487.param52205">
+<md:name>Nauplii</md:name>
+<md:shortName>Nauplii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col28.ds14482487.param52205.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds14482487.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Nauplii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0" id="col29.ds14482488" source="data" type="numeric">
+<md:parameter id="col29.ds14482488.param415">
+<md:name>Ostracoda</md:name>
+<md:shortName>Ostrac</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1078</md:URI>
+<md:term endOffset="9" fragment="1" id="col29.ds14482488.param415.term1054120" semanticURI="urn:lsid:marinespecies.org:taxname:1078" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Ostracoda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1078</md:URI>
+</md:term>
+<md:term id="col29.ds14482488.param415.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col29.ds14482488.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Ostrac [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0" id="col30.ds14482489" source="data" type="numeric">
+<md:parameter id="col30.ds14482489.param52889">
+<md:name>Polychaeta</md:name>
+<md:shortName>Polychaeta</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=883</md:URI>
+<md:term endOffset="10" fragment="1" id="col30.ds14482489.param52889.term1053352" semanticURI="urn:lsid:marinespecies.org:taxname:883" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Polychaeta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=883</md:URI>
+</md:term>
+<md:term id="col30.ds14482489.param52889.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col30.ds14482489.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Polychaeta [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0" id="col31.ds14482490" source="data" type="numeric">
+<md:parameter id="col31.ds14482490.param72303">
+<md:name>Tanaidacea</md:name>
+<md:shortName>Tanaidacea</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1133</md:URI>
+<md:term endOffset="10" fragment="1" id="col31.ds14482490.param72303.term1057926" semanticURI="urn:lsid:marinespecies.org:taxname:1133" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Tanaidacea</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1133</md:URI>
+</md:term>
+<md:term id="col31.ds14482490.param72303.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col31.ds14482490.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Tanaidacea [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="#0" id="col32.ds14482491" source="data" type="numeric">
+<md:parameter id="col32.ds14482491.param107085">
+<md:name>Tantulocarida</md:name>
+<md:shortName>Tantulocarida</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1083</md:URI>
+<md:term endOffset="13" fragment="1" id="col32.ds14482491.param107085.term1065338" semanticURI="urn:lsid:marinespecies.org:taxname:1083" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Tantulocarida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1083</md:URI>
+</md:term>
+<md:term id="col32.ds14482491.param107085.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col32.ds14482491.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Tantulocarida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="#0" id="col33.ds14482492" source="data" type="numeric">
+<md:parameter id="col33.ds14482492.param52213">
+<md:name>Tardigrada</md:name>
+<md:shortName>Tardigrada</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1276</md:URI>
+<md:term endOffset="10" fragment="1" id="col33.ds14482492.param52213.term1063870" semanticURI="urn:lsid:marinespecies.org:taxname:1276" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Tardigrada</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1276</md:URI>
+</md:term>
+<md:term id="col33.ds14482492.param52213.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col33.ds14482492.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Tardigrada [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="#0" id="col34.ds14482493" source="data" type="numeric">
+<md:parameter id="col34.ds14482493.param105318">
+<md:name>Turbellaria</md:name>
+<md:shortName>Turbellaria</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=794</md:URI>
+<md:term endOffset="11" fragment="1" id="col34.ds14482493.param105318.term1062037" semanticURI="urn:lsid:marinespecies.org:taxname:794" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Turbellaria</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=794</md:URI>
+</md:term>
+<md:term id="col34.ds14482493.param105318.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col34.ds14482493.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Turbellaria [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="#0" id="col35.ds14482494" source="data" type="numeric">
+<md:parameter id="col35.ds14482494.param52793">
+<md:name>Gastrotricha</md:name>
+<md:shortName>Gastrotricha</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=2078</md:URI>
+<md:term endOffset="12" fragment="1" id="col35.ds14482494.param52793.term1063847" semanticURI="urn:lsid:marinespecies.org:taxname:2078" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gastrotricha</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=2078</md:URI>
+</md:term>
+<md:term id="col35.ds14482494.param52793.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col35.ds14482494.pi64315">
+<md:lastName>Lefaible</md:lastName>
+<md:firstName>Nene</md:firstName>
+<md:eMail>nene.lefaible@ugent.be</md:eMail>
+</md:PI>
+<md:caption>Gastrotricha [#]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term67638" type="fromDatabase">Deep-sea sediment</md:keyword>
+<md:keyword id="keywords.term70305" type="fromDatabase">Dredge experiment</md:keyword>
+<md:keyword id="keywords.term52581" type="fromDatabase">meiofauna</md:keyword>
+<md:keyword id="keywords.term50157" type="fromDatabase">polymetallic nodules</md:keyword>
+<md:techKeyword type="autoGenerated">author64315</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390190</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46192</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913242</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913243</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913258</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913262</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913321</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913322</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913323</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913336</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913337</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913345</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10668</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11340</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102005</md:techKeyword>
+<md:techKeyword type="autoGenerated">param105318</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107085</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15373</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16090</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param415</md:techKeyword>
+<md:techKeyword type="autoGenerated">param48492</md:techKeyword>
+<md:techKeyword type="autoGenerated">param48494</md:techKeyword>
+<md:techKeyword type="autoGenerated">param508913</md:techKeyword>
+<md:techKeyword type="autoGenerated">param509171</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52203</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52204</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52205</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52207</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52208</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52209</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52210</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52211</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52213</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52782</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52889</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52890</md:techKeyword>
+<md:techKeyword type="autoGenerated">param54466</md:techKeyword>
+<md:techKeyword type="autoGenerated">param72299</md:techKeyword>
+<md:techKeyword type="autoGenerated">param72303</md:techKeyword>
+<md:techKeyword type="autoGenerated">param72304</md:techKeyword>
+<md:techKeyword type="autoGenerated">param72305</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi64315</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1052484</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1052486</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1053352</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1053629</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1054120</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1054227</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1054241</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1054261</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1055008</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1056043</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1057581</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1057926</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062037</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063847</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063848</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063870</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1065075</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1065338</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073132</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38538</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43984</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49506</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50157</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52581</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67638</md:techKeyword>
+<md:techKeyword type="autoGenerated">term70305</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype2</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-11T14:56:16Z"/>
+<md:entry key="lastModified" value="2022-11-22T15:19:58"/>
+<md:entry key="filename" value="SO268-2_meiofauna_CCFZ_GER"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-12-21T01:04:10"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

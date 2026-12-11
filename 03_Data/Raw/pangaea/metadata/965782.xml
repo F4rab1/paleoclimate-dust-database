@@ -1,0 +1,1856 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset965782">
+<md:author id="dataset.author93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+<md:affiliation id="dataset.author93.inst20712">
+<md:name>University of Bremen</md:name>
+<md:optionalName>Uni Bremen</md:optionalName>
+<md:URI>http://www.uni-bremen.de/en.html</md:URI>
+<md:ROR>https://ror.org/04ers2y35</md:ROR>
+</md:affiliation>
+</md:author>
+<md:year>2024</md:year>
+<md:title>Coccolith species abundances in sediment core M35003-4 from the western subtropical North Atlantic Ocean for the past 55 ka</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.965782</md:URI>
+<md:dateTime>2024-04-15T13:21:39</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.965722</md:parentURI>
+</md:citation>
+<md:abstract>Coccolithophore assemblage data from sediment core M35003-4 from the western subtropical North Atlantic Ocean spanning the past 55 ka. The assemblage data were used to assess changes in biodiversity and assemblage composition during the past 24 ka, i.e., from the Last Glacial Maximum to the current warm period covering the last deglaciation.
+Samples were analysed at 5 cm intervals and were prepared using a combined dilution/filtering technique as described by Andruleit (1996, doi:10.2307/1485964). Between 50 and 100 mg of dry bulk sediment was brought into suspension using demineralized water buffered with ammonia (pH ~ 8.5-9). The suspension was ultrasonicated for 15 to 30 s, split (split factor = 100) using a rotary splitter and filtered onto polycarbonate membrane filters (0.4 µm pore size) using a vacuum pump. Samples were dried at 40°C for 24 h before ~1x1 cm filter aliquots were mounted on an aluminium stub that was prepared with electroconductive, self-adhesive, carbon-based discs (PLANO Leit tabs). The mounted samples were sputtered with gold/palladium in a Polaron SC7640 Sputter Coater.
+Coccolith counts (N) were made manually using a Zeiss DSM 940A scanning electron microscope at 3,000x magnification. Two samples were counted on SEM images at 2,000x magnification. A minimum of 288 coccoliths were counted. Sample mass (m), magnification, split factor (k) and the area of the scanned transect (A) and the filter (F) are given for all samples to allow calculation of the concentration of coccoliths per gram of dry bulk sediment, which was calculated using: (F*N)/(k*A*m).
+Coccolithophore taxonomy follows Young et al. (2003, doi:10.58998/jnr2297). Species not reported in the data are assumed to be absent (that is, zero abundance). Two subspecies of Calcidiscus leptoporus were distinguished: Calcidiscus leptoporus subsp. quadriperforatus and Calcidiscus leptoporus subsp. leptoporus. The ladder was further subdivided into small (&lt; 5 µm) and larger (&gt;= 5 µm) coccoliths. The variety Rhabdosphaera clavigera var. stylifera was distinguished from Rhabdosphaera clavigera. Counts of unidentified and reworked specimens are given. 
+The chronology of the time series presented here is the revised age model included in the PALMOD 130k marine palaeoclimate data synthesis V1.1 (Jonkers et al., 2020, doi:10.5194/essd-12-1053-2020) and is based on radiocarbon ages measured on planktonic foraminifera.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-61.243333333333</md:westBoundLongitude>
+<md:eastBoundLongitude>-61.243333333333</md:eastBoundLongitude>
+<md:southBoundLatitude>12.09</md:southBoundLatitude>
+<md:northBoundLatitude>12.09</md:northBoundLatitude>
+<md:meanLongitude>-61.243333333333</md:meanLongitude>
+<md:meanLatitude>12.09</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1996-04-19T00:00:00</md:minDateTime>
+<md:maxDateTime>1996-04-19T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.05</md:min>
+<md:max>9.5</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event70344" typeName="Generic Event">
+<md:label>M35003-4</md:label>
+<md:latitude>12.09</md:latitude>
+<md:longitude>-61.243333333333</md:longitude>
+<md:elevation>-1299.0</md:elevation>
+<md:dateTime>1996-04-19T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event70344.campaign3373261" legacyId="event70344.campaign10245" typeName="Generic Campaign">
+<md:label>M35/1</md:label>
+<md:location id="event70344.campaign3373261.loc1.term77654">
+<md:name>Bridgetown, Barbados</md:name>
+</md:location>
+<md:dateTime>1996-04-18T00:00:00</md:dateTime>
+<md:location2 id="event70344.campaign3373261.loc2.term77795">
+<md:name>Pointe Noire, France</md:name>
+</md:location2>
+<md:dateTime2>1996-05-18T00:00:00</md:dateTime2>
+<md:basis id="event70344.campaign3373261.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:responsible>Zahn-Knoll, Rainer</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_m35</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20000085</md:attribute>
+</md:campaign>
+<md:basis id="event70344.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:method id="event70344.method11108">
+<md:name>Gravity corer (Kiel type)</md:name>
+<md:optionalName>SL</md:optionalName>
+<md:term id="event70344.method11108.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">9.63 m</md:attribute>
+</md:event>
+<md:size unit="data points">3834</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="0.00" id="col0.ds15168946" source="geocode" type="numeric">
+<md:parameter id="col0.ds15168946.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds15168946.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds15168946.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds15168946.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds15168946.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col0.ds15168946.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:comment>Mid depth</md:comment>
+<md:caption>Depth sed [m] (Mid depth)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="1" format="0.000" id="col1.ds15168947" source="geocode" type="numeric">
+<md:parameter id="col1.ds15168947.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col1.ds15168947.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds15168947.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds15168947.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col1.ds15168947.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="0" id="col2.ds15168948" source="data" type="numeric">
+<md:parameter id="col2.ds15168948.param20887">
+<md:name>Algirosphaera robusta</md:name>
+<md:shortName>A. robusta</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col2.ds15168948.param20887.term1061633" semanticURI="urn:lsid:marinespecies.org:taxname:235913" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Algirosphaera robusta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235913</md:URI>
+</md:term>
+<md:term id="col2.ds15168948.param20887.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds15168948.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col2.ds15168948.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>A. robusta [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="0" id="col3.ds15168949" source="data" type="numeric">
+<md:parameter id="col3.ds15168949.param20886">
+<md:name>Acanthoica quattrospina</md:name>
+<md:shortName>A. quattrospina</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235802</md:URI>
+<md:term endOffset="23" fragment="1" id="col3.ds15168949.param20886.term1061619" semanticURI="urn:lsid:marinespecies.org:taxname:235802" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Acanthoica quattrospina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235802</md:URI>
+</md:term>
+<md:term id="col3.ds15168949.param20886.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds15168949.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col3.ds15168949.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>A. quattrospina [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="0" id="col4.ds15168950" source="data" type="numeric">
+<md:parameter id="col4.ds15168950.param523958">
+<md:name>Calcidiscus leptoporus subsp. leptoporus</md:name>
+<md:shortName>C. leptoporus subsp. leptoporus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col4.ds15168950.param523958.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds15168950.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col4.ds15168950.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:comment>&lt; 5 µm</md:comment>
+<md:caption>C. leptoporus subsp. leptoporus [#] (&lt; 5 µm)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="0" id="col5.ds15168951" source="data" type="numeric">
+<md:parameter id="col5.ds15168951.param523958">
+<md:name>Calcidiscus leptoporus subsp. leptoporus</md:name>
+<md:shortName>C. leptoporus subsp. leptoporus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col5.ds15168951.param523958.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds15168951.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col5.ds15168951.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:comment>&gt;= 5 µm</md:comment>
+<md:caption>C. leptoporus subsp. leptoporus [#] (&gt;= 5 µm)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0" id="col6.ds15168952" source="data" type="numeric">
+<md:parameter id="col6.ds15168952.param523959">
+<md:name>Calcidiscus leptoporus subsp. quadriperforatus</md:name>
+<md:shortName>C. leptoporus subsp. quadriperforatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col6.ds15168952.param523959.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds15168952.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col6.ds15168952.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. leptoporus subsp. quadriperforatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="0" id="col7.ds15168953" source="data" type="numeric">
+<md:parameter id="col7.ds15168953.param523960">
+<md:name>Calciosolenia brasiliensis</md:name>
+<md:shortName>C. brasiliensis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="26" fragment="1" id="col7.ds15168953.param523960.term1061627" semanticURI="urn:lsid:marinespecies.org:taxname:555889" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calciosolenia brasiliensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=555889</md:URI>
+</md:term>
+<md:term id="col7.ds15168953.param523960.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds15168953.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col7.ds15168953.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. brasiliensis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="0" id="col8.ds15168954" source="data" type="numeric">
+<md:parameter id="col8.ds15168954.param26753">
+<md:name>Calciosolenia murrayi</md:name>
+<md:shortName>C. murrayi</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235926</md:URI>
+<md:term endOffset="21" fragment="1" id="col8.ds15168954.param26753.term1061642" semanticURI="urn:lsid:marinespecies.org:taxname:235926" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calciosolenia murrayi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235926</md:URI>
+</md:term>
+<md:term id="col8.ds15168954.param26753.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds15168954.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col8.ds15168954.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. murrayi [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="0" id="col9.ds15168955" source="data" type="numeric">
+<md:parameter id="col9.ds15168955.param20891">
+<md:name>Coccolithus pelagicus</md:name>
+<md:shortName>C. pelagicus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col9.ds15168955.param20891.term1061613" semanticURI="urn:lsid:marinespecies.org:taxname:178600" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus pelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=178600</md:URI>
+</md:term>
+<md:term id="col9.ds15168955.param20891.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds15168955.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col9.ds15168955.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. pelagicus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="0" id="col10.ds15168956" source="data" type="numeric">
+<md:parameter id="col10.ds15168956.param171720">
+<md:name>Discosphaera tubifera</md:name>
+<md:shortName>D. tubifera</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col10.ds15168956.param171720.term2256569" semanticURI="urn:lsid:marinespecies.org:taxname:573399" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discosphaera tubifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=573399</md:URI>
+</md:term>
+<md:term id="col10.ds15168956.param171720.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds15168956.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col10.ds15168956.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>D. tubifera [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="0" id="col11.ds15168957" source="data" type="numeric">
+<md:parameter id="col11.ds15168957.param20894">
+<md:name>Emiliania huxleyi</md:name>
+<md:shortName>E. huxleyi</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115104</md:URI>
+<md:term endOffset="17" fragment="1" id="col11.ds15168957.param20894.term1061677" semanticURI="urn:lsid:marinespecies.org:taxname:115104" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Emiliania huxleyi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115104</md:URI>
+</md:term>
+<md:term id="col11.ds15168957.param20894.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds15168957.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col11.ds15168957.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>E. huxleyi [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="0" id="col12.ds15168958" source="data" type="numeric">
+<md:parameter id="col12.ds15168958.param26798">
+<md:name>Florisphaera profunda</md:name>
+<md:shortName>F. profunda</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col12.ds15168958.param26798.term1061681" semanticURI="urn:lsid:marinespecies.org:taxname:235952" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Florisphaera profunda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235952</md:URI>
+</md:term>
+<md:term id="col12.ds15168958.param26798.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds15168958.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col12.ds15168958.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>F. profunda [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="0" id="col13.ds15168959" source="data" type="numeric">
+<md:parameter id="col13.ds15168959.param26759">
+<md:name>Gephyrocapsa ericsonii</md:name>
+<md:shortName>G. ericsonii</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235954</md:URI>
+<md:term endOffset="22" fragment="1" id="col13.ds15168959.param26759.term1061684" semanticURI="urn:lsid:marinespecies.org:taxname:235954" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa ericsonii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235954</md:URI>
+</md:term>
+<md:term id="col13.ds15168959.param26759.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds15168959.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col13.ds15168959.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. ericsonii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="0" id="col14.ds15168960" source="data" type="numeric">
+<md:parameter id="col14.ds15168960.param20895">
+<md:name>Gephyrocapsa muellerae</md:name>
+<md:shortName>G. muellerae</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="22" fragment="1" id="col14.ds15168960.param20895.term1062277" semanticURI="urn:lsid:marinespecies.org:taxname:341588" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa muellerae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341588</md:URI>
+</md:term>
+<md:term id="col14.ds15168960.param20895.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds15168960.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col14.ds15168960.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. muellerae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="0" id="col15.ds15168961" source="data" type="numeric">
+<md:parameter id="col15.ds15168961.param26760">
+<md:name>Gephyrocapsa oceanica</md:name>
+<md:shortName>G. oceanica</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235955</md:URI>
+<md:term endOffset="21" fragment="1" id="col15.ds15168961.param26760.term1061685" semanticURI="urn:lsid:marinespecies.org:taxname:235955" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa oceanica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235955</md:URI>
+</md:term>
+<md:term id="col15.ds15168961.param26760.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds15168961.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col15.ds15168961.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. oceanica [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="0" id="col16.ds15168962" source="data" type="numeric">
+<md:parameter id="col16.ds15168962.param527476">
+<md:name>Gephyrocapsa ornata</md:name>
+<md:shortName>G. ornata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col16.ds15168962.param527476.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds15168962.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col16.ds15168962.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. ornata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="0" id="col17.ds15168963" source="data" type="numeric">
+<md:parameter id="col17.ds15168963.param26762">
+<md:name>Gladiolithus flabellatus</md:name>
+<md:shortName>G. flabellatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="24" fragment="1" id="col17.ds15168963.param26762.term1061762" semanticURI="urn:lsid:marinespecies.org:taxname:555948" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gladiolithus flabellatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=555948</md:URI>
+</md:term>
+<md:term id="col17.ds15168963.param26762.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds15168963.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col17.ds15168963.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. flabellatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="0" id="col18.ds15168964" source="data" type="numeric">
+<md:parameter id="col18.ds15168964.param20896">
+<md:name>Helicosphaera carteri</md:name>
+<md:shortName>H. carteri</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+<md:term endOffset="21" fragment="1" id="col18.ds15168964.param20896.term1061692" semanticURI="urn:lsid:marinespecies.org:taxname:615435" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera carteri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+</md:term>
+<md:term id="col18.ds15168964.param20896.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds15168964.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col18.ds15168964.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>H. carteri [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="0" id="col19.ds15168965" source="data" type="numeric">
+<md:parameter id="col19.ds15168965.param86883">
+<md:name>Helicosphaera spp.</md:name>
+<md:shortName>Helicosphaera spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235863</md:URI>
+<md:term endOffset="13" fragment="1" id="col19.ds15168965.param86883.term1061850" semanticURI="urn:lsid:marinespecies.org:taxname:235863" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235863</md:URI>
+</md:term>
+<md:term id="col19.ds15168965.param86883.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds15168965.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col19.ds15168965.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Helicosphaera spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="0" id="col20.ds15168966" source="data" type="numeric">
+<md:parameter id="col20.ds15168966.param527477">
+<md:name>Michaelsarsia spp.</md:name>
+<md:shortName>Michaelsarsia spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col20.ds15168966.param527477.term1063822" semanticURI="urn:lsid:marinespecies.org:taxname:235860" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Michaelsarsia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235860</md:URI>
+</md:term>
+<md:term id="col20.ds15168966.param527477.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds15168966.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col20.ds15168966.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Michaelsarsia spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="0" id="col21.ds15168967" source="data" type="numeric">
+<md:parameter id="col21.ds15168967.param21043">
+<md:name>Oolithotus fragilis</md:name>
+<md:shortName>O. fragilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col21.ds15168967.param21043.term1061647" semanticURI="urn:lsid:marinespecies.org:taxname:235962" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Oolithotus fragilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235962</md:URI>
+</md:term>
+<md:term id="col21.ds15168967.param21043.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds15168967.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col21.ds15168967.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>O. fragilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="0" id="col22.ds15168968" source="data" type="numeric">
+<md:parameter id="col22.ds15168968.param26807">
+<md:name>Reticulofenestra sessilis</md:name>
+<md:shortName>R. sessilis</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=576682</md:URI>
+<md:term endOffset="25" fragment="1" id="col22.ds15168968.param26807.term1062824" semanticURI="urn:lsid:marinespecies.org:taxname:576682" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Reticulofenestra sessilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=576682</md:URI>
+</md:term>
+<md:term id="col22.ds15168968.param26807.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds15168968.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col22.ds15168968.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>R. sessilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="0" id="col23.ds15168969" source="data" type="numeric">
+<md:parameter id="col23.ds15168969.param21046">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:shortName>R. clavigera</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col23.ds15168969.param21046.term1061728" semanticURI="urn:lsid:marinespecies.org:taxname:235972" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235972</md:URI>
+</md:term>
+<md:term id="col23.ds15168969.param21046.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds15168969.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col23.ds15168969.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>R. clavigera [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="0" id="col24.ds15168970" source="data" type="numeric">
+<md:parameter id="col24.ds15168970.param26808">
+<md:name>Rhabdosphaera clavigera var. stylifera</md:name>
+<md:shortName>R. clavigera var. stylifera</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="38" fragment="1" id="col24.ds15168970.param26808.term2264071" semanticURI="urn:lsid:marinespecies.org:taxname:674827" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera clavigera var. stylifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=674827</md:URI>
+</md:term>
+<md:term id="col24.ds15168970.param26808.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds15168970.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col24.ds15168970.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>R. clavigera var. stylifera [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="0" id="col25.ds15168971" source="data" type="numeric">
+<md:parameter id="col25.ds15168971.param20907">
+<md:name>Syracosphaera pulchra</md:name>
+<md:shortName>S. pulchra</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+<md:term endOffset="21" fragment="1" id="col25.ds15168971.param20907.term1061755" semanticURI="urn:lsid:marinespecies.org:taxname:235979" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Syracosphaera pulchra</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+</md:term>
+<md:term id="col25.ds15168971.param20907.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds15168971.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col25.ds15168971.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>S. pulchra [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="0" id="col26.ds15168972" source="data" type="numeric">
+<md:parameter id="col26.ds15168972.param84890">
+<md:name>Syracosphaera sp.</md:name>
+<md:shortName>Syracosphaera sp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115084</md:URI>
+<md:term endOffset="13" fragment="1" id="col26.ds15168972.param84890.term1061776" semanticURI="urn:lsid:marinespecies.org:taxname:115084" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Syracosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115084</md:URI>
+</md:term>
+<md:term id="col26.ds15168972.param84890.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds15168972.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col26.ds15168972.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Syracosphaera sp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="0" id="col27.ds15168973" source="data" type="numeric">
+<md:parameter id="col27.ds15168973.param135787">
+<md:name>Umbilicosphaera foliosa</md:name>
+<md:shortName>U. foliosa</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col27.ds15168973.param135787.term1061769" semanticURI="urn:lsid:marinespecies.org:taxname:345553" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera foliosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345553</md:URI>
+</md:term>
+<md:term id="col27.ds15168973.param135787.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds15168973.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col27.ds15168973.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. foliosa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="0" id="col28.ds15168974" source="data" type="numeric">
+<md:parameter id="col28.ds15168974.param21044">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:shortName>U. sibogae</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+<md:term endOffset="23" fragment="1" id="col28.ds15168974.param21044.term1061770" semanticURI="urn:lsid:marinespecies.org:taxname:235985" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+</md:term>
+<md:term id="col28.ds15168974.param21044.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds15168974.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col28.ds15168974.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. sibogae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="0" id="col29.ds15168975" source="data" type="numeric">
+<md:parameter id="col29.ds15168975.param26781">
+<md:name>Umbilicosphaera hulburtiana</md:name>
+<md:shortName>U. hulburtiana</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="27" fragment="1" id="col29.ds15168975.param26781.term1061767" semanticURI="urn:lsid:marinespecies.org:taxname:235984" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera hulburtiana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235984</md:URI>
+</md:term>
+<md:term id="col29.ds15168975.param26781.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds15168975.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col29.ds15168975.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. hulburtiana [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="0" id="col30.ds15168976" source="data" type="numeric">
+<md:parameter id="col30.ds15168976.param21045">
+<md:name>Umbellosphaera tenuis</md:name>
+<md:shortName>U. tenuis</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235983</md:URI>
+<md:term endOffset="21" fragment="1" id="col30.ds15168976.param21045.term1061765" semanticURI="urn:lsid:marinespecies.org:taxname:235983" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbellosphaera tenuis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235983</md:URI>
+</md:term>
+<md:term id="col30.ds15168976.param21045.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds15168976.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col30.ds15168976.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. tenuis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="0" id="col31.ds15168977" source="data" type="numeric">
+<md:parameter id="col31.ds15168977.param26780">
+<md:name>Umbellosphaera irregularis</md:name>
+<md:shortName>U. irregularis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="26" fragment="1" id="col31.ds15168977.param26780.term1061764" semanticURI="urn:lsid:marinespecies.org:taxname:235982" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbellosphaera irregularis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235982</md:URI>
+</md:term>
+<md:term id="col31.ds15168977.param26780.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds15168977.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col31.ds15168977.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. irregularis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="0" id="col32.ds15168978" source="data" type="numeric">
+<md:parameter id="col32.ds15168978.param523962">
+<md:name>Coccoliths indeterminata</md:name>
+<md:shortName>Coccoliths indet</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col32.ds15168978.param523962.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds15168978.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col32.ds15168978.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Coccoliths indet [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="0" id="col33.ds15168979" source="data" type="numeric">
+<md:parameter id="col33.ds15168979.param523973">
+<md:name>Coccoliths, reworked</md:name>
+<md:shortName>Cocco rew</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col33.ds15168979.param523973.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds15168979.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col33.ds15168979.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Cocco rew [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="0.0000" id="col34.ds15168980" source="data" type="numeric">
+<md:parameter id="col34.ds15168980.param4914">
+<md:name>Sample mass</md:name>
+<md:shortName>Samp m</md:shortName>
+<md:unit>g</md:unit>
+<md:term id="col34.ds15168980.param4914.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col34.ds15168980.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Samp m [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="0.00" id="col35.ds15168981" source="data" type="numeric">
+<md:parameter id="col35.ds15168981.param524001">
+<md:name>Split factor</md:name>
+<md:shortName>Split F</md:shortName>
+</md:parameter>
+<md:PI id="col35.ds15168981.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Split F</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" id="col36.ds15168982" source="data" type="string">
+<md:parameter id="col36.ds15168982.param155305">
+<md:name>Magnification</md:name>
+<md:shortName>Mag</md:shortName>
+</md:parameter>
+<md:PI id="col36.ds15168982.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Mag</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="0.0000" id="col37.ds15168983" source="data" type="numeric">
+<md:parameter id="col37.ds15168983.param523970">
+<md:name>Frame width</md:name>
+<md:shortName>Frame w</md:shortName>
+<md:unit>mm</md:unit>
+<md:term id="col37.ds15168983.param523970.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col37.ds15168983.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Frame w [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="0.0" id="col38.ds15168984" source="data" type="numeric">
+<md:parameter id="col38.ds15168984.param185456">
+<md:name>Transect length</md:name>
+<md:shortName>Transect l</md:shortName>
+<md:unit>mm</md:unit>
+<md:term id="col38.ds15168984.param185456.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col38.ds15168984.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Transect l [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="0.0000" id="col39.ds15168985" source="data" type="numeric">
+<md:parameter id="col39.ds15168985.param523971">
+<md:name>Scanned area</md:name>
+<md:shortName>Scanned area</md:shortName>
+<md:unit>mm**2</md:unit>
+<md:term id="col39.ds15168985.param523971.term43770" semanticURI="http://qudt.org/1.1/vocab/quantity#Area" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Area</md:name>
+<md:URI>http://dbpedia.org/resource/Area</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col39.ds15168985.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Scanned area [mm**2]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="0" id="col40.ds15168986" source="data" type="numeric">
+<md:parameter id="col40.ds15168986.param523972">
+<md:name>Filter, area</md:name>
+<md:shortName>Filter area</md:shortName>
+<md:unit>mm**2</md:unit>
+<md:term endOffset="12" fragment="2" id="col40.ds15168986.param523972.term43770" semanticURI="http://qudt.org/1.1/vocab/quantity#Area" startOffset="8" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Area</md:name>
+<md:URI>http://dbpedia.org/resource/Area</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col40.ds15168986.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Filter area [mm**2]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="0.0000" id="col41.ds15168987" source="data" type="numeric">
+<md:parameter id="col41.ds15168987.param20673">
+<md:name>Algirosphaera robusta</md:name>
+<md:shortName>A. robusta</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col41.ds15168987.param20673.term1061633" semanticURI="urn:lsid:marinespecies.org:taxname:235913" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Algirosphaera robusta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235913</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds15168987.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col41.ds15168987.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>A. robusta [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="0.0000" id="col42.ds15168988" source="data" type="numeric">
+<md:parameter id="col42.ds15168988.param9285">
+<md:name>Acanthoica quattrospina</md:name>
+<md:shortName>A. quattrospina</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235802</md:URI>
+<md:term endOffset="23" fragment="1" id="col42.ds15168988.param9285.term1061619" semanticURI="urn:lsid:marinespecies.org:taxname:235802" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Acanthoica quattrospina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235802</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds15168988.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col42.ds15168988.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>A. quattrospina [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="0.0000" id="col43.ds15168989" source="data" type="numeric">
+<md:parameter id="col43.ds15168989.param523963">
+<md:name>Calcidiscus leptoporus subsp. leptoporus</md:name>
+<md:shortName>C. leptoporus subsp. leptoporus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col43.ds15168989.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col43.ds15168989.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:comment>&lt; 5 µm</md:comment>
+<md:caption>C. leptoporus subsp. leptoporus [10**6 #/g] (&lt; 5 µm)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="0.0000" id="col44.ds15168990" source="data" type="numeric">
+<md:parameter id="col44.ds15168990.param523963">
+<md:name>Calcidiscus leptoporus subsp. leptoporus</md:name>
+<md:shortName>C. leptoporus subsp. leptoporus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col44.ds15168990.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col44.ds15168990.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:comment>&gt;= 5 µm</md:comment>
+<md:caption>C. leptoporus subsp. leptoporus [10**6 #/g] (&gt;= 5 µm)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="0.0000" id="col45.ds15168991" source="data" type="numeric">
+<md:parameter id="col45.ds15168991.param523964">
+<md:name>Calcidiscus leptoporus subsp. quadriperforatus</md:name>
+<md:shortName>C. leptoporus subsp. quadriperforatus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col45.ds15168991.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col45.ds15168991.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. leptoporus subsp. quadriperforatus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="0.0000" id="col46.ds15168992" source="data" type="numeric">
+<md:parameter id="col46.ds15168992.param156248">
+<md:name>Calciosolenia brasiliensis</md:name>
+<md:shortName>C. brasiliensis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=555889</md:URI>
+<md:term endOffset="26" fragment="1" id="col46.ds15168992.param156248.term1061627" semanticURI="urn:lsid:marinespecies.org:taxname:555889" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calciosolenia brasiliensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=555889</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds15168992.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col46.ds15168992.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. brasiliensis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="0.0000" id="col47.ds15168993" source="data" type="numeric">
+<md:parameter id="col47.ds15168993.param156249">
+<md:name>Calciosolenia murrayi</md:name>
+<md:shortName>C. murrayi</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235926</md:URI>
+<md:term endOffset="21" fragment="1" id="col47.ds15168993.param156249.term1061642" semanticURI="urn:lsid:marinespecies.org:taxname:235926" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calciosolenia murrayi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235926</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds15168993.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col47.ds15168993.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. murrayi [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="0.0000" id="col48.ds15168994" source="data" type="numeric">
+<md:parameter id="col48.ds15168994.param9290">
+<md:name>Coccolithus pelagicus</md:name>
+<md:shortName>C. pelagicus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col48.ds15168994.param9290.term1061613" semanticURI="urn:lsid:marinespecies.org:taxname:178600" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus pelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=178600</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds15168994.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col48.ds15168994.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>C. pelagicus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="0.0000" id="col49.ds15168995" source="data" type="numeric">
+<md:parameter id="col49.ds15168995.param156250">
+<md:name>Discosphaera tubifera</md:name>
+<md:shortName>D. tubifera</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615464</md:URI>
+<md:term endOffset="21" fragment="1" id="col49.ds15168995.param156250.term2256569" semanticURI="urn:lsid:marinespecies.org:taxname:573399" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discosphaera tubifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=573399</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds15168995.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col49.ds15168995.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>D. tubifera [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="0.0000" id="col50.ds15168996" source="data" type="numeric">
+<md:parameter id="col50.ds15168996.param6196">
+<md:name>Emiliania huxleyi</md:name>
+<md:shortName>E. huxleyi</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115104</md:URI>
+<md:term endOffset="17" fragment="1" id="col50.ds15168996.param6196.term1061677" semanticURI="urn:lsid:marinespecies.org:taxname:115104" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Emiliania huxleyi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115104</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds15168996.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col50.ds15168996.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>E. huxleyi [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="0.0000" id="col51.ds15168997" source="data" type="numeric">
+<md:parameter id="col51.ds15168997.param9291">
+<md:name>Florisphaera profunda</md:name>
+<md:shortName>F. profunda</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col51.ds15168997.param9291.term1061681" semanticURI="urn:lsid:marinespecies.org:taxname:235952" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Florisphaera profunda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235952</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col51.ds15168997.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col51.ds15168997.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>F. profunda [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="0.0000" id="col52.ds15168998" source="data" type="numeric">
+<md:parameter id="col52.ds15168998.param6192">
+<md:name>Gephyrocapsa ericsonii</md:name>
+<md:shortName>G. ericsonii</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235954</md:URI>
+<md:term endOffset="22" fragment="1" id="col52.ds15168998.param6192.term1061684" semanticURI="urn:lsid:marinespecies.org:taxname:235954" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa ericsonii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235954</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds15168998.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col52.ds15168998.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. ericsonii [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="0.0000" id="col53.ds15168999" source="data" type="numeric">
+<md:parameter id="col53.ds15168999.param6189">
+<md:name>Gephyrocapsa muellerae</md:name>
+<md:shortName>G. muellerae</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col53.ds15168999.param6189.term1062277" semanticURI="urn:lsid:marinespecies.org:taxname:341588" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa muellerae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341588</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds15168999.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col53.ds15168999.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. muellerae [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="0.0000" id="col54.ds15169000" source="data" type="numeric">
+<md:parameter id="col54.ds15169000.param6190">
+<md:name>Gephyrocapsa oceanica</md:name>
+<md:shortName>G. oceanica</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235955</md:URI>
+<md:term endOffset="21" fragment="1" id="col54.ds15169000.param6190.term1061685" semanticURI="urn:lsid:marinespecies.org:taxname:235955" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa oceanica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235955</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds15169000.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col54.ds15169000.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. oceanica [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="0.0000" id="col55.ds15169001" source="data" type="numeric">
+<md:parameter id="col55.ds15169001.param527478">
+<md:name>Gephyrocapsa ornata</md:name>
+<md:shortName>G. ornata</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="19" fragment="1" id="col55.ds15169001.param527478.term1061686" semanticURI="urn:lsid:marinespecies.org:taxname:235956" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa ornata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235956</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds15169001.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col55.ds15169001.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. ornata [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="0.0000" id="col56.ds15169002" source="data" type="numeric">
+<md:parameter id="col56.ds15169002.param151224">
+<md:name>Gladiolithus flabellatus</md:name>
+<md:shortName>G. flabellatus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="24" fragment="1" id="col56.ds15169002.param151224.term1061762" semanticURI="urn:lsid:marinespecies.org:taxname:555948" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gladiolithus flabellatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=555948</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds15169002.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col56.ds15169002.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>G. flabellatus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="0.0000" id="col57.ds15169003" source="data" type="numeric">
+<md:parameter id="col57.ds15169003.param9292">
+<md:name>Helicosphaera carteri</md:name>
+<md:shortName>H. carteri</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+<md:term endOffset="21" fragment="1" id="col57.ds15169003.param9292.term1061692" semanticURI="urn:lsid:marinespecies.org:taxname:615435" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera carteri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col57.ds15169003.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col57.ds15169003.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>H. carteri [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" format="0.0000" id="col58.ds15169004" source="data" type="numeric">
+<md:parameter id="col58.ds15169004.param164284">
+<md:name>Helicosphaera spp.</md:name>
+<md:shortName>Helicosphaera spp.</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235863</md:URI>
+<md:term endOffset="13" fragment="1" id="col58.ds15169004.param164284.term1061850" semanticURI="urn:lsid:marinespecies.org:taxname:235863" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235863</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col58.ds15169004.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col58.ds15169004.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Helicosphaera spp. [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" format="0.0000" id="col59.ds15169005" source="data" type="numeric">
+<md:parameter id="col59.ds15169005.param527479">
+<md:name>Michaelsarsia spp.</md:name>
+<md:shortName>Michaelsarsia spp.</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="13" fragment="1" id="col59.ds15169005.param527479.term1063822" semanticURI="urn:lsid:marinespecies.org:taxname:235860" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Michaelsarsia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235860</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col59.ds15169005.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col59.ds15169005.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Michaelsarsia spp. [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" format="0.0000" id="col60.ds15169006" source="data" type="numeric">
+<md:parameter id="col60.ds15169006.param9295">
+<md:name>Oolithotus fragilis</md:name>
+<md:shortName>O. fragilis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="19" fragment="1" id="col60.ds15169006.param9295.term1061647" semanticURI="urn:lsid:marinespecies.org:taxname:235962" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Oolithotus fragilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235962</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col60.ds15169006.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col60.ds15169006.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>O. fragilis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" format="0.0000" id="col61.ds15169007" source="data" type="numeric">
+<md:parameter id="col61.ds15169007.param15316">
+<md:name>Reticulofenestra sessilis</md:name>
+<md:shortName>R. sessilis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=576682</md:URI>
+<md:term endOffset="25" fragment="1" id="col61.ds15169007.param15316.term1062824" semanticURI="urn:lsid:marinespecies.org:taxname:576682" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Reticulofenestra sessilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=576682</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col61.ds15169007.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col61.ds15169007.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>R. sessilis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" format="0.0000" id="col62.ds15169008" source="data" type="numeric">
+<md:parameter id="col62.ds15169008.param9298">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:shortName>R. clavigera</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="23" fragment="1" id="col62.ds15169008.param9298.term1061728" semanticURI="urn:lsid:marinespecies.org:taxname:235972" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235972</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col62.ds15169008.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col62.ds15169008.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>R. clavigera [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" format="0.0000" id="col63.ds15169009" source="data" type="numeric">
+<md:parameter id="col63.ds15169009.param527525">
+<md:name>Rhabdosphaera clavigera var. stylifera</md:name>
+<md:shortName>R. clavigera var. stylifera</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="38" fragment="1" id="col63.ds15169009.param527525.term2264071" semanticURI="urn:lsid:marinespecies.org:taxname:674827" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera clavigera var. stylifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=674827</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col63.ds15169009.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col63.ds15169009.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>R. clavigera var. stylifera [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" format="0.0000" id="col64.ds15169010" source="data" type="numeric">
+<md:parameter id="col64.ds15169010.param9304">
+<md:name>Syracosphaera pulchra</md:name>
+<md:shortName>S. pulchra</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+<md:term endOffset="21" fragment="1" id="col64.ds15169010.param9304.term1061755" semanticURI="urn:lsid:marinespecies.org:taxname:235979" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Syracosphaera pulchra</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col64.ds15169010.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col64.ds15169010.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>S. pulchra [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" format="0.0000" id="col65.ds15169011" source="data" type="numeric">
+<md:parameter id="col65.ds15169011.param9311">
+<md:name>Syracosphaera sp.</md:name>
+<md:shortName>Syracosphaera sp.</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115084</md:URI>
+<md:term endOffset="13" fragment="1" id="col65.ds15169011.param9311.term1061776" semanticURI="urn:lsid:marinespecies.org:taxname:115084" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Syracosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115084</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col65.ds15169011.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col65.ds15169011.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Syracosphaera sp. [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" format="0.0000" id="col66.ds15169012" source="data" type="numeric">
+<md:parameter id="col66.ds15169012.param156257">
+<md:name>Umbilicosphaera foliosa</md:name>
+<md:shortName>U. foliosa</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345553</md:URI>
+<md:term endOffset="23" fragment="1" id="col66.ds15169012.param156257.term1061769" semanticURI="urn:lsid:marinespecies.org:taxname:345553" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera foliosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345553</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col66.ds15169012.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col66.ds15169012.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. foliosa [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" format="0.0000" id="col67.ds15169013" source="data" type="numeric">
+<md:parameter id="col67.ds15169013.param9309">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:shortName>U. sibogae</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+<md:term endOffset="23" fragment="1" id="col67.ds15169013.param9309.term1061770" semanticURI="urn:lsid:marinespecies.org:taxname:235985" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col67.ds15169013.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col67.ds15169013.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. sibogae [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" format="0.0000" id="col68.ds15169014" source="data" type="numeric">
+<md:parameter id="col68.ds15169014.param9308">
+<md:name>Umbilicosphaera hulburtiana</md:name>
+<md:shortName>U. hulburtiana</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="27" fragment="1" id="col68.ds15169014.param9308.term1061767" semanticURI="urn:lsid:marinespecies.org:taxname:235984" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera hulburtiana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235984</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col68.ds15169014.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col68.ds15169014.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. hulburtiana [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" format="0.0000" id="col69.ds15169015" source="data" type="numeric">
+<md:parameter id="col69.ds15169015.param9306">
+<md:name>Umbellosphaera tenuis</md:name>
+<md:shortName>U. tenuis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235983</md:URI>
+<md:term endOffset="21" fragment="1" id="col69.ds15169015.param9306.term1061765" semanticURI="urn:lsid:marinespecies.org:taxname:235983" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbellosphaera tenuis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235983</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col69.ds15169015.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col69.ds15169015.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. tenuis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" format="0.0000" id="col70.ds15169016" source="data" type="numeric">
+<md:parameter id="col70.ds15169016.param9305">
+<md:name>Umbellosphaera irregularis</md:name>
+<md:shortName>U. irregularis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="26" fragment="1" id="col70.ds15169016.param9305.term1061764" semanticURI="urn:lsid:marinespecies.org:taxname:235982" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbellosphaera irregularis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235982</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col70.ds15169016.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col70.ds15169016.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>U. irregularis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" format="0.0000" id="col71.ds15169017" source="data" type="numeric">
+<md:parameter id="col71.ds15169017.param9313">
+<md:name>Coccoliths indeterminata, per unit sediment mass</md:name>
+<md:shortName>Cocco indet/sed</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col71.ds15169017.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col71.ds15169017.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Cocco indet/sed [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" format="0.0000" id="col72.ds15169018" source="data" type="numeric">
+<md:parameter id="col72.ds15169018.param523974">
+<md:name>Coccoliths, reworked, per unit sediment mass</md:name>
+<md:shortName>Cocco rew/sed</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col72.ds15169018.method8281">
+<md:name>Scanning electron microscope (SEM), Zeiss, DSM 940A</md:name>
+</md:method>
+<md:PI id="col72.ds15169018.pi93">
+<md:lastName>Baumann</md:lastName>
+<md:firstName>Karl-Heinz</md:firstName>
+<md:eMail>baumann@uni-bremen.de</md:eMail>
+<md:orcid>0000-0003-2109-5179</md:orcid>
+</md:PI>
+<md:caption>Cocco rew/sed [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term52921" type="fromDatabase">Assemblages</md:keyword>
+<md:keyword id="keywords.term52668" type="fromDatabase">coccolith abundances</md:keyword>
+<md:keyword id="keywords.term48664" type="fromDatabase">Coccolithophores</md:keyword>
+<md:keyword id="keywords.term70594" type="fromDatabase">subtropical North Atlantic</md:keyword>
+<md:techKeyword type="autoGenerated">author93</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis2</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10245</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3373261</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event70344</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20712</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11108</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8281</md:techKeyword>
+<md:techKeyword type="autoGenerated">param135787</md:techKeyword>
+<md:techKeyword type="autoGenerated">param151224</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15316</md:techKeyword>
+<md:techKeyword type="autoGenerated">param155305</md:techKeyword>
+<md:techKeyword type="autoGenerated">param156248</md:techKeyword>
+<md:techKeyword type="autoGenerated">param156249</md:techKeyword>
+<md:techKeyword type="autoGenerated">param156250</md:techKeyword>
+<md:techKeyword type="autoGenerated">param156257</md:techKeyword>
+<md:techKeyword type="autoGenerated">param164284</md:techKeyword>
+<md:techKeyword type="autoGenerated">param171720</md:techKeyword>
+<md:techKeyword type="autoGenerated">param185456</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20673</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20886</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20887</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20891</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20894</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20895</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20896</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20907</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21043</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21044</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21045</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21046</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26753</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26759</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26760</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26762</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26780</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26781</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26798</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26807</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26808</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523958</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523959</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523960</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523962</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523963</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523964</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523970</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523971</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523972</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523973</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523974</md:techKeyword>
+<md:techKeyword type="autoGenerated">param524001</md:techKeyword>
+<md:techKeyword type="autoGenerated">param527476</md:techKeyword>
+<md:techKeyword type="autoGenerated">param527477</md:techKeyword>
+<md:techKeyword type="autoGenerated">param527478</md:techKeyword>
+<md:techKeyword type="autoGenerated">param527479</md:techKeyword>
+<md:techKeyword type="autoGenerated">param527525</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6189</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6190</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6192</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6196</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84890</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86883</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9285</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9290</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9291</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9292</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9295</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9298</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9304</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9305</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9306</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9308</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9309</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9311</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9313</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi93</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061613</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061619</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061627</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061633</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061642</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061647</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061677</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061681</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061684</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061685</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061686</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061692</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061728</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061755</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061762</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061765</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061767</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061769</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061850</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062277</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062824</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063822</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2256569</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2264071</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48664</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52668</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52921</md:techKeyword>
+<md:techKeyword type="autoGenerated">term70594</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77654</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77795</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-06T14:37:41Z"/>
+<md:entry key="lastModified" value="2024-04-15T13:21:39"/>
+<md:entry key="filename" value="M35003-4_coccolith_abund"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2024-04-16T05:29:57"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

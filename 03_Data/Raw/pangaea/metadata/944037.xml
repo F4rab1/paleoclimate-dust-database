@@ -1,0 +1,2521 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset944037">
+<md:author id="dataset.author66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:author>
+<md:author id="dataset.author61745">
+<md:lastName>Lange</md:lastName>
+<md:firstName>Mirko</md:firstName>
+<md:eMail>mirko.lange@awi.de</md:eMail>
+</md:author>
+<md:author id="dataset.author83967">
+<md:lastName>Koehler</md:lastName>
+<md:firstName>Dennis</md:firstName>
+<md:eMail>dennis.koehler@awi.de</md:eMail>
+</md:author>
+<md:author id="dataset.author10649">
+<md:lastName>Geibert</md:lastName>
+<md:firstName>Walter</md:firstName>
+<md:eMail>walter.geibert@awi.de</md:eMail>
+<md:URI>http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html</md:URI>
+<md:orcid>0000-0001-8646-2334</md:orcid>
+</md:author>
+<md:author id="dataset.author34470">
+<md:lastName>Stimac</md:lastName>
+<md:firstName>Ingrid</md:firstName>
+<md:eMail>Ingrid.Stimac@awi.de</md:eMail>
+<md:orcid>0000-0001-6053-2330</md:orcid>
+</md:author>
+<md:author id="dataset.author671">
+<md:lastName>Kasten</md:lastName>
+<md:firstName>Sabine</md:firstName>
+<md:eMail>sabine.kasten@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sabine-kasten.html</md:URI>
+<md:orcid>0000-0001-7453-5137</md:orcid>
+</md:author>
+<md:year>2026</md:year>
+<md:title>Baseline bulk sediment composition for sediment core SO268/1_75-1 (MUC-18) during RV SONNE cruise SO268/1 in the CCZ, Pacific Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.944037</md:URI>
+<md:dateTime>2026-02-28T00:03:13</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.954784</md:parentURI>
+</md:citation>
+<md:abstract>This baseline dataset comprises downcore measurements of the bulk sediment composition for a sediment core (MUC) retrieved in the framework of the European collaborative JPI Oceans MiningImpact project onboard R/V SONNE cruise SO268 in 2019. The scientific work during cruise SO268 was part of the second phase of the MiningImpact project (Environmental impacts and risks of deep-sea mining) and is designed to assess the environmental impacts of deep-sea mining of polymetallic nodules in the Clarion-Clipperton Zone (CCZ) in the Pacific Ocean.  After performing total acid digestions, the sediments were analyzed using ICP-AES (iCAP 7400, Thermo Scientific) at the Marine Geochemistry Lab, Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-125.8757333</md:westBoundLongitude>
+<md:eastBoundLongitude>-125.8757333</md:eastBoundLongitude>
+<md:southBoundLatitude>14.11653333</md:southBoundLatitude>
+<md:northBoundLatitude>14.11653333</md:northBoundLatitude>
+<md:meanLongitude>-125.8757333</md:meanLongitude>
+<md:meanLatitude>14.11653333</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2019-03-20T06:01:21</md:minDateTime>
+<md:maxDateTime>2019-03-20T06:01:21</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0625</md:min>
+<md:max>0.225</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project4275" type="National institution">
+<md:label>AWI_MarGeoChem</md:label>
+<md:name>Marine Geochemistry @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geochemistry.html</md:URI>
+<md:institution id="project4275.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:award id="award352">
+<md:funder id="award352.funder20473" semanticURI="https://doi.org/10.13039/501100002347">
+<md:name>Federal Ministry of Education and Research</md:name>
+<md:optionalName>BMBF</md:optionalName>
+<md:URI>https://www.bmftr.bund.de</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002347</md:crossrefFunderId>
+</md:funder>
+<md:number>03F0812F</md:number>
+<md:title>JPI-O MiningImpact: Auswirkungen von Manganknollenbergbau auf biogeochemische Prozesse und die Ausbreitung von Stoffen in der Tiefsee</md:title>
+<md:URI>https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=03F0812F</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event2913210" typeName="Generic Event">
+<md:label>SO268/1_75-1</md:label>
+<md:optionalLabel>MUC-18</md:optionalLabel>
+<md:latitude>14.11653333</md:latitude>
+<md:longitude>-125.8757333</md:longitude>
+<md:location id="event2913210.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4500.2</md:elevation>
+<md:dateTime>2019-03-20T06:01:21</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913210.campaign3390155" legacyId="event2913210.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:name warning="deprecated">SO268/1</md:name>
+<md:location id="event2913210.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-02-17</md:start>
+<md:location2 id="event2913210.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-03-27</md:end>
+<md:basis id="event2913210.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:chiefScientist warning="deprecated">Linke, Peter</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913210.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913210.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:size unit="data points">658</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14518687" source="data" type="string">
+<md:parameter id="col0.ds14518687.param102005">
+<md:name>Station label</md:name>
+<md:shortName>Station</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14518687.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Station</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds14518688" source="data" type="string">
+<md:parameter id="col1.ds14518688.param15373">
+<md:name>Area/locality</md:name>
+<md:shortName>Area</md:shortName>
+<md:term endOffset="4" fragment="1" id="col1.ds14518688.param15373.term43770" semanticURI="http://qudt.org/1.1/vocab/quantity#Area" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Area</md:name>
+<md:URI>http://dbpedia.org/resource/Area</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds14518688.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Area</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds14518689" source="data" type="string">
+<md:parameter id="col2.ds14518689.param48492">
+<md:name>Core</md:name>
+<md:shortName>Core</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds14518689.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Core</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="#0.0000" id="col3.ds14518690" source="geocode" type="numeric">
+<md:parameter id="col3.ds14518690.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds14518690.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col3.ds14518690.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col3.ds14518690.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col3.ds14518690.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds14518690.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.000" id="col4.ds14518691" source="data" type="numeric">
+<md:parameter id="col4.ds14518691.param191398">
+<md:name>Aluminium</md:name>
+<md:shortName>Al</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col4.ds14518691.param191398.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+<md:term id="col4.ds14518691.param191398.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14518691.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col4.ds14518691.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Al [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds14518692" source="data" type="numeric">
+<md:parameter id="col5.ds14518692.param501314">
+<md:name>Aluminium, error, relative</md:name>
+<md:shortName>Al e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col5.ds14518692.param501314.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="2" id="col5.ds14518692.param501314.term42421" startOffset="18" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col5.ds14518692.param501314.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds14518692.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col5.ds14518692.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Al e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.000" id="col6.ds14518693" source="data" type="numeric">
+<md:parameter id="col6.ds14518693.param151939">
+<md:name>Barium</md:name>
+<md:shortName>Ba</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col6.ds14518693.param151939.term40966" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium</md:name>
+</md:term>
+<md:term id="col6.ds14518693.param151939.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14518693.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col6.ds14518693.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ba [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds14518694" source="data" type="numeric">
+<md:parameter id="col7.ds14518694.param126794">
+<md:name>Barium, error, relative</md:name>
+<md:shortName>Ba e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col7.ds14518694.param126794.term40966" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium</md:name>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col7.ds14518694.param126794.term42421" startOffset="15" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col7.ds14518694.param126794.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14518694.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col7.ds14518694.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ba e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0.000" id="col8.ds14518695" source="data" type="numeric">
+<md:parameter id="col8.ds14518695.param79652">
+<md:name>Calcium</md:name>
+<md:shortName>Ca2+</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="7" fragment="1" id="col8.ds14518695.param79652.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term id="col8.ds14518695.param79652.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14518695.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col8.ds14518695.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ca2+ [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0.000" id="col9.ds14518696" source="data" type="numeric">
+<md:parameter id="col9.ds14518696.param79666">
+<md:name>Chromium</md:name>
+<md:shortName>Cr</md:shortName>
+<md:unit>µg/l</md:unit>
+<md:term endOffset="8" fragment="1" id="col9.ds14518696.param79666.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+<md:term id="col9.ds14518696.param79666.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14518696.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col9.ds14518696.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cr [µg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds14518697" source="data" type="numeric">
+<md:parameter id="col10.ds14518697.param126784">
+<md:name>Chromium, error, relative</md:name>
+<md:shortName>Cr e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col10.ds14518697.param126784.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col10.ds14518697.param126784.term42421" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col10.ds14518697.param126784.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14518697.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col10.ds14518697.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cr e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="####0.000" id="col11.ds14518698" source="data" type="numeric">
+<md:parameter id="col11.ds14518698.param79667">
+<md:name>Copper</md:name>
+<md:shortName>Cu</md:shortName>
+<md:unit>µg/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col11.ds14518698.param79667.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+<md:term id="col11.ds14518698.param79667.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds14518698.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col11.ds14518698.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cu [µg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.000" id="col12.ds14518699" source="data" type="numeric">
+<md:parameter id="col12.ds14518699.param126789">
+<md:name>Copper, error, relative</md:name>
+<md:shortName>Cu e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col12.ds14518699.param126789.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col12.ds14518699.param126789.term42421" startOffset="15" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col12.ds14518699.param126789.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14518699.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col12.ds14518699.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cu e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0.000" id="col13.ds14518700" source="data" type="numeric">
+<md:parameter id="col13.ds14518700.param130692">
+<md:name>Iron</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term id="col13.ds14518700.param130692.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14518700.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col13.ds14518700.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Fe [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.000" id="col14.ds14518701" source="data" type="numeric">
+<md:parameter id="col14.ds14518701.param126786">
+<md:name>Iron, error, relative</md:name>
+<md:shortName>Fe e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="21" fragment="2" id="col14.ds14518701.param126786.term42421" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col14.ds14518701.param126786.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14518701.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col14.ds14518701.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Fe e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.000" id="col15.ds14518702" source="data" type="numeric">
+<md:parameter id="col15.ds14518702.param54282">
+<md:name>Potassium</md:name>
+<md:shortName>K+</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col15.ds14518702.param54282.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+<md:term id="col15.ds14518702.param54282.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds14518702.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col15.ds14518702.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>K+ [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.000" id="col16.ds14518703" source="data" type="numeric">
+<md:parameter id="col16.ds14518703.param510656">
+<md:name>Potassium, error, relative</md:name>
+<md:shortName>K e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col16.ds14518703.param510656.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="2" id="col16.ds14518703.param510656.term42421" startOffset="18" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col16.ds14518703.param510656.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds14518703.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col16.ds14518703.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>K e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="###0.000" id="col17.ds14518704" source="data" type="numeric">
+<md:parameter id="col17.ds14518704.param79681">
+<md:name>Lanthanum</md:name>
+<md:shortName>La</md:shortName>
+<md:unit>µg/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col17.ds14518704.param79681.term42029" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lanthanum</md:name>
+<md:optionalName>La</md:optionalName>
+</md:term>
+<md:term id="col17.ds14518704.param79681.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds14518704.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col17.ds14518704.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>La [µg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.000" id="col18.ds14518705" source="data" type="numeric">
+<md:parameter id="col18.ds14518705.param510654">
+<md:name>Lanthanum, error, relative</md:name>
+<md:shortName>La e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col18.ds14518705.param510654.term42029" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lanthanum</md:name>
+<md:optionalName>La</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="2" id="col18.ds14518705.param510654.term42421" startOffset="18" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col18.ds14518705.param510654.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds14518705.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col18.ds14518705.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>La e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="###0.000" id="col19.ds14518706" source="data" type="numeric">
+<md:parameter id="col19.ds14518706.param79660">
+<md:name>Lithium</md:name>
+<md:shortName>Li</md:shortName>
+<md:unit>µg/l</md:unit>
+<md:term id="col19.ds14518706.param79660.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds14518706.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col19.ds14518706.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Li [µg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.000" id="col20.ds14518707" source="data" type="numeric">
+<md:parameter id="col20.ds14518707.param501316">
+<md:name>Lithium, error, relative</md:name>
+<md:shortName>Li e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="24" fragment="2" id="col20.ds14518707.param501316.term42421" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col20.ds14518707.param501316.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds14518707.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col20.ds14518707.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Li e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="##0.000" id="col21.ds14518708" source="data" type="numeric">
+<md:parameter id="col21.ds14518708.param79654">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg2+</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col21.ds14518708.param79654.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term id="col21.ds14518708.param79654.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds14518708.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col21.ds14518708.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mg2+ [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.000" id="col22.ds14518709" source="data" type="numeric">
+<md:parameter id="col22.ds14518709.param126780">
+<md:name>Magnesium, error, relative</md:name>
+<md:shortName>Mg e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col22.ds14518709.param126780.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term endOffset="26" fragment="2" id="col22.ds14518709.param126780.term42421" startOffset="18" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col22.ds14518709.param126780.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds14518709.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col22.ds14518709.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mg e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="##0.000" id="col23.ds14518710" source="data" type="numeric">
+<md:parameter id="col23.ds14518710.param99497">
+<md:name>Manganese</md:name>
+<md:shortName>Mn</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col23.ds14518710.param99497.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+<md:term id="col23.ds14518710.param99497.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds14518710.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col23.ds14518710.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mn [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.000" id="col24.ds14518711" source="data" type="numeric">
+<md:parameter id="col24.ds14518711.param126785">
+<md:name>Manganese, error, relative</md:name>
+<md:shortName>Mn e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col24.ds14518711.param126785.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="2" id="col24.ds14518711.param126785.term42421" startOffset="18" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col24.ds14518711.param126785.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds14518711.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col24.ds14518711.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mn e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="###0.000" id="col25.ds14518712" source="data" type="numeric">
+<md:parameter id="col25.ds14518712.param54283">
+<md:name>Sodium</md:name>
+<md:shortName>Na+</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col25.ds14518712.param54283.term41048" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium</md:name>
+</md:term>
+<md:term id="col25.ds14518712.param54283.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds14518712.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col25.ds14518712.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Na+ [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0.000" id="col26.ds14518713" source="data" type="numeric">
+<md:parameter id="col26.ds14518713.param510657">
+<md:name>Sodium, error, relative</md:name>
+<md:shortName>Na e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col26.ds14518713.param510657.term41048" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium</md:name>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col26.ds14518713.param510657.term42421" startOffset="15" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col26.ds14518713.param510657.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds14518713.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col26.ds14518713.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Na e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="###0.000" id="col27.ds14518714" source="data" type="numeric">
+<md:parameter id="col27.ds14518714.param79669">
+<md:name>Nickel</md:name>
+<md:shortName>Ni</md:shortName>
+<md:unit>µg/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col27.ds14518714.param79669.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+<md:term id="col27.ds14518714.param79669.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds14518714.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col27.ds14518714.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ni [µg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0.000" id="col28.ds14518715" source="data" type="numeric">
+<md:parameter id="col28.ds14518715.param126788">
+<md:name>Nickel, error, relative</md:name>
+<md:shortName>Ni e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col28.ds14518715.param126788.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col28.ds14518715.param126788.term42421" startOffset="15" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col28.ds14518715.param126788.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds14518715.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col28.ds14518715.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ni e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0.000" id="col29.ds14518716" source="data" type="numeric">
+<md:parameter id="col29.ds14518716.param180070">
+<md:name>Phosphorus</md:name>
+<md:shortName>P</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="10" fragment="1" id="col29.ds14518716.param180070.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col29.ds14518716.param180070.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds14518716.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col29.ds14518716.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>P [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0.000" id="col30.ds14518717" source="data" type="numeric">
+<md:parameter id="col30.ds14518717.param501318">
+<md:name>Phosphorus, error, relative</md:name>
+<md:shortName>P e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col30.ds14518717.param501318.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col30.ds14518717.param501318.term42421" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col30.ds14518717.param501318.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds14518717.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col30.ds14518717.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>P e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="####0.000" id="col31.ds14518718" source="data" type="numeric">
+<md:parameter id="col31.ds14518718.param187036">
+<md:name>Strontium</md:name>
+<md:shortName>Sr</md:shortName>
+<md:unit>µg/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col31.ds14518718.param187036.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+<md:term id="col31.ds14518718.param187036.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds14518718.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col31.ds14518718.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Sr [µg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="#0.000" id="col32.ds14518719" source="data" type="numeric">
+<md:parameter id="col32.ds14518719.param126792">
+<md:name>Strontium, error, relative</md:name>
+<md:shortName>Sr e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col32.ds14518719.param126792.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+<md:term endOffset="26" fragment="2" id="col32.ds14518719.param126792.term42421" startOffset="18" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col32.ds14518719.param126792.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds14518719.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col32.ds14518719.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Sr e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="##0.000" id="col33.ds14518720" source="data" type="numeric">
+<md:parameter id="col33.ds14518720.param510658">
+<md:name>Titanium</md:name>
+<md:shortName>Ti</md:shortName>
+<md:unit>mg/l</md:unit>
+<md:term endOffset="8" fragment="1" id="col33.ds14518720.param510658.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+<md:term id="col33.ds14518720.param510658.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds14518720.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col33.ds14518720.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ti [mg/l] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="#0.000" id="col34.ds14518721" source="data" type="numeric">
+<md:parameter id="col34.ds14518721.param501319">
+<md:name>Titanium, error, relative</md:name>
+<md:shortName>Ti e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col34.ds14518721.param501319.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col34.ds14518721.param501319.term42421" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col34.ds14518721.param501319.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds14518721.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col34.ds14518721.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ti e rel [%] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="#0.000" id="col35.ds14518722" source="data" type="numeric">
+<md:parameter id="col35.ds14518722.param75">
+<md:name>Aluminium</md:name>
+<md:shortName>Al</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col35.ds14518722.param75.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+<md:term id="col35.ds14518722.param75.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds14518722.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col35.ds14518722.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Al [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="#0.000" id="col36.ds14518723" source="data" type="numeric">
+<md:parameter id="col36.ds14518723.param505286">
+<md:name>Aluminium, error</md:name>
+<md:shortName>Al e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col36.ds14518723.param505286.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds14518723.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col36.ds14518723.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Al e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="#0.000" id="col37.ds14518724" source="data" type="numeric">
+<md:parameter id="col37.ds14518724.param91458">
+<md:name>Barium</md:name>
+<md:shortName>Ba</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col37.ds14518724.param91458.term40966" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium</md:name>
+</md:term>
+<md:term id="col37.ds14518724.param91458.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds14518724.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col37.ds14518724.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Ba [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="#0.000" id="col38.ds14518725" source="data" type="numeric">
+<md:parameter id="col38.ds14518725.param186944">
+<md:name>Barium, error</md:name>
+<md:shortName>Ba e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col38.ds14518725.param186944.term40966" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds14518725.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col38.ds14518725.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ba e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="#0.000" id="col39.ds14518726" source="data" type="numeric">
+<md:parameter id="col39.ds14518726.param33115">
+<md:name>Chromium</md:name>
+<md:shortName>Cr</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1037.html</md:URI>
+<md:term endOffset="8" fragment="1" id="col39.ds14518726.param33115.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+<md:term id="col39.ds14518726.param33115.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds14518726.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col39.ds14518726.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Cr [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="#0" id="col40.ds14518727" source="data" type="numeric">
+<md:parameter id="col40.ds14518727.param186955">
+<md:name>Chromium, error</md:name>
+<md:shortName>Cr e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col40.ds14518727.param186955.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds14518727.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col40.ds14518727.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cr e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="#0.000" id="col41.ds14518728" source="data" type="numeric">
+<md:parameter id="col41.ds14518728.param33179">
+<md:name>Copper</md:name>
+<md:shortName>Cu</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1209.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col41.ds14518728.param33179.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+<md:term id="col41.ds14518728.param33179.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds14518728.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col41.ds14518728.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Cu [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="#0" id="col42.ds14518729" source="data" type="numeric">
+<md:parameter id="col42.ds14518729.param186952">
+<md:name>Copper, error</md:name>
+<md:shortName>Cu e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col42.ds14518729.param186952.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds14518729.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col42.ds14518729.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cu e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="#0.000" id="col43.ds14518730" source="data" type="numeric">
+<md:parameter id="col43.ds14518730.param77">
+<md:name>Iron</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col43.ds14518730.param77.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds14518730.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col43.ds14518730.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Fe [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="#0.000" id="col44.ds14518731" source="data" type="numeric">
+<md:parameter id="col44.ds14518731.param505291">
+<md:name>Iron, error</md:name>
+<md:shortName>Fe e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="4" fragment="1" id="col44.ds14518731.param505291.term2022952" semanticURI="urn:lsid:itis.gov:itis_tsn:100628" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Iron</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=100628</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds14518731.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col44.ds14518731.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Fe e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="#0.000" id="col45.ds14518732" source="data" type="numeric">
+<md:parameter id="col45.ds14518732.param90">
+<md:name>Potassium</md:name>
+<md:shortName>K</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col45.ds14518732.param90.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+<md:term id="col45.ds14518732.param90.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds14518732.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col45.ds14518732.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>K [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="#0.000" id="col46.ds14518733" source="data" type="numeric">
+<md:parameter id="col46.ds14518733.param501907">
+<md:name>Potassium, error</md:name>
+<md:shortName>K e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col46.ds14518733.param501907.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds14518733.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col46.ds14518733.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>K e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="#0.000" id="col47.ds14518734" source="data" type="numeric">
+<md:parameter id="col47.ds14518734.param120836">
+<md:name>Lanthanum</md:name>
+<md:shortName>La</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col47.ds14518734.param120836.term42029" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lanthanum</md:name>
+<md:optionalName>La</md:optionalName>
+</md:term>
+<md:term id="col47.ds14518734.param120836.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds14518734.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col47.ds14518734.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>La [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="#0" id="col48.ds14518735" source="data" type="numeric">
+<md:parameter id="col48.ds14518735.param186958">
+<md:name>Lanthanum, error</md:name>
+<md:shortName>La e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col48.ds14518735.param186958.term42029" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lanthanum</md:name>
+<md:optionalName>La</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds14518735.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col48.ds14518735.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>La e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="#0.000" id="col49.ds14518736" source="data" type="numeric">
+<md:parameter id="col49.ds14518736.param15109">
+<md:name>Lithium</md:name>
+<md:shortName>Li</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col49.ds14518736.param15109.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds14518736.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col49.ds14518736.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Li [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="#0" id="col50.ds14518737" source="data" type="numeric">
+<md:parameter id="col50.ds14518737.param510655">
+<md:name>Lithium, error</md:name>
+<md:shortName>Li e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:method id="col50.ds14518737.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col50.ds14518737.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Li e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="#0.000" id="col51.ds14518738" source="data" type="numeric">
+<md:parameter id="col51.ds14518738.param80">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col51.ds14518738.param80.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term id="col51.ds14518738.param80.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col51.ds14518738.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col51.ds14518738.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Mg [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="#0.000" id="col52.ds14518739" source="data" type="numeric">
+<md:parameter id="col52.ds14518739.param505295">
+<md:name>Magnesium, error</md:name>
+<md:shortName>Mg e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col52.ds14518739.param505295.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds14518739.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col52.ds14518739.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mg e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="#0.000" id="col53.ds14518740" source="data" type="numeric">
+<md:parameter id="col53.ds14518740.param78">
+<md:name>Manganese</md:name>
+<md:shortName>Mn</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col53.ds14518740.param78.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+<md:term id="col53.ds14518740.param78.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds14518740.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col53.ds14518740.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Mn [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="#0.000" id="col54.ds14518741" source="data" type="numeric">
+<md:parameter id="col54.ds14518741.param501889">
+<md:name>Manganese, error</md:name>
+<md:shortName>Mn e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col54.ds14518741.param501889.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds14518741.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col54.ds14518741.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mn e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="#0.000" id="col55.ds14518742" source="data" type="numeric">
+<md:parameter id="col55.ds14518742.param18478">
+<md:name>Sodium</md:name>
+<md:shortName>Na</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col55.ds14518742.param18478.term41048" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium</md:name>
+</md:term>
+<md:term id="col55.ds14518742.param18478.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds14518742.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col55.ds14518742.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Na [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="#0.000" id="col56.ds14518743" source="data" type="numeric">
+<md:parameter id="col56.ds14518743.param505297">
+<md:name>Sodium, error</md:name>
+<md:shortName>Na e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col56.ds14518743.param505297.term41048" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds14518743.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col56.ds14518743.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Na e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="#0.000" id="col57.ds14518744" source="data" type="numeric">
+<md:parameter id="col57.ds14518744.param34618">
+<md:name>Nickel</md:name>
+<md:shortName>Ni</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-2895.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col57.ds14518744.param34618.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+<md:term id="col57.ds14518744.param34618.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col57.ds14518744.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col57.ds14518744.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Ni [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" format="#0" id="col58.ds14518745" source="data" type="numeric">
+<md:parameter id="col58.ds14518745.param186953">
+<md:name>Nickel, error</md:name>
+<md:shortName>Ni e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col58.ds14518745.param186953.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col58.ds14518745.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col58.ds14518745.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ni e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" format="#0.000" id="col59.ds14518746" source="data" type="numeric">
+<md:parameter id="col59.ds14518746.param26929">
+<md:name>Phosphorus</md:name>
+<md:shortName>P</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col59.ds14518746.param26929.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col59.ds14518746.param26929.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col59.ds14518746.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col59.ds14518746.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>P [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" format="#0.000" id="col60.ds14518747" source="data" type="numeric">
+<md:parameter id="col60.ds14518747.param505298">
+<md:name>Phosphorus, error</md:name>
+<md:shortName>P e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="10" fragment="1" id="col60.ds14518747.param505298.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col60.ds14518747.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col60.ds14518747.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>P e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" format="#0.000" id="col61.ds14518748" source="data" type="numeric">
+<md:parameter id="col61.ds14518748.param79701">
+<md:name>Strontium</md:name>
+<md:shortName>Sr</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col61.ds14518748.param79701.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+<md:term id="col61.ds14518748.param79701.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col61.ds14518748.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col61.ds14518748.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Sr [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" format="#0" id="col62.ds14518749" source="data" type="numeric">
+<md:parameter id="col62.ds14518749.param186945">
+<md:name>Strontium, error</md:name>
+<md:shortName>Sr e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col62.ds14518749.param186945.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col62.ds14518749.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col62.ds14518749.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Sr e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" format="#0.000" id="col63.ds14518750" source="data" type="numeric">
+<md:parameter id="col63.ds14518750.param76">
+<md:name>Titanium</md:name>
+<md:shortName>Ti</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col63.ds14518750.param76.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+<md:term id="col63.ds14518750.param76.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col63.ds14518750.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col63.ds14518750.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:comment>%wt</md:comment>
+<md:caption>Ti [%] (%wt, ICP-AES, Thermo Scientif...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" format="#0.000" id="col64.ds14518751" source="data" type="numeric">
+<md:parameter id="col64.ds14518751.param501888">
+<md:name>Titanium, error</md:name>
+<md:shortName>Ti e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col64.ds14518751.param501888.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col64.ds14518751.method14507">
+<md:name>ICP-AES, Thermo Scientific, iCAP 7400</md:name>
+</md:method>
+<md:PI id="col64.ds14518751.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ti e [±] (ICP-AES, Thermo Scientific, i...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" format="#0.000" id="col65.ds14518752" source="data" type="numeric">
+<md:parameter id="col65.ds14518752.param75">
+<md:name>Aluminium</md:name>
+<md:shortName>Al</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col65.ds14518752.param75.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+<md:term id="col65.ds14518752.param75.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col65.ds14518752.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col65.ds14518752.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Al [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" format="#0.000" id="col66.ds14518753" source="data" type="numeric">
+<md:parameter id="col66.ds14518753.param505286">
+<md:name>Aluminium, error</md:name>
+<md:shortName>Al e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col66.ds14518753.param505286.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col66.ds14518753.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col66.ds14518753.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Al e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" format="#0.000" id="col67.ds14518754" source="data" type="numeric">
+<md:parameter id="col67.ds14518754.param91458">
+<md:name>Barium</md:name>
+<md:shortName>Ba</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col67.ds14518754.param91458.term40966" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium</md:name>
+</md:term>
+<md:term id="col67.ds14518754.param91458.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col67.ds14518754.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col67.ds14518754.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ba [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" format="#0" id="col68.ds14518755" source="data" type="numeric">
+<md:parameter id="col68.ds14518755.param186944">
+<md:name>Barium, error</md:name>
+<md:shortName>Ba e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col68.ds14518755.param186944.term40966" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>barium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col68.ds14518755.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col68.ds14518755.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ba e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" format="#0.000" id="col69.ds14518756" source="data" type="numeric">
+<md:parameter id="col69.ds14518756.param33115">
+<md:name>Chromium</md:name>
+<md:shortName>Cr</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1037.html</md:URI>
+<md:term endOffset="8" fragment="1" id="col69.ds14518756.param33115.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+<md:term id="col69.ds14518756.param33115.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col69.ds14518756.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col69.ds14518756.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cr [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" format="#0" id="col70.ds14518757" source="data" type="numeric">
+<md:parameter id="col70.ds14518757.param186955">
+<md:name>Chromium, error</md:name>
+<md:shortName>Cr e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col70.ds14518757.param186955.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col70.ds14518757.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col70.ds14518757.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cr e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" format="#0.000" id="col71.ds14518758" source="data" type="numeric">
+<md:parameter id="col71.ds14518758.param33179">
+<md:name>Copper</md:name>
+<md:shortName>Cu</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1209.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col71.ds14518758.param33179.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+<md:term id="col71.ds14518758.param33179.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col71.ds14518758.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col71.ds14518758.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cu [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" format="#0" id="col72.ds14518759" source="data" type="numeric">
+<md:parameter id="col72.ds14518759.param186952">
+<md:name>Copper, error</md:name>
+<md:shortName>Cu e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col72.ds14518759.param186952.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col72.ds14518759.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col72.ds14518759.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Cu e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="73" format="#0.000" id="col73.ds14518760" source="data" type="numeric">
+<md:parameter id="col73.ds14518760.param77">
+<md:name>Iron</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col73.ds14518760.param77.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col73.ds14518760.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col73.ds14518760.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Fe [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="74" format="#0.000" id="col74.ds14518761" source="data" type="numeric">
+<md:parameter id="col74.ds14518761.param505291">
+<md:name>Iron, error</md:name>
+<md:shortName>Fe e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="4" fragment="1" id="col74.ds14518761.param505291.term2022952" semanticURI="urn:lsid:itis.gov:itis_tsn:100628" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Iron</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=100628</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col74.ds14518761.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col74.ds14518761.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Fe e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="75" format="#0.000" id="col75.ds14518762" source="data" type="numeric">
+<md:parameter id="col75.ds14518762.param90">
+<md:name>Potassium</md:name>
+<md:shortName>K</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col75.ds14518762.param90.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+<md:term id="col75.ds14518762.param90.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col75.ds14518762.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col75.ds14518762.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>K [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="76" format="#0.000" id="col76.ds14518763" source="data" type="numeric">
+<md:parameter id="col76.ds14518763.param501907">
+<md:name>Potassium, error</md:name>
+<md:shortName>K e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col76.ds14518763.param501907.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col76.ds14518763.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col76.ds14518763.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>K e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="77" format="#0.000" id="col77.ds14518764" source="data" type="numeric">
+<md:parameter id="col77.ds14518764.param120836">
+<md:name>Lanthanum</md:name>
+<md:shortName>La</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col77.ds14518764.param120836.term42029" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lanthanum</md:name>
+<md:optionalName>La</md:optionalName>
+</md:term>
+<md:term id="col77.ds14518764.param120836.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col77.ds14518764.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col77.ds14518764.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>La [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="78" format="#0" id="col78.ds14518765" source="data" type="numeric">
+<md:parameter id="col78.ds14518765.param186958">
+<md:name>Lanthanum, error</md:name>
+<md:shortName>La e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col78.ds14518765.param186958.term42029" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lanthanum</md:name>
+<md:optionalName>La</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col78.ds14518765.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col78.ds14518765.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>La e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="79" format="#0.000" id="col79.ds14518766" source="data" type="numeric">
+<md:parameter id="col79.ds14518766.param15109">
+<md:name>Lithium</md:name>
+<md:shortName>Li</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col79.ds14518766.param15109.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col79.ds14518766.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col79.ds14518766.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Li [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="80" format="#0" id="col80.ds14518767" source="data" type="numeric">
+<md:parameter id="col80.ds14518767.param510655">
+<md:name>Lithium, error</md:name>
+<md:shortName>Li e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:method id="col80.ds14518767.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col80.ds14518767.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Li e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="81" format="#0.000" id="col81.ds14518768" source="data" type="numeric">
+<md:parameter id="col81.ds14518768.param80">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col81.ds14518768.param80.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term id="col81.ds14518768.param80.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col81.ds14518768.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col81.ds14518768.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mg [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="82" format="#0.000" id="col82.ds14518769" source="data" type="numeric">
+<md:parameter id="col82.ds14518769.param505295">
+<md:name>Magnesium, error</md:name>
+<md:shortName>Mg e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col82.ds14518769.param505295.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col82.ds14518769.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col82.ds14518769.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mg e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="83" format="#0.000" id="col83.ds14518770" source="data" type="numeric">
+<md:parameter id="col83.ds14518770.param78">
+<md:name>Manganese</md:name>
+<md:shortName>Mn</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col83.ds14518770.param78.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+<md:term id="col83.ds14518770.param78.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col83.ds14518770.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col83.ds14518770.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mn [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="84" format="#0.000" id="col84.ds14518771" source="data" type="numeric">
+<md:parameter id="col84.ds14518771.param501889">
+<md:name>Manganese, error</md:name>
+<md:shortName>Mn e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col84.ds14518771.param501889.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col84.ds14518771.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col84.ds14518771.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Mn e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="85" format="#0.000" id="col85.ds14518772" source="data" type="numeric">
+<md:parameter id="col85.ds14518772.param18478">
+<md:name>Sodium</md:name>
+<md:shortName>Na</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col85.ds14518772.param18478.term41048" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium</md:name>
+</md:term>
+<md:term id="col85.ds14518772.param18478.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col85.ds14518772.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col85.ds14518772.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Na [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="86" format="#0.000" id="col86.ds14518773" source="data" type="numeric">
+<md:parameter id="col86.ds14518773.param505297">
+<md:name>Sodium, error</md:name>
+<md:shortName>Na e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col86.ds14518773.param505297.term41048" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col86.ds14518773.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col86.ds14518773.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Na e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="87" format="#0.000" id="col87.ds14518774" source="data" type="numeric">
+<md:parameter id="col87.ds14518774.param34618">
+<md:name>Nickel</md:name>
+<md:shortName>Ni</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-2895.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col87.ds14518774.param34618.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+<md:term id="col87.ds14518774.param34618.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col87.ds14518774.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col87.ds14518774.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ni [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="88" format="#0" id="col88.ds14518775" source="data" type="numeric">
+<md:parameter id="col88.ds14518775.param186953">
+<md:name>Nickel, error</md:name>
+<md:shortName>Ni e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="6" fragment="1" id="col88.ds14518775.param186953.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col88.ds14518775.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col88.ds14518775.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ni e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="89" format="#0.000" id="col89.ds14518776" source="data" type="numeric">
+<md:parameter id="col89.ds14518776.param26929">
+<md:name>Phosphorus</md:name>
+<md:shortName>P</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col89.ds14518776.param26929.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col89.ds14518776.param26929.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col89.ds14518776.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col89.ds14518776.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>P [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="90" format="#0.000" id="col90.ds14518777" source="data" type="numeric">
+<md:parameter id="col90.ds14518777.param505298">
+<md:name>Phosphorus, error</md:name>
+<md:shortName>P e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="10" fragment="1" id="col90.ds14518777.param505298.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col90.ds14518777.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col90.ds14518777.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>P e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="91" format="#0.000" id="col91.ds14518778" source="data" type="numeric">
+<md:parameter id="col91.ds14518778.param79701">
+<md:name>Strontium</md:name>
+<md:shortName>Sr</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col91.ds14518778.param79701.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+<md:term id="col91.ds14518778.param79701.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col91.ds14518778.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col91.ds14518778.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Sr [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="92" format="#0" id="col92.ds14518779" source="data" type="numeric">
+<md:parameter id="col92.ds14518779.param186945">
+<md:name>Strontium, error</md:name>
+<md:shortName>Sr e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col92.ds14518779.param186945.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col92.ds14518779.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col92.ds14518779.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Sr e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="93" format="#0.000" id="col93.ds14518780" source="data" type="numeric">
+<md:parameter id="col93.ds14518780.param76">
+<md:name>Titanium</md:name>
+<md:shortName>Ti</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col93.ds14518780.param76.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+<md:term id="col93.ds14518780.param76.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col93.ds14518780.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col93.ds14518780.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ti [%] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="94" format="#0.000" id="col94.ds14518781" source="data" type="numeric">
+<md:parameter id="col94.ds14518781.param501888">
+<md:name>Titanium, error</md:name>
+<md:shortName>Ti e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col94.ds14518781.param501888.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col94.ds14518781.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col94.ds14518781.pi66739">
+<md:lastName>Volz</md:lastName>
+<md:firstName>Jessica B</md:firstName>
+<md:eMail>jessica.volz@awi.de</md:eMail>
+<md:orcid>0000-0002-7825-2174</md:orcid>
+</md:PI>
+<md:caption>Ti e [±] (Salt-corrected)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term49772" type="fromDatabase">Clarion Clipperton Fracture Zone</md:keyword>
+<md:keyword id="keywords.term67507" type="fromDatabase">deep sea mining</md:keyword>
+<md:keyword id="keywords.term51350" type="fromDatabase">deep sea sediment</md:keyword>
+<md:keyword id="keywords.term69997" type="fromDatabase">Geochemical data</md:keyword>
+<md:techKeyword type="autoGenerated">author10649</md:techKeyword>
+<md:techKeyword type="autoGenerated">author34470</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61745</md:techKeyword>
+<md:techKeyword type="autoGenerated">author66739</md:techKeyword>
+<md:techKeyword type="autoGenerated">author671</md:techKeyword>
+<md:techKeyword type="autoGenerated">author83967</md:techKeyword>
+<md:techKeyword type="autoGenerated">award352</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390155</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46191</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913210</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20473</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10668</md:techKeyword>
+<md:techKeyword type="autoGenerated">method14507</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8564</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102005</md:techKeyword>
+<md:techKeyword type="autoGenerated">param120836</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126780</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126784</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126785</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126786</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126788</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126789</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126792</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126794</md:techKeyword>
+<md:techKeyword type="autoGenerated">param130692</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15109</md:techKeyword>
+<md:techKeyword type="autoGenerated">param151939</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15373</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180070</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18478</md:techKeyword>
+<md:techKeyword type="autoGenerated">param186944</md:techKeyword>
+<md:techKeyword type="autoGenerated">param186945</md:techKeyword>
+<md:techKeyword type="autoGenerated">param186952</md:techKeyword>
+<md:techKeyword type="autoGenerated">param186953</md:techKeyword>
+<md:techKeyword type="autoGenerated">param186955</md:techKeyword>
+<md:techKeyword type="autoGenerated">param186958</md:techKeyword>
+<md:techKeyword type="autoGenerated">param187036</md:techKeyword>
+<md:techKeyword type="autoGenerated">param191398</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26929</md:techKeyword>
+<md:techKeyword type="autoGenerated">param33115</md:techKeyword>
+<md:techKeyword type="autoGenerated">param33179</md:techKeyword>
+<md:techKeyword type="autoGenerated">param34618</md:techKeyword>
+<md:techKeyword type="autoGenerated">param48492</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501314</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501316</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501318</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501319</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501888</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501889</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501907</md:techKeyword>
+<md:techKeyword type="autoGenerated">param505286</md:techKeyword>
+<md:techKeyword type="autoGenerated">param505291</md:techKeyword>
+<md:techKeyword type="autoGenerated">param505295</md:techKeyword>
+<md:techKeyword type="autoGenerated">param505297</md:techKeyword>
+<md:techKeyword type="autoGenerated">param505298</md:techKeyword>
+<md:techKeyword type="autoGenerated">param510654</md:techKeyword>
+<md:techKeyword type="autoGenerated">param510655</md:techKeyword>
+<md:techKeyword type="autoGenerated">param510656</md:techKeyword>
+<md:techKeyword type="autoGenerated">param510657</md:techKeyword>
+<md:techKeyword type="autoGenerated">param510658</md:techKeyword>
+<md:techKeyword type="autoGenerated">param54282</md:techKeyword>
+<md:techKeyword type="autoGenerated">param54283</md:techKeyword>
+<md:techKeyword type="autoGenerated">param75</md:techKeyword>
+<md:techKeyword type="autoGenerated">param76</md:techKeyword>
+<md:techKeyword type="autoGenerated">param77</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79652</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79654</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79660</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79666</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79667</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79669</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79681</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param80</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91458</md:techKeyword>
+<md:techKeyword type="autoGenerated">param99497</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi66739</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4275</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2022952</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38521</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38522</md:techKeyword>
+<md:techKeyword type="autoGenerated">term39985</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40134</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40136</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40559</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40663</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40848</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40966</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41048</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42029</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42421</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49772</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51350</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67507</md:techKeyword>
+<md:techKeyword type="autoGenerated">term69997</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T13:46:23Z"/>
+<md:entry key="lastModified" value="2026-02-28T00:03:13"/>
+<md:entry key="filename" value="SO268-1_75-1_sediment-comp"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2026-03-28T03:52:15"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,1032 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset759103">
+<md:author id="dataset.author33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:author>
+<md:author id="dataset.author10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:author>
+<md:year>1992</md:year>
+<md:title>(Table 1) Concentrations of major and radioactive elements in metalliferous sediments from the western flank of the East Pacific Rise at 21°-22°S</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.759103</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.759107</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref34013" relationType="Related to" relationTypeId="12">
+<md:author id="ref34013.author33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:author>
+<md:author id="ref34013.author10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:author>
+<md:year>1992</md:year>
+<md:title>Late Quaternary rates of accumulation of metal-bearing sediments on the East Pacific Rise</md:title>
+<md:type id="ref34013.reftype1">journal article</md:type>
+<md:source id="ref34013.journal12199" relatedTermIds="34022" type="journal">Oceanology</md:source>
+<md:volume>32(1)</md:volume>
+<md:pages>94-101</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-114.723333333333</md:westBoundLongitude>
+<md:eastBoundLongitude>-114.2417</md:eastBoundLongitude>
+<md:southBoundLatitude>-22.08</md:southBoundLatitude>
+<md:northBoundLatitude>-20.5</md:northBoundLatitude>
+<md:meanLongitude>-114.47411777777766</md:meanLongitude>
+<md:meanLatitude>-21.3516711111111</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.07</md:min>
+<md:max>1.6</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4026" type="International">
+<md:label>ARCOD</md:label>
+<md:name>Archive of Ocean Data</md:name>
+<md:institution id="project4026.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2580607" typeName="Generic Event">
+<md:label>GF4-85</md:label>
+<md:latitude>-21.561666666667</md:latitude>
+<md:longitude>-114.51</md:longitude>
+<md:location id="event2580607.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3140.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2580607.campaign3388150" legacyId="event2580607.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2580607.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2580607.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2580607.method11110">
+<md:name>Gravity corer (Russian type)</md:name>
+<md:optionalName>RGC</md:optionalName>
+<md:term id="event2580607.method11110.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2580608" typeName="Generic Event">
+<md:label>GF4-87</md:label>
+<md:latitude>-21.698333333333</md:latitude>
+<md:longitude>-114.72333333333</md:longitude>
+<md:location id="event2580608.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3220.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2580608.campaign3388150" legacyId="event2580608.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2580608.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2580608.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2580608.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2580608.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2588645" typeName="Generic Event">
+<md:label>GF4-88</md:label>
+<md:latitude>-21.7217</md:latitude>
+<md:longitude>-114.5167</md:longitude>
+<md:location id="event2588645.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3010.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588645.campaign3388150" legacyId="event2588645.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588645.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588645.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588645.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2588645.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0057 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2580609" typeName="Generic Event">
+<md:label>GF4-89</md:label>
+<md:latitude>-21.921666666667</md:latitude>
+<md:longitude>-114.56</md:longitude>
+<md:location id="event2580609.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3135.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2580609.campaign3388150" legacyId="event2580609.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2580609.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2580609.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2580609.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2580609.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2588647" typeName="Generic Event">
+<md:label>GF4-92</md:label>
+<md:latitude>-22.08</md:latitude>
+<md:longitude>-114.5917</md:longitude>
+<md:location id="event2588647.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3050.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588647.campaign3388150" legacyId="event2588647.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588647.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588647.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588647.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2588647.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0067 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588649" typeName="Generic Event">
+<md:label>GF4-94</md:label>
+<md:latitude>-21.3967</md:latitude>
+<md:longitude>-114.4617</md:longitude>
+<md:location id="event2588649.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3145.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588649.campaign3388150" legacyId="event2588649.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588649.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588649.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588649.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2588649.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0058 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588650" typeName="Generic Event">
+<md:label>GF4-95</md:label>
+<md:latitude>-21.2167</md:latitude>
+<md:longitude>-114.43</md:longitude>
+<md:location id="event2588650.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3080.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588650.campaign3388150" legacyId="event2588650.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588650.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588650.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588650.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2588650.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.005 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588652" typeName="Generic Event">
+<md:label>GF4-97</md:label>
+<md:latitude>-21.0067</md:latitude>
+<md:longitude>-114.59</md:longitude>
+<md:location id="event2588652.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3020.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588652.campaign3388150" legacyId="event2588652.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588652.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588652.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588652.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2588652.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0057 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588653" typeName="Generic Event">
+<md:label>GF4-98</md:label>
+<md:latitude>-21.0283</md:latitude>
+<md:longitude>-114.405</md:longitude>
+<md:location id="event2588653.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3070.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588653.campaign3388150" legacyId="event2588653.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588653.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588653.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588653.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2588653.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0059 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588656" typeName="Generic Event">
+<md:label>GF4-120</md:label>
+<md:latitude>-20.5</md:latitude>
+<md:longitude>-114.2417</md:longitude>
+<md:location id="event2588656.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3150.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588656.campaign3388150" legacyId="event2588656.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588656.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588656.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588656.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2588656.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0168 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588657" typeName="Generic Event">
+<md:label>GF4-121</md:label>
+<md:latitude>-20.7133</md:latitude>
+<md:longitude>-114.265</md:longitude>
+<md:location id="event2588657.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3225.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588657.campaign3388150" legacyId="event2588657.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588657.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588657.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588657.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2588657.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.01 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588658" typeName="Generic Event">
+<md:label>GF4-122</md:label>
+<md:latitude>-20.8667</md:latitude>
+<md:longitude>-114.3683</md:longitude>
+<md:location id="event2588658.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3230.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588658.campaign3388150" legacyId="event2588658.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588658.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588658.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588658.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2588658.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0123 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2588654" typeName="Generic Event">
+<md:label>GF4-123</md:label>
+<md:latitude>-20.8183</md:latitude>
+<md:longitude>-114.535</md:longitude>
+<md:location id="event2588654.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-2900.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2588654.campaign3388150" legacyId="event2588654.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2588654.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2588654.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2588654.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2588654.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.0035 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2580610" typeName="Generic Event">
+<md:label>GF4-187</md:label>
+<md:latitude>-21.96</md:latitude>
+<md:longitude>-114.46666666667</md:longitude>
+<md:location id="event2580610.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3175.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2580610.campaign3388150" legacyId="event2580610.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2580610.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2580610.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2580610.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2580610.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2580611" typeName="Generic Event">
+<md:label>GF4-189</md:label>
+<md:latitude>-21.785</md:latitude>
+<md:longitude>-114.44666666667</md:longitude>
+<md:location id="event2580611.loc1.term20514">
+<md:name>Southeast Pacific</md:name>
+</md:location>
+<md:elevation>-3140.0</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2580611.campaign3388150" legacyId="event2580611.campaign34098" typeName="Generic Campaign">
+<md:label>GF4</md:label>
+<md:dateTime>1987-10-15T00:00:00</md:dateTime>
+<md:dateTime2>1988-04-15T00:00:00</md:dateTime2>
+<md:basis id="event2580611.campaign3388150.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:responsible>Maslov, Mikhail N</md:responsible>
+</md:campaign>
+<md:basis id="event2580611.basis4031">
+<md:name>Geolog Fersman</md:name>
+</md:basis>
+<md:method id="event2580611.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2580611.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:size unit="data points">802</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1415673" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1415673" source="event" type="numeric">
+<md:parameter id="col1.ds1415673.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1415673" source="event" type="numeric">
+<md:parameter id="col2.ds1415673.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1415673" source="event" type="numeric">
+<md:parameter id="col3.ds1415673.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="#0.00" id="col4.ds1415672" source="geocode" type="numeric">
+<md:parameter id="col4.ds1415672.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds1415672.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds1415672.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col4.ds1415672.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col4.ds1415672.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds11432009" source="data" type="numeric">
+<md:parameter id="col5.ds11432009.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds11432009.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col5.ds11432009.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11432009.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11432010" source="data" type="numeric">
+<md:parameter id="col6.ds11432010.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col6.ds11432010.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col6.ds11432010.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col6.ds11432010.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11432010.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds11432011" source="data" type="numeric">
+<md:parameter id="col7.ds11432011.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col7.ds11432011.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col7.ds11432011.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11432011.method354">
+<md:name>Gas volumetric</md:name>
+</md:method>
+<md:PI id="col7.ds11432011.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>CaCO3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds11432012" source="data" type="numeric">
+<md:parameter id="col8.ds11432012.param77">
+<md:name>Iron</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col8.ds11432012.param77.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11432012.method10">
+<md:name>Atomic absorption spectrometry (AAS)</md:name>
+<md:term id="col8.ds11432012.method10.term2299432" semanticURI="SDN:L05::LAB10" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>atomic absorption spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB10/</md:URI>
+</md:term>
+<md:term id="col8.ds11432012.method10.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+</md:method>
+<md:PI id="col8.ds11432012.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>Fe [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds11432013" source="data" type="numeric">
+<md:parameter id="col9.ds11432013.param16833">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds11432013.param16833.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11432013.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col9.ds11432013.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>238U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds11432014" source="data" type="numeric">
+<md:parameter id="col10.ds11432014.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds11432014.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col10.ds11432014.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11432014.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col10.ds11432014.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds11432015" source="data" type="numeric">
+<md:parameter id="col11.ds11432015.param793">
+<md:name>Uranium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234U/238U)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col11.ds11432015.param793.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col11.ds11432015.param793.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11432015.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col11.ds11432015.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>(234U/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds11432016" source="data" type="numeric">
+<md:parameter id="col12.ds11432016.param794">
+<md:name>Uranium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234U/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col12.ds11432016.param794.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col12.ds11432016.param794.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col12.ds11432016.param794.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11432016.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col12.ds11432016.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>(234U/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds11432017" source="data" type="numeric">
+<md:parameter id="col13.ds11432017.param97">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col13.ds11432017.param97.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11432017.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col13.ds11432017.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>232Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds11432018" source="data" type="numeric">
+<md:parameter id="col14.ds11432018.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col14.ds11432018.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col14.ds11432018.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11432018.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col14.ds11432018.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>232Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds11432019" source="data" type="numeric">
+<md:parameter id="col15.ds11432019.param30832">
+<md:name>Thorium-232/Uranium-238 ratio</md:name>
+<md:shortName>232Th/238U</md:shortName>
+<md:term endOffset="11" fragment="1" id="col15.ds11432019.param30832.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col15.ds11432019.param30832.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col15.ds11432019.param30832.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds11432019.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col15.ds11432019.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>232Th/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds11432020" source="data" type="numeric">
+<md:parameter id="col16.ds11432020.param97268">
+<md:name>Thorium-232/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(232Th/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col16.ds11432020.param97268.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col16.ds11432020.param97268.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col16.ds11432020.param97268.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds11432020.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col16.ds11432020.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>(232Th/238U) std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds11432021" source="data" type="numeric">
+<md:parameter id="col17.ds11432021.param1553">
+<md:name>Thorium-230</md:name>
+<md:shortName>230Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col17.ds11432021.param1553.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds11432021.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col17.ds11432021.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>230Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds11432022" source="data" type="numeric">
+<md:parameter id="col18.ds11432022.param1554">
+<md:name>Thorium-230, standard deviation</md:name>
+<md:shortName>230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col18.ds11432022.param1554.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col18.ds11432022.param1554.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds11432022.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col18.ds11432022.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>230Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.00" id="col19.ds11432023" source="data" type="numeric">
+<md:parameter id="col19.ds11432023.param791">
+<md:name>Thorium-230 excess</md:name>
+<md:shortName>230Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col19.ds11432023.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col19.ds11432023.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>230Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.00" id="col20.ds11432024" source="data" type="numeric">
+<md:parameter id="col20.ds11432024.param792">
+<md:name>Thorium-230 excess, standard deviation</md:name>
+<md:shortName>230Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="1" id="col20.ds11432024.param792.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds11432024.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col20.ds11432024.pi33461">
+<md:lastName>Dekov</md:lastName>
+<md:firstName>Vesselin M</md:firstName>
+</md:PI>
+<md:caption>230Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10186</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33461</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis4031</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3388150</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign34098</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2580607</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2580608</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2580609</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2580610</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2580611</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588645</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588647</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588649</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588650</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588652</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588653</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588654</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588656</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588657</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2588658</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12199</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10832</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11107</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11110</md:techKeyword>
+<md:techKeyword type="autoGenerated">method354</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method57</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1553</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1554</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16833</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30832</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param77</md:techKeyword>
+<md:techKeyword type="autoGenerated">param791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param792</md:techKeyword>
+<md:techKeyword type="autoGenerated">param793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param794</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97268</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi33461</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4026</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref34013</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20514</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299432</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-06T14:19:01Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:35"/>
+<md:entry key="filename" value="Dekov-Kuptsov_1992_Tab1"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-05-05T01:08:02"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

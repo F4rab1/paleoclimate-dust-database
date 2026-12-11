@@ -1,0 +1,559 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset711047">
+<md:author id="dataset.author33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:author>
+<md:author id="dataset.author27199">
+<md:lastName>Halliday</md:lastName>
+<md:firstName>Alex N</md:firstName>
+</md:author>
+<md:author id="dataset.author33108">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Chris M</md:firstName>
+</md:author>
+<md:author id="dataset.author250">
+<md:lastName>Rea</md:lastName>
+<md:firstName>David K</md:firstName>
+</md:author>
+<md:year>2000</md:year>
+<md:title>(Table 2) Pb isotope ratios, and U, PB concentrations of the silicate fraction of dust from ODP holes 145-885A and 145-886B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.711047</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.711212</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29549" relationType="Related to" relationTypeId="12">
+<md:author id="ref29549.author33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:author>
+<md:author id="ref29549.author27199">
+<md:lastName>Halliday</md:lastName>
+<md:firstName>Alex N</md:firstName>
+</md:author>
+<md:author id="ref29549.author33108">
+<md:lastName>Hall</md:lastName>
+<md:firstName>Chris M</md:firstName>
+</md:author>
+<md:author id="ref29549.author250">
+<md:lastName>Rea</md:lastName>
+<md:firstName>David K</md:firstName>
+</md:author>
+<md:year>2000</md:year>
+<md:title>Dust production and deposition in Asia and the north Pacific Ocean over the past 12 Myr</md:title>
+<md:type id="ref29549.reftype1">journal article</md:type>
+<md:source id="ref29549.journal4644" relatedTermIds="34397" type="journal">Earth and Planetary Science Letters</md:source>
+<md:volume>178(3-4)</md:volume>
+<md:URI>https://doi.org/10.1016/S0012-821X(00)00083-2</md:URI>
+<md:pages>397-413</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-168.24</md:westBoundLongitude>
+<md:eastBoundLongitude>168.272</md:eastBoundLongitude>
+<md:southBoundLatitude>44.6883</md:southBoundLatitude>
+<md:northBoundLatitude>44.6897</md:northBoundLatitude>
+<md:meanLongitude>0.015999999999991132</md:meanLongitude>
+<md:meanLatitude>44.689</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1992-04-09T18:15:00</md:minDateTime>
+<md:maxDateTime>1992-09-05T06:15:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>3.47</md:min>
+<md:max>55.17</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31373" typeName="Generic Event">
+<md:label>145-885A</md:label>
+<md:latitude>44.6883</md:latitude>
+<md:longitude>168.272</md:longitude>
+<md:location id="event31373.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-5720.0</md:elevation>
+<md:dateTime>1992-09-03T07:30:00</md:dateTime>
+<md:dateTime2>1992-09-04T10:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31373.campaign3383409" legacyId="event31373.campaign117" typeName="Generic Campaign">
+<md:label>Leg145</md:label>
+<md:dateTime>1992-07-20T00:00:00</md:dateTime>
+<md:dateTime2>1992-09-20T00:00:00</md:dateTime2>
+<md:basis id="event31373.campaign3383409.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Rea, David K</md:responsible>
+<md:responsible>Basov, Ivan A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.145.1993</md:attribute>
+</md:campaign>
+<md:basis id="event31373.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31373.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31373.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">58.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">53.72 m</md:attribute>
+<md:comment>8 cores; 58.8 m cored; 0 m drilled; 91.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event31375" typeName="Generic Event">
+<md:label>145-886B</md:label>
+<md:latitude>44.6897</md:latitude>
+<md:longitude>-168.24</md:longitude>
+<md:location id="event31375.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-5726.0</md:elevation>
+<md:dateTime>1992-04-09T18:15:00</md:dateTime>
+<md:dateTime2>1992-09-05T06:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31375.campaign3383409" legacyId="event31375.campaign117" typeName="Generic Campaign">
+<md:label>Leg145</md:label>
+<md:dateTime>1992-07-20T00:00:00</md:dateTime>
+<md:dateTime2>1992-09-20T00:00:00</md:dateTime2>
+<md:basis id="event31375.campaign3383409.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Rea, David K</md:responsible>
+<md:responsible>Basov, Ivan A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.145.1993</md:attribute>
+</md:campaign>
+<md:basis id="event31375.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31375.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31375.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">68.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">60.5 m</md:attribute>
+<md:comment>9 cores; 68.9 m cored; 0 m drilled; 87.8 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">292</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Depth, sediment (m) is meterscomposite depth (mcd), a common depth below sediment surface is assigned tosamples from neighboring drilling sites in order to be able to directly comparethem (Rea et al., 1998, doi:10.1029/98PA00123). AGE is the stratigraphic age of the samples after Rea et al. (1998)</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1362994" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="#0.00" id="col1.ds1362993" source="geocode" type="numeric">
+<md:parameter id="col1.ds1362993.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1362993.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1362993.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1362993.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1362993.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="2" format="####0" id="col2.ds1362992" source="geocode" type="numeric">
+<md:parameter id="col2.ds1362992.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col2.ds1362992.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col2.ds1362992.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds10693632" source="data" type="string">
+<md:parameter id="col3.ds10693632.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col3.ds10693632.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col3.ds10693632.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.00" id="col4.ds10693633" source="data" type="numeric">
+<md:parameter id="col4.ds10693633.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col4.ds10693633.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds10693633.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.00" id="col5.ds10693634" source="data" type="numeric">
+<md:parameter id="col5.ds10693634.param700">
+<md:name>Lead</md:name>
+<md:shortName>Pb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="4" fragment="1" id="col5.ds10693634.param700.term44323" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds10693634.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>Pb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0.000" id="col6.ds10693635" source="data" type="numeric">
+<md:parameter id="col6.ds10693635.param5126">
+<md:name>Lead-206/Lead-204 ratio</md:name>
+<md:shortName>206Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col6.ds10693635.param5126.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds10693635.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col6.ds10693635.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>206Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0.000" id="col7.ds10693636" source="data" type="numeric">
+<md:parameter id="col7.ds10693636.param24192">
+<md:name>Lead-206/Lead-204 ratio, error</md:name>
+<md:shortName>206Pb/204Pb e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:method id="col7.ds10693636.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col7.ds10693636.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:comment>2 S.E.M.</md:comment>
+<md:caption>206Pb/204Pb e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="####0.000" id="col8.ds10693637" source="data" type="numeric">
+<md:parameter id="col8.ds10693637.param24196">
+<md:name>Lead-207/Lead-204 ratio</md:name>
+<md:shortName>207Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col8.ds10693637.param24196.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds10693637.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col8.ds10693637.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>207Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="####0.000" id="col9.ds10693638" source="data" type="numeric">
+<md:parameter id="col9.ds10693638.param24197">
+<md:name>Lead-207/Lead-204 ratio, error</md:name>
+<md:shortName>207Pb/204Pb e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:method id="col9.ds10693638.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col9.ds10693638.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:comment>2 S.E.M.</md:comment>
+<md:caption>207Pb/204Pb e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="####0.000" id="col10.ds10693639" source="data" type="numeric">
+<md:parameter id="col10.ds10693639.param24198">
+<md:name>Lead-208/Lead-204 ratio</md:name>
+<md:shortName>208Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col10.ds10693639.param24198.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds10693639.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col10.ds10693639.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>208Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="####0.000" id="col11.ds10693640" source="data" type="numeric">
+<md:parameter id="col11.ds10693640.param24199">
+<md:name>Lead-208/Lead-204 ratio, error</md:name>
+<md:shortName>208Pb/204Pb e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:method id="col11.ds10693640.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col11.ds10693640.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:comment>2 S.E.M.</md:comment>
+<md:caption>208Pb/204Pb e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="####0.00000" id="col12.ds10693641" source="data" type="numeric">
+<md:parameter id="col12.ds10693641.param18988">
+<md:name>Lead-207/Lead-206 ratio</md:name>
+<md:shortName>207Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col12.ds10693641.param18988.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds10693641.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col12.ds10693641.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>207Pb/206Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="####0.00000" id="col13.ds10693642" source="data" type="numeric">
+<md:parameter id="col13.ds10693642.param24194">
+<md:name>Lead-207/Lead-206 ratio, standard error</md:name>
+<md:shortName>207Pb/206Pb std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="33" fragment="2" id="col13.ds10693642.param24194.term38527" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds10693642.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col13.ds10693642.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:comment>2 S.E.M.</md:comment>
+<md:caption>207Pb/206Pb std e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="###0.00000" id="col14.ds10693643" source="data" type="numeric">
+<md:parameter id="col14.ds10693643.param5130">
+<md:name>Lead-208/Lead-206 ratio</md:name>
+<md:shortName>208Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col14.ds10693643.param5130.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds10693643.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col14.ds10693643.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>208Pb/206Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="####0.00000" id="col15.ds10693644" source="data" type="numeric">
+<md:parameter id="col15.ds10693644.param24195">
+<md:name>Lead-208/Lead-206 ratio, error</md:name>
+<md:shortName>208Pb/206Pb e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:method id="col15.ds10693644.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col15.ds10693644.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:comment>2 S.E.M.</md:comment>
+<md:caption>208Pb/206Pb e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="####0.00" id="col16.ds10693645" source="data" type="numeric">
+<md:parameter id="col16.ds10693645.param47528">
+<md:name>Uranium-238/Lead-204 ratio</md:name>
+<md:shortName>238U/204Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col16.ds10693645.param47528.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col16.ds10693645.param47528.term47764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-204</md:name>
+<md:optionalName>204Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col16.ds10693645.param47528.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds10693645.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col16.ds10693645.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:caption>238U/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="####0.00" id="col17.ds10693646" source="data" type="numeric">
+<md:parameter id="col17.ds10693646.param16432">
+<md:name>-</md:name>
+<md:shortName>-</md:shortName>
+<md:term id="col17.ds10693646.param16432.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds10693646.method631">
+<md:name>Thermal Ionization Mass Spectrometry (TIMS)</md:name>
+</md:method>
+<md:PI id="col17.ds10693646.pi33519">
+<md:lastName>Pettke</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:orcid>0000-0002-5784-0639</md:orcid>
+</md:PI>
+<md:comment>2</md:comment>
+<md:caption>-</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author250</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27199</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33108</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33519</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign117</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383409</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31373</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31375</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal4644</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method631</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16432</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18988</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24192</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24194</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24195</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24196</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24197</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24198</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24199</md:techKeyword>
+<md:techKeyword type="autoGenerated">param47528</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5126</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5130</md:techKeyword>
+<md:techKeyword type="autoGenerated">param700</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi33519</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29549</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38527</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44323</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47764</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:14:06Z"/>
+<md:entry key="lastModified" value="2025-07-15T13:46:13"/>
+<md:entry key="filename" value="145-885A_886B_Pb_isotope"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2009-02-06T02:11:58"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,40 @@
+/* DATA DESCRIPTION:
+Citation:	Chase, Zanna; McManus, James; Mix, Alan C; Muratli, Jesse M (2014): Accumulation rates of ODP Site 202-1233 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.836062, 
+	In supplement to: Chase, Z et al. (2014): Southern-ocean and glaciogenic nutrients control diatom export production on the Chile margin. Quaternary Science Reviews, 99, 135-145, https://doi.org/10.1016/j.quascirev.2014.06.015
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	LATITUDE: -41.000080 * LONGITUDE: -74.449860
+	DATE/TIME START: 2002-04-12T00:00:00 * DATE/TIME END: 2002-04-12T00:00:00
+	MINIMUM DEPTH, sediment/rock: 1.9 m * MAXIMUM DEPTH, sediment/rock: 45.5 m
+Event(s):	202-1233 * LATITUDE: -41.000080 * LONGITUDE: -74.449860 * DATE/TIME: 2002-04-12T00:00:00 * ELEVATION: -838.0 m * PENETRATION: 451.6 m * RECOVERY: 422.2 m * LOCATION: South-East Pacific * CAMPAIGN: Leg202 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: cores; 411 m cored; 40.6 m drilled; 102.7 % recovery
+Comment:	Sedimentation rates were calculated at 2ka intervals, and corresponding depths were computed from the age model. Sediment properties were averaged over depth intervals in order to compute accumulation rates and focusing factors.
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Age, error [±] (Age e) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au)
+	Sedimentation rate [cm/ka] (SR) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au)
+	Sedimentation rate, standard deviation [±] (SR std dev) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au)
+	Accumulation rate, mass [g/cm**2/ka] (MAR) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au)
+	Standard error [±] (Std e) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au) * COMMENT: MAR
+	Focusing factor (Focus fac) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au) * METHOD/DEVICE: Calculated acc. Suman & Bacon 1989 (URI: https://doi.org/10.1016/0198-0149(89)90033-2)
+	Standard error [±] (Std e) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au) * COMMENT: Focus fac
+	Accumulation rate, opal [g/cm**2/ka] (Acc rate opal) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au)
+	Standard error [±] (Std e) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au) * COMMENT: Acc rate opal
+	Accumulation rate, total organic carbon [g/cm**2/ka] (Acc rate TOC) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au)
+	Standard error [±] (Std e) * PI: Chase, Zanna (https://orcid.org/0000-0001-5060-779X, Zanna.Chase@utas.edu.au) * COMMENT: Acc rate TOC
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	154 data points
+*/
+Depth sed [m]	Age [ka BP]	Age e [±]	SR [cm/ka]	SR std dev [±]	MAR [g/cm**2/ka]	Std e [±] (MAR)	Focus fac	Std e [±] (Focus fac)	Acc rate opal [g/cm**2/ka]	Std e [±] (Acc rate opal)	Acc rate TOC [g/cm**2/ka]	Std e [±] (Acc rate TOC)
+1.9	0.66	0.05	172.3	6.49	242.28	9.56	77.80	5.04	9.1602	0.62	0.2125	0.02
+4.5	3.19	0.05	85.3	3.08	119.93	4.60	39.71	3.40	4.1420	0.26	0.0854	0.00
+6.8	5.04	0.05	149.8	5.24	212.13	8.28	53.66	10.83	6.6455	0.89	0.1416	0.01
+9.3	6.89	0.15	97.4	7.87	119.70	9.67	23.99	4.44	3.4218	0.31	0.1507	0.01
+12.1	9.14	0.14	180.7	19.29	242.34	26.13	49.32	6.08	8.0755	1.45	0.3609	0.04
+16.1	10.92	0.10	218.0	18.48	297.56	25.74	64.12	16.43	10.8233	1.75	0.3026	0.03
+19.9	12.92	0.13	168.9	14.37	251.32	22.08	54.68	6.25	8.2019	1.03	0.2435	0.02
+23.2	14.99	0.19	157.4	19.98	219.09	29.32	67.85	29.82	8.0636	1.09	0.2909	0.05
+26.3	17.01	0.20	149.0	23.55	213.90	34.09	56.64	18.10	9.0036	1.47	0.3344	0.06
+29.4	19.10	0.20	166.3	25.89	218.71	35.16	39.29	10.36	8.8517	1.69	0.2958	0.05
+33.2	21.02	0.20	209.4	31.31	302.81	45.53	48.85	23.66	14.5364	2.27	0.4280	0.07
+37.4	23.00	0.30	211.0	47.79	306.37	69.52	27.16	16.05	13.8638	3.15	0.6945	0.16
+41.6	25.00	0.30	211.0	52.59	296.03	79.09	6.87	30.73	12.4420	3.33	0.7565	0.21
+45.5	27.01	0.30	176.5	46.02	247.63	68.82	13.36	8.17	10.5931	3.00	0.6133	0.18

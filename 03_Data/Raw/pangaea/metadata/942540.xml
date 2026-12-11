@@ -1,0 +1,637 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset942540">
+<md:author id="dataset.author88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:author>
+<md:author id="dataset.author88078">
+<md:lastName>Jiang</md:lastName>
+<md:firstName>Yingde</md:firstName>
+<md:eMail>jiangyd@gig.ac.cn</md:eMail>
+</md:author>
+<md:author id="dataset.author73495">
+<md:lastName>Schulmann</md:lastName>
+<md:firstName>Karel</md:firstName>
+<md:eMail>schulmann.karel@gmail.com</md:eMail>
+<md:orcid>0000-0002-5814-9161</md:orcid>
+</md:author>
+<md:author id="dataset.author88079">
+<md:lastName>Jian</md:lastName>
+<md:firstName>Zhang</md:firstName>
+<md:eMail>zhangjian@mail.sysu.edu.cn</md:eMail>
+</md:author>
+<md:year>2022</md:year>
+<md:title>LA-ICP-MS zircon U-Pb data for the key lithological units in the Chonghuer-Jiadengyu region of the Chinese Altai, NW China (Table S1)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.942540</md:URI>
+<md:dateTime>2022-03-22T07:31:38</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.942545</md:parentURI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>86.97044167</md:westBoundLongitude>
+<md:eastBoundLongitude>87.05049167</md:eastBoundLongitude>
+<md:southBoundLatitude>48.30808889</md:southBoundLatitude>
+<md:northBoundLatitude>48.4191</md:northBoundLatitude>
+<md:meanLongitude>87.01046667</md:meanLongitude>
+<md:meanLatitude>48.363594445000004</md:meanLatitude>
+</md:geographic>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:award id="award1197">
+<md:funder id="award1197.funder20903" semanticURI="https://doi.org/10.13039/501100002367">
+<md:name>Chinese Academy of Sciences</md:name>
+<md:optionalName>CAS</md:optionalName>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002367</md:crossrefFunderId>
+</md:funder>
+<md:number>132744KYSB20190039</md:number>
+<md:title>International Partnership Program of Chinese Academy of Sciences</md:title>
+</md:award>
+<md:award id="award1195">
+<md:funder id="award1195.funder20769" semanticURI="https://doi.org/10.13039/501100001809">
+<md:name>National Natural Science Foundation of China</md:name>
+<md:optionalName>NSFC</md:optionalName>
+<md:URI>https://www.nsfc.gov.cn/english/site_1/index.html</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100001809</md:crossrefFunderId>
+</md:funder>
+<md:number>42022017</md:number>
+</md:award>
+<md:award id="award1196">
+<md:funder id="award1196.funder20769" semanticURI="https://doi.org/10.13039/501100001809">
+<md:name>National Natural Science Foundation of China</md:name>
+<md:optionalName>NSFC</md:optionalName>
+<md:URI>https://www.nsfc.gov.cn/english/site_1/index.html</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100001809</md:crossrefFunderId>
+</md:funder>
+<md:number>42025204</md:number>
+</md:award>
+<md:event displayTypeName="Event" id="event2995868" typeName="Generic Event">
+<md:label>17CA105-7</md:label>
+<md:latitude>48.30808889</md:latitude>
+<md:longitude>87.05049167</md:longitude>
+<md:location id="event2995868.term70389">
+<md:name>Chinese Altai, NW China</md:name>
+</md:location>
+<md:method id="event2995868.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>leucogranite dyke</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2995867" typeName="Generic Event">
+<md:label>19CA36</md:label>
+<md:latitude>48.4191</md:latitude>
+<md:longitude>86.97044167</md:longitude>
+<md:location id="event2995867.term70389">
+<md:name>Chinese Altai, NW China</md:name>
+</md:location>
+<md:method id="event2995867.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+<md:comment>two-mica granite</md:comment>
+</md:event>
+<md:size unit="data points">900</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:comment>Note: Disc (%) = abs (100-100 × ((206Pb/238U age)/(207Pb/206Pb age))); Data with strikethrough (printed version, here for 19CA36 Grain No. 3 and for 17CA105-7, Grain No. 7) are excluded in age data plots.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds14497080" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14497080.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds14497080" source="event" type="numeric">
+<md:parameter id="col1.ds14497080.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds14497080.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds14497080" source="event" type="numeric">
+<md:parameter id="col2.ds14497080.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds14497080.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds14497081" source="data" type="string">
+<md:parameter id="col3.ds14497081.param508750">
+<md:name>Sample number</md:name>
+<md:shortName>Sample no</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds14497081.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Sample no</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds14497082" source="data" type="numeric">
+<md:parameter id="col4.ds14497082.param78614">
+<md:name>Thorium/Uranium ratio</md:name>
+<md:shortName>Th/U</md:shortName>
+<md:term endOffset="7" fragment="1" id="col4.ds14497082.param78614.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds14497082.param78614.term40550" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col4.ds14497082.param78614.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14497082.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col4.ds14497082.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col4.ds14497082.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds14497082.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Th/U (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00000" id="col5.ds14497083" source="data" type="numeric">
+<md:parameter id="col5.ds14497083.param18988">
+<md:name>Lead-207/Lead-206 ratio</md:name>
+<md:shortName>207Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col5.ds14497083.param18988.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds14497083.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col5.ds14497083.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds14497083.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds14497083.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>207Pb/206Pb (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00000" id="col6.ds14497084" source="data" type="numeric">
+<md:parameter id="col6.ds14497084.param187438">
+<md:name>Lead-207/Lead-206 ratio, standard deviation</md:name>
+<md:shortName>207Pb/206Pb std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="23" fragment="2" id="col6.ds14497084.param187438.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="43" fragment="3" id="col6.ds14497084.param187438.term37764" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14497084.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col6.ds14497084.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds14497084.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds14497084.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>207Pb/206Pb std dev [±] (1σ, Laser-ablation inductivel...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00000" id="col7.ds14497085" source="data" type="numeric">
+<md:parameter id="col7.ds14497085.param53357">
+<md:name>Lead-207/Uranium-235 ratio</md:name>
+<md:shortName>207Pb/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col7.ds14497085.param53357.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col7.ds14497085.param53357.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col7.ds14497085.param53357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14497085.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col7.ds14497085.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds14497085.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds14497085.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>207Pb/235U (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00000" id="col8.ds14497086" source="data" type="numeric">
+<md:parameter id="col8.ds14497086.param509761">
+<md:name>Lead-207/Uranium-235 ratio, standard deviation</md:name>
+<md:shortName>207Pb/235U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col8.ds14497086.param509761.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col8.ds14497086.param509761.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="40" fragment="3" id="col8.ds14497086.param509761.term37764" startOffset="22" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14497086.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col8.ds14497086.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds14497086.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds14497086.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>207Pb/235U std dev [±] (1σ, Laser-ablation inductivel...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00000" id="col9.ds14497087" source="data" type="numeric">
+<md:parameter id="col9.ds14497087.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col9.ds14497087.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col9.ds14497087.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col9.ds14497087.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14497087.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col9.ds14497087.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds14497087.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds14497087.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>206Pb/238U (Laser-ablation inductively co...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00000" id="col10.ds14497088" source="data" type="numeric">
+<md:parameter id="col10.ds14497088.param509762">
+<md:name>Lead-206/Uranium-238 ratio, standard deviation</md:name>
+<md:shortName>206Pb/238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col10.ds14497088.param509762.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col10.ds14497088.param509762.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="40" fragment="3" id="col10.ds14497088.param509762.term37764" startOffset="22" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14497088.method4872">
+<md:name>Laser-ablation inductively coupled plasma mass spectrometer (LA-ICP-MS)</md:name>
+<md:term id="col10.ds14497088.method4872.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds14497088.method4872.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds14497088.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>206Pb/238U std dev [±] (1σ, Laser-ablation inductivel...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0" id="col11.ds14497089" source="data" type="numeric">
+<md:parameter id="col11.ds14497089.param102659">
+<md:name>Age, mineral</md:name>
+<md:shortName>Age mineral</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col11.ds14497089.param102659.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col11.ds14497089.param102659.term1073322" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46662" startOffset="5" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>mineral</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46662</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds14497089.method7873">
+<md:name>Age, 207Pb/206Pb Lead-Lead</md:name>
+</md:method>
+<md:PI id="col11.ds14497089.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Age mineral [Ma] (Age, 207Pb/206Pb Lead-Lead)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="##0" id="col12.ds14497090" source="data" type="numeric">
+<md:parameter id="col12.ds14497090.param79716">
+<md:name>Age, standard deviation</md:name>
+<md:shortName>Age std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col12.ds14497090.param79716.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col12.ds14497090.param79716.term37764" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14497090.method7873">
+<md:name>Age, 207Pb/206Pb Lead-Lead</md:name>
+</md:method>
+<md:PI id="col12.ds14497090.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>Age std dev [±] (1σ, Age, 207Pb/206Pb Lead-Lead)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0" id="col13.ds14497091" source="data" type="numeric">
+<md:parameter id="col13.ds14497091.param102659">
+<md:name>Age, mineral</md:name>
+<md:shortName>Age mineral</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col13.ds14497091.param102659.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col13.ds14497091.param102659.term1073322" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46662" startOffset="5" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>mineral</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46662</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14497091.method7273">
+<md:name>Age, 207Pb/235U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col13.ds14497091.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Age mineral [Ma] (Age, 207Pb/235U Lead-Uranium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0" id="col14.ds14497092" source="data" type="numeric">
+<md:parameter id="col14.ds14497092.param79716">
+<md:name>Age, standard deviation</md:name>
+<md:shortName>Age std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col14.ds14497092.param79716.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col14.ds14497092.param79716.term37764" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14497092.method7273">
+<md:name>Age, 207Pb/235U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col14.ds14497092.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>Age std dev [±] (1σ, Age, 207Pb/235U Lead-Uranium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="###0" id="col15.ds14497093" source="data" type="numeric">
+<md:parameter id="col15.ds14497093.param102659">
+<md:name>Age, mineral</md:name>
+<md:shortName>Age mineral</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col15.ds14497093.param102659.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col15.ds14497093.param102659.term1073322" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46662" startOffset="5" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>mineral</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46662</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds14497093.method7271">
+<md:name>Age, 206Pb/238U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col15.ds14497093.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Age mineral [Ma] (Age, 206Pb/238U Lead-Uranium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0" id="col16.ds14497094" source="data" type="numeric">
+<md:parameter id="col16.ds14497094.param79716">
+<md:name>Age, standard deviation</md:name>
+<md:shortName>Age std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col16.ds14497094.param79716.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col16.ds14497094.param79716.term37764" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds14497094.method7271">
+<md:name>Age, 206Pb/238U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col16.ds14497094.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>Age std dev [±] (1σ, Age, 206Pb/238U Lead-Uranium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0" id="col17.ds14497095" source="data" type="numeric">
+<md:parameter id="col17.ds14497095.param509763">
+<md:name>Disc age, relative</md:name>
+<md:shortName>Disc age rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="18" fragment="1" id="col17.ds14497095.param509763.term42421" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col17.ds14497095.param509763.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds14497095.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col17.ds14497095.pi88074">
+<md:lastName>Kong</md:lastName>
+<md:firstName>Lingzhu</md:firstName>
+<md:eMail>konglingzhu@outlook.com</md:eMail>
+</md:PI>
+<md:caption>Disc age rel [%] (Calculated)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term70395" type="fromDatabase">Chinese Altai</md:keyword>
+<md:keyword id="keywords.term52234" type="fromDatabase">LA-ICP-MS</md:keyword>
+<md:keyword id="keywords.term50175" type="fromDatabase">monazite</md:keyword>
+<md:keyword id="keywords.term51244" type="fromDatabase">zircon</md:keyword>
+<md:techKeyword type="autoGenerated">author73495</md:techKeyword>
+<md:techKeyword type="autoGenerated">author88074</md:techKeyword>
+<md:techKeyword type="autoGenerated">author88078</md:techKeyword>
+<md:techKeyword type="autoGenerated">author88079</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1195</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1196</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1197</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2995867</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2995868</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20769</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20903</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11547</md:techKeyword>
+<md:techKeyword type="autoGenerated">method4872</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7271</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7273</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7873</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102659</md:techKeyword>
+<md:techKeyword type="autoGenerated">param187438</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18988</md:techKeyword>
+<md:techKeyword type="autoGenerated">param508750</md:techKeyword>
+<md:techKeyword type="autoGenerated">param509761</md:techKeyword>
+<md:techKeyword type="autoGenerated">param509762</md:techKeyword>
+<md:techKeyword type="autoGenerated">param509763</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78614</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79716</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi88074</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073322</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40733</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42421</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50175</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51244</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52234</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term70389</md:techKeyword>
+<md:techKeyword type="autoGenerated">term70395</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T21:34:52Z"/>
+<md:entry key="lastModified" value="2022-06-13T06:07:14"/>
+<md:entry key="filename" value="Table_S1_LA-ICP-MS_zircon"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-06-13T08:05:47"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

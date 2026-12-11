@@ -1,0 +1,659 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset948124">
+<md:author id="dataset.author29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:author>
+<md:author id="dataset.author91916">
+<md:lastName>Stavrakoudis</md:lastName>
+<md:firstName>Sophia</md:firstName>
+<md:eMail>sophia.stavrakoudis@gmail.com</md:eMail>
+</md:author>
+<md:author id="dataset.author51068">
+<md:lastName>Molari</md:lastName>
+<md:firstName>Massimiliano</md:firstName>
+<md:eMail>mamolari@mpi-bremen.de</md:eMail>
+<md:URI>https://www.mpi-bremen.de/en/deep-sea-staff/Massimiliano-Molari.html</md:URI>
+<md:orcid>0000-0003-4995-7818</md:orcid>
+</md:author>
+<md:author id="dataset.author78587">
+<md:lastName>Yapan</md:lastName>
+<md:firstName>Batuhan Çağrı</md:firstName>
+<md:eMail>byapan@mpi-bremen.de</md:eMail>
+<md:URI>https://www.mpi-bremen.de/Tiefsee-Mitarbeiter/Batuhan-Cagri-Yapan.html</md:URI>
+</md:author>
+<md:author id="dataset.author78588">
+<md:lastName>Otte</md:lastName>
+<md:firstName>Julia Marén</md:firstName>
+<md:eMail>juliaotte@bio.au.dk</md:eMail>
+<md:URI>https://pure.au.dk/portal/en/persons/julia-maren-otte(1039e332-fcda-404a-ab5e-b6915c0eaea9).html</md:URI>
+</md:author>
+<md:author id="dataset.author41402">
+<md:lastName>Janssen</md:lastName>
+<md:firstName>Felix</md:firstName>
+<md:eMail>felix.janssen@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/felix-janssen.html</md:URI>
+<md:orcid>0000-0002-5607-4012</md:orcid>
+</md:author>
+<md:author id="dataset.author78589">
+<md:lastName>Timann</md:lastName>
+<md:firstName>Christian</md:firstName>
+<md:eMail>Christian.Timann@klinikum-bremen-mitte.de</md:eMail>
+</md:author>
+<md:author id="dataset.author78590">
+<md:lastName>Lemke</md:lastName>
+<md:firstName>Arne-Jörn</md:firstName>
+<md:eMail>Arne-Joern.Lemke@gesundheitnord.de</md:eMail>
+</md:author>
+<md:year>2024</md:year>
+<md:title>Computed tomography analysis of multicorer SO268/2_207-1, core 12</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.948124</md:URI>
+<md:dateTime>2024-06-23T00:01:40</md:dateTime>
+</md:citation>
+<md:abstract>Selected multicorer cores of R/V Sonne cruise SO268-2 were scanned by a Toshiba Aquilion 64 computer tomograph (CT) at the hospital Klinikum Bremen-Mitte with an x-ray source voltage of 120 kV and a current of 600 mA. The CT image stacks have a resolution of 0.35 mm in x/y-direction and 0.5 mm resolution in z-direction (0.3 mm reconstruction unit). Images were reconstructed using Toshiba's patented helical cone beam reconstruction technique (TCOT) and are provided in DICOM-format. The data were processed with the ZIB edition of the Amira software (version 2021.03; Stalling et al., 2005; http://amira.zib.de). Within Amira, the core liners, including about 2 mm of the core rims, were deleted from the data set. Mangan nodules with diameters &gt;~1 mm, open bioturbation traces, an unidentified organism (only present in core SO268-2-200-1 MC18), the natural bioturbated and surficial homogenised sediment were segmented by a marker-based watershed segmentation and visualized in 3D. Subsequently, the sediment components were quantified (MaterialStatistics module; volume per slice) and the mean and standard deviation of the sediment x-ray attenuation (MaterialStatistics module; statistics per slice per label; to avoid marginal averaging effects the sediment label was reduced by three voxels) were determined.</md:abstract>
+<md:reference dataciteRelType="IsDocumentedBy" group="640" id="ref106298" relationType="Further details" relationTypeId="17">
+<md:author id="ref106298.author78633">
+<md:lastName>Stalling</md:lastName>
+<md:firstName>Detlev</md:firstName>
+</md:author>
+<md:author id="ref106298.author78634">
+<md:lastName>Westerhoff</md:lastName>
+<md:firstName>Malte</md:firstName>
+</md:author>
+<md:author id="ref106298.author78635">
+<md:lastName>Hege</md:lastName>
+<md:firstName>Hans-Christian</md:firstName>
+<md:orcid>0000-0002-6574-0988</md:orcid>
+</md:author>
+<md:year>2005</md:year>
+<md:title>Amira: A Highly Interactive System for Visual Data Analysis</md:title>
+<md:type id="ref106298.reftype15">book chapter</md:type>
+<md:source>In: Hansen, C.D., Johnson, C.R. (Eds.), Visualization Handbook. Butterworth-Heinemann, Burlington</md:source>
+<md:URI>https://doi.org/10.1016/B978-012387582-2/50040-X</md:URI>
+<md:pages>749-767</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-117.01315</md:westBoundLongitude>
+<md:eastBoundLongitude>-117.01315</md:eastBoundLongitude>
+<md:southBoundLatitude>11.86316667</md:southBoundLatitude>
+<md:northBoundLatitude>11.86316667</md:northBoundLatitude>
+<md:meanLongitude>-117.01315</md:meanLongitude>
+<md:meanLatitude>11.86316667</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2019-05-16T10:39:25</md:minDateTime>
+<md:maxDateTime>2019-05-16T10:39:25</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>0.2664</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4011" type="National DFG">
+<md:label>MARUM</md:label>
+<md:name>Center for Marine Environmental Sciences</md:name>
+<md:URI>https://www.marum.de/en/</md:URI>
+<md:institution id="project4011.inst277">
+<md:name>MARUM - Center for Marine Environmental Sciences, University Bremen</md:name>
+<md:optionalName>MARUM</md:optionalName>
+<md:URI>http://www.marum.de/</md:URI>
+<md:ROR>https://ror.org/04ers2y35</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:award id="award347">
+<md:funder id="award347.funder20473" semanticURI="https://doi.org/10.13039/501100002347">
+<md:name>Federal Ministry of Education and Research</md:name>
+<md:optionalName>BMBF</md:optionalName>
+<md:URI>https://www.bmftr.bund.de</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002347</md:crossrefFunderId>
+</md:funder>
+<md:number>03F0812A</md:number>
+<md:title>JPI-O MiningImpact: Monitoringkonzepte für einen Manganknollenabbau in der Tiefsee</md:title>
+<md:URI>https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=03F0812A</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event2913345" typeName="Generic Event">
+<md:label>SO268/2_207-1</md:label>
+<md:optionalLabel>MUC-41</md:optionalLabel>
+<md:latitude>11.86316667</md:latitude>
+<md:longitude>-117.01315</md:longitude>
+<md:location id="event2913345.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4117.8</md:elevation>
+<md:dateTime>2019-05-16T10:39:25</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913345.campaign3390190" legacyId="event2913345.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:name warning="deprecated">SO268/2</md:name>
+<md:location id="event2913345.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:start warning="deprecated">2019-03-30</md:start>
+<md:location2 id="event2913345.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2019-05-27</md:end>
+<md:basis id="event2913345.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:chiefScientist warning="deprecated">Haeckel, Matthias</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913345.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913345.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:size unit="data points">12450</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14697467" source="data" type="string">
+<md:parameter id="col0.ds14697467.param99583">
+<md:name>File content</md:name>
+<md:shortName>Content</md:shortName>
+</md:parameter>
+<md:method id="col0.ds14697467.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col0.ds14697467.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Content</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds14697468" source="data" type="filename">
+<md:parameter id="col1.ds14697468.param146419">
+<md:name>Binary Object</md:name>
+<md:shortName>Binary</md:shortName>
+</md:parameter>
+<md:method id="col1.ds14697468.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col1.ds14697468.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Binary</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="###0" id="col2.ds14697469" source="data" type="numeric">
+<md:parameter id="col2.ds14697469.param150984">
+<md:name>Number of slice</md:name>
+<md:shortName>No slice</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col2.ds14697469.param150984.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term id="col2.ds14697469.param150984.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds14697469.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col2.ds14697469.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>No slice [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="#0.0000" id="col3.ds14697470" source="geocode" type="numeric">
+<md:parameter id="col3.ds14697470.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds14697470.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col3.ds14697470.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col3.ds14697470.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col3.ds14697470.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds14697470.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col3.ds14697470.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.00000000" id="col4.ds14697471" source="data" type="numeric">
+<md:parameter id="col4.ds14697471.param514230">
+<md:name>Manganese nodules, volume</md:name>
+<md:shortName>Mn nodules</md:shortName>
+<md:unit>mm**3</md:unit>
+<md:term endOffset="25" fragment="1" id="col4.ds14697471.param514230.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="19" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14697471.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col4.ds14697471.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Mn nodules [mm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="####0.00000000" id="col5.ds14697472" source="data" type="numeric">
+<md:parameter id="col5.ds14697472.param514231">
+<md:name>Sediment, homogenized upper layer, volume</md:name>
+<md:shortName>Upper layer</md:shortName>
+<md:unit>mm**3</md:unit>
+<md:term endOffset="41" fragment="1" id="col5.ds14697472.param514231.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="35" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds14697472.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col5.ds14697472.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Upper layer [mm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0.00000000" id="col6.ds14697473" source="data" type="numeric">
+<md:parameter id="col6.ds14697473.param514232">
+<md:name>Sediment, bioturbated lower layer, volume</md:name>
+<md:shortName>Lower layer</md:shortName>
+<md:unit>mm**3</md:unit>
+<md:term endOffset="41" fragment="1" id="col6.ds14697473.param514232.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="35" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14697473.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col6.ds14697473.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Lower layer [mm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0.00000000" id="col7.ds14697474" source="data" type="numeric">
+<md:parameter id="col7.ds14697474.param514238">
+<md:name>Bioturbation, volume</md:name>
+<md:shortName>Bioturbation vol</md:shortName>
+<md:unit>mm**3</md:unit>
+<md:term endOffset="20" fragment="1" id="col7.ds14697474.param514238.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="14" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14697474.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col7.ds14697474.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Bioturbation vol [mm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000000000" id="col8.ds14697475" source="data" type="numeric">
+<md:parameter id="col8.ds14697475.param514377">
+<md:name>Unknown organism, volume</md:name>
+<md:shortName>Unk org</md:shortName>
+<md:unit>mm**3</md:unit>
+<md:term endOffset="24" fragment="1" id="col8.ds14697475.param514377.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="18" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14697475.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col8.ds14697475.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Unk org [mm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000000000" id="col9.ds14697476" source="data" type="numeric">
+<md:parameter id="col9.ds14697476.param190140">
+<md:name>Bioturbation</md:name>
+<md:shortName>Bioturb</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col9.ds14697476.param190140.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14697476.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col9.ds14697476.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:comment>vol%</md:comment>
+<md:caption>Bioturb [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.000000000" id="col10.ds14697477" source="data" type="numeric">
+<md:parameter id="col10.ds14697477.param514234">
+<md:name>Manganese nodules, relative volume</md:name>
+<md:shortName>Mn nodules</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col10.ds14697477.param514234.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14697477.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col10.ds14697477.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:comment>vol%</md:comment>
+<md:caption>Mn nodules [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.000000000" id="col11.ds14697478" source="data" type="numeric">
+<md:parameter id="col11.ds14697478.param514235">
+<md:name>Sediment, homogenized upper layer, relative volume</md:name>
+<md:shortName>Upper layer</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col11.ds14697478.param514235.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds14697478.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col11.ds14697478.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:comment>vol%</md:comment>
+<md:caption>Upper layer [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="##0.000000000" id="col12.ds14697479" source="data" type="numeric">
+<md:parameter id="col12.ds14697479.param514239">
+<md:name>Sediment, bioturbated lower layer, relative volume</md:name>
+<md:shortName>Lower layer</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col12.ds14697479.param514239.term1073132" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002007" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term id="col12.ds14697479.param514239.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14697479.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col12.ds14697479.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:comment>vol%</md:comment>
+<md:caption>Lower layer [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.000000000" id="col13.ds14697480" source="data" type="numeric">
+<md:parameter id="col13.ds14697480.param514378">
+<md:name>Unknown organism, relative volume</md:name>
+<md:shortName>Unk org</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col13.ds14697480.param514378.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14697480.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col13.ds14697480.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>Unk org [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="###0.00000" id="col14.ds14697481" source="data" type="numeric">
+<md:parameter id="col14.ds14697481.param190144">
+<md:name>X-ray attenuation, matrix sediment, mean</md:name>
+<md:shortName>X-RAY attenuation matrix sed mean</md:shortName>
+<md:unit>HU</md:unit>
+<md:term endOffset="40" fragment="1" id="col14.ds14697481.param190144.term40958" startOffset="36" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14697481.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col14.ds14697481.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>X-RAY attenuation matrix sed mean [HU]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.000000" id="col15.ds14697482" source="data" type="numeric">
+<md:parameter id="col15.ds14697482.param190146">
+<md:name>X-ray attenuation, matrix sediment, standard deviation</md:name>
+<md:shortName>X-RAY attenuation matrix sed std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="54" fragment="1" id="col15.ds14697482.param190146.term37764" startOffset="36" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds14697482.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col15.ds14697482.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>X-RAY attenuation matrix sed std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="####0" id="col16.ds14697483" source="data" type="numeric">
+<md:parameter id="col16.ds14697483.param190142">
+<md:name>Number of voxels, matrix sediment</md:name>
+<md:shortName>No voxels matrix sed</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col16.ds14697483.param190142.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term id="col16.ds14697483.param190142.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds14697483.method9283">
+<md:name>Computer tomography (CT) Toshiba Aquilion 64</md:name>
+</md:method>
+<md:PI id="col16.ds14697483.pi29793">
+<md:lastName>Titschack</md:lastName>
+<md:firstName>Jürgen</md:firstName>
+<md:eMail>jtitschack@marum.de</md:eMail>
+<md:URI>https://www.marum.de/Dr.-juergen-titschack.page</md:URI>
+<md:orcid>0000-0001-9373-9688</md:orcid>
+</md:PI>
+<md:caption>No voxels matrix sed [#]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author29793</md:techKeyword>
+<md:techKeyword type="autoGenerated">author41402</md:techKeyword>
+<md:techKeyword type="autoGenerated">author51068</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78587</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78588</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78589</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78590</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78633</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78634</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78635</md:techKeyword>
+<md:techKeyword type="autoGenerated">author91916</md:techKeyword>
+<md:techKeyword type="autoGenerated">award347</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390190</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46192</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913345</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20473</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst277</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11340</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9283</md:techKeyword>
+<md:techKeyword type="autoGenerated">param146419</md:techKeyword>
+<md:techKeyword type="autoGenerated">param150984</md:techKeyword>
+<md:techKeyword type="autoGenerated">param190140</md:techKeyword>
+<md:techKeyword type="autoGenerated">param190142</md:techKeyword>
+<md:techKeyword type="autoGenerated">param190144</md:techKeyword>
+<md:techKeyword type="autoGenerated">param190146</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514230</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514231</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514232</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514234</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514235</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514238</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514239</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514377</md:techKeyword>
+<md:techKeyword type="autoGenerated">param514378</md:techKeyword>
+<md:techKeyword type="autoGenerated">param99583</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi29793</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4011</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref106298</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073132</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663481</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40958</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43984</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T13:46:15Z"/>
+<md:entry key="lastModified" value="2024-04-20T10:42:05"/>
+<md:entry key="filename" value="CT_SO268-2_207-1_MC12"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2024-06-23T03:34:24"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

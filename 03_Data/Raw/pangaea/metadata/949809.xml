@@ -1,0 +1,563 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset949809">
+<md:author id="dataset.author78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:author>
+<md:author id="dataset.author78311">
+<md:lastName>Yang</md:lastName>
+<md:firstName>Xiaoqiang</md:firstName>
+<md:eMail>eesyxq@mail.sysu.edu.cn</md:eMail>
+</md:author>
+<md:author id="dataset.author89335">
+<md:lastName>Feng</md:lastName>
+<md:firstName>Yuexing</md:firstName>
+<md:eMail>y.feng@uq.edu.au</md:eMail>
+</md:author>
+<md:author id="dataset.author99868">
+<md:lastName>Wang</md:lastName>
+<md:firstName>Wei</md:firstName>
+<md:eMail>wangw@sdu.edu.cn</md:eMail>
+</md:author>
+<md:author id="dataset.author35718">
+<md:lastName>Gagan</md:lastName>
+<md:firstName>Michael K</md:firstName>
+<md:eMail>Michael.Gagan@anu.edu.au</md:eMail>
+</md:author>
+<md:author id="dataset.author94013">
+<md:lastName>Zhao</md:lastName>
+<md:firstName>Jianxin</md:firstName>
+<md:eMail>j.zhao@uq.edu.au</md:eMail>
+</md:author>
+<md:year>2022</md:year>
+<md:title>U-Th dating from a stalagmite Gen-A from northern Tasmania, Australia</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.949809</md:URI>
+<md:dateTime>2022-10-20T12:07:58</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.949814</md:parentURI>
+</md:citation>
+<md:abstract>We present results of Th/U dating data from a speleothem from northern Tasmania, Australia. The depths are relative to the base of the stalagmite.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>146.25</md:westBoundLongitude>
+<md:eastBoundLongitude>146.25</md:eastBoundLongitude>
+<md:southBoundLatitude>-41.583333</md:southBoundLatitude>
+<md:northBoundLatitude>-41.583333</md:northBoundLatitude>
+<md:meanLongitude>146.25</md:meanLongitude>
+<md:meanLatitude>-41.583333</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode2920" name="DISTANCE" unit="cm">
+<md:min>0.4</md:min>
+<md:max>63.85</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:award id="award1672">
+<md:funder id="award1672.funder20769" semanticURI="https://doi.org/10.13039/501100001809">
+<md:name>National Natural Science Foundation of China</md:name>
+<md:optionalName>NSFC</md:optionalName>
+<md:URI>https://www.nsfc.gov.cn/english/site_1/index.html</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100001809</md:crossrefFunderId>
+</md:funder>
+<md:number>41904068</md:number>
+<md:title>Variation of Precipitation in Paleo-Human Activities in Southern China during MIS5 Stage Recorded by Stalagmites</md:title>
+</md:award>
+<md:event displayTypeName="Event" id="event3028249" typeName="Generic Event">
+<md:label>Gen-A</md:label>
+<md:latitude>-41.583333</md:latitude>
+<md:longitude>146.25</md:longitude>
+<md:location id="event3028249.loc1.term60560">
+<md:name>Tasmania, Australia</md:name>
+</md:location>
+<md:elevation>400.0</md:elevation>
+<md:method id="event3028249.method11648">
+<md:name>Speleothem sample</md:name>
+<md:optionalName>SPS</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">192</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14753740" source="data" type="string">
+<md:parameter id="col0.ds14753740.param16065">
+<md:name>Sample ID</md:name>
+<md:shortName>Sample ID</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14753740.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:caption>Sample ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds14753741" source="geocode" type="numeric">
+<md:parameter id="col1.ds14753741.geocode2920">
+<md:name>DISTANCE</md:name>
+<md:shortName>Distance</md:shortName>
+<md:unit>cm</md:unit>
+<md:term endOffset="8" fragment="1" id="col1.ds14753741.geocode2920.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term id="col1.ds14753741.geocode2920.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds14753741.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>Distance from base</md:comment>
+<md:caption>Distance [cm] (Distance from base)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="###0.0" id="col2.ds14753742" source="data" type="numeric">
+<md:parameter id="col2.ds14753742.param160467">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>µg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds14753742.param160467.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds14753742.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>ppb</md:comment>
+<md:caption>U [µg/kg] (ppb)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.0" id="col3.ds14753743" source="data" type="numeric">
+<md:parameter id="col3.ds14753743.param4605">
+<md:name>Uranium, standard deviation</md:name>
+<md:shortName>U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds14753743.param4605.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col3.ds14753743.param4605.term37764" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds14753743.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>U std dev [±] (2 sigma)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.0" id="col4.ds14753744" source="data" type="numeric">
+<md:parameter id="col4.ds14753744.param190222">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>ng/kg</md:unit>
+</md:parameter>
+<md:PI id="col4.ds14753744.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>ppt</md:comment>
+<md:caption>232Th [ng/kg] (ppt)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds14753745" source="data" type="numeric">
+<md:parameter id="col5.ds14753745.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds14753745.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col5.ds14753745.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds14753745.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>232Th std dev [±] (2 sigma)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#####0.0" id="col6.ds14753746" source="data" type="numeric">
+<md:parameter id="col6.ds14753746.param1544">
+<md:name>Thorium-230/Thorium-232 activity ratio</md:name>
+<md:shortName>(230Th/232Th)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col6.ds14753746.param1544.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col6.ds14753746.param1544.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds14753746.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:caption>(230Th/232Th)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds14753747" source="data" type="numeric">
+<md:parameter id="col7.ds14753747.param56282">
+<md:name>Thorium-230/Uranium-238 ratio</md:name>
+<md:shortName>230Th/238U</md:shortName>
+<md:term endOffset="11" fragment="1" id="col7.ds14753747.param56282.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col7.ds14753747.param56282.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col7.ds14753747.param56282.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds14753747.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:caption>230Th/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0000" id="col8.ds14753748" source="data" type="numeric">
+<md:parameter id="col8.ds14753748.param136780">
+<md:name>Thorium-230/Uranium-238 ratio, standard deviation</md:name>
+<md:shortName>230Th/238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds14753748.param136780.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col8.ds14753748.param136780.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="43" fragment="3" id="col8.ds14753748.param136780.term37764" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds14753748.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>230Th/238U std dev [±] (2 sigma)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds14753749" source="data" type="numeric">
+<md:parameter id="col9.ds14753749.param515357">
+<md:name>Uranium-234/Uranium-238 ratio</md:name>
+<md:shortName>234U/238U</md:shortName>
+<md:term endOffset="11" fragment="1" id="col9.ds14753749.param515357.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col9.ds14753749.param515357.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col9.ds14753749.param515357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds14753749.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:caption>234U/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds14753750" source="data" type="numeric">
+<md:parameter id="col10.ds14753750.param515358">
+<md:name>Uranium-234/Uranium-238 ratio, standard deviation</md:name>
+<md:shortName>234U/238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds14753750.param515358.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="23" fragment="2" id="col10.ds14753750.param515358.term40744" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col10.ds14753750.param515358.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="24" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="49" fragment="4" id="col10.ds14753750.param515358.term37764" startOffset="31" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds14753750.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>234U/238U std dev [±] (2 sigma)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0.0" id="col11.ds14753751" source="data" type="numeric">
+<md:parameter id="col11.ds14753751.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col11.ds14753751.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col11.ds14753751.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds14753751.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>uncorrected</md:comment>
+<md:caption>Age dated [ka] (uncorrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.0" id="col12.ds14753752" source="data" type="numeric">
+<md:parameter id="col12.ds14753752.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col12.ds14753752.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col12.ds14753752.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds14753752.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>Age dated std dev [±] (2 sigma)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0.0" id="col13.ds14753753" source="data" type="numeric">
+<md:parameter id="col13.ds14753753.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col13.ds14753753.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col13.ds14753753.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds14753753.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>corrected</md:comment>
+<md:caption>Age dated [ka] (corrected)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.0" id="col14.ds14753754" source="data" type="numeric">
+<md:parameter id="col14.ds14753754.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col14.ds14753754.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col14.ds14753754.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds14753754.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>Age dated std dev [±] (2 sigma)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.000" id="col15.ds14753755" source="data" type="numeric">
+<md:parameter id="col15.ds14753755.param136762">
+<md:name>Uranium-234/Uranium-238 activity ratio (0)</md:name>
+<md:shortName>234U/238U(0)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col15.ds14753755.param136762.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col15.ds14753755.param136762.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds14753755.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:caption>234U/238U(0)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.000" id="col16.ds14753756" source="data" type="numeric">
+<md:parameter id="col16.ds14753756.param136763">
+<md:name>Uranium-234/Uranium-238 activity ratio (0), standard deviation</md:name>
+<md:shortName>234U/238U(0) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col16.ds14753756.param136763.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="2" id="col16.ds14753756.param136763.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="62" fragment="3" id="col16.ds14753756.param136763.term37764" startOffset="44" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds14753756.pi78315">
+<md:lastName>Chen</md:lastName>
+<md:firstName>Qiong</md:firstName>
+<md:eMail>chenq268@sdu.edu.cn</md:eMail>
+<md:orcid>0000-0001-9799-4950</md:orcid>
+</md:PI>
+<md:comment>2 sigma</md:comment>
+<md:caption>234U/238U(0) std dev [±] (2 sigma)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term50586" type="fromDatabase">d18O</md:keyword>
+<md:keyword id="keywords.term69211" type="fromDatabase">MIS-5e</md:keyword>
+<md:keyword id="keywords.term71550" type="fromDatabase">Saturation magnetization</md:keyword>
+<md:keyword id="keywords.term48008" type="fromDatabase">Southern Hemisphere Westerly Winds</md:keyword>
+<md:keyword id="keywords.term499" type="fromDatabase">speleothem</md:keyword>
+<md:techKeyword type="autoGenerated">author35718</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78311</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78315</md:techKeyword>
+<md:techKeyword type="autoGenerated">author89335</md:techKeyword>
+<md:techKeyword type="autoGenerated">author94013</md:techKeyword>
+<md:techKeyword type="autoGenerated">author99868</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1672</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3028249</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20769</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2920</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11648</md:techKeyword>
+<md:techKeyword type="autoGenerated">param136762</md:techKeyword>
+<md:techKeyword type="autoGenerated">param136763</md:techKeyword>
+<md:techKeyword type="autoGenerated">param136780</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param160467</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param190222</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4605</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515358</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56282</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6165</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi78315</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48008</md:techKeyword>
+<md:techKeyword type="autoGenerated">term499</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50586</md:techKeyword>
+<md:techKeyword type="autoGenerated">term60560</md:techKeyword>
+<md:techKeyword type="autoGenerated">term69211</md:techKeyword>
+<md:techKeyword type="autoGenerated">term71550</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-16T14:48:34Z"/>
+<md:entry key="lastModified" value="2023-11-14T13:53:41"/>
+<md:entry key="filename" value="01_Gen-A_U-Th_dating"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2023-12-13T02:30:04"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

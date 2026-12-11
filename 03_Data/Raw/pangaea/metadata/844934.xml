@@ -1,0 +1,736 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset844934">
+<md:author id="dataset.author54299">
+<md:lastName>Karner</md:lastName>
+<md:firstName>Daniel B</md:firstName>
+</md:author>
+<md:author id="dataset.author54300">
+<md:lastName>Levine</md:lastName>
+<md:firstName>Jonathan</md:firstName>
+</md:author>
+<md:author id="dataset.author54301">
+<md:lastName>Medeiros</md:lastName>
+<md:firstName>Brian P</md:firstName>
+<md:orcid>0000-0003-2188-4784</md:orcid>
+</md:author>
+<md:author id="dataset.author54302">
+<md:lastName>Muller</md:lastName>
+<md:firstName>Richard A</md:firstName>
+</md:author>
+<md:year>2002</md:year>
+<md:title>(Table 2) Depth of preliminary control points of Atlantic and Pacific sediment cores</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.844934</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.844944</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref68120" relationType="Related to" relationTypeId="12">
+<md:author id="ref68120.author54299">
+<md:lastName>Karner</md:lastName>
+<md:firstName>Daniel B</md:firstName>
+</md:author>
+<md:author id="ref68120.author54300">
+<md:lastName>Levine</md:lastName>
+<md:firstName>Jonathan</md:firstName>
+</md:author>
+<md:author id="ref68120.author54301">
+<md:lastName>Medeiros</md:lastName>
+<md:firstName>Brian P</md:firstName>
+<md:orcid>0000-0003-2188-4784</md:orcid>
+</md:author>
+<md:author id="ref68120.author54302">
+<md:lastName>Muller</md:lastName>
+<md:firstName>Richard A</md:firstName>
+</md:author>
+<md:year>2002</md:year>
+<md:title>Constructing a stacked benthic d18O record</md:title>
+<md:type id="ref68120.reftype1">journal article</md:type>
+<md:source id="ref68120.journal12511" relatedTermIds="33974,34022,34030" type="journal">Paleoceanography</md:source>
+<md:volume>17(3)</md:volume>
+<md:URI>https://doi.org/10.1029/2001PA000667</md:URI>
+<md:pages>2-1-2-16</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-139.4015</md:westBoundLongitude>
+<md:eastBoundLongitude>-14.702266666666617</md:eastBoundLongitude>
+<md:southBoundLatitude>-3.095</md:southBoundLatitude>
+<md:northBoundLatitude>57.5126666666666</md:northBoundLatitude>
+<md:meanLongitude>-55.6017187179487</md:meanLongitude>
+<md:meanLatitude>19.060633076923065</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1979-08-16T00:00:00</md:minDateTime>
+<md:maxDateTime>1995-07-19T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>87.89</md:max>
+</md:elevation>
+</md:extent>
+<md:event displayTypeName="Event" id="event2074472" typeName="Generic Event">
+<md:label>68-502_Site</md:label>
+<md:latitude>11.4911</md:latitude>
+<md:longitude>-79.3788</md:longitude>
+<md:location id="event2074472.loc1.term20684">
+<md:name>Caribbean Sea/RIDGE</md:name>
+</md:location>
+<md:elevation>-3051.0</md:elevation>
+<md:dateTime>1979-08-16T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2074472.campaign3374936" legacyId="event2074472.campaign190" typeName="Generic Campaign">
+<md:label>Leg68</md:label>
+<md:name warning="deprecated">Leg68</md:name>
+<md:dateTime>1979-07-07T00:00:00</md:dateTime>
+<md:start warning="deprecated">1979-07-07</md:start>
+<md:dateTime2>1979-09-08T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1979-09-08</md:end>
+<md:basis id="event2074472.campaign3374936.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:chiefScientist warning="deprecated">Prell, Warren L</md:chiefScientist>
+<md:responsible>Gardner, James V</md:responsible>
+<md:chiefScientist warning="deprecated">Gardner, James V</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.68.1982</md:attribute>
+</md:campaign>
+<md:basis id="event2074472.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event2074472.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">7.573 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">5.313 m</md:attribute>
+<md:comment>169 cores; 629.8 m cored; 24.1 m drilled; 84.4% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074523" typeName="Generic Event">
+<md:label>81-552_Site</md:label>
+<md:latitude>56.0427</md:latitude>
+<md:longitude>-23.2313</md:longitude>
+<md:location id="event2074523.loc1.term20675">
+<md:name>North Atlantic/PLATEAU</md:name>
+</md:location>
+<md:elevation>-2301.0</md:elevation>
+<md:dateTime>1981-07-31T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2074523.campaign3374947" legacyId="event2074523.campaign203" typeName="Generic Campaign">
+<md:label>Leg81</md:label>
+<md:name warning="deprecated">Leg81</md:name>
+<md:dateTime>1981-07-27T00:00:00</md:dateTime>
+<md:start warning="deprecated">1981-07-27</md:start>
+<md:dateTime2>1981-09-21T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1981-09-21</md:end>
+<md:basis id="event2074523.campaign3374947.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Roberts, David G</md:responsible>
+<md:chiefScientist warning="deprecated">Roberts, David G</md:chiefScientist>
+<md:responsible>Schnitker, Detmar</md:responsible>
+<md:chiefScientist warning="deprecated">Schnitker, Detmar</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.81.1984</md:attribute>
+</md:campaign>
+<md:basis id="event2074523.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event2074523.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">4.975 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">2.614 m</md:attribute>
+<md:comment>59 cores; 367.5 m cored; 35 m drilled; 71.1% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074582" typeName="Generic Event">
+<md:label>94-607_Site</md:label>
+<md:latitude>41.0012</md:latitude>
+<md:longitude>-32.9573</md:longitude>
+<md:location id="event2074582.loc1.term20821">
+<md:name>North Atlantic/FLANK</md:name>
+</md:location>
+<md:elevation>-3427.0</md:elevation>
+<md:dateTime>1983-07-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2074582.campaign3374968" legacyId="event2074582.campaign216" typeName="Generic Campaign">
+<md:label>Leg94</md:label>
+<md:name warning="deprecated">Leg94</md:name>
+<md:dateTime>1983-07-01T00:00:00</md:dateTime>
+<md:start warning="deprecated">1983-07-01</md:start>
+<md:dateTime2>1983-08-13T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1983-08-13</md:end>
+<md:basis id="event2074582.campaign3374968.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Ruddiman, William F</md:responsible>
+<md:chiefScientist warning="deprecated">Ruddiman, William F</md:chiefScientist>
+<md:responsible>Kidd, Robert B</md:responsible>
+<md:chiefScientist warning="deprecated">Kidd, Robert B</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.94.1987</md:attribute>
+</md:campaign>
+<md:basis id="event2074582.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event2074582.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">5.957 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">4.537 m</md:attribute>
+<md:comment>56 cores; 511 m cored; 0 m drilled; 88.8% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074634" typeName="Generic Event">
+<md:label>108-659</md:label>
+<md:latitude>18.0772</md:latitude>
+<md:longitude>-21.0262</md:longitude>
+<md:location id="event2074634.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3082.3</md:elevation>
+<md:dateTime>1986-03-09T00:00:00</md:dateTime>
+<md:dateTime2>1986-03-12T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074634.campaign3397797" legacyId="event2074634.campaign80" typeName="Generic Campaign">
+<md:label>Leg108</md:label>
+<md:name warning="deprecated">Leg108</md:name>
+<md:dateTime>1986-02-18T00:00:00</md:dateTime>
+<md:start warning="deprecated">1986-02-18</md:start>
+<md:dateTime2>1986-04-17T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1986-04-17</md:end>
+<md:basis id="event2074634.campaign3397797.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Ruddiman, William F</md:responsible>
+<md:chiefScientist warning="deprecated">Ruddiman, William F</md:chiefScientist>
+<md:responsible>Sarnthein, Michael</md:responsible>
+<md:chiefScientist warning="deprecated">Sarnthein, Michael</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.108.1988</md:attribute>
+</md:campaign>
+<md:basis id="event2074634.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074634.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">671.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">411.2 m</md:attribute>
+<md:comment>59 cores; 551.9 m cored; 0 m drilled; 74.5% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074639" typeName="Generic Event">
+<md:label>108-664</md:label>
+<md:latitude>0.1073</md:latitude>
+<md:longitude>-23.2275</md:longitude>
+<md:location id="event2074639.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3807.2</md:elevation>
+<md:dateTime>1986-03-30T00:00:00</md:dateTime>
+<md:dateTime2>1986-04-02T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074639.campaign3397797" legacyId="event2074639.campaign80" typeName="Generic Campaign">
+<md:label>Leg108</md:label>
+<md:name warning="deprecated">Leg108</md:name>
+<md:dateTime>1986-02-18T00:00:00</md:dateTime>
+<md:start warning="deprecated">1986-02-18</md:start>
+<md:dateTime2>1986-04-17T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1986-04-17</md:end>
+<md:basis id="event2074639.campaign3397797.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Ruddiman, William F</md:responsible>
+<md:chiefScientist warning="deprecated">Ruddiman, William F</md:chiefScientist>
+<md:responsible>Sarnthein, Michael</md:responsible>
+<md:chiefScientist warning="deprecated">Sarnthein, Michael</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.108.1988</md:attribute>
+</md:campaign>
+<md:basis id="event2074639.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074639.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">633.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">614.7 m</md:attribute>
+<md:comment>66 cores; 614.5 m cored; 0 m drilled; 100% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2051830" typeName="Generic Event">
+<md:label>111-677</md:label>
+<md:latitude>1.202</md:latitude>
+<md:longitude>-83.737</md:longitude>
+<md:location id="event2051830.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3472.5</md:elevation>
+<md:dateTime>1986-10-03T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2051830.campaign3397800" legacyId="event2051830.campaign83" typeName="Generic Campaign">
+<md:label>Leg111</md:label>
+<md:name warning="deprecated">Leg111</md:name>
+<md:dateTime>1986-08-16T00:00:00</md:dateTime>
+<md:start warning="deprecated">1986-08-16</md:start>
+<md:dateTime2>1986-10-20T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1986-10-20</md:end>
+<md:basis id="event2051830.campaign3397800.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Becker, Keir</md:responsible>
+<md:chiefScientist warning="deprecated">Becker, Keir</md:chiefScientist>
+<md:responsible>Sakai, Hitoshi</md:responsible>
+<md:chiefScientist warning="deprecated">Sakai, Hitoshi</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.111.1988</md:attribute>
+</md:campaign>
+<md:basis id="event2051830.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2051830.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">402.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">372.47 m</md:attribute>
+<md:comment>44 cores; 402.5 m cored; 0 m drilled; 92.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2051828" typeName="Generic Event">
+<md:label>138-846</md:label>
+<md:latitude>-3.095</md:latitude>
+<md:longitude>-90.81833</md:longitude>
+<md:location id="event2051828.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3296.0</md:elevation>
+<md:dateTime>1991-05-21T00:00:00</md:dateTime>
+<md:dateTime2>1991-05-26T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2051828.campaign3383403" legacyId="event2051828.campaign110" typeName="Generic Campaign">
+<md:label>Leg138</md:label>
+<md:name warning="deprecated">Leg138</md:name>
+<md:dateTime>1991-05-06T00:00:00</md:dateTime>
+<md:start warning="deprecated">1991-05-06</md:start>
+<md:dateTime2>1991-07-05T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1991-07-05</md:end>
+<md:basis id="event2051828.campaign3383403.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Mayer, Larry A</md:responsible>
+<md:chiefScientist warning="deprecated">Mayer, Larry A</md:chiefScientist>
+<md:responsible>Pisias, Nicklas G</md:responsible>
+<md:chiefScientist warning="deprecated">Pisias, Nicklas G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.138.1992</md:attribute>
+</md:campaign>
+<md:basis id="event2051828.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2051828.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">871.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">821.61 m</md:attribute>
+<md:comment>92 cores; 865.5 m cored; 0 m drilled; 94.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2051829" typeName="Generic Event">
+<md:label>138-849</md:label>
+<md:latitude>0.18333</md:latitude>
+<md:longitude>-110.51833</md:longitude>
+<md:location id="event2051829.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3839.0</md:elevation>
+<md:dateTime>1991-09-07T00:00:00</md:dateTime>
+<md:dateTime2>1991-06-12T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2051829.campaign3383403" legacyId="event2051829.campaign110" typeName="Generic Campaign">
+<md:label>Leg138</md:label>
+<md:name warning="deprecated">Leg138</md:name>
+<md:dateTime>1991-05-06T00:00:00</md:dateTime>
+<md:start warning="deprecated">1991-05-06</md:start>
+<md:dateTime2>1991-07-05T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1991-07-05</md:end>
+<md:basis id="event2051829.campaign3383403.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Mayer, Larry A</md:responsible>
+<md:chiefScientist warning="deprecated">Mayer, Larry A</md:chiefScientist>
+<md:responsible>Pisias, Nicklas G</md:responsible>
+<md:chiefScientist warning="deprecated">Pisias, Nicklas G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.138.1992</md:attribute>
+</md:campaign>
+<md:basis id="event2051829.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2051829.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">791.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">777.62 m</md:attribute>
+<md:comment>83 cores; 786.4 m cored; 0 m drilled; 98.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074907" typeName="Generic Event">
+<md:label>154-925</md:label>
+<md:latitude>4.2042333333333</md:latitude>
+<md:longitude>-43.489066666667</md:longitude>
+<md:location id="event2074907.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3052.4</md:elevation>
+<md:dateTime>1994-02-08T00:00:00</md:dateTime>
+<md:dateTime2>1994-02-14T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074907.campaign3383422" legacyId="event2074907.campaign641" typeName="Generic Campaign">
+<md:label>Leg154</md:label>
+<md:name warning="deprecated">Leg154</md:name>
+<md:dateTime>1994-01-24T00:00:00</md:dateTime>
+<md:start warning="deprecated">1994-01-24</md:start>
+<md:dateTime2>1994-03-25T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1994-03-25</md:end>
+<md:basis id="event2074907.campaign3383422.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Curry, William B</md:responsible>
+<md:chiefScientist warning="deprecated">Curry, William B</md:chiefScientist>
+<md:responsible>Shackleton, Nicholas J</md:responsible>
+<md:chiefScientist warning="deprecated">Shackleton, Nicholas J</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.154.1995</md:attribute>
+</md:campaign>
+<md:basis id="event2074907.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074907.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">2017 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">1607.6 m</md:attribute>
+<md:comment>184 cores; 1729.6 m cored; 0 m drilled; 92.9% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074909" typeName="Generic Event">
+<md:label>154-927</md:label>
+<md:latitude>5.4628666666667</md:latitude>
+<md:longitude>-44.480566666667</md:longitude>
+<md:location id="event2074909.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3326.7</md:elevation>
+<md:dateTime>1994-02-28T00:00:00</md:dateTime>
+<md:dateTime2>1994-03-04T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074909.campaign3383422" legacyId="event2074909.campaign641" typeName="Generic Campaign">
+<md:label>Leg154</md:label>
+<md:name warning="deprecated">Leg154</md:name>
+<md:dateTime>1994-01-24T00:00:00</md:dateTime>
+<md:start warning="deprecated">1994-01-24</md:start>
+<md:dateTime2>1994-03-25T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1994-03-25</md:end>
+<md:basis id="event2074909.campaign3383422.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Curry, William B</md:responsible>
+<md:chiefScientist warning="deprecated">Curry, William B</md:chiefScientist>
+<md:responsible>Shackleton, Nicholas J</md:responsible>
+<md:chiefScientist warning="deprecated">Shackleton, Nicholas J</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.154.1995</md:attribute>
+</md:campaign>
+<md:basis id="event2074909.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074909.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">840.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">846.2 m</md:attribute>
+<md:comment>89 cores; 840.7 m cored; 0 m drilled; 100.7% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074963" typeName="Generic Event">
+<md:label>162-980</md:label>
+<md:latitude>55.484933333333</md:latitude>
+<md:longitude>-14.702266666667</md:longitude>
+<md:location id="event2074963.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2180.0</md:elevation>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-07-11T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074963.campaign3375434" legacyId="event2074963.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:name warning="deprecated">Leg162</md:name>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:start warning="deprecated">1995-07-10</md:start>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1995-08-26</md:end>
+<md:basis id="event2074963.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:chiefScientist warning="deprecated">Jansen, Eystein</md:chiefScientist>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:chiefScientist warning="deprecated">Raymo, Maureen E</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event2074963.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074963.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">353.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">366.7 m</md:attribute>
+<md:comment>39 cores; 353.7 m cored; 0 m drilled; 103.7% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2074965" typeName="Generic Event">
+<md:label>162-982</md:label>
+<md:latitude>57.512666666667</md:latitude>
+<md:longitude>-15.854183333333</md:longitude>
+<md:location id="event2074965.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1134.2</md:elevation>
+<md:dateTime>1995-07-15T00:00:00</md:dateTime>
+<md:dateTime2>1995-07-19T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074965.campaign3375434" legacyId="event2074965.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:name warning="deprecated">Leg162</md:name>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:start warning="deprecated">1995-07-10</md:start>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1995-08-26</md:end>
+<md:basis id="event2074965.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:chiefScientist warning="deprecated">Jansen, Eystein</md:chiefScientist>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:chiefScientist warning="deprecated">Raymo, Maureen E</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event2074965.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074965.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">1143.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">1008 m</md:attribute>
+<md:comment>120 cores; 1123.9 m cored; 0 m drilled; 89.7% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2100267" typeName="Generic Event">
+<md:label>TT013_72</md:label>
+<md:optionalLabel>11191756 Piston core 8, TT013-PC72</md:optionalLabel>
+<md:latitude>0.1137</md:latitude>
+<md:longitude>-139.4015</md:longitude>
+<md:location id="event2100267.loc1.term20630">
+<md:name>Equatorial Pacific</md:name>
+</md:location>
+<md:elevation>-4298.0</md:elevation>
+<md:dateTime>1992-11-19T17:56:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2100267.campaign3394412" legacyId="event2100267.campaign25422" typeName="Generic Campaign">
+<md:label>TT013</md:label>
+<md:name warning="deprecated">TT013</md:name>
+<md:dateTime>1992-10-31T00:00:00</md:dateTime>
+<md:start warning="deprecated">1992-10-31</md:start>
+<md:dateTime2>1992-12-13T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1992-12-13</md:end>
+<md:basis id="event2100267.campaign3394412.basis76">
+<md:name>Thomas G. Thompson</md:name>
+<md:IMOnumber>8814419</md:IMOnumber>
+</md:basis>
+<md:responsible>Johnson, Eric</md:responsible>
+<md:chiefScientist warning="deprecated">Johnson, Eric</md:chiefScientist>
+<md:responsible>Leinen, Margaret W</md:responsible>
+<md:chiefScientist warning="deprecated">Leinen, Margaret W</md:chiefScientist>
+</md:campaign>
+<md:basis id="event2100267.basis76">
+<md:name>Thomas G. Thompson</md:name>
+<md:IMOnumber>8814419</md:IMOnumber>
+</md:basis>
+<md:method id="event2100267.method10655">
+<md:name>Piston corer</md:name>
+<md:optionalName>PC</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">104</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1550168" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1550168" source="event" type="numeric">
+<md:parameter id="col1.ds1550168.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1550168" source="event" type="numeric">
+<md:parameter id="col2.ds1550168.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1550168" source="event" type="numeric">
+<md:parameter id="col3.ds1550168.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="#0.00" id="col4.ds1550167" source="geocode" type="numeric">
+<md:parameter id="col4.ds1550167.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds1550167.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds1550167.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col4.ds1550167.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col4.ds1550167.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0" id="col5.ds12623161" source="data" type="numeric">
+<md:parameter id="col5.ds12623161.param6">
+<md:name>Age model</md:name>
+<md:shortName>Age model</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col5.ds12623161.param6.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds12623161.pi54299">
+<md:lastName>Karner</md:lastName>
+<md:firstName>Daniel B</md:firstName>
+</md:PI>
+<md:caption>Age model [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds12623162" source="data" type="string">
+<md:parameter id="col6.ds12623162.param16111">
+<md:name>Ageprofile Datum Description</md:name>
+<md:shortName>Ageprof dat des</md:shortName>
+</md:parameter>
+<md:PI id="col6.ds12623162.pi54299">
+<md:lastName>Karner</md:lastName>
+<md:firstName>Daniel B</md:firstName>
+</md:PI>
+<md:caption>Ageprof dat des</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author54299</md:techKeyword>
+<md:techKeyword type="autoGenerated">author54300</md:techKeyword>
+<md:techKeyword type="autoGenerated">author54301</md:techKeyword>
+<md:techKeyword type="autoGenerated">author54302</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis76</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10084</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign110</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign190</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign203</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign216</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign25422</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374936</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374947</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374968</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375434</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383403</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383422</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3394412</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397797</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397800</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign641</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign80</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign83</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2051828</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2051829</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2051830</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074472</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074523</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074582</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074634</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074639</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074907</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074909</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074963</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074965</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2100267</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12511</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10655</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10895</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16111</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi54299</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref68120</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20630</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20675</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20684</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20821</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-06-25T11:37:28Z"/>
+<md:entry key="lastModified" value="2015-04-26T14:02:56"/>
+<md:entry key="filename" value="Atlantic_Pacific_age"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2015-04-23T03:04:46"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

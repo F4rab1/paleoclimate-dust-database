@@ -1,0 +1,997 @@
+/* DATA DESCRIPTION:
+Citation:	Catubig, Nina R; Archer, David E; Francois, Roger; deMenocal, Peter B; Howard, William R; Yu, Ein-Fen (1998): (Appendix 1) Compilation of calcium carbonate concentrations from deep sea sediments during the last glacial maximum [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.726359, 
+	In supplement to: Catubig, NR et al. (1998): Global deep-sea burial rate of calcium carbonate during the last glacial maximum. Paleoceanography, 13(3), 298-310, https://doi.org/10.1029/98PA00609
+Coverage:	MEDIAN LATITUDE: 2.255865 * MEDIAN LONGITUDE: -2.734471 * SOUTH-BOUND LATITUDE: -77.441300 * WEST-BOUND LONGITUDE: -179.400000 * NORTH-BOUND LATITUDE: 72.183000 * EAST-BOUND LONGITUDE: 179.737500
+	DATE/TIME START: 1947-10-06T10:00:00 * DATE/TIME END: 1988-04-19T23:30:00
+	MINIMUM DEPTH, sediment/rock: 0.10 m * MAXIMUM DEPTH, sediment/rock: 8.50 m
+Event(s):	5-32 * LATITUDE: 37.127200 * LONGITUDE: -127.556300 * DATE/TIME: 1969-04-15T00:00:00 * ELEVATION: -4758.0 m * PENETRATION: 215 m * RECOVERY: 85.9 m * LOCATION: North Pacific/PLAIN * CAMPAIGN: Leg5 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 13 cores; 104 m cored; 9 m drilled; 82.6 % recovery
+	6-45A * LATITUDE: 24.265000 * LONGITUDE: -178.508300 * DATE/TIME: 1969-06-17T00:00:00 * ELEVATION: -5508.0 m * PENETRATION: 104.5 m * RECOVERY: 5.8 m * LOCATION: North Pacific/PLAIN * CAMPAIGN: Leg6 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 3 cores; 26.5 m cored; 9.1 m drilled; 21.9 % recovery
+	6-46 * LATITUDE: 27.883300 * LONGITUDE: 171.438300 * DATE/TIME: 1969-06-24T00:00:00 * ELEVATION: -5769.0 m * PENETRATION: 9.1 m * RECOVERY: 9 m * LOCATION: North Pacific/RIDGE * CAMPAIGN: Leg6 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 1 cores; 9.1 m cored; 0 m drilled; 98.9 % recovery
+	6-52 * LATITUDE: 27.771700 * LONGITUDE: 147.130000 * DATE/TIME: 1969-07-09T00:00:00 * ELEVATION: -5744.0 m * PENETRATION: 68.9 m * RECOVERY: 44.9 m * LOCATION: North Pacific/PLAIN * CAMPAIGN: Leg6 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 10 cores; 68.9 m cored; 0 m drilled; 65.2 % recovery
+	6-59 * LATITUDE: 11.780000 * LONGITUDE: 147.581700 * DATE/TIME: 1969-07-31T00:00:00 * ELEVATION: -5554.0 m * PENETRATION: 122.5 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg6 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 0 cores; 0 m cored; 0.6 m drilled; % recovery
+	7-65 * LATITUDE: 4.353500 * LONGITUDE: 176.985700 * DATE/TIME: 1969-09-11T00:00:00 * ELEVATION: -6142.0 m * PENETRATION: 145 m * RECOVERY: 130.5 m * LOCATION: North Pacific/BASIN * CAMPAIGN: Leg7 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 17 cores; 144 m cored; 0 m drilled; 90.6 % recovery
+	7-66 * LATITUDE: 2.393500 * LONGITUDE: -166.121800 * DATE/TIME: 1969-09-19T00:00:00 * ELEVATION: -5310.0 m * PENETRATION: 193 m * RECOVERY: 48.8 m * LOCATION: North Pacific/BASIN * CAMPAIGN: Leg7 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 11 cores; 72 m cored; 0 m drilled; 67.7 % recovery
+	7-67 * LATITUDE: 24.376000 * LONGITUDE: -157.648000 * DATE/TIME: 1969-09-28T00:00:00 * ELEVATION: -4486.0 m * PENETRATION: 5 m * RECOVERY: 1.5 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg7 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 1 cores; 5 m cored; 0 m drilled; 30 % recovery
+	19-183 * LATITUDE: 52.571700 * LONGITUDE: -161.205500 * DATE/TIME: 1971-07-24T00:00:00 * ELEVATION: -4708.0 m * PENETRATION: 518 m * RECOVERY: 139.1 m * LOCATION: North Pacific/PLAIN * CAMPAIGN: Leg19 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 33 cores; 298 m cored; 36 m drilled; 46.7 % recovery
+	19-193 * LATITUDE: 45.803300 * LONGITUDE: 155.871200 * DATE/TIME: 1971-09-06T00:00:00 * ELEVATION: -4811.0 m * PENETRATION: 71 m * RECOVERY: 12.3 m * LOCATION: North Pacific/CONT RISE * CAMPAIGN: Leg19 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 3 cores; 20 m cored; 9 m drilled; 61.5 % recovery
+	20-194 * LATITUDE: 33.978000 * LONGITUDE: 148.810700 * DATE/TIME: 1971-09-19T00:00:00 * ELEVATION: -5754.0 m * PENETRATION: 248 m * RECOVERY: 15 m * LOCATION: North Pacific/ABYSSAL FLOOR * CAMPAIGN: Leg20 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 2 cores; 19 m cored; 20.5 m drilled; 78.9 % recovery
+	20-195 * LATITUDE: 32.773300 * LONGITUDE: 146.978800 * DATE/TIME: 1971-09-22T00:00:00 * ELEVATION: -5968.0 m * PENETRATION: 278 m * RECOVERY: 14 m * LOCATION: North Pacific/ABYSSAL FLOOR * CAMPAIGN: Leg20 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 4 cores; 31.5 m cored; 0 m drilled; 44.4 % recovery
+	20-196 * LATITUDE: 30.116200 * LONGITUDE: 148.574800 * DATE/TIME: 1971-09-29T00:00:00 * ELEVATION: -6194.0 m * PENETRATION: 377 m * RECOVERY: 10 m * LOCATION: North Pacific/ABYSSAL FLOOR * CAMPAIGN: Leg20 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 5 cores; 32 m cored; 8 m drilled; 31.2 % recovery
+	21-204 * LATITUDE: -24.954500 * LONGITUDE: -174.111500 * DATE/TIME: 1971-11-20T00:00:00 * ELEVATION: -5354.0 m * PENETRATION: 150 m * RECOVERY: 49.4 m * LOCATION: South Pacific/TRENCH * CAMPAIGN: Leg21 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 9 cores; 79 m cored; 0 m drilled; 62.5 % recovery
+	22-211 * LATITUDE: -9.775500 * LONGITUDE: 102.699200 * DATE/TIME: 1972-01-21T00:00:00 * ELEVATION: -5518.0 m * PENETRATION: 447 m * RECOVERY: 66.2 m * LOCATION: Indian Ocean//BASIN * CAMPAIGN: Leg22 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 14 cores; 131.5 m cored; 8.5 m drilled; 50.3 % recovery
+	22-213 * LATITUDE: -10.211800 * LONGITUDE: 93.896200 * DATE/TIME: 1972-02-04T00:00:00 * ELEVATION: -5601.0 m * PENETRATION: 163 m * RECOVERY: 143.6 m * LOCATION: Indian Ocean//BASIN * CAMPAIGN: Leg22 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 18 cores; 163 m cored; 0 m drilled; 88.1 % recovery
+	22-215 * LATITUDE: -8.121700 * LONGITUDE: 86.791700 * DATE/TIME: 1972-02-13T00:00:00 * ELEVATION: -5309.0 m * PENETRATION: 175 m * RECOVERY: 116 m * LOCATION: Indian Ocean//BASIN * CAMPAIGN: Leg22 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 20 cores; 175 m cored; 0 m drilled; 66.3 % recovery
+	26-256 * LATITUDE: -23.455800 * LONGITUDE: 100.774300 * DATE/TIME: 1972-10-15T00:00:00 * ELEVATION: -5361.0 m * PENETRATION: 270 m * RECOVERY: 78.2 m * LOCATION: Indian Ocean//BASIN * CAMPAIGN: Leg26 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 11 cores; 99 m cored; 0 m drilled; 78.9 % recovery
+	26-257 * LATITUDE: -30.986000 * LONGITUDE: 108.349800 * DATE/TIME: 1972-10-20T00:00:00 * ELEVATION: -5278.0 m * PENETRATION: 326.5 m * RECOVERY: 77.1 m * LOCATION: Indian Ocean//BASIN * CAMPAIGN: Leg26 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 16 cores; 146 m cored; 0 m drilled; 52.8 % recovery
+	28-267 * LATITUDE: -59.262300 * LONGITUDE: 104.488300 * DATE/TIME: 1973-01-06T00:00:00 * ELEVATION: -4522.0 m * PENETRATION: 219.5 m * RECOVERY: 26.1 m * LOCATION: Antarctic Ocean/BASIN * CAMPAIGN: Leg28 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 6 cores; 48.5 m cored; 9.5 m drilled; 53.8 % recovery
+	28-268 * LATITUDE: -63.949800 * LONGITUDE: 105.155700 * DATE/TIME: 1973-01-10T00:00:00 * ELEVATION: -3529.0 m * PENETRATION: 474.5 m * RECOVERY: 65.6 m * LOCATION: Antarctic Ocean/CONT RISE * CAMPAIGN: Leg28 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 20 cores; 189.5 m cored; 0 m drilled; 34.6 % recovery
+	28-269 * LATITUDE: -61.676200 * LONGITUDE: 140.070200 * DATE/TIME: 1973-01-17T00:00:00 * ELEVATION: -4282.0 m * PENETRATION: 397.5 m * RECOVERY: 38.8 m * LOCATION: Antarctic Ocean/PLAIN * CAMPAIGN: Leg28 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 11 cores; 103 m cored; 0 m drilled; 37.7 % recovery
+	28-270 * LATITUDE: -77.441300 * LONGITUDE: -178.503200 * DATE/TIME: 1973-01-29T00:00:00 * ELEVATION: -633.0 m * PENETRATION: 422.5 m * RECOVERY: 256.3 m * LOCATION: Antarctic Ocean * CAMPAIGN: Leg28 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 45 cores; 398.5 m cored; 10 m drilled; 64.3 % recovery
+	30-285 * LATITUDE: -26.819300 * LONGITUDE: 175.804000 * DATE/TIME: 1973-04-29T00:00:00 * ELEVATION: -4658.0 m * PENETRATION: 83.5 m * RECOVERY: 41.7 m * LOCATION: South Pacific/BASIN * CAMPAIGN: Leg30 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 5 cores; 45.5 m cored; 0 m drilled; 91.6 % recovery
+	31-290 * LATITUDE: 17.747500 * LONGITUDE: 133.468000 * DATE/TIME: 1973-06-18T00:00:00 * ELEVATION: -6062.0 m * PENETRATION: 255 m * RECOVERY: 39 m * LOCATION: North Pacific/Philippine Sea/RIDGE * CAMPAIGN: Leg31 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 8 cores; 76 m cored; 4 m drilled; 51.3 % recovery
+	31-291 * LATITUDE: 12.807200 * LONGITUDE: 127.830800 * DATE/TIME: 1973-06-23T00:00:00 * ELEVATION: -5217.0 m * PENETRATION: 128 m * RECOVERY: 10.4 m * LOCATION: North Pacific/Philippine Sea/TRENCH * CAMPAIGN: Leg31 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 6 cores; 42.5 m cored; 0 m drilled; 24.4 % recovery
+	31-298 * LATITUDE: 31.715500 * LONGITUDE: 133.603700 * DATE/TIME: 1973-07-20T00:00:00 * ELEVATION: -4628.0 m * PENETRATION: 611 m * RECOVERY: 66.8 m * LOCATION: North Pacific/Philippine Sea/TROUGH * CAMPAIGN: Leg31 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 16 cores; 145.5 m cored; 0 m drilled; 45.9 % recovery
+	32-307 * LATITUDE: 28.587700 * LONGITUDE: 161.004700 * DATE/TIME: 1973-09-09T00:00:00 * ELEVATION: -5696.0 m * PENETRATION: 316.5 m * RECOVERY: 19.2 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg32 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 13 cores; 110.5 m cored; 0 m drilled; 17.4 % recovery
+	32-311 * LATITUDE: 28.124300 * LONGITUDE: 179.737500 * DATE/TIME: 1973-09-27T00:00:00 * ELEVATION: -5775.0 m * PENETRATION: 37 m * RECOVERY: 19 m * LOCATION: North Pacific/SEAMOUNT * CAMPAIGN: Leg32 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 5 cores; 37 m cored; 0 m drilled; 51.4 % recovery
+	34-321 * LATITUDE: -12.021500 * LONGITUDE: -81.904000 * DATE/TIME: 1974-01-29T00:00:00 * ELEVATION: -4817.0 m * PENETRATION: 134.5 m * RECOVERY: 83.5 m * LOCATION: South Pacific/BASIN * CAMPAIGN: Leg34 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 13 cores; 123.5 m cored; 0 m drilled; 67.6 % recovery
+	56-434 * LATITUDE: 39.746000 * LONGITUDE: 144.102000 * DATE/TIME: 1977-09-12T00:00:00 * ELEVATION: -5986.0 m * PENETRATION: 301 m * RECOVERY: 54.2 m * LOCATION: North Pacific/TRENCH * CAMPAIGN: Leg56 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 33 cores; 301 m cored; 0 m drilled; 18 % recovery
+	60-452 * LATITUDE: 17.669800 * LONGITUDE: 148.628800 * DATE/TIME: 1978-03-23T00:00:00 * ELEVATION: -5858.0 m * PENETRATION: 28 m * RECOVERY: 37.4 m * LOCATION: North Pacific/BASIN * CAMPAIGN: Leg60 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 4 cores; 40 m cored; 0 m drilled; 93.6 % recovery
+	60-460 * LATITUDE: 17.669000 * LONGITUDE: 147.598700 * DATE/TIME: 1978-05-04T00:00:00 * ELEVATION: -6452.0 m * PENETRATION: 85 m * RECOVERY: 42.8 m * LOCATION: North Pacific/SEDIMENT POND * CAMPAIGN: Leg60 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 10 cores; 84.5 m cored; 9.5 m drilled; 50.7 % recovery
+	60-461 * LATITUDE: 17.767500 * LONGITUDE: 147.686300 * DATE/TIME: 1978-05-09T00:00:00 * ELEVATION: -7034.0 m * PENETRATION: 20.5 m * RECOVERY: 8.6 m * LOCATION: North Pacific/TRENCH * CAMPAIGN: Leg60 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 3 cores; 20.5 m cored; 0 m drilled; 41.8 % recovery
+	63-472 * LATITUDE: 23.005800 * LONGITUDE: -113.995200 * DATE/TIME: 1978-11-18T00:00:00 * ELEVATION: -3831.0 m * PENETRATION: 137.5 m * RECOVERY: 65.1 m * LOCATION: North Pacific/PLATEAU * CAMPAIGN: Leg63 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 16 cores; 137.5 m cored; 0 m drilled; 47.4 % recovery
+	63-473 * LATITUDE: 20.965300 * LONGITUDE: -107.063500 * DATE/TIME: 1978-11-22T00:00:00 * ELEVATION: -3249.0 m * PENETRATION: 287.5 m * RECOVERY: 141.6 m * LOCATION: North Pacific/Gulf of California/CONT RISE * CAMPAIGN: Leg63 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 34 cores; 287.5 m cored; 0 m drilled; 49.3 % recovery
+	85-572A * LATITUDE: 1.434800 * LONGITUDE: -113.842000 * DATE/TIME: 1982-03-22T00:00:00 * ELEVATION: -3893.0 m * PENETRATION: 154 m * RECOVERY: 154.4 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg85 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 17 cores; 154 m cored; 0 m drilled; 100.2 % recovery
+	85-574 * LATITUDE: 4.208700 * LONGITUDE: -133.330200 * DATE/TIME: 1982-04-11T00:00:00 * ELEVATION: -4561.0 m * PENETRATION: 206.5 m * RECOVERY: 208.2 m * LOCATION: North Pacific/TROUGH * CAMPAIGN: Leg85 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 31 cores; 206.5 m cored; 0 m drilled; 100.8 % recovery
+	86-576 * LATITUDE: 32.356000 * LONGITUDE: 164.275700 * DATE/TIME: 1982-05-16T00:00:00 * ELEVATION: -6217.0 m * PENETRATION: 69.2 m * RECOVERY: 68.5 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg86 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 8 cores; 69.2 m cored; 0 m drilled; 99 % recovery
+	86-578 * LATITUDE: 33.926000 * LONGITUDE: 151.629000 * DATE/TIME: 1982-05-27T00:00:00 * ELEVATION: -6010.0 m * PENETRATION: 176.8 m * RECOVERY: 165 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg86 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 20 cores; 167.8 m cored; 0 m drilled; 98.3 % recovery
+	86-579 * LATITUDE: 38.628000 * LONGITUDE: 153.836200 * DATE/TIME: 1982-06-01T00:00:00 * ELEVATION: -5737.0 m * PENETRATION: 18.9 m * RECOVERY: 17.1 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg86 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 2 cores; 17.9 m cored; 0 m drilled; 95.3 % recovery
+	86-580 * LATITUDE: 41.624500 * LONGITUDE: 153.976300 * DATE/TIME: 1982-06-06T00:00:00 * ELEVATION: -5375.0 m * PENETRATION: 155.3 m * RECOVERY: 140.4 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg86 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 17 cores; 155.3 m cored; 0 m drilled; 90.4 % recovery
+	86-581 * LATITUDE: 43.927000 * LONGITUDE: 159.796000 * DATE/TIME: 1982-06-10T00:00:00 * ELEVATION: -5476.0 m * PENETRATION: 352.5 m * RECOVERY: 77.6 m * CAMPAIGN: Leg86 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 19 cores; 172 m cored; 180.5 m drilled; 45.1 % recovery
+	113-694 * LATITUDE: -66.847000 * LONGITUDE: -33.446567 * DATE/TIME START: 1987-02-09T00:00:00 * DATE/TIME END: 1987-02-18T00:00:00 * ELEVATION: -4665.0 m * PENETRATION: 589.7 m * RECOVERY: 146.5 m * LOCATION: Weddell Sea * CAMPAIGN: Leg113 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 46 cores; 406 m cored; 0 m drilled; 36.1% recovery
+	113-697 * LATITUDE: -61.810500 * LONGITUDE: -40.291800 * DATE/TIME START: 1987-03-02T00:00:00 * DATE/TIME END: 1987-03-07T00:00:00 * ELEVATION: -3492.0 m * PENETRATION: 343.8 m * RECOVERY: 214.9 m * LOCATION: Weddell Sea * CAMPAIGN: Leg113 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 35 cores; 333 m cored; 0 m drilled; 64.5% recovery
+	114-699 * LATITUDE: -51.542000 * LONGITUDE: -30.677000 * DATE/TIME START: 1987-03-20T00:00:00 * DATE/TIME END: 1987-03-26T00:00:00 * ELEVATION: -3716.0 m * PENETRATION: 518.1 m * RECOVERY: 356.5 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg114 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 56 cores; 518.1 m cored; 0 m drilled; 68.8% recovery
+	114-701 * LATITUDE: -51.985000 * LONGITUDE: -23.212100 * DATE/TIME START: 1987-04-04T00:00:00 * DATE/TIME END: 1987-04-10T00:00:00 * ELEVATION: -4647.0 m * PENETRATION: 759.2 m * RECOVERY: 497.1 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg114 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 73 cores; 689.1 m cored; 0 m drilled; 72.1% recovery
+	114-702 * LATITUDE: -50.946000 * LONGITUDE: -26.368700 * DATE/TIME START: 1987-04-13T00:00:00 * DATE/TIME END: 1987-04-15T00:00:00 * ELEVATION: -3094.0 m * PENETRATION: 327.4 m * RECOVERY: 229.3 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg114 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 36 cores; 327.4 m cored; 0 m drilled; 70% recovery
+	114-704 * LATITUDE: -46.879500 * LONGITUDE: 7.420650 * DATE/TIME START: 1987-04-25T00:00:00 * DATE/TIME END: 1987-05-03T00:00:00 * ELEVATION: -2542.0 m * PENETRATION: 954.4 m * RECOVERY: 727.3 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg114 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 102 cores; 954.4 m cored; 0 m drilled; 76.2% recovery
+	115-716B * LATITUDE: 4.933300 * LONGITUDE: 73.283300 * DATE/TIME: 1987-06-29T00:00:00 * ELEVATION: -544.0 m * PENETRATION: 264.4 m * RECOVERY: 267.36 m * LOCATION: Lakshadweep Sea * CAMPAIGN: Leg115 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 28 cores; 264.4 m cored; 0 m drilled; 101.1 % recovery
+	117-722B * LATITUDE: 16.621800 * LONGITUDE: 59.795300 * DATE/TIME START: 1987-09-08T12:00:00 * DATE/TIME END: 1987-09-13T10:15:00 * ELEVATION: -2033.0 m * PENETRATION: 565.6 m * RECOVERY: 385.8 m * LOCATION: Arabian Sea * CAMPAIGN: Leg117 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 59 cores; 565.1 m cored; 0 m drilled; 68.3 % recovery
+	117-728A * LATITUDE: 17.680200 * LONGITUDE: 57.825700 * DATE/TIME START: 1987-09-25T11:30:00 * DATE/TIME END: 1987-09-27T00:00:00 * ELEVATION: -1433.0 m * PENETRATION: 346.4 m * RECOVERY: 343.72 m * LOCATION: Arabian Sea * CAMPAIGN: Leg117 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 36 cores; 346.4 m cored; 0 m drilled; 99.2 % recovery
+	119-737 * LATITUDE: -50.228000 * LONGITUDE: 73.032400 * DATE/TIME START: 1987-12-30T00:00:00 * DATE/TIME END: 1988-01-04T00:00:00 * ELEVATION: -575.0 m * PENETRATION: 988.7 m * RECOVERY: 480 m * LOCATION: Indian Ocean * CAMPAIGN: Leg119 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 79 cores; 754.5 m cored; 0 m drilled; 63.6% recovery
+	119-739 * LATITUDE: -67.285000 * LONGITUDE: 75.081800 * DATE/TIME START: 1988-01-18T00:00:00 * DATE/TIME END: 1988-01-23T00:00:00 * ELEVATION: -423.0 m * PENETRATION: 499.6 m * RECOVERY: 176.1 m * LOCATION: Prydz Bay * CAMPAIGN: Leg119 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 67 cores; 499.6 m cored; 0 m drilled; 35.3% recovery
+	119-740 * LATITUDE: -68.764000 * LONGITUDE: 76.681900 * DATE/TIME START: 1988-01-23T00:00:00 * DATE/TIME END: 1988-01-27T00:00:00 * ELEVATION: -821.5 m * PENETRATION: 227.1 m * RECOVERY: 73.8 m * LOCATION: Prydz Bay * CAMPAIGN: Leg119 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 32 cores; 227.1 m cored; 0 m drilled; 32.5% recovery
+	119-741 * LATITUDE: -68.387000 * LONGITUDE: 76.382500 * DATE/TIME START: 1988-01-27T00:00:00 * DATE/TIME END: 1988-01-27T00:00:00 * ELEVATION: -562.0 m * PENETRATION: 128.1 m * RECOVERY: 33.6 m * LOCATION: Prydz Bay * CAMPAIGN: Leg119 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 14 cores; 128.1 m cored; 0 m drilled; 26.2% recovery
+	119-742 * LATITUDE: -67.553000 * LONGITUDE: 75.409000 * DATE/TIME START: 1988-01-28T00:00:00 * DATE/TIME END: 1988-02-02T00:00:00 * ELEVATION: -426.0 m * PENETRATION: 316 m * RECOVERY: 168.7 m * LOCATION: Prydz Bay * CAMPAIGN: Leg119 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 34 cores; 316 m cored; 0 m drilled; 53.4% recovery
+	119-743 * LATITUDE: -66.916000 * LONGITUDE: 74.690500 * DATE/TIME START: 1988-02-02T00:00:00 * DATE/TIME END: 1988-02-03T00:00:00 * ELEVATION: -999.0 m * PENETRATION: 98.1 m * RECOVERY: 21.8 m * LOCATION: Prydz Bay * CAMPAIGN: Leg119 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 14 cores; 97.3 m cored; 0 m drilled; 22.4% recovery
+	119-745 * LATITUDE: -59.595000 * LONGITUDE: 85.854200 * DATE/TIME START: 1988-02-08T00:00:00 * DATE/TIME END: 1988-02-10T00:00:00 * ELEVATION: -4093.0 m * PENETRATION: 225.5 m * RECOVERY: 230.6 m * LOCATION: Indian Ocean * CAMPAIGN: Leg119 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 25 cores; 225 m cored; 0 m drilled; 102.5% recovery
+	120-751A * LATITUDE: -57.726000 * LONGITUDE: 79.814800 * DATE/TIME START: 1988-04-18T20:00:00 * DATE/TIME END: 1988-04-19T23:30:00 * ELEVATION: -1644.0 m * PENETRATION: 166.2 m * RECOVERY: 162.92 m * LOCATION: South Indian Ridge, South Indian Ocean * CAMPAIGN: Leg120 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 18 cores; 166.2 m cored; 0 m drilled; 98 % recovery
+	280 * LATITUDE: 35.000000 * LONGITUDE: -44.000000 * ELEVATION: -4300.0 m * METHOD/DEVICE: Piston corer (PC)
+	A152-118 * LATITUDE: 35.116700 * LONGITUDE: -44.666700 * ELEVATION: -4334.0 m * CAMPAIGN: A150/180
+	A156-3 * LATITUDE: 31.000000 * LONGITUDE: -76.000000 * ELEVATION: -3220.0 m * CAMPAIGN: A150/180
+	A156-4 * LATITUDE: 34.816667 * LONGITUDE: -74.683333 * ELEVATION: -3100.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A164-5 * LATITUDE: 37.766700 * LONGITUDE: -71.250000 * ELEVATION: -3329.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A164-6 * LATITUDE: 38.133333 * LONGITUDE: -69.866667 * ELEVATION: -3676.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A164-24 * LATITUDE: 36.483333 * LONGITUDE: -69.000000 * ELEVATION: -4389.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A164-61 * LATITUDE: 39.533300 * LONGITUDE: -68.783300 * ELEVATION: -2725.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A167-13 * LATITUDE: 31.650000 * LONGITUDE: -75.350000 * ELEVATION: -2880.0 m * RECOVERY: 4.5 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A167-14 * LATITUDE: 31.466667 * LONGITUDE: -76.466667 * ELEVATION: -2633.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A173-4 * LATITUDE: 33.866667 * LONGITUDE: -62.533333 * ELEVATION: -3932.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A173-13 * LATITUDE: 41.833333 * LONGITUDE: -62.383333 * ELEVATION: -2925.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A179-15 * LATITUDE: 24.800000 * LONGITUDE: -75.933300 * ELEVATION: -3109.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Trigger corer (TC)
+	A180-9 * LATITUDE: 39.450000 * LONGITUDE: -45.950000 * ELEVATION: -4060.0 m * RECOVERY: 4.9 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-15 * LATITUDE: 39.267000 * LONGITUDE: -36.700000 * DATE/TIME: 1960-01-01T00:00:00 * ELEVATION: -4610.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC) * COMMENT: Project/Cruise uncertain
+	A180-16 * LATITUDE: 38.350000 * LONGITUDE: -32.483300 * ELEVATION: -2268.0 m * RECOVERY: 3.67 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-32 * LATITUDE: 29.116700 * LONGITUDE: -26.250000 * ELEVATION: -5200.0 m * RECOVERY: 4.2 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-39 * LATITUDE: 25.833000 * LONGITUDE: -19.299800 * DATE/TIME: 1960-01-01T00:00:00 * ELEVATION: -3470.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC) * COMMENT: Project/Cruise uncertain
+	A180-47 * LATITUDE: 15.333300 * LONGITUDE: -17.933300 * ELEVATION: -2195.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-48 * LATITUDE: 15.316700 * LONGITUDE: -18.100000 * ELEVATION: -1450.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-56 * LATITUDE: 12.235000 * LONGITUDE: -17.767000 * ELEVATION START: -2597.0 m * ELEVATION END: 0.0 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-72 * LATITUDE: 0.600000 * LONGITUDE: -21.783333 * ELEVATION: -3841.0 m * RECOVERY: 4.72 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-73 * LATITUDE: 0.166667 * LONGITUDE: -23.000000 * ELEVATION: -3749.0 m * RECOVERY: 4.9 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-74 * LATITUDE: -0.050000 * LONGITUDE: -24.166667 * ELEVATION: -3329.0 m * RECOVERY: 4.8 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A180-76 * LATITUDE: -0.766667 * LONGITUDE: -26.033333 * ELEVATION: -3512.0 m * RECOVERY: 4.25 m * CAMPAIGN: A150/180 * METHOD/DEVICE: Piston corer (PC)
+	A240-ML * LATITUDE: 15.433300 * LONGITUDE: -68.500000 * ELEVATION: -4180.0 m
+	ELT14.006-PC * LATITUDE: -57.015000 * LONGITUDE: -160.093000 * DATE/TIME: 1964-01-01T00:00:00 * ELEVATION: -4591.0 m * RECOVERY: 18.27 m * CAMPAIGN: ELT14 (URI: http://ezid.cdlib.org/id/doi:10.7284/905136) * BASIS: Eltanin * METHOD/DEVICE: Piston corer (PC)
+	ELT17.009-PC * LATITUDE: -63.083000 * LONGITUDE: -135.117000 * DATE/TIME: 1965-01-01T00:00:00 * ELEVATION: -4935.0 m * RECOVERY: 20.18 m * CAMPAIGN: ELT17 (URI: http://ezid.cdlib.org/id/doi:10.7284/905139) * BASIS: Eltanin * METHOD/DEVICE: Piston corer (PC)
+	ELT45.029-PC * LATITUDE: -44.877000 * LONGITUDE: 106.518000 * DATE/TIME: 1970-01-01T00:00:00 * ELEVATION: -3867.0 m * RECOVERY: 11.74 m * CAMPAIGN: ELT45 (URI: http://ezid.cdlib.org/id/doi:10.7284/905169) * BASIS: Eltanin * METHOD/DEVICE: Piston corer (PC)
+	ELT49.017-PC * LATITUDE: -48.280000 * LONGITUDE: 90.247000 * DATE/TIME: 1971-01-01T00:00:00 * ELEVATION: -3546.0 m * RECOVERY: 18.11 m * CAMPAIGN: ELT49 (URI: http://ezid.cdlib.org/id/doi:10.7284/905174) * BASIS: Eltanin * METHOD/DEVICE: Piston corer (PC)
+	ELT49.018-PC * LATITUDE: -46.050000 * LONGITUDE: 90.155000 * DATE/TIME: 1971-01-01T00:00:00 * ELEVATION: -3282.0 m * RECOVERY: 16.76 m * CAMPAIGN: ELT49 (URI: http://ezid.cdlib.org/id/doi:10.7284/905174) * BASIS: Eltanin * METHOD/DEVICE: Piston corer (PC)
+	ELT49.021-PC * LATITUDE: -42.185000 * LONGITUDE: 94.885000 * DATE/TIME: 1971-01-01T00:00:00 * ELEVATION: -3319.0 m * RECOVERY: 9.58 m * CAMPAIGN: ELT49 (URI: http://ezid.cdlib.org/id/doi:10.7284/905174) * BASIS: Eltanin * METHOD/DEVICE: Piston corer (PC)
+	ELT49.023-PC * LATITUDE: -47.128000 * LONGITUDE: 95.080000 * DATE/TIME: 1971-01-01T00:00:00 * ELEVATION: -3285.0 m * RECOVERY: 5.86 m * CAMPAIGN: ELT49 (URI: http://ezid.cdlib.org/id/doi:10.7284/905174) * BASIS: Eltanin * METHOD/DEVICE: Piston corer (PC)
+	EN77-29 * LATITUDE: 48.570000 * LONGITUDE: -133.950000 * ELEVATION: -3695.0 m * CAMPAIGN: ENXX * BASIS: Endeavor
+	IC-5 * LATITUDE: 2.000000 * LONGITUDE: 78.000000 * ELEVATION: -4300.0 m
+	IO1578-4 * LATITUDE: -19.710000 * LONGITUDE: -59.230000 * ELEVATION: -4217.0 m
+	MD77-202 * LATITUDE: 19.221700 * LONGITUDE: 60.681700 * DATE/TIME: 1977-01-01T00:00:00 * ELEVATION: -2427.0 m * RECOVERY: 15 m * LOCATION: Indian Ocean * CAMPAIGN: MD13 (OSIRIS III) * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD82-424 * LATITUDE: -54.060000 * LONGITUDE: -0.220000 * DATE/TIME: 1982-01-01T00:00:00 * ELEVATION: -2350.0 m * RECOVERY: 16.4 m * LOCATION: South Atlantic Ocean * CAMPAIGN: APSARA1 * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD84-527 * LATITUDE: -43.821700 * LONGITUDE: 51.318300 * DATE/TIME: 1984-01-01T00:00:00 * ELEVATION: -3262.0 m * RECOVERY: 14.9 m * LOCATION: South Indian Ocean * CAMPAIGN: MD38 (APSARA2) * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD84-529 * LATITUDE: -48.540000 * LONGITUDE: 62.000000 * DATE/TIME: 1984-01-01T00:00:00 * ELEVATION: -2600.0 m * RECOVERY: 14.5 m * LOCATION: South Indian Ocean * CAMPAIGN: MD38 (APSARA2) * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD84-551 * LATITUDE: -55.008300 * LONGITUDE: 73.281700 * DATE/TIME: 1984-01-01T00:00:00 * ELEVATION: -2230.0 m * RECOVERY: 7.68 m * LOCATION: South Indian Ocean * CAMPAIGN: MD38 (APSARA2) * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD84-562 * LATITUDE: -51.550000 * LONGITUDE: 68.140000 * DATE/TIME: 1984-01-01T00:00:00 * ELEVATION: -3553.0 m * RECOVERY: 9.64 m * LOCATION: South Indian Ocean * CAMPAIGN: MD38 (APSARA2) * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD88-769 * LATITUDE: -46.069333 * LONGITUDE: 90.111167 * DATE/TIME: 1988-02-01T00:00:00 * ELEVATION: -3420.0 m * RECOVERY: 16.5 m * LOCATION: South Pacific Ocean * CAMPAIGN: APSARA4 * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD88-770 * LATITUDE: -46.022000 * LONGITUDE: 96.460667 * DATE/TIME: 1988-02-01T00:00:00 * ELEVATION: -3290.0 m * RECOVERY: 16.8 m * LOCATION: South Pacific Ocean * CAMPAIGN: APSARA4 * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD88-773 * LATITUDE: -52.900500 * LONGITUDE: 109.869667 * DATE/TIME: 1988-02-01T00:00:00 * ELEVATION: -2460.0 m * RECOVERY: 17.55 m * LOCATION: South Pacific Ocean * CAMPAIGN: APSARA4 * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	MD88-787 * LATITUDE: -56.378667 * LONGITUDE: 145.292667 * DATE/TIME: 1988-02-01T00:00:00 * ELEVATION: -3020.0 m * RECOVERY: 10.4 m * LOCATION: South Pacific Ocean * CAMPAIGN: APSARA4 * BASIS: Marion Dufresne (1972) (URI: https://fr.wikipedia.org/wiki/Marion_Dufresne_(1972)) * METHOD/DEVICE: Piston corer (PC)
+	NGR9 * LATITUDE: 43.010000 * LONGITUDE: -126.340000 * ELEVATION: -3092.0 m
+	PLDS-130P * LATITUDE: 4.005000 * LONGITUDE: -136.005000 * DATE/TIME: 1976-09-13T00:00:00 * ELEVATION: -4469.0 m * CAMPAIGN: PLDS-4 (MN76-01, Pleiades) (URI: https://doi.org/10.6075/J03F4N24) * BASIS: Melville * METHOD/DEVICE: Piston corer (PC)
+	RAMA-44P * LATITUDE: 53.012000 * LONGITUDE: 164.648000 * DATE/TIME: 1980-06-17T00:00:00 * ELEVATION: -2980.0 m * CAMPAIGN: RAMA03WT (RAMA) (URI: https://gdc.ucsd.edu/index.php/db/?cid=RAMA03WT) * BASIS: Thomas Washington * METHOD/DEVICE: Piston corer (PC)
+	RC08-18 * LATITUDE: -24.070000 * LONGITUDE: -15.120000 * DATE/TIME: 1963-12-18T00:00:00 * ELEVATION: -3977.0 m * RECOVERY: 7.5 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-43 * LATITUDE: -48.680000 * LONGITUDE: 57.367000 * DATE/TIME: 1964-01-16T00:00:00 * ELEVATION: -4319.0 m * RECOVERY: 8.45 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-48 * LATITUDE: -53.270000 * LONGITUDE: 76.917000 * DATE/TIME: 1964-01-21T00:00:00 * ELEVATION: -1099.0 m * RECOVERY: 9.23 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-63 * LATITUDE: -51.080000 * LONGITUDE: 129.970000 * DATE/TIME: 1964-02-14T00:00:00 * ELEVATION: -3442.0 m * RECOVERY: 13.04 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-78 * LATITUDE: -44.780000 * LONGITUDE: -175.800000 * DATE/TIME: 1964-03-18T00:00:00 * ELEVATION: -1756.0 m * RECOVERY: 11.98 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-79 * LATITUDE: -46.320000 * LONGITUDE: -172.900000 * DATE/TIME: 1964-03-18T00:00:00 * ELEVATION: -4949.0 m * RECOVERY: 17.14 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-89 * LATITUDE: -36.380000 * LONGITUDE: -118.100000 * DATE/TIME: 1964-03-31T00:00:00 * ELEVATION: -3900.0 m * RECOVERY: 3.66 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-92 * LATITUDE: -31.550000 * LONGITUDE: -108.500000 * DATE/TIME: 1964-04-03T00:00:00 * ELEVATION: -2710.0 m * RECOVERY: 5.66 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-94 * LATITUDE: -17.280000 * LONGITUDE: -35.983333 * DATE/TIME: 1964-04-05T00:00:00 * ELEVATION: -4021.0 m * RECOVERY: 5.21 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC08-145 * LATITUDE: 33.583000 * LONGITUDE: -62.380000 * DATE/TIME: 1964-08-16T00:00:00 * ELEVATION: -2743.0 m * RECOVERY: 5.93 m * CAMPAIGN: RC08 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-49 * LATITUDE: 11.184000 * LONGITUDE: -58.585000 * DATE/TIME: 1964-12-29T00:00:00 * ELEVATION: -1851.0 m * RECOVERY: 6.33 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-110 * LATITUDE: -42.870000 * LONGITUDE: -172.000000 * DATE/TIME: 1965-03-27T00:00:00 * ELEVATION: -1917.0 m * RECOVERY: 7.43 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-124 * LATITUDE: -28.750000 * LONGITUDE: 172.600000 * DATE/TIME: 1965-04-09T00:00:00 * ELEVATION: -2540.0 m * RECOVERY: 5.14 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-126 * LATITUDE: -33.230000 * LONGITUDE: 168.730000 * DATE/TIME: 1965-04-11T00:00:00 * ELEVATION: -2060.0 m * RECOVERY: 8.44 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-129 * LATITUDE: -39.520000 * LONGITUDE: 163.130000 * DATE/TIME: 1965-04-13T00:00:00 * ELEVATION: -2836.0 m * RECOVERY: 7.35 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-139 * LATITUDE: -47.770000 * LONGITUDE: 123.100000 * DATE/TIME: 1965-05-04T00:00:00 * ELEVATION: -4158.0 m * RECOVERY: 4.71 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-161 * LATITUDE: 19.567000 * LONGITUDE: 59.600000 * DATE/TIME: 1965-06-24T00:00:00 * ELEVATION: -3332.0 m * RECOVERY: 11.7 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-162 * LATITUDE: 19.083000 * LONGITUDE: 60.417000 * DATE/TIME: 1965-06-25T00:00:00 * ELEVATION: -3092.0 m * RECOVERY: 5.12 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC09-225 * LATITUDE: 54.983000 * LONGITUDE: -15.400000 * DATE/TIME: 1965-08-30T00:00:00 * ELEVATION: -2334.0 m * RECOVERY: 10.2 m * CAMPAIGN: RC09 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC10-50 * LATITUDE: 11.767000 * LONGITUDE: -81.100000 * DATE/TIME: 1966-01-24T00:00:00 * ELEVATION: -2072.0 m * RECOVERY: 5.41 m * CAMPAIGN: RC10 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC10-97 * LATITUDE: -0.917000 * LONGITUDE: -134.300000 * DATE/TIME: 1966-03-09T00:00:00 * ELEVATION: -4305.0 m * RECOVERY: 15.4 m * CAMPAIGN: RC10 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC10-139 * LATITUDE: -3.033000 * LONGITUDE: 156.430000 * DATE/TIME: 1966-05-04T00:00:00 * ELEVATION: -1781.0 m * RECOVERY: 11.2 m * CAMPAIGN: RC10 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC10-140 * LATITUDE: -2.650000 * LONGITUDE: 156.980000 * DATE/TIME: 1966-05-04T00:00:00 * ELEVATION: -1679.0 m * RECOVERY: 10.4 m * CAMPAIGN: RC10 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC10-216 * LATITUDE: 50.967000 * LONGITUDE: -151.200000 * DATE/TIME: 1966-08-01T00:00:00 * ELEVATION: -4989.0 m * RECOVERY: 8.73 m * CAMPAIGN: RC10 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC10-288 * LATITUDE: 35.533000 * LONGITUDE: -73.420000 * DATE/TIME: 1966-10-13T00:00:00 * ELEVATION: -3678.0 m * RECOVERY: 8.62 m * CAMPAIGN: RC10 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC10-289 * LATITUDE: 37.033000 * LONGITUDE: -72.520000 * DATE/TIME: 1966-10-14T00:00:00 * ELEVATION: -3173.0 m * RECOVERY: 11.51 m * CAMPAIGN: RC10 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-21 * LATITUDE: -17.270000 * LONGITUDE: -35.970000 * DATE/TIME: 1966-12-30T00:00:00 * ELEVATION: -4021.0 m * RECOVERY: 8.35 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-26 * LATITUDE: -28.580000 * LONGITUDE: -30.070000 * DATE/TIME: 1967-01-04T00:00:00 * ELEVATION: -2349.0 m * RECOVERY: 7.18 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-76 * LATITUDE: -54.380000 * LONGITUDE: -22.130000 * DATE/TIME: 1967-02-17T00:00:00 * ELEVATION: -5229.0 m * RECOVERY: 10.26 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-77 * LATITUDE: -53.050000 * LONGITUDE: -16.450000 * DATE/TIME: 1967-02-18T00:00:00 * ELEVATION: -4098.0 m * RECOVERY: 8.25 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-78 * LATITUDE: -50.870000 * LONGITUDE: -9.867000 * DATE/TIME: 1967-02-19T00:00:00 * ELEVATION: -3115.0 m * RECOVERY: 10.63 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-80 * LATITUDE: -46.750000 * LONGITUDE: -0.050000 * DATE/TIME: 1967-02-21T00:00:00 * ELEVATION: -3656.0 m * RECOVERY: 7.83 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-83 * LATITUDE: -41.600000 * LONGITUDE: 9.717000 * DATE/TIME: 1967-02-24T00:00:00 * ELEVATION: -4718.0 m * RECOVERY: 15.28 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-86 * LATITUDE: -35.780000 * LONGITUDE: 18.450000 * DATE/TIME: 1967-03-02T00:00:00 * ELEVATION: -2829.0 m * RECOVERY: 9.55 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-91 * LATITUDE: -56.570000 * LONGITUDE: 34.183000 * DATE/TIME: 1967-03-11T00:00:00 * ELEVATION: -5373.0 m * RECOVERY: 10.79 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-94 * LATITUDE: -54.480000 * LONGITUDE: 53.050000 * DATE/TIME: 1967-03-15T00:00:00 * ELEVATION: -4303.0 m * RECOVERY: 11.03 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-96 * LATITUDE: -50.470000 * LONGITUDE: 59.583000 * DATE/TIME: 1967-03-18T00:00:00 * ELEVATION: -4839.0 m * RECOVERY: 9.68 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-97 * LATITUDE: -50.320000 * LONGITUDE: 61.200000 * DATE/TIME: 1967-03-18T00:00:00 * ELEVATION: -4638.0 m * RECOVERY: 9.75 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-114 * LATITUDE: -32.950000 * LONGITUDE: 65.267000 * DATE/TIME: 1967-04-12T00:00:00 * ELEVATION: -4709.0 m * RECOVERY: 0.88 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-118 * LATITUDE: -37.800000 * LONGITUDE: 71.533000 * DATE/TIME: 1967-04-15T00:00:00 * ELEVATION: -4354.0 m * RECOVERY: 6.28 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-119 * LATITUDE: -40.300000 * LONGITUDE: 74.567000 * DATE/TIME: 1967-04-16T00:00:00 * ELEVATION: -3709.0 m * RECOVERY: 4.83 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-120 * LATITUDE: -43.520000 * LONGITUDE: 79.867000 * DATE/TIME: 1967-04-18T00:00:00 * ELEVATION: -3193.0 m * RECOVERY: 9.54 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-121 * LATITUDE: -39.720000 * LONGITUDE: 82.250000 * DATE/TIME: 1967-04-19T00:00:00 * ELEVATION: -3426.0 m * RECOVERY: 5.52 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-170 * LATITUDE: 44.483000 * LONGITUDE: -163.400000 * DATE/TIME: 1967-07-21T00:00:00 * ELEVATION: -5451.0 m * RECOVERY: 10.02 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-172 * LATITUDE: 51.250000 * LONGITUDE: -164.900000 * DATE/TIME: 1967-07-24T00:00:00 * ELEVATION: -4808.0 m * RECOVERY: 10.35 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-179 * LATITUDE: 53.500000 * LONGITUDE: -145.700000 * DATE/TIME: 1967-08-04T00:00:00 * ELEVATION: -4067.0 m * RECOVERY: 7.92 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-209 * LATITUDE: 3.650000 * LONGITUDE: -140.100000 * DATE/TIME: 1967-09-07T00:00:00 * ELEVATION: -4400.0 m * RECOVERY: 14.63 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-210 * LATITUDE: 1.817000 * LONGITUDE: -140.100000 * DATE/TIME: 1967-09-08T00:00:00 * ELEVATION: -4420.0 m * RECOVERY: 14.05 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-213 * LATITUDE: -6.133000 * LONGITUDE: -140.900000 * DATE/TIME: 1967-09-10T00:00:00 * ELEVATION: -4343.0 m * RECOVERY: 10.68 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-220 * LATITUDE: -14.820000 * LONGITUDE: -140.000000 * DATE/TIME: 1967-09-22T00:00:00 * ELEVATION: -2950.0 m * RECOVERY: 11.46 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC11-230 * LATITUDE: -8.800000 * LONGITUDE: -110.800000 * DATE/TIME: 1967-10-03T00:00:00 * ELEVATION: -3259.0 m * RECOVERY: 10.58 m * CAMPAIGN: RC11 (RC1112) * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-63 * LATITUDE: 5.967000 * LONGITUDE: -142.700000 * DATE/TIME: 1968-03-09T00:00:00 * ELEVATION: -4949.0 m * RECOVERY: 15.58 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-65 * LATITUDE: 4.650000 * LONGITUDE: -145.000000 * DATE/TIME: 1968-03-10T00:00:00 * ELEVATION: -4868.0 m * RECOVERY: 24.26 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-66 * LATITUDE: 2.617000 * LONGITUDE: -148.200000 * DATE/TIME: 1968-03-11T00:00:00 * ELEVATION: -4755.0 m * RECOVERY: 28 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-103 * LATITUDE: -26.000000 * LONGITUDE: 179.730000 * DATE/TIME: 1968-04-20T00:00:00 * ELEVATION: -2401.0 m * RECOVERY: 6.88 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-107 * LATITUDE: -26.000000 * LONGITUDE: 169.200000 * DATE/TIME: 1968-04-23T00:00:00 * ELEVATION: -3115.0 m * RECOVERY: 5.36 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-109 * LATITUDE: -25.880000 * LONGITUDE: 157.870000 * DATE/TIME: 1968-04-26T00:00:00 * ELEVATION: -2930.0 m * RECOVERY: 7.04 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-121 * LATITUDE: -3.733000 * LONGITUDE: 168.380000 * DATE/TIME: 1968-05-15T00:00:00 * ELEVATION: -3519.0 m * RECOVERY: 9.88 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-179 * LATITUDE: 52.483000 * LONGITUDE: -157.100000 * DATE/TIME: 1968-09-04T00:00:00 * ELEVATION: -4601.0 m * RECOVERY: 4.9 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-225 * LATITUDE: -53.670000 * LONGITUDE: -123.100000 * DATE/TIME: 1968-11-24T00:00:00 * ELEVATION: -2964.0 m * RECOVERY: 3.49 m * LOCATION: Southern East Pacific Rise * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-227 * LATITUDE: -55.230000 * LONGITUDE: -111.900000 * DATE/TIME: 1968-11-26T00:00:00 * ELEVATION: -3802.0 m * RECOVERY: 7.2 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-234 * LATITUDE: -55.150000 * LONGITUDE: -64.000000 * DATE/TIME: 1968-12-05T00:00:00 * ELEVATION: -2027.0 m * RECOVERY: 4.13 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-241 * LATITUDE: -43.470000 * LONGITUDE: -57.670000 * DATE/TIME: 1968-12-13T00:00:00 * ELEVATION: -3499.0 m * RECOVERY: 6 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-267 * LATITUDE: -38.680000 * LONGITUDE: -25.780000 * DATE/TIME: 1969-01-15T00:00:00 * ELEVATION: -4144.0 m * RECOVERY: 4.74 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-289 * LATITUDE: -47.900000 * LONGITUDE: -23.700000 * DATE/TIME: 1969-02-13T00:00:00 * ELEVATION: -4484.0 m * RECOVERY: 10.21 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-291 * LATITUDE: -42.580000 * LONGITUDE: -17.800000 * DATE/TIME: 1969-02-15T00:00:00 * ELEVATION: -3508.0 m * RECOVERY: 9.88 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-294 * LATITUDE: -37.270000 * LONGITUDE: -10.100000 * DATE/TIME: 1969-02-18T00:00:00 * ELEVATION: -3308.0 m * RECOVERY: 9.31 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-328 * LATITUDE: -3.950000 * LONGITUDE: 60.600000 * DATE/TIME: 1969-04-27T00:00:00 * ELEVATION: -3087.0 m * RECOVERY: 11.07 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-340 * LATITUDE: 12.700000 * LONGITUDE: 90.017000 * DATE/TIME: 1969-05-14T00:00:00 * ELEVATION: -3012.0 m * RECOVERY: 6.9 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-341 * LATITUDE: 13.050000 * LONGITUDE: 89.583000 * DATE/TIME: 1969-05-15T00:00:00 * ELEVATION: -2988.0 m * RECOVERY: 10.99 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-343 * LATITUDE: 15.167000 * LONGITUDE: 90.567000 * DATE/TIME: 1969-05-16T00:00:00 * ELEVATION: -2666.0 m * RECOVERY: 8.24 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-344 * LATITUDE: 12.767000 * LONGITUDE: 96.067000 * DATE/TIME: 1969-05-19T00:00:00 * ELEVATION: -2140.0 m * RECOVERY: 11.15 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-361 * LATITUDE: 15.100000 * LONGITUDE: 124.130000 * DATE/TIME: 1969-06-11T00:00:00 * ELEVATION: -3528.0 m * RECOVERY: 4.71 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-401 * LATITUDE: 40.833000 * LONGITUDE: 148.130000 * DATE/TIME: 1969-07-14T00:00:00 * ELEVATION: -5415.0 m * RECOVERY: 8.18 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-412 * LATITUDE: 40.683000 * LONGITUDE: 166.980000 * DATE/TIME: 1969-07-27T00:00:00 * ELEVATION: -5656.0 m * RECOVERY: 8.8 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-413 * LATITUDE: 43.283000 * LONGITUDE: 166.900000 * DATE/TIME: 1969-07-28T00:00:00 * ELEVATION: -5015.0 m * RECOVERY: 10.26 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-416 * LATITUDE: 36.400000 * LONGITUDE: 166.730000 * DATE/TIME: 1969-07-31T00:00:00 * ELEVATION: -5319.0 m * RECOVERY: 10.24 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC12-419 * LATITUDE: 40.100000 * LONGITUDE: 171.500000 * DATE/TIME: 1969-08-02T00:00:00 * ELEVATION: -6179.0 m * RECOVERY: 15.14 m * CAMPAIGN: RC12 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-38 * LATITUDE: -14.520000 * LONGITUDE: 177.100000 * DATE/TIME: 1970-01-20T00:00:00 * ELEVATION: -2867.0 m * RECOVERY: 10.92 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-63 * LATITUDE: 1.350000 * LONGITUDE: -153.100000 * DATE/TIME: 1970-02-23T00:00:00 * ELEVATION: -4420.0 m * RECOVERY: 16.75 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-81 * LATITUDE: -19.020000 * LONGITUDE: -124.200000 * DATE/TIME: 1970-03-14T00:00:00 * ELEVATION: -3751.0 m * RECOVERY: 5.32 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-113 * LATITUDE: -1.652000 * LONGITUDE: -103.600000 * DATE/TIME: 1970-04-29T00:00:00 * ELEVATION: -3195.0 m * RECOVERY: 9.94 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-151 * LATITUDE: 15.857000 * LONGITUDE: -74.790000 * DATE/TIME: 1970-07-04T00:00:00 * ELEVATION: -2792.0 m * RECOVERY: 9.66 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-152 * LATITUDE: 16.708000 * LONGITUDE: -75.440000 * DATE/TIME: 1970-07-05T00:00:00 * ELEVATION: -2027.0 m * RECOVERY: 10.23 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-153 * LATITUDE: 15.065000 * LONGITUDE: -75.950000 * DATE/TIME: 1970-07-06T00:00:00 * ELEVATION: -3334.0 m * RECOVERY: 6.65 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-159 * LATITUDE: 14.695000 * LONGITUDE: -77.170000 * DATE/TIME: 1970-07-13T00:00:00 * ELEVATION: -4027.0 m * RECOVERY: 7.35 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-189 * LATITUDE: 1.863000 * LONGITUDE: -30.000000 * DATE/TIME: 1970-08-20T00:00:00 * ELEVATION: -3233.0 m * RECOVERY: 10.72 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-190 * LATITUDE: 1.783000 * LONGITUDE: -25.430000 * DATE/TIME: 1970-08-21T00:00:00 * ELEVATION: -3797.0 m * RECOVERY: 8.83 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-205 * LATITUDE: -2.288000 * LONGITUDE: 5.183000 * DATE/TIME: 1970-09-12T00:00:00 * ELEVATION: -3731.0 m * RECOVERY: 9.61 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-210 * LATITUDE: -9.142000 * LONGITUDE: -10.610000 * DATE/TIME: 1970-09-18T00:00:00 * ELEVATION: -3658.0 m * RECOVERY: 12.06 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-227 * LATITUDE: -21.880000 * LONGITUDE: 8.872000 * DATE/TIME: 1970-10-07T00:00:00 * ELEVATION: -4301.0 m * RECOVERY: 11.32 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-228 * LATITUDE: -22.330000 * LONGITUDE: 11.198000 * DATE/TIME: 1970-10-08T00:00:00 * ELEVATION: -3204.0 m * RECOVERY: 11.2 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-229 * LATITUDE: -25.490000 * LONGITUDE: 11.307000 * DATE/TIME: 1970-10-10T00:00:00 * ELEVATION: -4191.0 m * RECOVERY: 16.37 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-243 * LATITUDE: -35.900000 * LONGITUDE: 1.330000 * DATE/TIME: 1970-10-28T00:00:00 * ELEVATION: -4790.0 m * RECOVERY: 12.22 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-251 * LATITUDE: -42.510000 * LONGITUDE: 11.672000 * DATE/TIME: 1970-12-13T00:00:00 * ELEVATION: -4341.0 m * RECOVERY: 10.85 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-253 * LATITUDE: -46.600000 * LONGITUDE: 7.625000 * DATE/TIME: 1970-12-15T00:00:00 * ELEVATION: -2494.0 m * RECOVERY: 10.88 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-254 * LATITUDE: -48.570000 * LONGITUDE: 5.127000 * DATE/TIME: 1970-12-15T00:00:00 * ELEVATION: -3636.0 m * RECOVERY: 16.79 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-255 * LATITUDE: -50.540000 * LONGITUDE: 2.895000 * DATE/TIME: 1970-12-16T00:00:00 * ELEVATION: -3332.0 m * RECOVERY: 18.15 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-256 * LATITUDE: -53.180000 * LONGITUDE: -0.355000 * DATE/TIME: 1970-12-17T00:00:00 * ELEVATION: -2525.0 m * RECOVERY: 11.2 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-259 * LATITUDE: -53.880000 * LONGITUDE: -4.930000 * DATE/TIME: 1970-12-20T00:00:00 * ELEVATION: -1754.0 m * RECOVERY: 17.54 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-261 * LATITUDE: -56.120000 * LONGITUDE: -8.687000 * DATE/TIME: 1970-12-22T00:00:00 * ELEVATION: -4221.0 m * RECOVERY: 12.17 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-263 * LATITUDE: -53.810000 * LONGITUDE: -8.217000 * DATE/TIME: 1970-12-23T00:00:00 * ELEVATION: -3389.0 m * RECOVERY: 13.75 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-271 * LATITUDE: -51.990000 * LONGITUDE: 4.522000 * DATE/TIME: 1971-01-01T00:00:00 * ELEVATION: -3634.0 m * RECOVERY: 24.2 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-273 * LATITUDE: -55.066700 * LONGITUDE: 11.566700 * ELEVATION: -4967.0 m * RECOVERY: 17.35 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC13-275 * LATITUDE: -50.716700 * LONGITUDE: 13.433300 * ELEVATION: -1984.0 m * RECOVERY: 8.02 m * CAMPAIGN: RC13 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC14-11 * LATITUDE: -38.000000 * LONGITUDE: 51.183000 * DATE/TIME: 1971-02-15T00:00:00 * ELEVATION: -3268.0 m * RECOVERY: 12.33 m * CAMPAIGN: RC14 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC14-35 * LATITUDE: -0.833330 * LONGITUDE: 89.950000 * DATE/TIME: 1971-03-23T00:00:00 * ELEVATION: -3021.0 m * RECOVERY: 11.38 m * CAMPAIGN: RC14 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC14-39 * LATITUDE: -5.857000 * LONGITUDE: 90.520000 * DATE/TIME: 1971-03-28T00:00:00 * ELEVATION: -2952.0 m * RECOVERY: 7.23 m * CAMPAIGN: RC14 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC14-99 * LATITUDE: 36.965000 * LONGITUDE: 147.930000 * DATE/TIME: 1971-06-19T00:00:00 * ELEVATION: -5652.0 m * RECOVERY: 16.39 m * CAMPAIGN: RC14 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC14-106 * LATITUDE: 45.828000 * LONGITUDE: 155.710000 * DATE/TIME: 1971-06-28T00:00:00 * ELEVATION: -4823.0 m * RECOVERY: 10.92 m * CAMPAIGN: RC14 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC15-23 * LATITUDE: -0.537000 * LONGITUDE: -133.600000 * DATE/TIME: 1971-10-22T00:00:00 * ELEVATION: -4254.0 m * RECOVERY: 18.71 m * CAMPAIGN: RC15 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC15-52 * LATITUDE: -29.240000 * LONGITUDE: -85.990000 * DATE/TIME: 1971-11-25T00:00:00 * ELEVATION: -3780.0 m * RECOVERY: 5.97 m * CAMPAIGN: RC15 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC15-61 * LATITUDE: -45.600000 * LONGITUDE: -77.200000 * ELEVATION: -3771.0 m * CAMPAIGN: RC15 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC15-93 * LATITUDE: -46.100000 * LONGITUDE: -13.230000 * DATE/TIME: 1972-01-19T00:00:00 * ELEVATION: -2714.0 m * RECOVERY: 12.84 m * CAMPAIGN: RC15 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC15-94 * LATITUDE: -42.980000 * LONGITUDE: -20.860000 * DATE/TIME: 1972-01-22T00:00:00 * ELEVATION: -3762.0 m * RECOVERY: 12.55 m * CAMPAIGN: RC15 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC15-98 * LATITUDE: -42.940000 * LONGITUDE: -29.780000 * DATE/TIME: 1972-01-25T00:00:00 * ELEVATION: -4416.0 m * RECOVERY: 11.54 m * CAMPAIGN: RC15 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-60 * LATITUDE: -44.500000 * LONGITUDE: 31.182000 * DATE/TIME: 1974-03-20T00:00:00 * ELEVATION: -5227.0 m * RECOVERY: 11.62 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-61 * LATITUDE: -52.200000 * LONGITUDE: 54.462000 * DATE/TIME: 1974-03-27T00:00:00 * ELEVATION: -3947.0 m * RECOVERY: 11.15 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-63 * LATITUDE: -45.660000 * LONGITUDE: 48.287000 * DATE/TIME: 1974-04-01T00:00:00 * ELEVATION: -2947.0 m * RECOVERY: 10.25 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-69 * LATITUDE: -31.500000 * LONGITUDE: 32.607000 * DATE/TIME: 1974-04-10T00:00:00 * ELEVATION: -3380.0 m * RECOVERY: 11.27 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-73 * LATITUDE: -32.110000 * LONGITUDE: 36.010000 * DATE/TIME: 1974-04-20T00:00:00 * ELEVATION: -2021.0 m * RECOVERY: 9.18 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-98 * LATITUDE: -13.220000 * LONGITUDE: 65.617000 * DATE/TIME: 1974-05-08T00:00:00 * ELEVATION: -3409.0 m * RECOVERY: 11.34 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-113 * LATITUDE: 15.033000 * LONGITUDE: 66.097000 * DATE/TIME: 1974-05-29T00:00:00 * ELEVATION: -3874.0 m * RECOVERY: 38.74 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-184 * LATITUDE: 6.802000 * LONGITUDE: 165.410000 * DATE/TIME: 1974-11-02T00:00:00 * ELEVATION: -5158.0 m * RECOVERY: 15.62 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-194 * LATITUDE: -25.980000 * LONGITUDE: -169.600000 * DATE/TIME: 1974-11-30T00:00:00 * ELEVATION: -5699.0 m * RECOVERY: 5.26 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-196 * LATITUDE: -29.450000 * LONGITUDE: -160.500000 * DATE/TIME: 1974-12-08T00:00:00 * ELEVATION: -5328.0 m * RECOVERY: 5.66 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC17-197 * LATITUDE: -25.220000 * LONGITUDE: -159.600000 * DATE/TIME: 1974-12-10T00:00:00 * ELEVATION: -5231.0 m * RECOVERY: 5.48 m * CAMPAIGN: RC17 * BASIS: Robert Conrad * METHOD/DEVICE: Piston corer (PC)
+	RC23-50BX1 * LATITUDE: 1.030000 * LONGITUDE: -104.400000 * DATE/TIME: 1982-07-12T00:00:00 * ELEVATION: -3552.0 m * RECOVERY: 0.37 m * CAMPAIGN: RC23 * BASIS: Robert Conrad * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	RC23-52BX1 * LATITUDE: 1.007000 * LONGITUDE: -118.200000 * DATE/TIME: 1982-07-16T00:00:00 * ELEVATION: -3949.0 m * RECOVERY: 0.39 m * CAMPAIGN: RC23 * BASIS: Robert Conrad * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	RC23-53BX1 * LATITUDE: 0.984167 * LONGITUDE: -124.633333 * ELEVATION: -4516.0 m * LOCATION: Equatorial Pacific * CAMPAIGN: RC23 * BASIS: Robert Conrad * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	RC23-54BX1 * LATITUDE: 1.008333 * LONGITUDE: -133.696667 * ELEVATION: -4212.0 m * LOCATION: Equatorial Pacific * CAMPAIGN: RC23 * BASIS: Robert Conrad * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	RC23-61BX1 * LATITUDE: 0.906667 * LONGITUDE: -140.036667 * DATE/TIME: 1982-07-26T00:00:00 * ELEVATION: -4328.0 m * LOCATION: Equatorial Pacific * CAMPAIGN: RC23 * BASIS: Robert Conrad * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	RE5-034 * LATITUDE: 42.383300 * LONGITUDE: -21.966700 * ELEVATION: -3750.0 m
+	RE5-036 * LATITUDE: 46.916700 * LONGITUDE: -18.583300 * ELEVATION: -4500.0 m
+	RE5-054 * LATITUDE: 25.866700 * LONGITUDE: -19.050000 * ELEVATION: -3295.0 m
+	SDSE_090 (core_59) * LATITUDE: 3.083330 * LONGITUDE: -133.100000 * DATE/TIME START: 1947-10-06T10:00:00 * DATE/TIME END: 1947-10-06T14:56:00 * ELEVATION START: -4370.0 m * ELEVATION END: -4338.0 m * CAMPAIGN: SwedishDeepSeaExpedition (NODC-0418) * BASIS: Albatross IV (1963) (URI: https://en.wikipedia.org/wiki/NOAAS_Albatross_IV_(R_342)) * METHOD/DEVICE: Gravity corer (GC)
+	SDSE_092 (core_60) * LATITUDE: 1.583330 * LONGITUDE: -134.950000 * DATE/TIME START: 1947-10-07T09:48:00 * DATE/TIME END: 1947-10-07T13:09:00 * ELEVATION: -4540.0 m * CAMPAIGN: SwedishDeepSeaExpedition (NODC-0418) * BASIS: Albatross IV (1963) (URI: https://en.wikipedia.org/wiki/NOAAS_Albatross_IV_(R_342)) * METHOD/DEVICE: Gravity corer (GC)
+	SP8-4 * LATITUDE: 32.825000 * LONGITUDE: -18.525000 * ELEVATION: -3365.0 m * LOCATION: off NW Africa * METHOD/DEVICE: Box corer (BC) (URI: http://en.wikipedia.org/wiki/Box_corer)
+	V04-1 * LATITUDE: 38.883000 * LONGITUDE: -70.920000 * DATE/TIME: 1954-07-10T00:00:00 * ELEVATION: -2867.0 m * RECOVERY: 10.7 m * CAMPAIGN: V04 (URI: http://www.ngdc.noaa.gov/mgg/curator/data/vema/vm04/) * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V04-8 * LATITUDE: 37.233000 * LONGITUDE: -33.130000 * DATE/TIME: 1954-07-26T00:00:00 * ELEVATION: -1697.0 m * RECOVERY: 3.5 m * CAMPAIGN: V04 (URI: http://www.ngdc.noaa.gov/mgg/curator/data/vema/vm04/) * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V04-32 * LATITUDE: 35.050000 * LONGITUDE: -11.620000 * DATE/TIME: 1954-08-08T00:00:00 * ELEVATION: -2296.0 m * RECOVERY: 4.45 m * CAMPAIGN: V04 (URI: http://www.ngdc.noaa.gov/mgg/curator/data/vema/vm04/) * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V12-122 * LATITUDE: 17.000000 * LONGITUDE: -74.400000 * DATE/TIME: 1957-07-29T00:00:00 * ELEVATION: -2800.0 m * RECOVERY: 10.95 m * CAMPAIGN: V12 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V14-77 * LATITUDE: -29.630000 * LONGITUDE: 32.867000 * DATE/TIME: 1958-04-24T00:00:00 * ELEVATION: -1818.0 m * RECOVERY: 2.4 m * CAMPAIGN: V14 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V14-81 * LATITUDE: -28.430000 * LONGITUDE: 43.783000 * DATE/TIME: 1958-04-29T00:00:00 * ELEVATION: -3634.0 m * RECOVERY: 4.68 m * CAMPAIGN: V14 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V14-101 * LATITUDE: 8.650000 * LONGITUDE: 58.567000 * DATE/TIME: 1958-05-29T00:00:00 * ELEVATION: -2849.0 m * RECOVERY: 5 m * CAMPAIGN: V14 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V14-102 * LATITUDE: 10.250000 * LONGITUDE: 57.183000 * DATE/TIME: 1958-05-30T00:00:00 * ELEVATION: -3915.0 m * RECOVERY: 4.67 m * CAMPAIGN: V14 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V15-157 * LATITUDE: -33.170000 * LONGITUDE: -49.780000 * DATE/TIME: 1959-04-21T00:00:00 * ELEVATION: -1123.0 m * RECOVERY: 6.89 m * CAMPAIGN: V15 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V15-168 * LATITUDE: 0.200000 * LONGITUDE: -39.900000 * DATE/TIME: 1959-05-08T00:00:00 * ELEVATION: -4219.0 m * RECOVERY: 11.01 m * CAMPAIGN: V15 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V16-25 * LATITUDE: 5.067000 * LONGITUDE: -36.800000 * DATE/TIME: 1959-11-15T00:00:00 * ELEVATION: -4254.0 m * RECOVERY: 11.66 m * CAMPAIGN: V16 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V16-36 * LATITUDE: -19.370000 * LONGITUDE: -11.430000 * DATE/TIME: 1959-12-05T00:00:00 * ELEVATION: -3329.0 m * RECOVERY: 8.3 m * CAMPAIGN: V16 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V16-114 * LATITUDE: -49.600000 * LONGITUDE: 138.220000 * DATE/TIME: 1960-03-22T00:00:00 * ELEVATION: -3116.0 m * RECOVERY: 10.8 m * CAMPAIGN: V16 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V16-115 * LATITUDE: -55.680000 * LONGITUDE: 141.280000 * DATE/TIME: 1960-03-25T00:00:00 * ELEVATION: -3147.0 m * RECOVERY: 10.2 m * CAMPAIGN: V16 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V16-122 * LATITUDE: -46.700000 * LONGITUDE: 171.500000 * DATE/TIME: 1960-04-04T00:00:00 * ELEVATION: -1265.0 m * RECOVERY: 10.1 m * CAMPAIGN: V16 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V16-205 * LATITUDE: 15.400000 * LONGITUDE: -43.400000 * DATE/TIME: 1960-07-18T00:00:00 * ELEVATION: -4043.0 m * RECOVERY: 12.32 m * CAMPAIGN: V16 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V17-42 * LATITUDE: 3.533000 * LONGITUDE: -81.180000 * DATE/TIME: 1961-02-21T00:00:00 * ELEVATION: -1814.0 m * RECOVERY: 11.2 m * CAMPAIGN: V17 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V17-43 * LATITUDE: 1.867000 * LONGITUDE: -82.620000 * DATE/TIME: 1961-02-23T00:00:00 * ELEVATION: -3147.0 m * RECOVERY: 10.98 m * CAMPAIGN: V17 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V17-44 * LATITUDE: -3.567000 * LONGITUDE: -85.120000 * DATE/TIME: 1961-02-25T00:00:00 * ELEVATION: -3358.0 m * RECOVERY: 9.69 m * CAMPAIGN: V17 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V17-165 * LATITUDE: 32.750000 * LONGITUDE: -41.900000 * DATE/TIME: 1961-07-29T00:00:00 * ELEVATION: -3924.0 m * RECOVERY: 7.59 m * LOCATION: Atlantic Ocean * CAMPAIGN: V17 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC) * COMMENT: Institute LDEO
+	V17-178 * LATITUDE: 43.383000 * LONGITUDE: -54.870000 * DATE/TIME: 1961-08-21T00:00:00 * ELEVATION: -4006.0 m * RECOVERY: 10.3 m * CAMPAIGN: V17 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V18-68 * LATITUDE: -54.550000 * LONGITUDE: -77.850000 * DATE/TIME: 1962-02-25T00:00:00 * ELEVATION: -3982.0 m * RECOVERY: 10.77 m * CAMPAIGN: V18 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V18-110 * LATITUDE: -53.580000 * LONGITUDE: -44.700000 * DATE/TIME: 1962-03-23T00:00:00 * ELEVATION: -2610.0 m * RECOVERY: 5.72 m * CAMPAIGN: V18 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V18-222 * LATITUDE: -38.570000 * LONGITUDE: 140.620000 * DATE/TIME: 1962-07-23T00:00:00 * ELEVATION: -1904.0 m * RECOVERY: 4.9 m * CAMPAIGN: V18 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V18-312 * LATITUDE: -2.850000 * LONGITUDE: -126.200000 * DATE/TIME: 1962-09-30T00:00:00 * ELEVATION: -4614.0 m * RECOVERY: 8.8 m * CAMPAIGN: V18 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V18-318 * LATITUDE: 3.167000 * LONGITUDE: -118.500000 * DATE/TIME: 1962-10-04T00:00:00 * ELEVATION: -4191.0 m * RECOVERY: 8.92 m * CAMPAIGN: V18 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V18-337 * LATITUDE: 14.517000 * LONGITUDE: -96.300000 * DATE/TIME: 1962-10-13T00:00:00 * ELEVATION: -3891.0 m * RECOVERY: 10.22 m * CAMPAIGN: V18 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-19 * LATITUDE: 13.233000 * LONGITUDE: -78.370000 * DATE/TIME: 1963-03-23T00:00:00 * ELEVATION: -3760.0 m * RECOVERY: 9.62 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-21 * LATITUDE: 11.800000 * LONGITUDE: -79.070000 * DATE/TIME: 1963-03-24T00:00:00 * ELEVATION: -3168.0 m * RECOVERY: 6.87 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-25 * LATITUDE: 2.467000 * LONGITUDE: -81.700000 * DATE/TIME: 1963-04-04T00:00:00 * ELEVATION: -2404.0 m * RECOVERY: 15.09 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-27 * LATITUDE: -0.467000 * LONGITUDE: -82.070000 * DATE/TIME: 1963-04-05T00:00:00 * ELEVATION: -1373.0 m * RECOVERY: 9.72 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-28 * LATITUDE: -2.367000 * LONGITUDE: -84.650000 * DATE/TIME: 1963-04-06T00:00:00 * ELEVATION: -2720.0 m * RECOVERY: 16.18 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-30 * LATITUDE: -3.383000 * LONGITUDE: -83.520000 * DATE/TIME: 1963-04-07T00:00:00 * ELEVATION: -3091.0 m * RECOVERY: 18.18 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-41 * LATITUDE: -14.100000 * LONGITUDE: -96.200000 * DATE/TIME: 1963-04-19T00:00:00 * ELEVATION: -3248.0 m * RECOVERY: 11.04 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-53 * LATITUDE: -17.020000 * LONGITUDE: -113.500000 * DATE/TIME: 1963-04-24T00:00:00 * ELEVATION: -3058.0 m * RECOVERY: 5.19 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-55 * LATITUDE: -17.000000 * LONGITUDE: -114.200000 * DATE/TIME: 1963-04-25T00:00:00 * ELEVATION: -3177.0 m * RECOVERY: 4.05 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-65 * LATITUDE: -16.650000 * LONGITUDE: -124.400000 * DATE/TIME: 1963-04-28T00:00:00 * ELEVATION: -3867.0 m * RECOVERY: 5.27 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-178 * LATITUDE: 8.117000 * LONGITUDE: 73.250000 * DATE/TIME: 1963-08-10T00:00:00 * ELEVATION: -2188.0 m * RECOVERY: 10.4 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-185 * LATITUDE: 6.700000 * LONGITUDE: 59.333000 * DATE/TIME: 1963-08-15T00:00:00 * ELEVATION: -2867.0 m * RECOVERY: 6.23 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-188 * LATITUDE: 6.867000 * LONGITUDE: 60.667000 * DATE/TIME: 1963-08-15T00:00:00 * ELEVATION: -3356.0 m * RECOVERY: 4.6 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-201 * LATITUDE: -5.333000 * LONGITUDE: 40.433000 * DATE/TIME: 1963-08-28T00:00:00 * ELEVATION: -1864.0 m * RECOVERY: 8 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-202 * LATITUDE: -6.983000 * LONGITUDE: 41.183000 * DATE/TIME: 1963-08-29T00:00:00 * ELEVATION: -2589.0 m * RECOVERY: 10.62 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-204 * LATITUDE: -10.230000 * LONGITUDE: 43.817000 * DATE/TIME: 1963-08-30T00:00:00 * ELEVATION: -3524.0 m * RECOVERY: 7.31 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-240 * LATITUDE: -30.580000 * LONGITUDE: 13.283000 * DATE/TIME: 1963-09-27T00:00:00 * ELEVATION: -3103.0 m * RECOVERY: 9.05 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-248 * LATITUDE: -24.570000 * LONGITUDE: 4.833000 * DATE/TIME: 1963-10-01T00:00:00 * ELEVATION: -3321.0 m * RECOVERY: 4.2 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-281 * LATITUDE: -3.317000 * LONGITUDE: 4.650000 * DATE/TIME: 1963-10-14T00:00:00 * ELEVATION: -4566.0 m * RECOVERY: 17.87 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-282 * LATITUDE: -2.750000 * LONGITUDE: 4.583000 * DATE/TIME: 1963-10-14T00:00:00 * ELEVATION: -4356.0 m * RECOVERY: 21.4 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-283 * LATITUDE: -1.283000 * LONGITUDE: 5.533000 * DATE/TIME: 1963-10-15T00:00:00 * ELEVATION: -3442.0 m * RECOVERY: 23.6 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-291 * LATITUDE: 2.000000 * LONGITUDE: -5.250000 * DATE/TIME: 1963-10-21T00:00:00 * ELEVATION: -4956.0 m * RECOVERY: 14.78 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V19-309 * LATITUDE: 31.167000 * LONGITUDE: -45.130000 * DATE/TIME: 1963-12-01T00:00:00 * ELEVATION: -4544.0 m * RECOVERY: 7.24 m * CAMPAIGN: V19 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-103 * LATITUDE: 33.983000 * LONGITUDE: -177.800000 * DATE/TIME: 1964-05-29T00:00:00 * ELEVATION: -3442.0 m * RECOVERY: 3.86 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-121 * LATITUDE: 46.967000 * LONGITUDE: 164.270000 * DATE/TIME: 1964-06-11T00:00:00 * ELEVATION: -5859.0 m * RECOVERY: 16.04 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-122 * LATITUDE: 46.567000 * LONGITUDE: 161.680000 * DATE/TIME: 1964-06-12T00:00:00 * ELEVATION: -5563.0 m * RECOVERY: 15.75 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-123 * LATITUDE: 46.250000 * LONGITUDE: 157.920000 * DATE/TIME: 1964-06-13T00:00:00 * ELEVATION: -4903.0 m * RECOVERY: 13.6 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-124 * LATITUDE: 45.833000 * LONGITUDE: 154.500000 * DATE/TIME: 1964-06-14T00:00:00 * ELEVATION: -5534.0 m * RECOVERY: 8.54 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-126 * LATITUDE: 42.150000 * LONGITUDE: 155.870000 * DATE/TIME: 1964-06-16T00:00:00 * ELEVATION: -5515.0 m * RECOVERY: 10.5 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-129 * LATITUDE: 37.683000 * LONGITUDE: 156.580000 * DATE/TIME: 1964-06-18T00:00:00 * ELEVATION: -5766.0 m * RECOVERY: 12.77 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-170 * LATITUDE: -21.800000 * LONGITUDE: 69.233000 * DATE/TIME: 1964-09-12T00:00:00 * ELEVATION: -2479.0 m * RECOVERY: 3.86 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-175 * LATITUDE: -22.300000 * LONGITUDE: 68.000000 * DATE/TIME: 1964-09-13T00:00:00 * ELEVATION: -3526.0 m * RECOVERY: 4.03 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-212 * LATITUDE: -28.220000 * LONGITUDE: -10.030000 * DATE/TIME: 1964-10-25T00:00:00 * ELEVATION: -3523.0 m * RECOVERY: 3.27 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-227 * LATITUDE: -4.233000 * LONGITUDE: -34.630000 * DATE/TIME: 1964-11-12T00:00:00 * ELEVATION: -3812.0 m * RECOVERY: 4.4 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-228 * LATITUDE: -2.483000 * LONGITUDE: -36.420000 * DATE/TIME: 1964-11-13T00:00:00 * ELEVATION: -3676.0 m * RECOVERY: 4.15 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-241 * LATITUDE: 22.133000 * LONGITUDE: -41.500000 * DATE/TIME: 1964-11-24T00:00:00 * ELEVATION: -4372.0 m * RECOVERY: 12.15 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V20-242 * LATITUDE: 23.367000 * LONGITUDE: -43.650000 * DATE/TIME: 1964-11-25T00:00:00 * ELEVATION: -4565.0 m * RECOVERY: 7.42 m * CAMPAIGN: V20 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-29 * LATITUDE: 0.950000 * LONGITUDE: -89.350000 * DATE/TIME: 1965-03-18T00:00:00 * ELEVATION: -712.0 m * RECOVERY: 4.3 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-30 * LATITUDE: -1.217000 * LONGITUDE: -89.680000 * DATE/TIME: 1965-03-18T00:00:00 * ELEVATION: -617.0 m * RECOVERY: 12.02 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-33 * LATITUDE: -3.800000 * LONGITUDE: -92.080000 * DATE/TIME: 1965-03-19T00:00:00 * ELEVATION: -3726.0 m * RECOVERY: 16.75 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-59 * LATITUDE: 20.917000 * LONGITUDE: -158.100000 * DATE/TIME: 1965-05-07T00:00:00 * ELEVATION: -2992.0 m * RECOVERY: 3.8 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-146 * LATITUDE: 37.683000 * LONGITUDE: 163.030000 * DATE/TIME: 1965-08-23T00:00:00 * ELEVATION: -3968.0 m * RECOVERY: 11.74 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-151 * LATITUDE: 52.267000 * LONGITUDE: 163.630000 * DATE/TIME: 1965-08-28T00:00:00 * ELEVATION: -5055.0 m * RECOVERY: 5.5 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-171 * LATITUDE: 49.883000 * LONGITUDE: -165.000000 * DATE/TIME: 1965-09-17T00:00:00 * ELEVATION: -5013.0 m * RECOVERY: 8.5 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-212 * LATITUDE: 2.833000 * LONGITUDE: -85.130000 * DATE/TIME: 1965-11-05T00:00:00 * ELEVATION: -3338.0 m * RECOVERY: 11.32 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V21-214 * LATITUDE: 3.833000 * LONGITUDE: -80.630000 * DATE/TIME: 1965-11-06T00:00:00 * ELEVATION: -2246.0 m * RECOVERY: 11.88 m * CAMPAIGN: V21 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-26 * LATITUDE: 8.717000 * LONGITUDE: -41.250000 * DATE/TIME: 1966-02-08T00:00:00 * ELEVATION: -3720.0 m * RECOVERY: 3.56 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-38 * LATITUDE: -9.550000 * LONGITUDE: -34.250000 * DATE/TIME: 1966-02-18T00:00:00 * ELEVATION: -3797.0 m * RECOVERY: 11.56 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-83 * LATITUDE: -37.820000 * LONGITUDE: -52.900000 * DATE/TIME: 1966-03-17T00:00:00 * ELEVATION: -4074.0 m * RECOVERY: 9.31 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-108 * LATITUDE: -43.180000 * LONGITUDE: -3.250000 * DATE/TIME: 1966-04-05T00:00:00 * ELEVATION: -4171.0 m * RECOVERY: 9.73 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-168 * LATITUDE: -17.470000 * LONGITUDE: -5.183000 * DATE/TIME: 1966-05-10T00:00:00 * ELEVATION: -4625.0 m * RECOVERY: 8.68 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-171 * LATITUDE: -13.100000 * LONGITUDE: -9.333000 * DATE/TIME: 1966-05-12T00:00:00 * ELEVATION: -4155.0 m * RECOVERY: 16.77 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-172 * LATITUDE: -12.670000 * LONGITUDE: -9.817000 * DATE/TIME: 1966-05-12T00:00:00 * ELEVATION: -4127.0 m * RECOVERY: 10.19 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-174 * LATITUDE: -10.070000 * LONGITUDE: -12.820000 * DATE/TIME: 1966-05-13T00:00:00 * ELEVATION: -2630.0 m * RECOVERY: 15.66 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-177 * LATITUDE: -7.750000 * LONGITUDE: -14.600000 * DATE/TIME: 1966-05-14T00:00:00 * ELEVATION: -3290.0 m * RECOVERY: 9.95 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-182 * LATITUDE: -0.533000 * LONGITUDE: -17.270000 * DATE/TIME: 1966-05-17T00:00:00 * ELEVATION: -3776.0 m * RECOVERY: 10.3 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-186 * LATITUDE: 3.383000 * LONGITUDE: -20.120000 * DATE/TIME: 1966-05-18T00:00:00 * ELEVATION: -4471.0 m * RECOVERY: 9.4 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-188 * LATITUDE: 4.667000 * LONGITUDE: -20.920000 * DATE/TIME: 1966-05-19T00:00:00 * ELEVATION: -2600.0 m * RECOVERY: 10.45 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-196 * LATITUDE: 13.833000 * LONGITUDE: -18.970000 * DATE/TIME: 1966-05-22T00:00:00 * ELEVATION: -3728.0 m * RECOVERY: 11.56 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-197 * LATITUDE: 14.167000 * LONGITUDE: -18.580000 * DATE/TIME: 1966-05-22T00:00:00 * ELEVATION: -3167.0 m * RECOVERY: 11.85 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-219 * LATITUDE: 27.917000 * LONGITUDE: -43.630000 * DATE/TIME: 1966-06-03T00:00:00 * ELEVATION: -2582.0 m * RECOVERY: 2.1 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-222 * LATITUDE: 28.933000 * LONGITUDE: -43.650000 * DATE/TIME: 1966-06-04T00:00:00 * ELEVATION: -3197.0 m * RECOVERY: 5.77 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V22-234 * LATITUDE: 36.633000 * LONGITUDE: -60.550000 * DATE/TIME: 1966-06-10T00:00:00 * ELEVATION: -5123.0 m * RECOVERY: 12.82 m * CAMPAIGN: V22 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-23 * LATITUDE: 56.083000 * LONGITUDE: -44.550000 * DATE/TIME: 1966-08-18T00:00:00 * ELEVATION: -3292.0 m * RECOVERY: 9.72 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-42 * LATITUDE: 62.183000 * LONGITUDE: -27.930000 * DATE/TIME: 1966-09-03T00:00:00 * ELEVATION: -1514.0 m * RECOVERY: 8.9 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-58 * LATITUDE: 65.767000 * LONGITUDE: -7.117000 * DATE/TIME: 1966-09-20T00:00:00 * ELEVATION: -1796.0 m * RECOVERY: 7.84 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-59 * LATITUDE: 68.033330 * LONGITUDE: 0.016670 * DATE/TIME: 1966-09-21T00:00:00 * ELEVATION: -3083.0 m * RECOVERY: 5.83 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-60 * LATITUDE: 70.050000 * LONGITUDE: 8.317000 * DATE/TIME: 1966-09-22T00:00:00 * ELEVATION: -2974.0 m * RECOVERY: 6.5 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-73 * LATITUDE: 68.550000 * LONGITUDE: 2.717000 * DATE/TIME: 1966-10-02T00:00:00 * ELEVATION: -2970.0 m * RECOVERY: 5.33 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-74 * LATITUDE: 68.183000 * LONGITUDE: -9.600000 * DATE/TIME: 1966-10-04T00:00:00 * ELEVATION: -1926.0 m * RECOVERY: 8.03 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-81 * LATITUDE: 54.250000 * LONGITUDE: -16.830000 * DATE/TIME: 1966-10-18T00:00:00 * ELEVATION: -2393.0 m * RECOVERY: 9.78 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-82 * LATITUDE: 52.583000 * LONGITUDE: -21.930000 * DATE/TIME: 1966-10-19T00:00:00 * ELEVATION: -3974.0 m * RECOVERY: 10.22 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-83 * LATITUDE: 49.867000 * LONGITUDE: -24.250000 * DATE/TIME: 1966-10-20T00:00:00 * ELEVATION: -3871.0 m * RECOVERY: 11.5 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-84 * LATITUDE: 46.000000 * LONGITUDE: -16.920000 * DATE/TIME: 1966-10-22T00:00:00 * ELEVATION: -4513.0 m * RECOVERY: 10.75 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-91 * LATITUDE: 29.583000 * LONGITUDE: -28.570000 * DATE/TIME: 1966-10-30T00:00:00 * ELEVATION: -2758.0 m * RECOVERY: 8.41 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-98 * LATITUDE: 23.117000 * LONGITUDE: -19.300000 * DATE/TIME: 1966-11-08T00:00:00 * ELEVATION: -3506.0 m * RECOVERY: 10.77 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-100 * LATITUDE: 21.300000 * LONGITUDE: -22.680000 * DATE/TIME: 1966-11-09T00:00:00 * ELEVATION: -4579.0 m * RECOVERY: 9.26 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V23-145 * LATITUDE: 37.083000 * LONGITUDE: -69.600000 * DATE/TIME: 1966-12-13T00:00:00 * ELEVATION: -4349.0 m * RECOVERY: 8.7 m * CAMPAIGN: V23 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-1 * LATITUDE: 36.500000 * LONGITUDE: -73.500000 * ELEVATION: -3012.0 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-55 * LATITUDE: 2.050000 * LONGITUDE: -134.600000 * DATE/TIME: 1967-03-10T00:00:00 * ELEVATION: -4189.0 m * RECOVERY: 8.38 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-58 * LATITUDE: 2.267000 * LONGITUDE: -141.667000 * DATE/TIME: 1967-03-12T00:00:00 * ELEVATION: -1140.0 m * LOCATION: Pacific Ocean * METHOD/DEVICE: Gravity corer (GC)
+	V24-59 * LATITUDE: 2.567000 * LONGITUDE: -145.533000 * DATE/TIME: 1967-03-13T00:00:00 * ELEVATION: -1250.0 m * LOCATION: Pacific Ocean * METHOD/DEVICE: Gravity corer (GC)
+	V24-62 * LATITUDE: 3.067000 * LONGITUDE: -153.583000 * DATE/TIME: 1967-03-15T00:00:00 * ELEVATION: -1334.0 m * LOCATION: Pacific Ocean * METHOD/DEVICE: Gravity corer (GC)
+	V24-109 * LATITUDE: 0.433000 * LONGITUDE: 158.800000 * DATE/TIME: 1967-05-09T00:00:00 * ELEVATION: -2367.0 m * RECOVERY: 14.92 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-166 * LATITUDE: -16.520000 * LONGITUDE: 150.780000 * DATE/TIME: 1967-07-24T00:00:00 * ELEVATION: -781.0 m * RECOVERY: 11.32 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-203 * LATITUDE: -36.980000 * LONGITUDE: 59.983000 * DATE/TIME: 1967-09-26T00:00:00 * ELEVATION: -4997.0 m * RECOVERY: 11.76 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-221 * LATITUDE: -32.030000 * LONGITUDE: -2.817000 * DATE/TIME: 1967-10-23T00:00:00 * ELEVATION: -4204.0 m * RECOVERY: 10.59 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-229 * LATITUDE: -34.450000 * LONGITUDE: -10.600000 * DATE/TIME: 1967-10-27T00:00:00 * ELEVATION: -4202.0 m * RECOVERY: 3.83 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-235 * LATITUDE: -33.250000 * LONGITUDE: -19.550000 * DATE/TIME: 1967-10-30T00:00:00 * ELEVATION: -3722.0 m * RECOVERY: 3.4 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-237 * LATITUDE: -32.200000 * LONGITUDE: -26.733000 * DATE/TIME: 1967-11-01T00:00:00 * ELEVATION: -4193.0 m * RECOVERY: 7.19 m * LOCATION: Atlantic Ocean * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V24-240 * LATITUDE: -31.730000 * LONGITUDE: -28.200000 * DATE/TIME: 1967-11-02T00:00:00 * ELEVATION: -4327.0 m * RECOVERY: 9.49 m * CAMPAIGN: V24 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-21 * LATITUDE: 26.400000 * LONGITUDE: -45.450000 * DATE/TIME: 1968-01-21T00:00:00 * ELEVATION: -3693.0 m * RECOVERY: 3.21 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-42 * LATITUDE: 12.550000 * LONGITUDE: -50.650000 * DATE/TIME: 1968-02-13T00:00:00 * ELEVATION: -4707.0 m * RECOVERY: 10.35 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-44 * LATITUDE: 11.500000 * LONGITUDE: -45.150000 * DATE/TIME: 1968-02-14T00:00:00 * ELEVATION: -4049.0 m * RECOVERY: 10.03 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-56 * LATITUDE: -3.550000 * LONGITUDE: -35.230000 * DATE/TIME: 1968-02-24T00:00:00 * ELEVATION: -3512.0 m * RECOVERY: 7.35 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-59 * LATITUDE: 1.367000 * LONGITUDE: -33.480000 * DATE/TIME: 1968-02-26T00:00:00 * ELEVATION: -3824.0 m * RECOVERY: 8.41 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-60 * LATITUDE: 3.283000 * LONGITUDE: -34.830000 * DATE/TIME: 1968-02-27T00:00:00 * ELEVATION: -3749.0 m * RECOVERY: 8.77 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V25-75 * LATITUDE: 8.583000 * LONGITUDE: -53.170000 * DATE/TIME: 1968-03-07T00:00:00 * ELEVATION: -2743.0 m * RECOVERY: 6.84 m * CAMPAIGN: V25 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-37 * LATITUDE: 16.633000 * LONGITUDE: -31.100000 * DATE/TIME: 1968-10-08T00:00:00 * ELEVATION: -4898.0 m * RECOVERY: 13.64 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-41 * LATITUDE: 19.333000 * LONGITUDE: -26.120000 * DATE/TIME: 1968-10-15T00:00:00 * ELEVATION: -4341.0 m * RECOVERY: 20.1 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-46 * LATITUDE: 9.567000 * LONGITUDE: -18.180000 * DATE/TIME: 1968-10-27T00:00:00 * ELEVATION: -2898.0 m * RECOVERY: 7.17 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-63 * LATITUDE: -23.970000 * LONGITUDE: -37.950000 * DATE/TIME: 1968-12-01T00:00:00 * ELEVATION: -3619.0 m * RECOVERY: 9.2 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-82 * LATITUDE: -27.770000 * LONGITUDE: -37.250000 * DATE/TIME: 1969-01-04T00:00:00 * ELEVATION: -3878.0 m * RECOVERY: 8.5 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-104 * LATITUDE: -0.083000 * LONGITUDE: -41.780000 * DATE/TIME: 1969-02-13T00:00:00 * ELEVATION: -3864.0 m * RECOVERY: 8.06 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-175 * LATITUDE: 33.933000 * LONGITUDE: -74.430000 * DATE/TIME: 1969-05-15T00:00:00 * ELEVATION: -3995.0 m * RECOVERY: 7.2 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-176 * LATITUDE: 36.050000 * LONGITUDE: -72.380000 * DATE/TIME: 1969-05-16T00:00:00 * ELEVATION: -3942.0 m * RECOVERY: 5.72 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V26-177 * LATITUDE: 37.550000 * LONGITUDE: -72.570000 * DATE/TIME: 1969-05-17T00:00:00 * ELEVATION: -2979.0 m * RECOVERY: 10.16 m * CAMPAIGN: V26 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-17 * LATITUDE: 50.100000 * LONGITUDE: -37.300000 * DATE/TIME: 1969-06-30T00:00:00 * ELEVATION: -2165.0 m * RECOVERY: 11.37 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-19 * LATITUDE: 52.100000 * LONGITUDE: -38.800000 * DATE/TIME: 1969-07-01T00:00:00 * ELEVATION: -3466.0 m * RECOVERY: 9.63 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-20 * LATITUDE: 54.000000 * LONGITUDE: -46.200000 * DATE/TIME: 1969-07-03T00:00:00 * ELEVATION: -3510.0 m * RECOVERY: 9.04 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-46 * LATITUDE: 67.583000 * LONGITUDE: -11.520000 * DATE/TIME: 1969-07-26T00:00:00 * ELEVATION: -1728.0 m * RECOVERY: 10.4 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-47 * LATITUDE: 68.467000 * LONGITUDE: -13.550000 * DATE/TIME: 1969-07-27T00:00:00 * ELEVATION: -1717.0 m * RECOVERY: 7.54 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-60 * LATITUDE: 72.183000 * LONGITUDE: 8.583000 * DATE/TIME: 1969-08-05T00:00:00 * ELEVATION: -2525.0 m * RECOVERY: 7.41 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-84 * LATITUDE: 68.633000 * LONGITUDE: -1.600000 * DATE/TIME: 1969-09-04T00:00:00 * ELEVATION: -3404.0 m * RECOVERY: 7.09 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-85 * LATITUDE: 67.367000 * LONGITUDE: 4.033000 * DATE/TIME: 1969-09-05T00:00:00 * ELEVATION: -1227.0 m * RECOVERY: 7.98 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-86 * LATITUDE: 66.600000 * LONGITUDE: 1.117000 * DATE/TIME: 1969-09-05T00:00:00 * ELEVATION: -2900.0 m * RECOVERY: 6.08 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-110 * LATITUDE: 56.900000 * LONGITUDE: -18.500000 * DATE/TIME: 1969-09-29T00:00:00 * ELEVATION: -1264.0 m * RECOVERY: 10.43 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-116 * LATITUDE: 52.833000 * LONGITUDE: -30.330000 * DATE/TIME: 1969-10-03T00:00:00 * ELEVATION: -3202.0 m * RECOVERY: 10.14 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-171 * LATITUDE: 21.733000 * LONGITUDE: -32.570000 * DATE/TIME: 1969-12-13T00:00:00 * ELEVATION: -4693.0 m * RECOVERY: 10.32 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-175 * LATITUDE: 8.800000 * LONGITUDE: -22.120000 * DATE/TIME: 1969-12-19T00:00:00 * ELEVATION: -4548.0 m * RECOVERY: 5.11 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-178 * LATITUDE: 5.100000 * LONGITUDE: -26.650000 * DATE/TIME: 1969-12-22T00:00:00 * ELEVATION: -4327.0 m * RECOVERY: 11.45 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-221 * LATITUDE: -23.630000 * LONGITUDE: -1.967000 * DATE/TIME: 1970-02-23T00:00:00 * ELEVATION: -5834.0 m * RECOVERY: 6.27 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-228 * LATITUDE: -10.070000 * LONGITUDE: 11.450000 * DATE/TIME: 1970-03-02T00:00:00 * ELEVATION: -2392.0 m * RECOVERY: 9.41 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-232 * LATITUDE: -0.233000 * LONGITUDE: 7.550000 * DATE/TIME: 1970-03-07T00:00:00 * ELEVATION: -2615.0 m * RECOVERY: 8.62 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-238 * LATITUDE: -6.467000 * LONGITUDE: -3.717000 * DATE/TIME: 1970-03-21T00:00:00 * ELEVATION: -4813.0 m * RECOVERY: 16.74 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-239 * LATITUDE: -7.833000 * LONGITUDE: -1.517000 * DATE/TIME: 1970-03-23T00:00:00 * ELEVATION: -4464.0 m * RECOVERY: 12.24 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-240 * LATITUDE: -2.050000 * LONGITUDE: -5.000000 * DATE/TIME: 1970-03-24T00:00:00 * ELEVATION: -5115.0 m * RECOVERY: 12.09 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-248 * LATITUDE: 3.050000 * LONGITUDE: -11.820000 * DATE/TIME: 1970-04-01T00:00:00 * ELEVATION: -4543.0 m * RECOVERY: 16.15 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-263 * LATITUDE: 35.017000 * LONGITUDE: -40.920000 * DATE/TIME: 1970-04-28T00:00:00 * ELEVATION: -3704.0 m * RECOVERY: 5.18 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-264 * LATITUDE: 36.517000 * LONGITUDE: -43.720000 * DATE/TIME: 1970-04-29T00:00:00 * ELEVATION: -4801.0 m * RECOVERY: 11.57 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-265 * LATITUDE: 36.100000 * LONGITUDE: -43.680000 * DATE/TIME: 1970-05-01T00:00:00 * ELEVATION: -4945.0 m * RECOVERY: 15.89 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-267 * LATITUDE: 35.633000 * LONGITUDE: -44.280000 * DATE/TIME: 1970-05-03T00:00:00 * ELEVATION: -4722.0 m * RECOVERY: 17.15 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V27-269 * LATITUDE: 37.033000 * LONGITUDE: -56.670000 * DATE/TIME: 1970-05-06T00:00:00 * ELEVATION: -5066.0 m * RECOVERY: 8.59 m * CAMPAIGN: V27 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-14 * LATITUDE: 64.783000 * LONGITUDE: -29.570000 * DATE/TIME: 1970-07-19T00:00:00 * ELEVATION: -1855.0 m * RECOVERY: 6.11 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-35 * LATITUDE: 67.117000 * LONGITUDE: -9.567000 * DATE/TIME: 1970-08-10T00:00:00 * ELEVATION: -1376.0 m * RECOVERY: 6.58 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-38 * LATITUDE: 69.383000 * LONGITUDE: -4.400000 * DATE/TIME: 1970-08-15T00:00:00 * ELEVATION: -3411.0 m * RECOVERY: 7.95 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-56 * LATITUDE: 68.033000 * LONGITUDE: -6.117000 * DATE/TIME: 1970-09-13T00:00:00 * ELEVATION: -2941.0 m * RECOVERY: 8.37 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-59 * LATITUDE: 64.867000 * LONGITUDE: -7.867000 * DATE/TIME: 1970-09-16T00:00:00 * ELEVATION: -2622.0 m * RECOVERY: 7.06 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-89 * LATITUDE: 44.533000 * LONGITUDE: -32.580000 * DATE/TIME: 1970-10-24T00:00:00 * ELEVATION: -3643.0 m * RECOVERY: 11.05 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-108 * LATITUDE: 26.700000 * LONGITUDE: -72.280000 * DATE/TIME: 1970-12-03T00:00:00 * ELEVATION: -5216.0 m * RECOVERY: 10.44 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-129 * LATITUDE: 11.117000 * LONGITUDE: -80.400000 * DATE/TIME: 1971-01-07T00:00:00 * ELEVATION: -3400.0 m * RECOVERY: 6.41 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-177 * LATITUDE: 4.817000 * LONGITUDE: -136.500000 * DATE/TIME: 1971-02-24T00:00:00 * ELEVATION: -4709.0 m * RECOVERY: 15.38 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-179 * LATITUDE: 4.617000 * LONGITUDE: -139.600000 * DATE/TIME: 1971-02-25T00:00:00 * ELEVATION: -4502.0 m * RECOVERY: 20.81 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-185 * LATITUDE: 2.917000 * LONGITUDE: -146.700000 * DATE/TIME: 1971-02-28T00:00:00 * ELEVATION: -4656.0 m * RECOVERY: 21.44 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-203 * LATITUDE: 0.950000 * LONGITUDE: -179.400000 * DATE/TIME: 1971-03-26T00:00:00 * ELEVATION: -3243.0 m * RECOVERY: 4.18 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-229 * LATITUDE: -8.400000 * LONGITUDE: 167.770000 * DATE/TIME: 1971-04-30T00:00:00 * ELEVATION: -3669.0 m * RECOVERY: 9.38 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-230 * LATITUDE: -5.500000 * LONGITUDE: 166.750000 * DATE/TIME: 1971-05-01T00:00:00 * ELEVATION: -2992.0 m * RECOVERY: 12.27 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-235 * LATITUDE: -5.450000 * LONGITUDE: 160.480000 * DATE/TIME: 1971-05-05T00:00:00 * ELEVATION: -1746.0 m * RECOVERY: 9.09 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-238 * LATITUDE: 1.017000 * LONGITUDE: 160.480000 * DATE/TIME: 1971-05-08T00:00:00 * ELEVATION: -3120.0 m * RECOVERY: 16.09 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-249 * LATITUDE: 14.583000 * LONGITUDE: 147.870000 * DATE/TIME: 1971-05-31T00:00:00 * ELEVATION: -2569.0 m * RECOVERY: 7.47 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-255 * LATITUDE: 20.100000 * LONGITUDE: 142.450000 * DATE/TIME: 1971-06-10T00:00:00 * ELEVATION: -3261.0 m * RECOVERY: 7.47 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-294 * LATITUDE: 28.433000 * LONGITUDE: 139.970000 * DATE/TIME: 1971-08-05T00:00:00 * ELEVATION: -2308.0 m * RECOVERY: 5.24 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V28-304 * LATITUDE: 28.533000 * LONGITUDE: 134.130000 * DATE/TIME: 1971-08-22T00:00:00 * ELEVATION: -2942.0 m * RECOVERY: 8.24 m * CAMPAIGN: V28 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-15 * LATITUDE: 11.950000 * LONGITUDE: 88.733000 * DATE/TIME: 1971-12-06T00:00:00 * ELEVATION: -3173.0 m * RECOVERY: 3.59 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-29 * LATITUDE: 5.117000 * LONGITUDE: 77.583000 * DATE/TIME: 1971-12-22T00:00:00 * ELEVATION: -2673.0 m * RECOVERY: 9.4 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-30 * LATITUDE: 3.083000 * LONGITUDE: 76.250000 * DATE/TIME: 1971-12-23T00:00:00 * ELEVATION: -3651.0 m * RECOVERY: 13.2 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-48 * LATITUDE: -6.267000 * LONGITUDE: 63.433000 * DATE/TIME: 1972-01-12T00:00:00 * ELEVATION: -3882.0 m * RECOVERY: 11.17 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-84 * LATITUDE: -43.850000 * LONGITUDE: 27.600000 * DATE/TIME: 1972-03-02T00:00:00 * ELEVATION: -5451.0 m * RECOVERY: 4.9 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-86 * LATITUDE: -49.570000 * LONGITUDE: 30.017000 * DATE/TIME: 1972-03-04T00:00:00 * ELEVATION: -5614.0 m * RECOVERY: 4.9 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-87 * LATITUDE: -49.100000 * LONGITUDE: 27.383000 * DATE/TIME: 1972-03-06T00:00:00 * ELEVATION: -5314.0 m * RECOVERY: 4.04 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-89 * LATITUDE: -45.730000 * LONGITUDE: 25.650000 * DATE/TIME: 1972-03-07T00:00:00 * ELEVATION: -5945.0 m * RECOVERY: 4.3 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-90 * LATITUDE: -43.700000 * LONGITUDE: 25.733000 * DATE/TIME: 1972-03-08T00:00:00 * ELEVATION: -5148.0 m * RECOVERY: 10.01 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-105 * LATITUDE: -48.080000 * LONGITUDE: 17.683000 * DATE/TIME: 1972-04-11T00:00:00 * ELEVATION: -4350.0 m * RECOVERY: 18.14 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-144 * LATITUDE: -0.200000 * LONGITUDE: 6.050000 * DATE/TIME: 1972-05-30T00:00:00 * ELEVATION: -2685.0 m * RECOVERY: 9 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-153 * LATITUDE: 0.967000 * LONGITUDE: 0.167000 * DATE/TIME: 1972-06-09T00:00:00 * ELEVATION: -4872.0 m * RECOVERY: 9.62 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-173 * LATITUDE: 33.700000 * LONGITUDE: -29.380000 * DATE/TIME: 1972-07-19T00:00:00 * ELEVATION: -3278.0 m * RECOVERY: 0.57 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-174 * LATITUDE: 36.300000 * LONGITUDE: -29.370000 * DATE/TIME: 1972-07-20T00:00:00 * ELEVATION: -3420.0 m * RECOVERY: 7.27 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-177 * LATITUDE: 41.533000 * LONGITUDE: -25.720000 * DATE/TIME: 1972-07-22T00:00:00 * ELEVATION: -3391.0 m * RECOVERY: 5.14 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-178 * LATITUDE: 42.850000 * LONGITUDE: -25.150000 * DATE/TIME: 1972-07-22T00:00:00 * ELEVATION: -3448.0 m * RECOVERY: 4.75 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-179 * LATITUDE: 44.017000 * LONGITUDE: -24.530000 * DATE/TIME: 1972-07-23T00:00:00 * ELEVATION: -3331.0 m * RECOVERY: 6.99 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-180 * LATITUDE: 45.300000 * LONGITUDE: -23.870000 * DATE/TIME: 1972-07-23T00:00:00 * ELEVATION: -3179.0 m * RECOVERY: 6.93 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-183 * LATITUDE: 49.133000 * LONGITUDE: -25.500000 * DATE/TIME: 1972-07-24T00:00:00 * ELEVATION: -3643.0 m * RECOVERY: 0.62 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-192 * LATITUDE: 54.267000 * LONGITUDE: -16.780000 * DATE/TIME: 1972-07-30T00:00:00 * ELEVATION: -2365.0 m * RECOVERY: 0.47 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-206 * LATITUDE: 64.900000 * LONGITUDE: -29.280000 * DATE/TIME: 1972-08-12T00:00:00 * ELEVATION: -1624.0 m * RECOVERY: 11.98 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-210 * LATITUDE: 66.733000 * LONGITUDE: -6.733000 * DATE/TIME: 1972-08-24T00:00:00 * ELEVATION: -2460.0 m * RECOVERY: 7.84 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V29-219 * LATITUDE: 68.383330 * LONGITUDE: -5.450000 * DATE/TIME: 1972-09-04T00:00:00 * ELEVATION: -3384.0 m * RECOVERY: 0.73 m * CAMPAIGN: V29 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-36 * LATITUDE: 5.350000 * LONGITUDE: -27.320000 * DATE/TIME: 1973-02-09T00:00:00 * ELEVATION: -4245.0 m * RECOVERY: 15.86 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-40 * LATITUDE: -0.200000 * LONGITUDE: -23.150000 * DATE/TIME: 1973-02-15T00:00:00 * ELEVATION: -3706.0 m * RECOVERY: 7.55 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-41 * LATITUDE: 0.217000 * LONGITUDE: -23.070000 * DATE/TIME: 1973-02-15T00:00:00 * ELEVATION: -3874.0 m * RECOVERY: 1.76 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-49 * LATITUDE: 18.433000 * LONGITUDE: -21.080000 * DATE/TIME: 1973-03-05T00:00:00 * ELEVATION: -3093.0 m * RECOVERY: 9.35 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-51 * LATITUDE: 19.867000 * LONGITUDE: -19.920000 * DATE/TIME: 1973-03-06T00:00:00 * ELEVATION: -3409.0 m * RECOVERY: 0.85 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-96 * LATITUDE: 39.950000 * LONGITUDE: -33.130000 * DATE/TIME: 1973-05-28T00:00:00 * ELEVATION: -3188.0 m * RECOVERY: 6.86 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-97 * LATITUDE: 41.000000 * LONGITUDE: -32.930000 * DATE/TIME: 1973-05-28T00:00:00 * ELEVATION: -3371.0 m * RECOVERY: 9.19 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-99 * LATITUDE: 43.150000 * LONGITUDE: -32.450000 * DATE/TIME: 1973-05-29T00:00:00 * ELEVATION: -3594.0 m * RECOVERY: 10.56 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-100 * LATITUDE: 44.117000 * LONGITUDE: -32.500000 * DATE/TIME: 1973-05-29T00:00:00 * ELEVATION: -3519.0 m * RECOVERY: 9.51 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V30-101 * LATITUDE: 44.117000 * LONGITUDE: -32.500000 * DATE/TIME: 1973-05-29T00:00:00 * ELEVATION: -3504.0 m * RECOVERY: 1.51 m * CAMPAIGN: V30 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V31-166 * LATITUDE: 28.917000 * LONGITUDE: -63.470000 * DATE/TIME: 1974-07-31T00:00:00 * ELEVATION: -2777.0 m * RECOVERY: 11.46 m * CAMPAIGN: V31 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V31-178 * LATITUDE: 35.200000 * LONGITUDE: -70.030000 * DATE/TIME: 1974-08-21T00:00:00 * ELEVATION: -4874.0 m * RECOVERY: 5.71 m * CAMPAIGN: V31 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V32-102 * LATITUDE: 2.545000 * LONGITUDE: -136.200000 * DATE/TIME: 1975-06-14T00:00:00 * ELEVATION: -4276.0 m * RECOVERY: 10.46 m * CAMPAIGN: V32 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V32-109 * LATITUDE: 3.433000 * LONGITUDE: -148.100000 * DATE/TIME: 1975-06-20T00:00:00 * ELEVATION: -4816.0 m * RECOVERY: 2.29 m * CAMPAIGN: V32 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V32-126 * LATITUDE: 35.318000 * LONGITUDE: 177.920000 * DATE/TIME: 1975-07-27T00:00:00 * ELEVATION: -3870.0 m * RECOVERY: 9.65 m * CAMPAIGN: V32 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-34 * LATITUDE: 18.150000 * LONGITUDE: 117.380000 * DATE/TIME: 1977-06-08T00:00:00 * ELEVATION: -3907.0 m * RECOVERY: 10.84 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-48 * LATITUDE: -6.250000 * LONGITUDE: 90.550000 * DATE/TIME: 1977-07-21T00:00:00 * ELEVATION: -3678.0 m * RECOVERY: 4.15 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-51 * LATITUDE: -6.192000 * LONGITUDE: 89.967000 * DATE/TIME: 1977-07-22T00:00:00 * ELEVATION: -4390.0 m * RECOVERY: 4.93 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-53 * LATITUDE: -6.117000 * LONGITUDE: 89.583000 * DATE/TIME: 1977-07-22T00:00:00 * ELEVATION: -3808.0 m * RECOVERY: 5.56 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-54 * LATITUDE: -6.100000 * LONGITUDE: 88.350000 * DATE/TIME: 1977-07-22T00:00:00 * ELEVATION: -3250.0 m * RECOVERY: 5.39 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-55 * LATITUDE: -6.040000 * LONGITUDE: 88.957000 * DATE/TIME: 1977-07-22T00:00:00 * ELEVATION: -2996.0 m * RECOVERY: 5.19 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-87 * LATITUDE: 13.273000 * LONGITUDE: 57.348000 * DATE/TIME: 1977-09-09T00:00:00 * ELEVATION: -2144.0 m * RECOVERY: 5.25 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-89 * LATITUDE: 17.803000 * LONGITUDE: 61.880000 * DATE/TIME: 1977-09-10T00:00:00 * ELEVATION: -3760.0 m * RECOVERY: 10.13 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-91 * LATITUDE: 20.937000 * LONGITUDE: 64.033000 * DATE/TIME: 1977-09-11T00:00:00 * ELEVATION: -3393.0 m * RECOVERY: 8.3 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-92 * LATITUDE: 21.148000 * LONGITUDE: 65.118000 * DATE/TIME: 1977-09-12T00:00:00 * ELEVATION: -3166.0 m * RECOVERY: 7.75 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-101 * LATITUDE: 17.488000 * LONGITUDE: 67.423000 * DATE/TIME: 1977-09-21T00:00:00 * ELEVATION: -3038.0 m * RECOVERY: 9.49 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-109 * LATITUDE: 19.733000 * LONGITUDE: 66.083000 * DATE/TIME: 1977-10-05T00:00:00 * ELEVATION: -2742.0 m * RECOVERY: 9.93 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	V34-111 * LATITUDE: 17.617000 * LONGITUDE: 63.883000 * DATE/TIME: 1977-10-06T00:00:00 * ELEVATION: -3623.0 m * RECOVERY: 4.06 m * CAMPAIGN: V34 * BASIS: Vema (URI: https://en.wikipedia.org/wiki/SV_Mandalay) * METHOD/DEVICE: Piston corer (PC)
+	VNTR01-49GC * LATITUDE: 6.320000 * LONGITUDE: -92.460000 * ELEVATION: -3580.0 m * CAMPAIGN: VNTR01 * BASIS: Thomas Washington * METHOD/DEVICE: Gravity corer (GC)
+	W12 * LATITUDE: 39.270000 * LONGITUDE: -127.390000 * ELEVATION: -4226.0 m
+	W26 * LATITUDE: 18.848820 * LONGITUDE: 80.349070 * ELEVATION: 0.0 m * LOCATION: India * METHOD/DEVICE: Sampling river (RIVER)
+	W48K * LATITUDE: 39.260000 * LONGITUDE: -128.120000 * ELEVATION: -4171.0 m
+	W53K * LATITUDE: 39.210000 * LONGITUDE: -127.050000 * ELEVATION: -4313.0 m
+	W8402A-14 * LATITUDE: 0.953000 * LONGITUDE: -138.955000 * DATE/TIME: 1984-02-23T00:00:00 * ELEVATION: -4287.0 m * RECOVERY: 3.3 m * CAMPAIGN: W8402A * BASIS: Wecoma * METHOD/DEVICE: Gravity corer (GC)
+	W8709A-1 * LATITUDE: 41.542000 * LONGITUDE: -131.262000 * DATE/TIME: 1987-09-26T00:00:00 * ELEVATION: -3680.0 m * CAMPAIGN: W8709A * BASIS: Wecoma * METHOD/DEVICE: Piston corer (PC)
+	W8709A-8 * LATITUDE: 42.262000 * LONGITUDE: -127.678000 * DATE/TIME: 1987-09-30T00:00:00 * ELEVATION: -3111.0 m * CAMPAIGN: W8709A * BASIS: Wecoma * METHOD/DEVICE: Piston corer (PC)
+	W8709A-13 * LATITUDE: 42.117000 * LONGITUDE: -125.750000 * DATE/TIME: 1987-10-02T00:00:00 * ELEVATION: -2712.0 m * CAMPAIGN: W8709A * BASIS: Wecoma * METHOD/DEVICE: Piston corer (PC)
+	WW21 * LATITUDE: 39.160000 * LONGITUDE: -130.020000 * ELEVATION: -4411.0 m
+	Y70-5-64 * LATITUDE: 49.427000 * LONGITUDE: -132.767000 * DATE/TIME: 1970-10-14T00:00:00 * ELEVATION: -2944.0 m * CAMPAIGN: Y70-5 * BASIS: Yaquina * METHOD/DEVICE: Piston corer (PC)
+Parameter(s):	Event label (Event)
+	Method/Device of event (Method/Device)
+	Latitude of event (Latitude)
+	Longitude of event (Longitude)
+	Elevation of event [m] (Elevation)
+	AGE [ka BP] (Age) * GEOCODE
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Calcium carbonate [%] (CaCO3) * COMMENT: see reference for the principal investigator
+	Reference/source (Reference)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	978 data points
+*/
+Event	Method/Device	Latitude	Longitude	Elevation [m]	Age [ka BP]	Depth sed [m]	CaCO3 [%]	Reference
+30-285	Drilling/drill rig	-26.8193	175.8040	-4658	21		0	Andrews and Packham et al., 1975
+A152-118		35.1167	-44.6667	-4334	21	0.60	18	Balsam and McCoy, 1987
+A156-3		31.0000	-76.0000	-3220	21	1.10	15	Balsam and McCoy, 1987
+A156-4	Piston corer	34.8167	-74.6833	-3100	21	7.50	9	Balsam and McCoy, 1987
+A164-24	Piston corer	36.4833	-69.0000	-4389	21	0.75	3	Balsam and McCoy, 1987
+A164-5	Piston corer	37.7667	-71.2500	-3329	21	1.71	5	Balsam and McCoy, 1987
+A164-6	Piston corer	38.1333	-69.8667	-3676	21	1.09	12	Balsam and McCoy, 1987
+A164-61	Piston corer	39.5333	-68.7833	-2725	21	1.00	8	Balsam and McCoy, 1987
+A167-13	Piston corer	31.6500	-75.3500	-2880	21	1.40	15	Balsam and McCoy, 1987
+A167-14	Piston corer	31.4667	-76.4667	-2633	21	1.00	14	Balsam and McCoy, 1987
+A173-13	Piston corer	41.8333	-62.3833	-2925	21	0.89	11	Balsam and McCoy, 1987
+A173-4	Piston corer	33.8667	-62.5333	-3932	21	0.71	12	Balsam and McCoy, 1987
+A179-15	Trigger corer	24.8000	-75.9333	-3109	21	1.49	68	Balsam and McCoy, 1987
+A180-15	Piston corer	39.2670	-36.7000	-4610	21	0.60	75	Balsam and McCoy, 1987
+A180-16	Piston corer	38.3500	-32.4833	-2268	21	0.70	75	Balsam and McCoy, 1987
+A180-32	Piston corer	29.1167	-26.2500	-5200	21	0.60	41	Balsam and McCoy, 1987
+A180-39	Piston corer	25.8330	-19.2998	-3470	21	0.30	66	Balsam and McCoy, 1987
+A180-47	Piston corer	15.3333	-17.9333	-2195	21	3.50	15	Balsam and McCoy, 1987
+A180-48	Piston corer	15.3167	-18.1000	-1450	21	5.29	15	Balsam and McCoy, 1987
+A180-56	Piston corer	12.2350	-17.7670	-2597	21	1.00	6	Balsam and McCoy, 1987
+A180-72	Piston corer	0.6000	-21.7833	-3841	21	0.46	67	Balsam and McCoy, 1987
+A180-73	Piston corer	0.1667	-23.0000	-3749	21	0.60	71	Balsam and McCoy, 1987
+A180-74	Piston corer	-0.0500	-24.1667	-3329	21	0.50	62	Balsam and McCoy, 1987
+A180-76	Piston corer	-0.7667	-26.0333	-3512	21	0.60	67	Balsam and McCoy, 1987
+A180-9	Piston corer	39.4500	-45.9500	-4060	21	0.60	13	Balsam and McCoy, 1987
+RC08-145	Piston corer	33.5830	-62.3800	-2743	21	0.35	54	Balsam and McCoy, 1987
+RC08-18	Piston corer	-24.0700	-15.1200	-3977	21	0.20	79	Balsam and McCoy, 1987
+RC09-225	Piston corer	54.9830	-15.4000	-2334	21	1.35	18	Balsam and McCoy, 1987
+RC09-49	Piston corer	11.1840	-58.5850	-1851	21	0.70	31	Balsam and McCoy, 1987
+RC10-288	Piston corer	35.5330	-73.4200	-3678	21	1.50	12	Balsam and McCoy, 1987
+RC10-289	Piston corer	37.0330	-72.5200	-3173	21	1.10	5	Balsam and McCoy, 1987
+RC11-21	Piston corer	-17.2700	-35.9700	-4021	21	0.30	37	Balsam and McCoy, 1987
+RC11-26	Piston corer	-28.5800	-30.0700	-2349	21	0.30	85	Balsam and McCoy, 1987
+RC11-86	Piston corer	-35.7800	18.4500	-2829	21	0.45	74	Balsam and McCoy, 1987
+RC12-234	Piston corer	-55.1500	-64.0000	-2027	21	0.70	5	Balsam and McCoy, 1987
+RC12-241	Piston corer	-43.4700	-57.6700	-3499	21	0.70	24	Balsam and McCoy, 1987
+RC12-267	Piston corer	-38.6800	-25.7800	-4144	21	0.60	15	Balsam and McCoy, 1987
+RC12-291	Piston corer	-42.5800	-17.8000	-3508	21	0.80	49	Balsam and McCoy, 1987
+RC12-294	Piston corer	-37.2700	-10.1000	-3308	21	0.40	73	Balsam and McCoy, 1987
+RC13-189	Piston corer	1.8630	-30.0000	-3233	21	0.65	55	Balsam and McCoy, 1987
+RC13-205	Piston corer	-2.2880	5.1830	-3731	21	0.50	34	Balsam and McCoy, 1987
+RC13-210	Piston corer	-9.1420	-10.6100	-3658	21	0.40	84	Balsam and McCoy, 1987
+RC13-227	Piston corer	-21.8800	8.8720	-4301	21	0.40	66	Balsam and McCoy, 1987
+RC13-229	Piston corer	-25.4900	11.3070	-4191	21	0.80	38	Balsam and McCoy, 1987
+RC15-94	Piston corer	-42.9800	-20.8600	-3762	21	1.20	15	Balsam and McCoy, 1987
+RE5-034		42.3833	-21.9667	-3750	21	0.40	44	Balsam and McCoy, 1987
+RE5-036		46.9167	-18.5833	-4500	21	0.70	11	Balsam and McCoy, 1987
+RE5-054		25.8667	-19.0500	-3295	21	0.10	59	Balsam and McCoy, 1987
+SP8-4	Box corer	32.8250	-18.5250	-3365	21	0.30	60	Balsam and McCoy, 1987
+V04-1	Piston corer	38.8830	-70.9200	-2867	21	1.50	2	Balsam and McCoy, 1987
+V04-32	Piston corer	35.0500	-11.6200	-2296	21	0.30	76	Balsam and McCoy, 1987
+V04-8	Piston corer	37.2330	-33.1300	-1697	21	0.50	82	Balsam and McCoy, 1987
+V15-157	Piston corer	-33.1700	-49.7800	-1123	21	0.50	2	Balsam and McCoy, 1987
+V15-168	Piston corer	0.2000	-39.9000	-4219	21	1.45	14	Balsam and McCoy, 1987
+V16-205	Piston corer	15.4000	-43.4000	-4043	21	0.19	70	Balsam and McCoy, 1987
+V16-25	Piston corer	5.0670	-36.8000	-4254	21	0.55	31	Balsam and McCoy, 1987
+V16-36	Piston corer	-19.3700	-11.4300	-3329	21	0.40	85	Balsam and McCoy, 1987
+V17-165	Piston corer	32.7500	-41.9000	-3924	21	0.50	61	Balsam and McCoy, 1987
+V17-178	Piston corer	43.3830	-54.8700	-4006	21	4.00	7	Balsam and McCoy, 1987
+V18-110	Piston corer	-53.5800	-44.7000	-2610	21	0.70	0	Balsam and McCoy, 1987
+V19-240	Piston corer	-30.5800	13.2830	-3103	21	0.60	72	Balsam and McCoy, 1987
+V19-248	Piston corer	-24.5700	4.8330	-3321	21	0.27	84	Balsam and McCoy, 1987
+V19-281	Piston corer	-3.3170	4.6500	-4566	21	0.50	4	Balsam and McCoy, 1987
+V19-282	Piston corer	-2.7500	4.5830	-4356	21	0.80	6	Balsam and McCoy, 1987
+V19-283	Piston corer	-1.2830	5.5330	-3442	21	0.80	38	Balsam and McCoy, 1987
+V19-291	Piston corer	2.0000	-5.2500	-4956	21	0.80	14	Balsam and McCoy, 1987
+V19-309	Piston corer	31.1670	-45.1300	-4544	21	0.31	44	Balsam and McCoy, 1987
+V20-212	Piston corer	-28.2200	-10.0300	-3523	21	0.20	77	Balsam and McCoy, 1987
+V20-227	Piston corer	-4.2330	-34.6300	-3812	21	0.80	40	Balsam and McCoy, 1987
+V20-228	Piston corer	-2.4830	-36.4200	-3676	21	0.60	3	Balsam and McCoy, 1987
+V20-241	Piston corer	22.1330	-41.5000	-4372	21	0.30	52	Balsam and McCoy, 1987
+V20-242	Piston corer	23.3670	-43.6500	-4565	21	0.29	59	Balsam and McCoy, 1987
+V22-168	Piston corer	-17.4700	-5.1830	-4625	21	0.30	85	Balsam and McCoy, 1987
+V22-171	Piston corer	-13.1000	-9.3330	-4155	21	0.20	87	Balsam and McCoy, 1987
+V22-172	Piston corer	-12.6700	-9.8170	-4127	21	0.20	86	Balsam and McCoy, 1987
+V22-174	Piston corer	-10.0700	-12.8200	-2630	21	0.57	82	Balsam and McCoy, 1987
+V22-177	Piston corer	-7.7500	-14.6000	-3290	21	0.70	86	Balsam and McCoy, 1987
+V22-182	Piston corer	-0.5330	-17.2700	-3776	21	0.70	77	Balsam and McCoy, 1987
+V22-186	Piston corer	3.3830	-20.1200	-4471	21	0.30	45	Balsam and McCoy, 1987
+V22-188	Piston corer	4.6670	-20.9200	-2600	21	0.30	65	Balsam and McCoy, 1987
+V22-196	Piston corer	13.8330	-18.9700	-3728	21	0.70	6	Balsam and McCoy, 1987
+V22-197	Piston corer	14.1670	-18.5800	-3167	21	0.72	2	Balsam and McCoy, 1987
+V22-219	Piston corer	27.9170	-43.6300	-2582	21	0.45	82	Balsam and McCoy, 1987
+V22-222	Piston corer	28.9330	-43.6500	-3197	21	0.55	75	Balsam and McCoy, 1987
+V22-234	Piston corer	36.6330	-60.5500	-5123	21	2.00	4	Balsam and McCoy, 1987
+V22-26	Piston corer	8.7170	-41.2500	-3720	21	0.40	53	Balsam and McCoy, 1987
+V22-38	Piston corer	-9.5500	-34.2500	-3797	21	0.40	26	Balsam and McCoy, 1987
+V22-83	Piston corer	-37.8200	-52.9000	-4074	21	0.49	39	Balsam and McCoy, 1987
+V23-100	Piston corer	21.3000	-22.6800	-4579	21	0.42	59	Balsam and McCoy, 1987
+V23-145	Piston corer	37.0830	-69.6000	-4349	21	1.40	4	Balsam and McCoy, 1987
+V23-23	Piston corer	56.0830	-44.5500	-3292	21	0.86	10	Balsam and McCoy, 1987
+V23-42	Piston corer	62.1830	-27.9300	-1514	21	0.70	14	Balsam and McCoy, 1987
+V23-58	Piston corer	65.7670	-7.1170	-1796	21	0.60	10	Balsam and McCoy, 1987
+V23-59	Piston corer	68.0333	0.0167	-3083	21	0.50	10	Balsam and McCoy, 1987
+V23-60	Piston corer	70.0500	8.3170	-2974	21	1.00	8	Balsam and McCoy, 1987
+V23-74	Piston corer	68.1830	-9.6000	-1926	21	0.90	10	Balsam and McCoy, 1987
+V23-81	Piston corer	54.2500	-16.8300	-2393	21	2.95	16	Balsam and McCoy, 1987
+V23-82	Piston corer	52.5830	-21.9300	-3974	21	1.10	19	Balsam and McCoy, 1987
+V23-83	Piston corer	49.8670	-24.2500	-3871	21	0.99	93	Balsam and McCoy, 1987
+V23-84	Piston corer	46.0000	-16.9200	-4513	21	0.81	17	Balsam and McCoy, 1987
+V23-91	Piston corer	29.5830	-28.5700	-2758	21	0.30	72	Balsam and McCoy, 1987
+V23-98	Piston corer	23.1170	-19.3000	-3506	21	0.70	51	Balsam and McCoy, 1987
+V24-1	Piston corer	36.5000	-73.5000	-3012	21	2.65	15	Balsam and McCoy, 1987
+V24-221	Piston corer	-32.0300	-2.8170	-4204	21	0.30	42	Balsam and McCoy, 1987
+V24-229	Piston corer	-34.4500	-10.6000	-4202	21	0.30	75	Balsam and McCoy, 1987
+V24-235	Piston corer	-33.2500	-19.5500	-3722	21	0.10	75	Balsam and McCoy, 1987
+V24-237	Piston corer	-32.2000	-26.7330	-4193	21	0.10	58	Balsam and McCoy, 1987
+V24-240	Piston corer	-31.7300	-28.2000	-4327	21	0.20	45	Balsam and McCoy, 1987
+V25-21	Piston corer	26.4000	-45.4500	-3693	21	0.45	68	Balsam and McCoy, 1987
+V25-42	Piston corer	12.5500	-50.6500	-4707	21	0.60	25	Balsam and McCoy, 1987
+V25-44	Piston corer	11.5000	-45.1500	-4049	21	0.30	61	Balsam and McCoy, 1987
+V25-56	Piston corer	-3.5500	-35.2300	-3512	21	0.99	35	Balsam and McCoy, 1987
+V25-59	Piston corer	1.3670	-33.4800	-3824	21	0.70	54	Balsam and McCoy, 1987
+V25-60	Piston corer	3.2830	-34.8300	-3749	21	0.40	48	Balsam and McCoy, 1987
+V26-104	Piston corer	-0.0830	-41.7800	-3864	21	1.55	17	Balsam and McCoy, 1987
+V26-175	Piston corer	33.9330	-74.4300	-3995	21	1.50	6	Balsam and McCoy, 1987
+V26-176	Piston corer	36.0500	-72.3800	-3942	21	4.40	13	Balsam and McCoy, 1987
+V26-177	Piston corer	37.5500	-72.5700	-2979	21	1.70	16	Balsam and McCoy, 1987
+V26-37	Piston corer	16.6330	-31.1000	-4898	21	0.25	49	Balsam and McCoy, 1987
+V26-41	Piston corer	19.3330	-26.1200	-4341	21	0.43	60	Balsam and McCoy, 1987
+V26-46	Piston corer	9.5670	-18.1800	-2898	21	0.45	28	Balsam and McCoy, 1987
+V26-63	Piston corer	-23.9700	-37.9500	-3619	21	0.30	31	Balsam and McCoy, 1987
+V26-82	Piston corer	-27.7700	-37.2500	-3878	21	0.20	61	Balsam and McCoy, 1987
+V27-110	Piston corer	56.9000	-18.5000	-1264	21	0.47	26	Balsam and McCoy, 1987
+V27-116	Piston corer	52.8330	-30.3300	-3202	21	0.60	20	Balsam and McCoy, 1987
+V27-17	Piston corer	50.1000	-37.3000	-2165	21	0.35	16	Balsam and McCoy, 1987
+V27-171	Piston corer	21.7330	-32.5700	-4693	21	0.20	56	Balsam and McCoy, 1987
+V27-175	Piston corer	8.8000	-22.1200	-4548	21	0.50	13	Balsam and McCoy, 1987
+V27-178	Piston corer	5.1000	-26.6500	-4327	21	0.55	43	Balsam and McCoy, 1987
+V27-19	Piston corer	52.1000	-38.8000	-3466	21	0.35	16	Balsam and McCoy, 1987
+V27-20	Piston corer	54.0000	-46.2000	-3510	21	0.80	8	Balsam and McCoy, 1987
+V27-228	Piston corer	-10.0700	11.4500	-2392	21	0.90	17	Balsam and McCoy, 1987
+V27-232	Piston corer	-0.2330	7.5500	-2615	21	0.60	33	Balsam and McCoy, 1987
+V27-238	Piston corer	-6.4670	-3.7170	-4813	21	0.52	39	Balsam and McCoy, 1987
+V27-239	Piston corer	-7.8330	-1.5170	-4464	21	0.20	74	Balsam and McCoy, 1987
+V27-240	Piston corer	-2.0500	-5.0000	-5115	21	0.70	33	Balsam and McCoy, 1987
+V27-248	Piston corer	3.0500	-11.8200	-4543	21	0.82	16	Balsam and McCoy, 1987
+V27-263	Piston corer	35.0170	-40.9200	-3704	21	0.20	57	Balsam and McCoy, 1987
+V27-264	Piston corer	36.5170	-43.7200	-4801	21	1.60	14	Balsam and McCoy, 1987
+V27-265	Piston corer	36.1000	-43.6800	-4945	21	1.20	12	Balsam and McCoy, 1987
+V27-267	Piston corer	35.6330	-44.2800	-4722	21	1.00	15	Balsam and McCoy, 1987
+V27-269	Piston corer	37.0330	-56.6700	-5066	21	1.50	0	Balsam and McCoy, 1987
+V27-46	Piston corer	67.5830	-11.5200	-1728	21	0.70	6	Balsam and McCoy, 1987
+V27-47	Piston corer	68.4670	-13.5500	-1717	21	0.50	5	Balsam and McCoy, 1987
+V27-60	Piston corer	72.1830	8.5830	-2525	21	1.10	6	Balsam and McCoy, 1987
+V27-84	Piston corer	68.6330	-1.6000	-3404	21	0.60	14	Balsam and McCoy, 1987
+V27-85	Piston corer	67.3670	4.0330	-1227	21	0.40	10	Balsam and McCoy, 1987
+V27-86	Piston corer	66.6000	1.1170	-2900	21	0.80	8	Balsam and McCoy, 1987
+V28-108	Piston corer	26.7000	-72.2800	-5216	21	1.00	4	Balsam and McCoy, 1987
+V28-14	Piston corer	64.7830	-29.5700	-1855	21	1.60	5	Balsam and McCoy, 1987
+V28-35	Piston corer	67.1170	-9.5670	-1376	21	0.50	13	Balsam and McCoy, 1987
+V28-38	Piston corer	69.3830	-4.4000	-3411	21	1.60	10	Balsam and McCoy, 1987
+V28-56	Piston corer	68.0330	-6.1170	-2941	21	0.70	8	Balsam and McCoy, 1987
+V28-59	Piston corer	64.8670	-7.8670	-2622	21	0.50	3	Balsam and McCoy, 1987
+V28-89	Piston corer	44.5330	-32.5800	-3643	21	0.72	16	Balsam and McCoy, 1987
+V29-144	Piston corer	-0.2000	6.0500	-2685	21	0.85	52	Balsam and McCoy, 1987
+V29-153	Piston corer	0.9670	0.1670	-4872	21	0.60	5	Balsam and McCoy, 1987
+V29-173	Piston corer	33.7000	-29.3800	-3278	21	0.25	76	Balsam and McCoy, 1987
+V29-174	Piston corer	36.3000	-29.3700	-3420	21	0.40	59	Balsam and McCoy, 1987
+V29-177	Piston corer	41.5330	-25.7200	-3391	21	0.41	59	Balsam and McCoy, 1987
+V29-178	Piston corer	42.8500	-25.1500	-3448	21	0.49	62	Balsam and McCoy, 1987
+V29-179	Piston corer	44.0170	-24.5300	-3331	21	0.73	37	Balsam and McCoy, 1987
+V29-180	Piston corer	45.3000	-23.8700	-3179	21	0.57	37	Balsam and McCoy, 1987
+V29-206	Piston corer	64.9000	-29.2800	-1624	21	1.70	7	Balsam and McCoy, 1987
+V29-210	Piston corer	66.7330	-6.7330	-2460	21	0.60	10	Balsam and McCoy, 1987
+V29-219	Piston corer	68.3833	-5.4500	-3384	21	0.50	7	Balsam and McCoy, 1987
+V30-100	Piston corer	44.1170	-32.5000	-3519	21	0.65	38	Balsam and McCoy, 1987
+V30-101	Piston corer	44.1170	-32.5000	-3504	21	0.45	27	Balsam and McCoy, 1987
+V30-36	Piston corer	5.3500	-27.3200	-4245	21	0.40	41	Balsam and McCoy, 1987
+V30-40	Piston corer	-0.2000	-23.1500	-3706	21	0.68	79	Balsam and McCoy, 1987
+V30-41	Piston corer	0.2170	-23.0700	-3874	21	0.45	70	Balsam and McCoy, 1987
+V30-49	Piston corer	18.4330	-21.0800	-3093	21	0.78	48	Balsam and McCoy, 1987
+V30-51	Piston corer	19.8670	-19.9200	-3409	21	0.55	34	Balsam and McCoy, 1987
+V30-96	Piston corer	39.9500	-33.1300	-3188	21	0.63	65	Balsam and McCoy, 1987
+V30-97	Piston corer	41.0000	-32.9300	-3371	21	0.75	53	Balsam and McCoy, 1987
+V30-99	Piston corer	43.1500	-32.4500	-3594	21	0.32	59	Balsam and McCoy, 1987
+V31-166	Piston corer	28.9170	-63.4700	-2777	21	0.50	3	Balsam and McCoy, 1987
+V31-178	Piston corer	35.2000	-70.0300	-4874	21	5.40	7	Balsam and McCoy, 1987
+MD82-424	Piston corer	-54.0600	-0.2200	-2350	21		2	Bareille, 1991
+MD84-551	Piston corer	-55.0083	73.2817	-2230	21		10	Bareille, 1991
+MD88-787	Piston corer	-56.3787	145.2927	-3020	21		5	Bareille, 1991
+113-694	Composite Core	-66.8470	-33.4466	-4665	21		0	Barker et al., 1988
+113-697	Composite Core	-61.8105	-40.2918	-3492	21		0	Barker et al., 1988
+119-737	Composite Core	-50.2280	73.0324	-575	21		0	Barron et al., 1989
+119-739	Composite Core	-67.2850	75.0818	-423	21		0	Barron et al., 1989
+119-740	Composite Core	-68.7640	76.6819	-822	21		0	Barron et al., 1989
+119-741	Composite Core	-68.3870	76.3825	-562	21		0	Barron et al., 1989
+119-742	Composite Core	-67.5530	75.4090	-426	21		0	Barron et al., 1989
+119-743	Composite Core	-66.9160	74.6905	-999	21		0	Barron et al., 1989
+119-745	Composite Core	-59.5950	85.8542	-4093	21		0	Barron et al., 1989
+280	Piston corer	35.0000	-44.0000	-4300	21		35	Broecker, 1962
+A240-ML		15.4333	-68.5000	-4180	21		64	Broecker, 1962
+IC-5		2.0000	78.0000	-4300	21		37	Broecker, 1962
+V12-122	Piston corer	17.0000	-74.4000	-2800	21		67	Broecker, 1962
+V28-177	Piston corer	4.8170	-136.5000	-4709	21		60	Broecker, 1991
+V28-185	Piston corer	2.9170	-146.7000	-4656	21		75	Broecker, 1991
+V32-102	Piston corer	2.5450	-136.2000	-4276	21		76	Broecker, 1991
+V32-109	Piston corer	3.4330	-148.1000	-4816	21		70	Broecker, 1991
+RC15-23	Piston corer	-0.5370	-133.6000	-4254	21	0.50	88	Burckle, personal communication
+21-204	Drilling/drill rig	-24.9545	-174.1115	-5354	21		0	Burns and Andrews et al., 1973
+RC08-89	Piston corer	-36.3800	-118.1000	-3900	21	0.41	32	CaCO3 stratigraphy
+RC12-227	Piston corer	-55.2300	-111.9000	-3802	21	0.31	3	CaCO3 stratigraphy
+RC17-184	Piston corer	6.8020	165.4100	-5158	21		0	CaCO3 stratigraphy
+RC17-194	Piston corer	-25.9800	-169.6000	-5699	21		0	CaCO3 stratigraphy
+RC17-196	Piston corer	-29.4500	-160.5000	-5328	21		0	CaCO3 stratigraphy
+RC17-197	Piston corer	-25.2200	-159.6000	-5231	21		0	CaCO3 stratigraphy
+V27-221	Piston corer	-23.6300	-1.9670	-5834	21		0	CaCO3 stratigraphy
+RC08-92	Piston corer	-31.5500	-108.5000	-2710	21	0.29	73	CaCO3 stratigraphy; Cwienk, 1986
+114-699	Composite Core	-51.5420	-30.6770	-3716	21		0	Ciesielski et al., 1988
+114-701	Composite Core	-51.9850	-23.2121	-4647	21		0	Ciesielski et al., 1988
+114-702	Composite Core	-50.9460	-26.3687	-3094	21		0	Ciesielski et al., 1988
+RC08-43	Piston corer	-48.6800	57.3670	-4319	21	0.40	0	CLIMAP
+RC08-48	Piston corer	-53.2700	76.9170	-1099	21	0.41	23	CLIMAP
+RC08-63	Piston corer	-51.0800	129.9700	-3442	21	0.21	43	CLIMAP
+RC08-79	Piston corer	-46.3200	-172.9000	-4949	21	0.11	21	CLIMAP
+RC09-124	Piston corer	-28.7500	172.6000	-2540	21	0.37	80	CLIMAP
+RC09-139	Piston corer	-47.7700	123.1000	-4158	21	0.50	27	CLIMAP
+RC09-161	Piston corer	19.5670	59.6000	-3332	21	0.17	34	CLIMAP
+RC10-50	Piston corer	11.7670	-81.1000	-2072	21	0.60	47	CLIMAP
+RC10-97	Piston corer	-0.9170	-134.3000	-4305	21	0.46	87	CLIMAP
+RC11-114	Piston corer	-32.9500	65.2670	-4709	21	0.21	93	CLIMAP
+RC11-118	Piston corer	-37.8000	71.5330	-4354	21	0.40	75	CLIMAP
+RC11-119	Piston corer	-40.3000	74.5670	-3709	21	0.40	85	CLIMAP
+RC11-120	Piston corer	-43.5200	79.8670	-3193	21	0.80	36	CLIMAP
+RC11-121	Piston corer	-39.7200	82.2500	-3426	21	0.80	88	CLIMAP
+RC11-96	Piston corer	-50.4700	59.5830	-4839	21	1.00	0	CLIMAP
+RC11-97	Piston corer	-50.3200	61.2000	-4638	21	1.20	0	CLIMAP
+RC12-107	Piston corer	-26.0000	169.2000	-3115	21	0.42	79	CLIMAP
+RC12-225	Piston corer	-53.6700	-123.1000	-2964	21	0.40	80	CLIMAP
+RC13-113	Piston corer	-1.6520	-103.6000	-3195	21	0.51	83	CLIMAP
+RC13-151	Piston corer	15.8570	-74.7900	-2792	21	0.60	58	CLIMAP
+RC13-152	Piston corer	16.7080	-75.4400	-2027	21	0.60	60	CLIMAP
+RC13-153	Piston corer	15.0650	-75.9500	-3334	21	0.60	49	CLIMAP
+RC13-159	Piston corer	14.6950	-77.1700	-4027	21	0.85	35	CLIMAP
+RC14-11	Piston corer	-38.0000	51.1830	-3268	21	0.80	69	CLIMAP
+RC15-52	Piston corer	-29.2400	-85.9900	-3780	21	0.12	33	CLIMAP
+RC15-61	Piston corer	-45.6000	-77.2000	-3771	21	0.68	22	CLIMAP
+RC17-113	Piston corer	15.0330	66.0970	-3874	21	0.30	45	CLIMAP
+RC17-60	Piston corer	-44.5000	31.1820	-5227	21	0.11	1	CLIMAP
+RC17-61	Piston corer	-52.2000	54.4620	-3947	21	0.26	8	CLIMAP
+RC17-63	Piston corer	-45.6600	48.2870	-2947	21	0.24	36	CLIMAP
+RC17-69	Piston corer	-31.5000	32.6070	-3380	21	0.50	48	CLIMAP
+RC17-73	Piston corer	-32.1100	36.0100	-2021	21	0.20	87	CLIMAP
+RC17-98	Piston corer	-13.2200	65.6170	-3409	21	0.53	89	CLIMAP
+V14-101	Piston corer	8.6500	58.5670	-2849	21	0.70	81	CLIMAP
+V14-102	Piston corer	10.2500	57.1830	-3915	21	0.40	66	CLIMAP
+V14-77	Piston corer	-29.6300	32.8670	-1818	21	0.29	0	CLIMAP
+V14-81	Piston corer	-28.4300	43.7830	-3634	21	0.35	71	CLIMAP
+V16-114	Piston corer	-49.6000	138.2200	-3116	21	0.50	84	CLIMAP
+V16-115	Piston corer	-55.6800	141.2800	-3147	21	0.10	34	CLIMAP
+V18-68	Piston corer	-54.5500	-77.8500	-3982	21	0.10	42	CLIMAP
+V19-188	Piston corer	6.8670	60.6670	-3356	21	0.50	75	CLIMAP
+V19-19	Piston corer	13.2330	-78.3700	-3760	21	0.80	38	CLIMAP
+V19-202	Piston corer	-6.9830	41.1830	-2589	21	0.30	75	CLIMAP
+V19-204	Piston corer	-10.2300	43.8170	-3524	21	0.20	67	CLIMAP
+V19-21	Piston corer	11.8000	-79.0700	-3168	21	0.60	33	CLIMAP
+V19-27	Piston corer	-0.4670	-82.0700	-1373	21	0.10	30	CLIMAP
+V20-175	Piston corer	-22.3000	68.0000	-3526	21	0.20	87	CLIMAP
+V21-212	Piston corer	2.8330	-85.1300	-3338	21	0.60	46	CLIMAP
+V21-29	Piston corer	0.9500	-89.3500	-712	21	0.16	80	CLIMAP
+V21-59	Piston corer	20.9170	-158.1000	-2992	21	0.16	59	CLIMAP
+V24-166	Piston corer	-16.5200	150.7800	-781	21	0.46	94	CLIMAP
+V24-203	Piston corer	-36.9800	59.9830	-4997	21	0.21	0	CLIMAP
+V28-129	Piston corer	11.1170	-80.4000	-3400	21	0.80	22	CLIMAP
+V28-203	Piston corer	0.9500	-179.4000	-3243	21	0.42	92	CLIMAP
+V28-235	Piston corer	-5.4500	160.4800	-1746	21	0.35	81	CLIMAP
+V19-185	Piston corer	6.7000	59.3330	-2867	21	0.30	78	CLIMAP; Brown University, unpublished data
+V19-201	Piston corer	-5.3330	40.4330	-1864	21	0.70	66	CLIMAP; Brown University, unpublished data
+V20-170	Piston corer	-21.8000	69.2330	-2479	21	0.20	86	CLIMAP; Brown University, unpublished data
+V29-29	Piston corer	5.1170	77.5830	-2673	21	0.80	63	CLIMAP; Brown University, unpublished data
+V29-30	Piston corer	3.0830	76.2500	-3651	21	0.80	47	CLIMAP; Brown University, unpublished data
+V29-48	Piston corer	-6.2670	63.4330	-3882	21	0.30	79	CLIMAP; Brown University, unpublished data
+RC09-126	Piston corer	-33.2300	168.7300	-2060	21	0.22	82	CLIMAP; Cwienk, 1986
+RC09-162	Piston corer	19.0830	60.4170	-3092	21	0.50	57	CLIMAP; Cwienk, 1986
+V17-42	Piston corer	3.5330	-81.1800	-1814	21	0.90	53	CLIMAP; Cwienk, 1986
+V17-43	Piston corer	1.8670	-82.6200	-3147	21	0.75	47	CLIMAP; Cwienk, 1986
+V17-44	Piston corer	-3.5670	-85.1200	-3358	21	0.77	63	CLIMAP; Cwienk, 1986
+V18-222	Piston corer	-38.5700	140.6200	-1904	21	0.39	56	CLIMAP; Cwienk, 1986
+V19-25	Piston corer	2.4670	-81.7000	-2404	21	0.80	58	CLIMAP; Cwienk, 1986
+V19-30	Piston corer	-3.3830	-83.5200	-3091	21	0.17	34	CLIMAP; Cwienk, 1986
+V19-41	Piston corer	-14.1000	-96.2000	-3248	21	0.30	92	CLIMAP; Cwienk, 1986
+V21-146	Piston corer	37.6830	163.0300	-3968	21	0.68	29	CLIMAP; Cwienk, 1986
+V21-30	Piston corer	-1.2170	-89.6800	-617	21	0.25	77	CLIMAP; Cwienk, 1986
+V24-109	Piston corer	0.4330	158.8000	-2367	21	0.50	82	CLIMAP; Cwienk, 1986
+RC11-91	Piston corer	-56.5700	34.1830	-5373	21	0.20	0	CLIMAP; Howard, unpublished data
+RC14-35	Piston corer	-0.8333	89.9500	-3021	21	0.35	80	CLIMAP; Leinen, 1986
+V19-178	Piston corer	8.1170	73.2500	-2188	21	0.40	60	CLIMAP; Leinen, 1986
+V19-55	Piston corer	-17.0000	-114.2000	-3177	21	0.22	76	CLIMAP; Leinen, 1986
+V20-103	Piston corer	33.9830	-177.8000	-3442	21	0.24	78	CLIMAP; Leinen, 1986
+V21-214	Piston corer	3.8330	-80.6300	-2246	21	0.10	34	CLIMAP; Leinen, 1986
+V28-238	Piston corer	1.0170	160.4800	-3120	21	0.27	80	CLIMAP; Leinen, 1986
+V28-255	Piston corer	20.1000	142.4500	-3261	21	0.15	39	CLIMAP; Leinen, 1986
+RC11-230	Piston corer	-8.8000	-110.8000	-3259	21		82	CLIMAP; Luz and Shackleton, 1973
+RC11-94	Piston corer	-54.4800	53.0500	-4303	21	4.81	0	Cooke and Hays, 1982
+V29-86	Piston corer	-49.5700	30.0170	-5614	21	1.80	0	Cooke and Hays, 1982
+19-183	Drilling/drill rig	52.5717	-161.2055	-4708	21		0	Creager, Scholl et al., 1973
+19-193	Drilling/drill rig	45.8033	155.8712	-4811	21		0	Creager, Scholl et al., 1973
+26-256	Drilling/drill rig	-23.4558	100.7743	-5361	21		0	Davies, Luyendyk et al., 1974
+26-257	Drilling/drill rig	-30.9860	108.3498	-5278	21		0	Davies, Luyendyk et al., 1974
+115-716B	Drilling/drill rig	4.9333	73.2833	-544	21	0.90	82	Droxler et al., 1990
+85-572A	Drilling/drill rig	1.4348	-113.8420	-3893	21		81	Farrell, 1990
+85-574	Drilling/drill rig	4.2087	-133.3302	-4561	21		85	Farrell, 1990
+PLDS-130P	Piston corer	4.0050	-136.0050	-4469	21		89	Farrell, 1990
+RC11-209	Piston corer	3.6500	-140.1000	-4400	21		89	Farrell, 1990
+RC11-210	Piston corer	1.8170	-140.1000	-4420	21		83	Farrell, 1990
+RC12-63	Piston corer	5.9670	-142.7000	-4949	21		0	Farrell, 1990
+RC12-65	Piston corer	4.6500	-145.0000	-4868	21		21	Farrell, 1990
+RC12-66	Piston corer	2.6170	-148.2000	-4755	21		87	Farrell, 1990
+SDSE_090	Gravity corer	3.0833	-133.1000	-4370	21		84	Farrell, 1990
+SDSE_092	Gravity corer	1.5833	-134.9500	-4540	21		75	Farrell, 1990
+V24-55	Piston corer	2.0500	-134.6000	-4189	21		92	Farrell, 1990
+V24-58	Gravity corer	2.2670	-141.6670	-1140	21		89	Farrell, 1990
+V24-59	Gravity corer	2.5670	-145.5330	-1250	21		92	Farrell, 1990
+V24-62	Gravity corer	3.0670	-153.5830	-1334	21		75	Farrell, 1990
+V28-179	Piston corer	4.6170	-139.6000	-4502	21		77	Farrell, 1990
+W8402A-14	Gravity corer	0.9530	-138.9550	-4287	21		87	Farrell, 1990
+6-45A	Drilling/drill rig	24.2650	-178.5083	-5508	21		0	Fisher et al., 1971
+6-46	Drilling/drill rig	27.8833	171.4383	-5769	21		0	Fisher et al., 1971
+6-52	Drilling/drill rig	27.7717	147.1300	-5744	21		0	Fisher et al., 1971
+6-59	Drilling/drill rig	11.7800	147.5817	-5554	21		0	Fisher et al., 1971
+114-704	Composite Core	-46.8795	7.4207	-2542	21		45	Froelich, personal communication
+ELT17.009-PC	Piston corer	-63.0830	-135.1170	-4935	21		0	Froelich, personal communication
+IO1578-4		-19.7100	-59.2300	-4217	21		0	Froelich, personal communication
+RC11-76	Piston corer	-54.3800	-22.1300	-5229	21		0	Froelich, personal communication
+RC11-77	Piston corer	-53.0500	-16.4500	-4098	21		0	Froelich, personal communication
+RC11-78	Piston corer	-50.8700	-9.8670	-3115	21		0	Froelich, personal communication
+RC13-254	Piston corer	-48.5700	5.1270	-3636	21		2	Froelich, personal communication
+RC13-259	Piston corer	-53.8800	-4.9300	-1754	21	1.65	1	Froelich, personal communication
+RC13-271	Piston corer	-51.9900	4.5220	-3634	21	8.50	0	Froelich, personal communication
+RC15-93	Piston corer	-46.1000	-13.2300	-2714	21		16	Froelich, personal communication
+V22-108	Piston corer	-43.1800	-3.2500	-4171	21		16	Froelich, personal communication
+V29-105	Piston corer	-48.0800	17.6830	-4350	21		0	Froelich, personal communication
+28-267	Drilling/drill rig	-59.2623	104.4883	-4522	21		0	Hayes, Frakes et al., 1975
+28-268	Drilling/drill rig	-63.9498	105.1557	-3529	21		0	Hayes, Frakes et al., 1975
+28-269	Drilling/drill rig	-61.6762	140.0702	-4282	21		0	Hayes, Frakes et al., 1975
+28-270	Drilling/drill rig	-77.4413	-178.5032	-633	21		0	Hayes, Frakes et al., 1975
+RC13-251	Piston corer	-42.5100	11.6720	-4341	21	0.20	36	Hays et al., 1976
+RC13-253	Piston corer	-46.6000	7.6250	-2494	21	0.40	74	Hays et al., 1976
+RC13-261	Piston corer	-56.1200	-8.6870	-4221	21	0.80	0	Hays et al., 1976
+RC13-263	Piston corer	-53.8100	-8.2170	-3389	21	1.80	0	Hays et al., 1976
+RC13-273	Piston corer	-55.0667	11.5667	-4967	21	0.60	0	Hays et al., 1976
+V29-84	Piston corer	-43.8500	27.6000	-5451	21	1.20	0	Hays et al., 1976
+V29-87	Piston corer	-49.1000	27.3830	-5314	21	0.20	0	Hays et al., 1976
+V29-89	Piston corer	-45.7300	25.6500	-5945	21	1.20	0	Hays et al., 1976
+V29-90	Piston corer	-43.7000	25.7330	-5148	21	0.60	0	Hays et al., 1976
+86-576	Drilling/drill rig	32.3560	164.2757	-6217	21		0	Heath et al., 1982
+86-578	Drilling/drill rig	33.9260	151.6290	-6010	21		0	Heath et al., 1982
+86-579	Drilling/drill rig	38.6280	153.8362	-5737	21		0	Heath et al., 1982
+86-580	Drilling/drill rig	41.6245	153.9763	-5375	21		0	Heath et al., 1982
+86-581	Drilling/drill rig	43.9270	159.7960	-5476	21		0	Heath et al., 1982
+20-194	Drilling/drill rig	33.9780	148.8107	-5754	21		0	Heezen, MacGregor et al.1973
+20-195	Drilling/drill rig	32.7733	146.9788	-5968	21		0	Heezen, MacGregor et al.1973
+20-196	Drilling/drill rig	30.1162	148.5748	-6194	21		0	Heezen, MacGregor et al.1973
+ELT49.017-PC	Piston corer	-48.2800	90.2470	-3546	21		7	Howard and Prell, 1994
+ELT45.029-PC	Piston corer	-44.8770	106.5180	-3867	21		42	Howard and Prell, 1994
+ELT49.018-PC	Piston corer	-46.0500	90.1550	-3282	21		43	Howard and Prell, 1994
+ELT49.021-PC	Piston corer	-42.1850	94.8850	-3319	21		94	Howard and Prell, 1994
+ELT49.023-PC	Piston corer	-47.1280	95.0800	-3285	21		12	Howard and Prell, 1994
+MD84-529	Piston corer	-48.5400	62.0000	-2600	21		20	Howard and Prell, 1994
+MD84-527	Piston corer	-43.8217	51.3183	-3262	21		10	Howard, unpublished data
+MD84-562	Piston corer	-51.5500	68.1400	-3553	21		2	Howard, unpublished data
+MD88-769	Piston corer	-46.0693	90.1112	-3420	21		12	Howard, unpublished data
+MD88-770	Piston corer	-46.0220	96.4607	-3290	21		10	Howard, unpublished data
+MD88-773	Piston corer	-52.9005	109.8697	-2460	21		2	Howard, unpublished data
+RC12-328	Piston corer	-3.9500	60.6000	-3087	21	0.30	87	Howard, unpublished data
+RC12-340	Piston corer	12.7000	90.0170	-3012	21	0.70	18	Howard, unpublished data
+RC12-341	Piston corer	13.0500	89.5830	-2988	21	0.60	7	Howard, unpublished data
+RC12-343	Piston corer	15.1670	90.5670	-2666	21	0.60	12	Howard, unpublished data
+RC12-344	Piston corer	12.7670	96.0670	-2140	21	2.90	7	Howard, unpublished data
+RC13-228	Piston corer	-22.3300	11.1980	-3204	21		67	Howard, unpublished data
+RC14-39	Piston corer	-5.8570	90.5200	-2952	21	0.70	53	Howard, unpublished data
+V29-15	Piston corer	11.9500	88.7330	-3173	21	0.70	9	Howard, unpublished data
+V34-111	Piston corer	17.6170	63.8830	-3623	21	0.60	36	Howard, unpublished data
+60-452	Drilling/drill rig	17.6698	148.6288	-5858	21		0	Hussong, Uyeda et al., 1981
+60-460	Drilling/drill rig	17.6690	147.5987	-6452	21		0	Hussong, Uyeda et al., 1981
+60-461	Drilling/drill rig	17.7675	147.6863	-7034	21		0	Hussong, Uyeda et al., 1981
+31-290	Drilling/drill rig	17.7475	133.4680	-6062	21		0	Karig, Ingle et al., 1975
+31-291	Drilling/drill rig	12.8072	127.8308	-5217	21		0	Karig, Ingle et al., 1975
+31-298	Drilling/drill rig	31.7155	133.6037	-4628	21		0	Karig, Ingle et al., 1975
+NGR9		43.0100	-126.3400	-3092	21		5	Karlin et al., 1992
+W12		39.2700	-127.3900	-4226	21		5	Karlin et al., 1992
+W26	Sampling river	18.8488	80.3491	0	21		10	Karlin et al., 1992
+W48K		39.2600	-128.1200	-4171	21		7	Karlin et al., 1992
+W53K		39.2100	-127.0500	-4313	21		2	Karlin et al., 1992
+WW21		39.1600	-130.0200	-4411	21		0	Karlin et al., 1992
+RAMA-44P	Piston corer	53.0120	164.6480	-2980	21		0	Keigwin et al., 1992
+32-307	Drilling/drill rig	28.5877	161.0047	-5696	21		0	Larson, Moberley et al.1975
+32-311	Drilling/drill rig	28.1243	179.7375	-5775	21		0	Larson, Moberley et al.1975
+V19-53	Piston corer	-17.0200	-113.5000	-3058	21		62	Luz and Shackleton, 1973
+V21-33	Piston corer	-3.8000	-92.0800	-3726	21		60	Luz and Shackleton, 1973
+V19-28	Piston corer	-2.3670	-84.6500	-2720	21		65	Lyle et al., 1988
+VNTR01-49GC	Gravity corer	6.3200	-92.4600	-3580	21		18	Lyle et al., 1988
+W8709A-1	Piston corer	41.5420	-131.2620	-3680	21		30	Lyle et al., 1988
+W8709A-13	Piston corer	42.1170	-125.7500	-2712	21		3	Lyle et al., 1988
+W8709A-8	Piston corer	42.2620	-127.6780	-3111	21		10	Lyle et al., 1988
+120-751A	Drilling/drill rig	-57.7260	79.8148	-1644	21	0.74	9	Mackensen et al., 1992
+5-32	Drilling/drill rig	37.1272	-127.5563	-4758	21		0	McManus et al., 1970
+RC11-172	Piston corer	51.2500	-164.9000	-4808	21	0.71	0	Moore et al., 1980
+RC11-179	Piston corer	53.5000	-145.7000	-4067	21	0.41	9	Moore et al., 1980
+RC11-213	Piston corer	-6.1330	-140.9000	-4343	21	0.19	91	Moore et al., 1980
+RC11-220	Piston corer	-14.8200	-140.0000	-2950	21	0.34	89	Moore et al., 1980
+RC12-103	Piston corer	-26.0000	179.7300	-2401	21	0.42	81	Moore et al., 1980
+RC12-109	Piston corer	-25.8800	157.8700	-2930	21	0.22	78	Moore et al., 1980
+RC12-179	Piston corer	52.4830	-157.1000	-4601	21	0.62	0	Moore et al., 1980
+RC12-361	Piston corer	15.1000	124.1300	-3528	21	0.22	18	Moore et al., 1980
+RC12-401	Piston corer	40.8330	148.1300	-5415	21	2.62	0	Moore et al., 1980
+RC13-38	Piston corer	-14.5200	177.1000	-2867	21	0.35	63	Moore et al., 1980
+RC13-63	Piston corer	1.3500	-153.1000	-4420	21	0.55	88	Moore et al., 1980
+RC13-81	Piston corer	-19.0200	-124.2000	-3751	21	0.11	88	Moore et al., 1980
+RC14-106	Piston corer	45.8280	155.7100	-4823	21	0.83	0	Moore et al., 1980
+RC14-99	Piston corer	36.9650	147.9300	-5652	21	0.99	0	Moore et al., 1980
+V16-122	Piston corer	-46.7000	171.5000	-1265	21	0.32	48	Moore et al., 1980
+V18-312	Piston corer	-2.8500	-126.2000	-4614	21	0.25	79	Moore et al., 1980
+V19-65	Piston corer	-16.6500	-124.4000	-3867	21	0.20	91	Moore et al., 1980
+V20-121	Piston corer	46.9670	164.2700	-5859	21	0.59	0	Moore et al., 1980
+V20-122	Piston corer	46.5670	161.6800	-5563	21	0.81	0	Moore et al., 1980
+V28-249	Piston corer	14.5830	147.8700	-2569	21	0.21	87	Moore et al., 1980
+V28-304	Piston corer	28.5330	134.1300	-2942	21	0.72	22	Moore et al., 1980
+V32-126	Piston corer	35.3180	177.9200	-3870	21	0.40	51	Moore et al., 1980
+RC08-78	Piston corer	-44.7800	-175.8000	-1756	21	0.45	38	Moore et al., 1980; Cwienk, 1986
+RC08-94	Piston corer	-17.2800	-35.9833	-4021	21	0.19	88	Moore et al., 1980; Cwienk, 1986
+RC09-110	Piston corer	-42.8700	-172.0000	-1917	21	0.31	64	Moore et al., 1980; Cwienk, 1986
+RC09-129	Piston corer	-39.5200	163.1300	-2836	21	0.35	86	Moore et al., 1980; Cwienk, 1986
+RC10-139	Piston corer	-3.0330	156.4300	-1781	21	0.33	72	Moore et al., 1980; Cwienk, 1986
+RC10-140	Piston corer	-2.6500	156.9800	-1679	21	0.35	83	Moore et al., 1980; Cwienk, 1986
+RC10-216	Piston corer	50.9670	-151.2000	-4989	21	0.11	0	Moore et al., 1980; Cwienk, 1986
+RC12-121	Piston corer	-3.7330	168.3800	-3519	21	0.33	82	Moore et al., 1980; Cwienk, 1986
+RC12-413	Piston corer	43.2830	166.9000	-5015	21	0.41	0	Moore et al., 1980; Cwienk, 1986
+V18-318	Piston corer	3.1670	-118.5000	-4191	21	0.18	80	Moore et al., 1980; Cwienk, 1986
+V18-337	Piston corer	14.5170	-96.3000	-3891	21	2.22	0	Moore et al., 1980; Cwienk, 1986
+V20-123	Piston corer	46.2500	157.9200	-4903	21	0.81	0	Moore et al., 1980; Cwienk, 1986
+V20-124	Piston corer	45.8330	154.5000	-5534	21	0.79	0	Moore et al., 1980; Cwienk, 1986
+V20-126	Piston corer	42.1500	155.8700	-5515	21	1.09	1	Moore et al., 1980; Cwienk, 1986
+V20-129	Piston corer	37.6830	156.5800	-5766	21	1.42	0	Moore et al., 1980; Cwienk, 1986
+V21-151	Piston corer	52.2670	163.6300	-5055	21	0.15	0	Moore et al., 1980; Cwienk, 1986
+V21-171	Piston corer	49.8830	-165.0000	-5013	21	0.19	0	Moore et al., 1980; Cwienk, 1986
+RC11-170	Piston corer	44.4830	-163.4000	-5451	21	0.13	0	Moore et al., 1980; Leinen, 1986
+RC12-412	Piston corer	40.6830	166.9800	-5656	21	0.41	0	Moore et al., 1980; Leinen, 1986
+RC12-416	Piston corer	36.4000	166.7300	-5319	21	0.26	0	Moore et al., 1980; Leinen, 1986
+RC12-419	Piston corer	40.1000	171.5000	-6179	21	0.61	0	Moore et al., 1980; Leinen, 1986
+V28-229	Piston corer	-8.4000	167.7700	-3669	21	0.44	72	Moore et al., 1980; Leinen, 1986
+V28-230	Piston corer	-5.5000	166.7500	-2992	21	0.20	83	Moore et al., 1980; Leinen, 1986
+V28-294	Piston corer	28.4330	139.9700	-2308	21	0.16	51	Moore et al., 1980; Leinen, 1986
+RC11-80	Piston corer	-46.7500	-0.0500	-3656	21		0	Morley and Hays, 1979
+RC11-83	Piston corer	-41.6000	9.7170	-4718	21		22	Morley and Hays, 1979
+RC12-289	Piston corer	-47.9000	-23.7000	-4484	21		0	Morley and Hays, 1979
+RC13-243	Piston corer	-35.9000	1.3300	-4790	21		12	Morley and Hays, 1979
+RC13-255	Piston corer	-50.5400	2.8950	-3332	21		0	Morley and Hays, 1979
+RC13-256	Piston corer	-53.1800	-0.3550	-2525	21		0	Morley and Hays, 1979
+RC13-275	Piston corer	-50.7167	13.4333	-1984	21		15	Morley and Hays, 1979
+RC15-98	Piston corer	-42.9400	-29.7800	-4416	21		0	Morley and Hays, 1979
+ELT14.006-PC	Piston corer	-57.0150	-160.0930	-4591	21		0	Mortlock, personal communication
+117-722B	Drilling/drill rig	16.6218	59.7953	-2033	21	1.41	64	Murray and Prell, 1990
+V34-34	Piston corer	18.1500	117.3800	-3907	21	0.30	77	Peterson and Prell, 1985
+V34-48	Piston corer	-6.2500	90.5500	-3678	21	0.30	83	Peterson and Prell, 1985
+V34-51	Piston corer	-6.1920	89.9670	-4390	21	0.30	55	Peterson and Prell, 1985
+V34-53	Piston corer	-6.1170	89.5830	-3808	21	0.20	84	Peterson and Prell, 1985
+V34-54	Piston corer	-6.1000	88.3500	-3250	21	0.30	77	Peterson and Prell, 1985
+V34-55	Piston corer	-6.0400	88.9570	-2996	21	0.31	87	Peterson and Prell, 1985
+MD77-202	Piston corer	19.2217	60.6817	-2427	21	1.24	46	Prell et al., 1990
+V34-101	Piston corer	17.4880	67.4230	-3038	21	0.40	43	Prell et al., 1990
+V34-109	Piston corer	19.7330	66.0830	-2742	21	0.80	30	Prell et al., 1990
+V34-87	Piston corer	13.2730	57.3480	-2144	21	1.00	61	Prell et al., 1990
+V34-89	Piston corer	17.8030	61.8800	-3760	21	0.75	50	Prell et al., 1990
+V34-91	Piston corer	20.9370	64.0330	-3393	21	0.70	41	Prell et al., 1990
+V34-92	Piston corer	21.1480	65.1180	-3166	21	0.85	40	Prell et al., 1990
+RC13-190	Piston corer	1.7830	-25.4300	-3797	21	0.60	69	Ruddiman and Farrell, 1992
+V23-73	Piston corer	68.5500	2.7170	-2970	21	0.27	7	Ruddiman and Farrell, 1992
+V25-75	Piston corer	8.5830	-53.1700	-2743	21	1.20	19	Ruddiman and Farrell, 1992
+V29-183	Piston corer	49.1330	-25.5000	-3643	21	0.40	20	Ruddiman and Farrell, 1992
+V29-192	Piston corer	54.2670	-16.7800	-2365	21	0.50	46	Ruddiman and Farrell, 1992
+56-434	Drilling/drill rig	39.7460	144.1020	-5986	21		0	Shipboard Scientific Party, 1980
+117-728A	Drilling/drill rig	17.6802	57.8257	-1433	21	1.16	66	Steens et al., 1991
+22-211	Drilling/drill rig	-9.7755	102.6992	-5518	21		0	von der Borch et al., 1974
+22-213	Drilling/drill rig	-10.2118	93.8962	-5601	21		0	von der Borch et al., 1974
+22-215	Drilling/drill rig	-8.1217	86.7917	-5309	21		0	von der Borch et al., 1974
+7-65	Drilling/drill rig	4.3535	176.9857	-6142	21		0	Winterer et al., 1971
+7-66	Drilling/drill rig	2.3935	-166.1218	-5310	21		0	Winterer et al., 1971
+7-67	Drilling/drill rig	24.3760	-157.6480	-4486	21		0	Winterer et al., 1971
+RC23-50BX1	Box corer	1.0300	-104.4000	-3552	21		80	Yang, 1990
+RC23-52BX1	Box corer	1.0070	-118.2000	-3949	21		83	Yang, 1990
+RC23-53BX1	Box corer	0.9842	-124.6333	-4516	21		81	Yang, 1990
+RC23-54BX1	Box corer	1.0083	-133.6967	-4212	21		86	Yang, 1990
+RC23-61BX1	Box corer	0.9067	-140.0367	-4328	21		86	Yang, 1990
+63-472	Drilling/drill rig	23.0058	-113.9952	-3831	21		0	Yeats et al., 1981
+63-473	Drilling/drill rig	20.9653	-107.0635	-3249	21		0	Yeats et al., 1981
+34-321	Drilling/drill rig	-12.0215	-81.9040	-4817	21		0	Yeats, Hart et al., 1976
+EN77-29		48.5700	-133.9500	-3695	21		65	Zahn et al., 1991
+Y70-5-64	Piston corer	49.4270	-132.7670	-2944	21		53	Zahn et al., 1991

@@ -1,0 +1,761 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset990173">
+<md:author id="dataset.author62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+<md:affiliation id="dataset.author62990.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:affiliation>
+</md:author>
+<md:author id="dataset.author661">
+<md:lastName>Koschinsky</md:lastName>
+<md:firstName>Andrea</md:firstName>
+<md:eMail>akoschinsky@constructor.university</md:eMail>
+<md:orcid>0000-0002-9224-0663</md:orcid>
+</md:author>
+<md:year>2026</md:year>
+<md:title>Bulk solid phase Al, Fe, Mn, V, Ti, Co, and Mo data from sediment cores during SONNE cruise SO268 in the central Pacific</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.990173</md:URI>
+<md:dateTime>2026-04-08T13:37:41</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.990174</md:parentURI>
+</md:citation>
+<md:abstract>We compare trace metal (Mn, Co, V, Mo, U, Cd, and As) cycling in the upper ca. 5 m of the German and Belgian license areas for polymetallic nodule mining in the Clarion Clipperton Zone in the Pacific Ocean. Considerable differences can be observed based on redox conditions, leading to Mn oxide dissolution of the solid phase as well as buried polymetallic nodules. Mobilization of metals to the pore water varies between the study sites. Samples were taken during the SO268 cruise to the German and Belgian license areas for polymetallic nodule mining in the Clarion Clipperton Fracture Zone as part of the MiningImpact project. Sediment cores were collected with a gravity corer (GC) . Pore water was extracted by means of centrifugation prior to analyses of the sediments. Sediment samples were freeze-dried and acid pressure digested using HF and HClO4 or HF, HNO3, and HCl for the nodules. Aluminum, Fe, Mn, and V was then analyzed in the digestion solutions with an inductively coupled plasma optical emission spectrometer and Ti, Co, and Mo with an inductively coupled plasma mass spectrometer at Constructor University Bremen.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-125.8636167</md:westBoundLongitude>
+<md:eastBoundLongitude>-117.0123667</md:eastBoundLongitude>
+<md:southBoundLatitude>11.8451333</md:southBoundLatitude>
+<md:northBoundLatitude>14.1354166</md:northBoundLatitude>
+<md:meanLongitude>-120.03387501666668</md:meanLongitude>
+<md:meanLatitude>12.621049983333334</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2019-03-03T03:01:43</md:minDateTime>
+<md:maxDateTime>2019-04-26T12:24:04</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.025</md:min>
+<md:max>4.81</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:award id="award353">
+<md:funder id="award353.funder20473" semanticURI="https://doi.org/10.13039/501100002347">
+<md:name>Federal Ministry of Education and Research</md:name>
+<md:optionalName>BMBF</md:optionalName>
+<md:URI>https://www.bmftr.bund.de</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002347</md:crossrefFunderId>
+</md:funder>
+<md:number>03F0812G</md:number>
+<md:title>JPI-O MiningImpact: Großskaliger Umwelteinfluss eines Manganknollenkollektors auf den Spurenelementkreislauf und die Bildung und das Verhalten von Sediment-Plumes</md:title>
+<md:URI>https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=03F0812G</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event2913146" typeName="Generic Event">
+<md:label>SO268/1_16-1</md:label>
+<md:optionalLabel>GC-01</md:optionalLabel>
+<md:latitude>11.93105</md:latitude>
+<md:longitude>-117.0256167</md:longitude>
+<md:location id="event2913146.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4083.5</md:elevation>
+<md:dateTime>2019-03-03T03:01:43</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913146.campaign3390155" legacyId="event2913146.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913146.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913146.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913146.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913146.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913146.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913146.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GELH201</md:attribute>
+<md:comment>GER Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913170" typeName="Generic Event">
+<md:label>SO268/1_37-1</md:label>
+<md:optionalLabel>GC-02</md:optionalLabel>
+<md:latitude>11.8451333</md:latitude>
+<md:longitude>-117.0598833</md:longitude>
+<md:location id="event2913170.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4131.9</md:elevation>
+<md:dateTime>2019-03-09T06:04:22</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913170.campaign3390155" legacyId="event2913170.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913170.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913170.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913170.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913170.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913170.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913170.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GEMH201</md:attribute>
+<md:comment>GER Reference; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913213" typeName="Generic Event">
+<md:label>SO268/1_78-1</md:label>
+<md:optionalLabel>GC-04</md:optionalLabel>
+<md:latitude>14.1354166</md:latitude>
+<md:longitude>-125.8636167</md:longitude>
+<md:location id="event2913213.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4502.1</md:elevation>
+<md:dateTime>2019-03-21T05:03:22</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913213.campaign3390155" legacyId="event2913213.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913213.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913213.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913213.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913213.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913213.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913213.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GEOH201</md:attribute>
+<md:comment>BEL Trial</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913240" typeName="Generic Event">
+<md:label>SO268/2_104-1</md:label>
+<md:optionalLabel>GC-06</md:optionalLabel>
+<md:latitude>11.863</md:latitude>
+<md:longitude>-117.0123667</md:longitude>
+<md:location id="event2913240.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4119.7</md:elevation>
+<md:dateTime>2019-04-07T14:33:55</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913240.campaign3390190" legacyId="event2913240.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913240.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913240.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913240.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913240.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913240.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913240.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GEQH201</md:attribute>
+<md:comment>GER Dredge; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913281" typeName="Generic Event">
+<md:label>SO268/2_144-1</md:label>
+<md:optionalLabel>GC-09</md:optionalLabel>
+<md:latitude>14.1021</md:latitude>
+<md:longitude>-125.8591667</md:longitude>
+<md:location id="event2913281.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4521.5</md:elevation>
+<md:dateTime>2019-04-20T05:40:05</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913281.campaign3390190" legacyId="event2913281.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913281.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913281.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913281.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913281.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913281.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913281.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GETH201</md:attribute>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913294" typeName="Generic Event">
+<md:label>SO268/2_157-1</md:label>
+<md:optionalLabel>GC-10</md:optionalLabel>
+<md:latitude>11.8496</md:latitude>
+<md:longitude>-117.3826</md:longitude>
+<md:location id="event2913294.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4275.0</md:elevation>
+<md:dateTime>2019-04-26T12:24:04</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913294.campaign3390190" legacyId="event2913294.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913294.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913294.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913294.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913294.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913294.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913294.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GEUH201</md:attribute>
+<md:comment>GER NoNodule; Position USBL</md:comment>
+</md:event>
+<md:size unit="data points">619</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds15855583" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds15855583.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds15855584" source="data" type="string">
+<md:parameter id="col1.ds15855584.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds15855584.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="0.000" id="col2.ds15855585" source="geocode" type="numeric">
+<md:parameter id="col2.ds15855585.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds15855585.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col2.ds15855585.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col2.ds15855585.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col2.ds15855585.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds15855585.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="0.00" id="col3.ds15855586" source="data" type="numeric">
+<md:parameter id="col3.ds15855586.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds15855586.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col3.ds15855586.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds15855586.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="0.00" id="col4.ds15855587" source="data" type="numeric">
+<md:parameter id="col4.ds15855587.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds15855587.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col4.ds15855587.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col4.ds15855587.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds15855587.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds15855588" source="data" type="string">
+<md:parameter id="col5.ds15855588.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col5.ds15855588.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0" id="col6.ds15855589" source="data" type="numeric">
+<md:parameter id="col6.ds15855589.param19349">
+<md:name>Aluminium</md:name>
+<md:shortName>Al</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col6.ds15855589.param19349.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds15855589.method475">
+<md:name>ICP-OES, Inductively coupled plasma - optical emission spectrometry</md:name>
+<md:term id="col6.ds15855589.method475.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds15855589.method475.term2299495" semanticURI="SDN:L05::LAB14" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma atomic emission spectroscopes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB14/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds15855589.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Al [mg/kg] (ICP-OES, Inductively coupled ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="0" id="col7.ds15855590" source="data" type="numeric">
+<md:parameter id="col7.ds15855590.param78609">
+<md:name>Iron</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col7.ds15855590.method475">
+<md:name>ICP-OES, Inductively coupled plasma - optical emission spectrometry</md:name>
+<md:term id="col7.ds15855590.method475.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds15855590.method475.term2299495" semanticURI="SDN:L05::LAB14" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma atomic emission spectroscopes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB14/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds15855590.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Fe [mg/kg] (ICP-OES, Inductively coupled ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="0" id="col8.ds15855591" source="data" type="numeric">
+<md:parameter id="col8.ds15855591.param24619">
+<md:name>Manganese</md:name>
+<md:shortName>Mn</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col8.ds15855591.param24619.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds15855591.method475">
+<md:name>ICP-OES, Inductively coupled plasma - optical emission spectrometry</md:name>
+<md:term id="col8.ds15855591.method475.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds15855591.method475.term2299495" semanticURI="SDN:L05::LAB14" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma atomic emission spectroscopes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB14/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds15855591.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Mn [mg/kg] (ICP-OES, Inductively coupled ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="0.0" id="col9.ds15855592" source="data" type="numeric">
+<md:parameter id="col9.ds15855592.param817">
+<md:name>Vanadium</md:name>
+<md:shortName>V</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col9.ds15855592.param817.term41084" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>vanadium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds15855592.method475">
+<md:name>ICP-OES, Inductively coupled plasma - optical emission spectrometry</md:name>
+<md:term id="col9.ds15855592.method475.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds15855592.method475.term2299495" semanticURI="SDN:L05::LAB14" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma atomic emission spectroscopes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB14/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds15855592.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>V [mg/kg] (ICP-OES, Inductively coupled ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="0" id="col10.ds15855593" source="data" type="numeric">
+<md:parameter id="col10.ds15855593.param15389">
+<md:name>Titanium</md:name>
+<md:shortName>Ti</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col10.ds15855593.param15389.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds15855593.method9570">
+<md:name>ICP-MS</md:name>
+<md:term id="col10.ds15855593.method9570.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds15855593.method9570.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds15855593.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Ti [mg/kg] (ICP-MS)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="0.0" id="col11.ds15855594" source="data" type="numeric">
+<md:parameter id="col11.ds15855594.param85">
+<md:name>Cobalt</md:name>
+<md:shortName>Co</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col11.ds15855594.param85.term44327" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>cobalt</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds15855594.method9570">
+<md:name>ICP-MS</md:name>
+<md:term id="col11.ds15855594.method9570.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col11.ds15855594.method9570.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds15855594.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Co [mg/kg] (ICP-MS)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="0.000" id="col12.ds15855595" source="data" type="numeric">
+<md:parameter id="col12.ds15855595.param83">
+<md:name>Molybdenum</md:name>
+<md:shortName>Mo</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="10" fragment="1" id="col12.ds15855595.param83.term40560" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>molybdenum</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds15855595.method9570">
+<md:name>ICP-MS</md:name>
+<md:term id="col12.ds15855595.method9570.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col12.ds15855595.method9570.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col12.ds15855595.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Mo [mg/kg] (ICP-MS)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term242" type="fromDatabase">geomar</md:techKeyword>
+<md:techKeyword type="autoGenerated">author62990</md:techKeyword>
+<md:techKeyword type="autoGenerated">author661</md:techKeyword>
+<md:techKeyword type="autoGenerated">award353</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390155</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390190</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46191</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46192</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913146</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913170</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913213</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913240</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913281</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913294</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20473</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11107</md:techKeyword>
+<md:techKeyword type="autoGenerated">method475</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15389</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19349</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24619</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78609</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param817</md:techKeyword>
+<md:techKeyword type="autoGenerated">param83</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi62990</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299495</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term242</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38521</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38522</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40136</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40560</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41084</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44327</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-30T10:40:50Z"/>
+<md:entry key="lastModified" value="2026-11-30T10:40:49"/>
+<md:entry key="filename" value="SO268_1_bulk"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2026-05-07T01:08:34"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

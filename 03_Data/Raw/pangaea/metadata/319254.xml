@@ -1,0 +1,469 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset319254">
+<md:author id="dataset.author132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:author>
+<md:year>2005</md:year>
+<md:title>Grain amount percentages of sediment core GIK23059-3 (Table 7c)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.319254</md:URI>
+<md:dateTime>2005-09-14T12:00:49</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref26529" relationType="Related to" relationTypeId="12">
+<md:author id="ref26529.author132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:author>
+<md:year>1992</md:year>
+<md:title>Beckenanalyse des Europäischen Nordmeeres: Pelagische und glaziomarine Sedimentflüsse im Zeitraum 2.6Ma bis rezent</md:title>
+<md:source>Habilitation Thesis, Mathematisch-Naturwissenschaftliche Fakultät der Christian-Albrechts-Universität zu Kiel, Germany</md:source>
+<md:pages>345</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-3.1233333333333</md:westBoundLongitude>
+<md:eastBoundLongitude>-3.1233333333333</md:eastBoundLongitude>
+<md:southBoundLatitude>70.305</md:southBoundLatitude>
+<md:northBoundLatitude>70.305</md:northBoundLatitude>
+<md:meanLongitude>-3.1233333333333</md:meanLongitude>
+<md:meanLatitude>70.305</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1986-07-06T00:00:00</md:minDateTime>
+<md:maxDateTime>1986-07-06T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.2</md:min>
+<md:max>5.6000000000000005</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project6" type="National institution">
+<md:label>GIK/IfG</md:label>
+<md:name>Institute for Geosciences, Christian Albrechts University, Kiel</md:name>
+<md:URI>https://www.ifg.uni-kiel.de/</md:URI>
+<md:institution id="project6.inst546">
+<md:name>Institut für Geowissenschaften, Christian-Albrechts-Universität, Kiel</md:name>
+<md:optionalName>IfG</md:optionalName>
+<md:URI>http://www.ifg.uni-kiel.de/</md:URI>
+<md:ROR>https://ror.org/04v76ef78</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event7627" typeName="Generic Event">
+<md:label>GIK23059-3</md:label>
+<md:latitude>70.305</md:latitude>
+<md:longitude>-3.1233333333333</md:longitude>
+<md:location id="event7627.loc1.term20390">
+<md:name>Norwegian Sea</md:name>
+</md:location>
+<md:elevation>-2281.0</md:elevation>
+<md:dateTime>1986-07-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event7627.campaign3391804" legacyId="event7627.campaign267" typeName="Generic Campaign">
+<md:label>M2/2</md:label>
+<md:location id="event7627.campaign3391804.loc1.term76996">
+<md:name>Trondheim, Norway</md:name>
+</md:location>
+<md:dateTime>1986-07-03T00:00:00</md:dateTime>
+<md:location2 id="event7627.campaign3391804.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1986-07-16T00:00:00</md:dateTime2>
+<md:basis id="event7627.campaign3391804.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:responsible>Thiede, Jörn</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_m2</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19870096</md:attribute>
+</md:campaign>
+<md:basis id="event7627.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:method id="event7627.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event7627.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">7.05 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">5.7 m</md:attribute>
+<md:comment>offset to GIK23059-2 = 10 cm</md:comment>
+</md:event>
+<md:size unit="data points">363</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.00" id="col0.ds1107127" source="geocode" type="numeric">
+<md:parameter id="col0.ds1107127.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1107127.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1107127.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1107127.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1107127.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="##0.00" id="col1.ds7885753" source="data" type="numeric">
+<md:parameter id="col1.ds7885753.param402">
+<md:name>Foraminifera, benthic</md:name>
+<md:shortName>Foram benth</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col1.ds7885753.param402.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col1.ds7885753.param402.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col1.ds7885753.param402.term48984" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>benthic</md:name>
+</md:term>
+<md:term id="col1.ds7885753.param402.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds7885753.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col1.ds7885753.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Foram benth [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.00" id="col2.ds7885754" source="data" type="numeric">
+<md:parameter id="col2.ds7885754.param399">
+<md:name>Foraminifera, planktic</md:name>
+<md:shortName>Foram plankt</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col2.ds7885754.param399.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col2.ds7885754.param399.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+<md:term id="col2.ds7885754.param399.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds7885754.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col2.ds7885754.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Foram plankt [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00" id="col3.ds7885755" source="data" type="numeric">
+<md:parameter id="col3.ds7885755.param396">
+<md:name>Biogenic particles</md:name>
+<md:shortName>Biog</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col3.ds7885755.param396.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds7885755.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col3.ds7885755.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:comment>Echinodermata, Pteropoda, Ostracoda</md:comment>
+<md:caption>Biog [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.00" id="col4.ds7885756" source="data" type="numeric">
+<md:parameter id="col4.ds7885756.param71">
+<md:name>Opal, biogenic silica</md:name>
+<md:shortName>bSiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col4.ds7885756.param71.term41260" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>opal</md:name>
+<md:URI>https://www.mindat.org/min-3004.html</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="2" id="col4.ds7885756.param71.term1073209" semanticURI="http://purl.obolibrary.org/obo/CHEBI_64389" startOffset="6" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>biogenic silica</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_64389</md:URI>
+</md:term>
+<md:term id="col4.ds7885756.param71.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds7885756.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col4.ds7885756.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>bSiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.00" id="col5.ds7885757" source="data" type="numeric">
+<md:parameter id="col5.ds7885757.param276">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-3337.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col5.ds7885757.param276.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col5.ds7885757.param276.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds7885757.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col5.ds7885757.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Qz [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.00" id="col6.ds7885758" source="data" type="numeric">
+<md:parameter id="col6.ds7885758.param278">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1624.html</md:URI>
+<md:term endOffset="8" fragment="1" id="col6.ds7885758.param278.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+<md:term id="col6.ds7885758.param278.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds7885758.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col6.ds7885758.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Fsp [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds7885759" source="data" type="numeric">
+<md:parameter id="col7.ds7885759.param359">
+<md:name>Mica</md:name>
+<md:shortName>Mica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-6728.html</md:URI>
+<md:term endOffset="4" fragment="1" id="col7.ds7885759.param359.term1029793" semanticURI="urn:lsid:itis.gov:itis_tsn:593815" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Mica</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=593815</md:URI>
+</md:term>
+<md:term id="col7.ds7885759.param359.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds7885759.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col7.ds7885759.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Mica [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.00" id="col8.ds7885760" source="data" type="numeric">
+<md:parameter id="col8.ds7885760.param1865">
+<md:name>Heavy minerals</md:name>
+<md:shortName>HM</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="5" fragment="1" id="col8.ds7885760.param1865.term2663914" semanticURI="urn:pangaea:obo:pato:syn:0_0000582" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>heavy</md:name>
+</md:term>
+<md:term id="col8.ds7885760.param1865.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds7885760.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col8.ds7885760.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>HM [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.00" id="col9.ds7885761" source="data" type="numeric">
+<md:parameter id="col9.ds7885761.param350">
+<md:name>Rock fragments</md:name>
+<md:shortName>Rock fragm</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col9.ds7885761.param350.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds7885761.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col9.ds7885761.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Rock fragm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.00" id="col10.ds7885762" source="data" type="numeric">
+<md:parameter id="col10.ds7885762.param383">
+<md:name>Volcanic glass</md:name>
+<md:shortName>Volc glass</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="14" fragment="1" id="col10.ds7885762.param383.term41094" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>volcanic glass</md:name>
+</md:term>
+<md:term id="col10.ds7885762.param383.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds7885762.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col10.ds7885762.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Volc glass [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.00" id="col11.ds7885763" source="data" type="numeric">
+<md:parameter id="col11.ds7885763.param14547">
+<md:name>Authigenic minerals</md:name>
+<md:shortName>Auth mine</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col11.ds7885763.param14547.term40995" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>authigenic</md:name>
+</md:term>
+<md:term id="col11.ds7885763.param14547.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds7885763.method229">
+<md:name>Counting 125-500 µm fraction</md:name>
+</md:method>
+<md:PI id="col11.ds7885763.pi132">
+<md:lastName>Henrich</md:lastName>
+<md:firstName>Rüdiger</md:firstName>
+<md:eMail>rh@uni-bremen.de</md:eMail>
+</md:PI>
+<md:caption>Auth mine [%]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author132</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis2</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign267</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391804</md:techKeyword>
+<md:techKeyword type="autoGenerated">event7627</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst546</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">method229</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14547</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1865</md:techKeyword>
+<md:techKeyword type="autoGenerated">param276</md:techKeyword>
+<md:techKeyword type="autoGenerated">param278</md:techKeyword>
+<md:techKeyword type="autoGenerated">param350</md:techKeyword>
+<md:techKeyword type="autoGenerated">param359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param383</md:techKeyword>
+<md:techKeyword type="autoGenerated">param396</md:techKeyword>
+<md:techKeyword type="autoGenerated">param399</md:techKeyword>
+<md:techKeyword type="autoGenerated">param402</md:techKeyword>
+<md:techKeyword type="autoGenerated">param71</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi132</md:techKeyword>
+<md:techKeyword type="autoGenerated">project6</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref26529</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1029793</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045523</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073209</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1755587</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20390</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22636</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663914</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40995</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41094</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41260</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48984</md:techKeyword>
+<md:techKeyword type="autoGenerated">term76996</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:38:03Z"/>
+<md:entry key="lastModified" value="2005-09-15T09:07:55"/>
+<md:entry key="filename" value="GIK23055-3_grain_amount_Tab7c"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-10-13T01:53:42"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

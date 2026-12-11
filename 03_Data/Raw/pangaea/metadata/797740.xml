@@ -1,0 +1,250 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset797740">
+<md:author id="dataset.author321">
+<md:lastName>Srivastava</md:lastName>
+<md:firstName>Surat P</md:firstName>
+</md:author>
+<md:author id="dataset.author263">
+<md:lastName>Arthur</md:lastName>
+<md:firstName>Michael A</md:firstName>
+</md:author>
+<md:author id="dataset.author20303">
+<md:lastName>Clement</md:lastName>
+<md:firstName>Bradford M</md:firstName>
+<md:orcid>0000-0003-1122-669X</md:orcid>
+</md:author>
+<md:author id="dataset.author20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:author>
+<md:year>2005</md:year>
+<md:title>Depth-age model of ODP Hole 105-646B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.797740</md:URI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref22526" relationType="Related to" relationTypeId="12">
+<md:author id="ref22526.author25082">
+<md:lastName>ODP/TAMU</md:lastName>
+</md:author>
+<md:year>2005</md:year>
+<md:title>JANUS Database</md:title>
+<md:source>Ocean Drilling Program, Texas A&amp;M University, College Station TX 77845-9547, USA; (data copied from Janus 2005-02 to 2005-06)</md:source>
+<md:URI>https://www-odp.tamu.edu:443/database/</md:URI>
+</md:reference>
+<md:reference dataciteRelType="References" group="210" id="ref156" relationType="Related to" relationTypeId="12">
+<md:author id="ref156.author321">
+<md:lastName>Srivastava</md:lastName>
+<md:firstName>Surat P</md:firstName>
+</md:author>
+<md:author id="ref156.author263">
+<md:lastName>Arthur</md:lastName>
+<md:firstName>Michael A</md:firstName>
+</md:author>
+<md:author id="ref156.author20303">
+<md:lastName>Clement</md:lastName>
+<md:firstName>Bradford M</md:firstName>
+<md:orcid>0000-0003-1122-669X</md:orcid>
+</md:author>
+<md:author id="ref156.author27272">
+<md:lastName>et al.</md:lastName>
+</md:author>
+<md:year>1987</md:year>
+<md:title>Proceedings of the Ocean Drilling Program, 105 Initial Reports</md:title>
+<md:type id="ref156.reftype2">report</md:type>
+<md:source>Proceedings of the Ocean Drilling Program, Ocean Drilling Program</md:source>
+<md:volume>105</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.ir.105.1987</md:URI>
+<md:pages>917 pp</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-48.3691</md:westBoundLongitude>
+<md:eastBoundLongitude>-48.3691</md:eastBoundLongitude>
+<md:southBoundLatitude>58.2093</md:southBoundLatitude>
+<md:northBoundLatitude>58.2093</md:northBoundLatitude>
+<md:meanLongitude>-48.3691</md:meanLongitude>
+<md:meanLatitude>58.2093</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1985-10-04T08:45:00</md:minDateTime>
+<md:maxDateTime>1985-10-13T21:01:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>62.98</md:min>
+<md:max>737.11</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13300" typeName="Generic Event">
+<md:label>105-646B</md:label>
+<md:latitude>58.2093</md:latitude>
+<md:longitude>-48.3691</md:longitude>
+<md:location id="event13300.loc1.term21123">
+<md:name>Labrador Sea</md:name>
+</md:location>
+<md:elevation>-3459.0</md:elevation>
+<md:dateTime>1985-10-04T08:45:00</md:dateTime>
+<md:dateTime2>1985-10-13T21:01:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13300.campaign3375416" legacyId="event13300.campaign77" typeName="Generic Campaign">
+<md:label>Leg105</md:label>
+<md:dateTime>1985-08-23T00:00:00</md:dateTime>
+<md:dateTime2>1985-10-27T00:00:00</md:dateTime2>
+<md:basis id="event13300.campaign3375416.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Srivastava, Surat P</md:responsible>
+<md:responsible>Arthur, Michael A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.105.1987</md:attribute>
+</md:campaign>
+<md:basis id="event13300.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13300.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13300.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">766.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">404.25 m</md:attribute>
+<md:comment>80 cores; 766.2 m cored; 0 m drilled; 52.8 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">60</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="###0.000" id="col0.ds1446831" source="geocode" type="numeric">
+<md:parameter id="col0.ds1446831.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1446831.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1446831.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1446831.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1446831.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:comment>mbsf</md:comment>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#####0" id="col1.ds11918039" source="data" type="numeric">
+<md:parameter id="col1.ds11918039.param6">
+<md:name>Age model</md:name>
+<md:shortName>Age model</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col1.ds11918039.param6.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds11918039.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:comment>Age converted from Ma to ka</md:comment>
+<md:caption>Age model [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds11918040" source="data" type="string">
+<md:parameter id="col2.ds11918040.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds11918040.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:comment>Control Point Comment</md:comment>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds11918041" source="data" type="string">
+<md:parameter id="col3.ds11918041.param643">
+<md:name>Age, comment</md:name>
+<md:shortName>Comm</md:shortName>
+<md:term endOffset="3" fragment="1" id="col3.ds11918041.param643.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11918041.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:comment>Age Model Type</md:comment>
+<md:caption>Comm</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20303</md:techKeyword>
+<md:techKeyword type="autoGenerated">author25082</md:techKeyword>
+<md:techKeyword type="autoGenerated">author263</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27272</md:techKeyword>
+<md:techKeyword type="autoGenerated">author321</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375416</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign77</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13300</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6</md:techKeyword>
+<md:techKeyword type="autoGenerated">param643</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref156</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref22526</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21123</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:51:23Z"/>
+<md:entry key="lastModified" value="2016-01-05T16:18:38"/>
+<md:entry key="filename" value="105-646B_agemodel"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-12-10T04:19:37"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

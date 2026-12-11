@@ -1,0 +1,323 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset744849">
+<md:author id="dataset.author21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:author>
+<md:author id="dataset.author21511">
+<md:lastName>de Vernal</md:lastName>
+<md:firstName>Anne</md:firstName>
+<md:eMail>devernal.anne@uqam.ca</md:eMail>
+<md:orcid>0000-0001-5656-724X</md:orcid>
+</md:author>
+<md:author id="dataset.author22877">
+<md:lastName>Aksu</md:lastName>
+<md:firstName>Ali E</md:firstName>
+<md:orcid>0000-0002-5338-375X</md:orcid>
+</md:author>
+<md:author id="dataset.author10166">
+<md:lastName>Macko</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>(Table 3) Palynomorph concentrations for sediment cores of the Baffin Bay</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.744849</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.744850</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref32463" relationType="Related to" relationTypeId="12">
+<md:author id="ref32463.author21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:author>
+<md:author id="ref32463.author21511">
+<md:lastName>de Vernal</md:lastName>
+<md:firstName>Anne</md:firstName>
+<md:eMail>devernal.anne@uqam.ca</md:eMail>
+<md:orcid>0000-0001-5656-724X</md:orcid>
+</md:author>
+<md:author id="ref32463.author22877">
+<md:lastName>Aksu</md:lastName>
+<md:firstName>Ali E</md:firstName>
+<md:orcid>0000-0002-5338-375X</md:orcid>
+</md:author>
+<md:author id="ref32463.author10166">
+<md:lastName>Macko</md:lastName>
+<md:firstName>Stephen A</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>High-resolution isotopic and micropaleontological studies of Upper Pleistocene sediments at ODP Site 645, Baffin Bay</md:title>
+<md:type id="ref32463.reftype15">book chapter</md:type>
+<md:source>In: Srivastava, SP; Arthur, M; Clement, B; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>105</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.105.138.1989</md:URI>
+<md:pages>599-616</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-64.54</md:westBoundLongitude>
+<md:eastBoundLongitude>-64.54</md:eastBoundLongitude>
+<md:southBoundLatitude>70.457</md:southBoundLatitude>
+<md:northBoundLatitude>70.457</md:northBoundLatitude>
+<md:meanLongitude>-64.54</md:meanLongitude>
+<md:meanLatitude>70.457</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.01</md:min>
+<md:max>8.24</md:max>
+</md:elevation>
+</md:extent>
+<md:event displayTypeName="Event" id="event2593571" typeName="Generic Event">
+<md:label>HUD85-027-16</md:label>
+<md:latitude>70.457</md:latitude>
+<md:longitude>-64.54</md:longitude>
+<md:location id="event2593571.loc1.term21123">
+<md:name>Labrador Sea</md:name>
+</md:location>
+<md:elevation>-2091.0</md:elevation>
+<md:method id="event2593571.method10655">
+<md:name>Piston corer</md:name>
+<md:optionalName>PC</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2593572" typeName="Generic Event">
+<md:label>HUD85-027-16TC</md:label>
+<md:latitude>70.457</md:latitude>
+<md:longitude>-64.54</md:longitude>
+<md:location id="event2593572.loc1.term21123">
+<md:name>Labrador Sea</md:name>
+</md:location>
+<md:elevation>-2091.0</md:elevation>
+<md:method id="event2593572.method11738">
+<md:name>Trigger corer</md:name>
+<md:optionalName>TC</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">837</md:size>
+<md:license id="license102">
+<md:label>CC-BY-SA-3.0</md:label>
+<md:name>Creative Commons Attribution-ShareAlike 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by-sa/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1391185" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="#0.00" id="col1.ds1391184" source="geocode" type="numeric">
+<md:parameter id="col1.ds1391184.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1391184.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1391184.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1391184.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1391184.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds11167889" source="data" type="string">
+<md:parameter id="col2.ds11167889.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds11167889.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0" id="col3.ds11167890" source="data" type="numeric">
+<md:parameter id="col3.ds11167890.param7358">
+<md:name>Dinoflagellate cyst per volume</md:name>
+<md:shortName>Dinofl cyst per vol</md:shortName>
+<md:unit>#/cm**3</md:unit>
+<md:term endOffset="30" fragment="1" id="col3.ds11167890.param7358.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="24" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11167890.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Dinofl cyst per vol [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0" id="col4.ds11167891" source="data" type="numeric">
+<md:parameter id="col4.ds11167891.param20490">
+<md:name>Pollen, total</md:name>
+<md:shortName>Pollen tot</md:shortName>
+<md:unit>#/cm**3</md:unit>
+</md:parameter>
+<md:PI id="col4.ds11167891.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Pollen tot [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0" id="col5.ds11167892" source="data" type="numeric">
+<md:parameter id="col5.ds11167892.param84378">
+<md:name>Pinus</md:name>
+<md:shortName>Pinus</md:shortName>
+<md:unit>#/cm**3</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds11167892.param84378.term1030695" semanticURI="urn:lsid:itis.gov:itis_tsn:18035" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Pinus</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=18035</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11167892.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Pinus [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0" id="col6.ds11167893" source="data" type="numeric">
+<md:parameter id="col6.ds11167893.param91455">
+<md:name>Spores</md:name>
+<md:shortName>Spores</md:shortName>
+<md:unit>#/cm**3</md:unit>
+</md:parameter>
+<md:PI id="col6.ds11167893.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Spores [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0" id="col7.ds11167894" source="data" type="numeric">
+<md:parameter id="col7.ds11167894.param91465">
+<md:name>Spores, reworked</md:name>
+<md:shortName>Spores rew</md:shortName>
+<md:unit>#/cm**3</md:unit>
+</md:parameter>
+<md:PI id="col7.ds11167894.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Spores rew [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0" id="col8.ds11167895" source="data" type="numeric">
+<md:parameter id="col8.ds11167895.param91466">
+<md:name>Pollen, bisaccate</md:name>
+<md:shortName>Pollen bisaccate</md:shortName>
+<md:unit>#/cm**3</md:unit>
+</md:parameter>
+<md:PI id="col8.ds11167895.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:comment>reworked</md:comment>
+<md:caption>Pollen bisaccate [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0" id="col9.ds11167896" source="data" type="numeric">
+<md:parameter id="col9.ds11167896.param91467">
+<md:name>Pollen, angiosperm, reworked</md:name>
+<md:shortName>Pollen angiosperm rew</md:shortName>
+<md:unit>#/cm**3</md:unit>
+</md:parameter>
+<md:PI id="col9.ds11167896.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Pollen angiosperm rew [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0" id="col10.ds11167897" source="data" type="numeric">
+<md:parameter id="col10.ds11167897.param23959">
+<md:name>Dinoflagellate cyst reworked per volume</md:name>
+<md:shortName>Dinofl cyst rew</md:shortName>
+<md:unit>#/cm**3</md:unit>
+<md:term endOffset="39" fragment="1" id="col10.ds11167897.param23959.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="33" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds11167897.pi21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:PI>
+<md:caption>Dinofl cyst rew [#/cm**3]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10166</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21511</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21870</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22877</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2593571</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2593572</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license102</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10655</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11738</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20490</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23959</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7358</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84378</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91455</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91465</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91466</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91467</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi21870</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref32463</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1030695</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21123</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43984</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T18:04:34Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:31"/>
+<md:entry key="filename" value="Baffin_palynomorph"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-09-28T01:10:46"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

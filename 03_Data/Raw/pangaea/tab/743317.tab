@@ -1,0 +1,49 @@
+/* DATA DESCRIPTION:
+Citation:	Edwards, Lucy; Mudie, Peta J; de Vernal, Anne (1991): (Table 3) Paleotemperature estimates for ODP Hole 105-646B [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.743317, 
+	In supplement to: Edwards, L et al. (1991): Pliocene paleoclimatic reconstruction using dinoflagellate cysrs: comparison of methods. Quaternary Science Reviews, 10(2-3), 259-274, https://doi.org/10.1016/0277-3791(91)90024-O
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	LATITUDE: 58.209300 * LONGITUDE: -48.369100
+	DATE/TIME START: 1985-10-04T08:45:00 * DATE/TIME END: 1985-10-13T21:01:00
+	MINIMUM DEPTH, sediment/rock: 191.40 m * MAXIMUM DEPTH, sediment/rock: 293.30 m
+Event(s):	105-646B * LATITUDE: 58.209300 * LONGITUDE: -48.369100 * DATE/TIME START: 1985-10-04T08:45:00 * DATE/TIME END: 1985-10-13T21:01:00 * ELEVATION: -3459.0 m * PENETRATION: 766.7 m * RECOVERY: 404.25 m * LOCATION: Labrador Sea * CAMPAIGN: Leg105 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 80 cores; 766.2 m cored; 0 m drilled; 52.8 % recovery
+Parameter(s):	Sample code/label (Sample label) * PI: Edwards, Lucy (leedward@usgs.gov) * METHOD/DEVICE: DSDP/ODP/IODP sample designation (URI: hdl:10013/epic.27914.d001)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Dinoflagellates, total [#] (Dinofl tot) * PI: Edwards, Lucy (leedward@usgs.gov)
+	Sea surface temperature, winter minimum [°C] (SST win min) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: Impagidinium index
+	Sea surface temperature, winter maximum [°C] (SST win max) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: Impagidinium index
+	Sea surface temperature, winter [°C] (SST win) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: Transfer function, standard error 2.4°
+	Sea surface temperature, summer [°C] (SST sum) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: Transfer function, standard error 2.6¬°
+	Sea surface temperature, summer minimum [°C] (SST sum min) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: ACT = aczualistic based on relative abundances
+	Sea surface temperature, summer maximum [°C] (SST sum max) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: ACT = aczualistic based on relative abundances
+	Sea surface temperature, summer [°C] (SST sum) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: questionable values, ACT = aczualistic based on relative abundances
+	Sea surface temperature, summer minimum [°C] (SST sum min) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: ACTpo = actualistic based on presenves only without regard to abundances
+	Sea surface temperature, summer maximum [°C] (SST sum max) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: ACTpo = actualistic based on presenves only without regard to abundances
+	Sea surface temperature, summer minimum [°C] (SST sum min) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: G:P = gonyaulacoid : ptotoperidinioid ratio
+	Sea surface temperature, summer maximum [°C] (SST sum max) * PI: Edwards, Lucy (leedward@usgs.gov) * COMMENT: G:P = gonyaulacoid : ptotoperidinioid ratio
+	Communality (Commun) * PI: Edwards, Lucy (leedward@usgs.gov)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	256 data points
+*/
+Sample label	Depth sed [m]	Age [ka BP]	Dinofl tot [#]	SST win min [°C] (Impagidinium index)	SST win max [°C] (Impagidinium index)	SST win [°C] (Transfer function, standard e...)	SST sum [°C] (Transfer function, standard e...)	SST sum min [°C] (ACT = aczualistic based on re...)	SST sum max [°C] (ACT = aczualistic based on re...)	SST sum [°C] (questionable values, ACT = ac...)	SST sum min [°C] (ACTpo = actualistic based on ...)	SST sum max [°C] (ACTpo = actualistic based on ...)	SST sum min [°C] (G:P = gonyaulacoid : ptotoper...)	SST sum max [°C] (G:P = gonyaulacoid : ptotoper...)	Commun
+105-646B-21X-3,17-22	191.40	2470	73			11.5	20.5	12	18.0	21	12	20	14.0	26	0.01
+105-646B-21X-4,17-22	192.90	2480	94			11.0	20.6	12	13.0	20	12	14	6.0	19	0.03
+105-646B-21X-CC	195.20	2500	136	10	13.0	7.7	20.5	3		10	10	14	2.0	6	0.41
+105-646B-22X-6,64-69	206.00	2600	62	0	10.0			14		12	12	14			
+105-646B-22X-CC	207.40	2610	402	0	10.0	12.7	23.9	4	14.0		10	14	14.0	26	0.99
+105-646B-23X-1,35-37	207.90	2620	116	10	13.0	12.1	23.5	3	12.0		12	20	2.0	6	0.70
+105-646B-23X-2,35-40	209.40	2630	74			0.1	14.6	8	12.0		12	20	0.0	2	0.87
+105-646B-23X-5,34-39	213.90	2680	59	6	10.5	3.0	15.5	6	10.0		12	14	0.0	12	0.40
+105-646B-25X-CC	226.80	2790	62	0	10.0	4.7	16.0		8.0		3	18	0.0	12	0.25
+105-646B-26X-1,39-44	236.50	2880	84	6	10.5	9.9	23.0	10			10	14	5.0	19	0.70
+105-646B-26X-3,39-44	239.50	2910	331	6	10.5	8.1	21.5	6	10.0		14		3.5	7	0.50
+105-646B-26X-4,39-44	241.00	2920	94	0	10.0	9.3	22.7	4	5.0		2	14	3.5	7	0.70
+105-646B-28X-CC	256.30	3060	158	0	10.0	12.4	23.9	5			2	14	14.0	26	0.98
+105-646B-29X-6,40-45	273.20	3220	82	0	10.0	11.3	23.6	12	14.0	16	8	14	5.0	18	0.86
+105-646B-29X-CC	274.30	3230	63	0	10.0	10.8	19.6	7	12.0		10	20	14.0	26	0.02
+105-646B-30X-3,39-44	278.40	3270	184	0	10.0	11.3	23.6	12			12	14	5.0	18	0.93
+105-646B-30X-CC	284.50	3320	90			0.0	14.4	2	6.0		10	14		6	0.88
+105-646B-31X-2,27-32	286.50	3340	106	0	10.0	9.2	21.6	6	16.0		12	14	5.0	19	0.40
+105-646B-31X-3,27-32	288.00	3360	92	6	13.0	7.6	17.4	14	16.0	12	12	14	14.0	26	0.13
+105-646B-31X-4,27-32	289.50	3370	140	6	10.5	11.8	23.4	16	22.0		14		19.0	22	0.85
+105-646B-31X-CC	293.30	3400	114	0	10.0	3.7	14.7	8	14.0		14		6.0	18	0.53

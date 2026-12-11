@@ -1,0 +1,508 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset755156">
+<md:author id="dataset.author10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:author>
+<md:author id="dataset.author35626">
+<md:lastName>Moskalev</md:lastName>
+<md:firstName>Anatoly S</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>(Table 2) Concentrations of natural radioactive elements in Black Sea sediments from DSDP Hole 42-381</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst58" semanticURI="https://ror.org/00n1e1p60" type="institution">P.P. Shirshov Institute of Oceanology, Russian Academy of Sciences, Moscow</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.755156</md:URI>
+</md:citation>
+<md:abstract>A description is given of a gamma-ray spectrometer complex consisting of four interchangeable, low-background NaI(Tl) crystals that operate simultaneously. The system is used in determination of concentrations of natural radioactive elements and sedimentation rates of bottom sediments by the ionium method. Three detector sizes are used, depending on amount of material available: 80x80; 100x100, and 150x150. The system is operated clockwise and data are brought out on a punch tape; results are computer-processed. Examples are shown of the complex use in determining sedimentation rates of bottom sediments in the Southeast Pacific and concentrations of natural radioactive elements in DSDP Hole 381.</md:abstract>
+<md:reference dataciteRelType="References" group="210" id="ref33232" relationType="Related to" relationTypeId="12">
+<md:author id="ref33232.author10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:author>
+<md:author id="ref33232.author35626">
+<md:lastName>Moskalev</md:lastName>
+<md:firstName>Anatoly S</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>A gamma-ray spectrometer complex for bottom sediment analysis</md:title>
+<md:type id="ref33232.reftype3">other</md:type>
+<md:source>Ooeanology</md:source>
+<md:volume>20(3)</md:volume>
+<md:pages>351-355</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>29.416</md:westBoundLongitude>
+<md:eastBoundLongitude>29.416</md:eastBoundLongitude>
+<md:southBoundLatitude>41.6708</md:southBoundLatitude>
+<md:northBoundLatitude>41.6708</md:northBoundLatitude>
+<md:meanLongitude>29.416</md:meanLongitude>
+<md:meanLatitude>41.6708</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1975-06-07T00:00:00</md:minDateTime>
+<md:maxDateTime>1975-06-07T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>42.25</md:min>
+<md:max>473.78</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4026" type="International">
+<md:label>ARCOD</md:label>
+<md:name>Archive of Ocean Data</md:name>
+<md:institution id="project4026.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12529" typeName="Generic Event">
+<md:label>42-381</md:label>
+<md:latitude>41.6708</md:latitude>
+<md:longitude>29.416</md:longitude>
+<md:location id="event12529.loc1.term20793">
+<md:name>Black Sea</md:name>
+</md:location>
+<md:elevation>-1728.0</md:elevation>
+<md:dateTime>1975-06-07T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12529.campaign3374888" legacyId="event12529.campaign164" typeName="Generic Campaign">
+<md:label>Leg42</md:label>
+<md:dateTime>1975-04-04T00:00:00</md:dateTime>
+<md:dateTime2>1975-06-11T00:00:00</md:dateTime2>
+<md:basis id="event12529.campaign3374888.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Montadert, Lucien</md:responsible>
+<md:responsible>Ross, David A</md:responsible>
+<md:responsible>Neprochnov, Yuri P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.42-1.1978</md:attribute>
+<md:comment>Comprised two legs, the first ended on may 21st and the second began that day.</md:comment>
+</md:campaign>
+<md:basis id="event12529.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12529.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12529.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">503.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">268.7 m</md:attribute>
+<md:comment>53 cores; 494 m cored; 9.5 m drilled; 54.4 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">294</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11377209" source="data" type="string">
+<md:parameter id="col0.ds11377209.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds11377209.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.000" id="col1.ds1412303" source="geocode" type="numeric">
+<md:parameter id="col1.ds1412303.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1412303.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1412303.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1412303.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1412303.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.00" id="col2.ds11377211" source="data" type="numeric">
+<md:parameter id="col2.ds11377211.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds11377211.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col2.ds11377211.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11377211.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00" id="col3.ds11377212" source="data" type="numeric">
+<md:parameter id="col3.ds11377212.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds11377212.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col3.ds11377212.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col3.ds11377212.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11377212.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds11377213" source="data" type="numeric">
+<md:parameter id="col4.ds11377213.param4914">
+<md:name>Sample mass</md:name>
+<md:shortName>Samp m</md:shortName>
+<md:unit>g</md:unit>
+<md:term id="col4.ds11377213.param4914.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11377213.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>Samp m [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds11377214" source="data" type="numeric">
+<md:parameter id="col5.ds11377214.param90735">
+<md:name>Concentration</md:name>
+<md:shortName>Conc</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="13" fragment="1" id="col5.ds11377214.param90735.term43787" semanticURI="http://qudt.org/1.1/vocab/quantity#Concentration" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Concentration</md:name>
+<md:URI>http://dbpedia.org/resource/Concentration</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11377214.method244">
+<md:name>Gamma-ray spectrometry</md:name>
+<md:term id="col5.ds11377214.method244.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds11377214.method244.term2299479" semanticURI="SDN:L05::LAB22" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gamma-ray spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB22/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds11377214.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:comment>of 228Ac with activity equal to one of 232Th at concentrations listed below</md:comment>
+<md:caption>Conc [µg/g] (of 228Ac with activity equal ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11377215" source="data" type="numeric">
+<md:parameter id="col6.ds11377215.param21027">
+<md:name>Standard deviation</md:name>
+<md:shortName>Std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="18" fragment="1" id="col6.ds11377215.param21027.term37764" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11377215.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col6.ds11377215.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:comment>228Ac</md:comment>
+<md:caption>Std dev [±] (228Ac, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds11377216" source="data" type="numeric">
+<md:parameter id="col7.ds11377216.param82441">
+<md:name>Potassium-40</md:name>
+<md:shortName>40K</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col7.ds11377216.param82441.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11377216.method244">
+<md:name>Gamma-ray spectrometry</md:name>
+<md:term id="col7.ds11377216.method244.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds11377216.method244.term2299479" semanticURI="SDN:L05::LAB22" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gamma-ray spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB22/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds11377216.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>40K [%] (Gamma-ray spectrometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds11377217" source="data" type="numeric">
+<md:parameter id="col8.ds11377217.param82442">
+<md:name>Potassium-40, standard deviation</md:name>
+<md:shortName>40K std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="32" fragment="2" id="col8.ds11377217.param82442.term37764" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11377217.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col8.ds11377217.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>40K std dev [±] (Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds11377218" source="data" type="numeric">
+<md:parameter id="col9.ds11377218.param90735">
+<md:name>Concentration</md:name>
+<md:shortName>Conc</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="13" fragment="1" id="col9.ds11377218.param90735.term43787" semanticURI="http://qudt.org/1.1/vocab/quantity#Concentration" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Concentration</md:name>
+<md:URI>http://dbpedia.org/resource/Concentration</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11377218.method244">
+<md:name>Gamma-ray spectrometry</md:name>
+<md:term id="col9.ds11377218.method244.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds11377218.method244.term2299479" semanticURI="SDN:L05::LAB22" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gamma-ray spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB22/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds11377218.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:comment>of 226Ra with activity equal to one of 238U at concentrations listed below</md:comment>
+<md:caption>Conc [µg/g] (of 226Ra with activity equal ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds11377219" source="data" type="numeric">
+<md:parameter id="col10.ds11377219.param21027">
+<md:name>Standard deviation</md:name>
+<md:shortName>Std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="18" fragment="1" id="col10.ds11377219.param21027.term37764" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11377219.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col10.ds11377219.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:comment>226Ra</md:comment>
+<md:caption>Std dev [±] (226Ra, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds11377220" source="data" type="numeric">
+<md:parameter id="col11.ds11377220.param90735">
+<md:name>Concentration</md:name>
+<md:shortName>Conc</md:shortName>
+<md:unit>µg/g</md:unit>
+<md:term endOffset="13" fragment="1" id="col11.ds11377220.param90735.term43787" semanticURI="http://qudt.org/1.1/vocab/quantity#Concentration" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Concentration</md:name>
+<md:URI>http://dbpedia.org/resource/Concentration</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11377220.method244">
+<md:name>Gamma-ray spectrometry</md:name>
+<md:term id="col11.ds11377220.method244.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col11.ds11377220.method244.term2299479" semanticURI="SDN:L05::LAB22" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gamma-ray spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB22/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds11377220.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:comment>of 228Th with activity equal to one of 232Th at concentrations listed below</md:comment>
+<md:caption>Conc [µg/g] (of 228Th with activity equal ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds11377221" source="data" type="numeric">
+<md:parameter id="col12.ds11377221.param21027">
+<md:name>Standard deviation</md:name>
+<md:shortName>Std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="18" fragment="1" id="col12.ds11377221.param21027.term37764" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11377221.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col12.ds11377221.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:comment>228Th</md:comment>
+<md:caption>Std dev [±] (228Th, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds11377222" source="data" type="numeric">
+<md:parameter id="col13.ds11377222.param95159">
+<md:name>Thorium-228/Actinium-228 activity ratio</md:name>
+<md:shortName>(228Th/228Ac)</md:shortName>
+<md:term endOffset="11" fragment="1" id="col13.ds11377222.param95159.term40027" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-228</md:name>
+<md:optionalName>228Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-228</md:URI>
+</md:term>
+<md:term endOffset="39" fragment="2" id="col13.ds11377222.param95159.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="34" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11377222.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col13.ds11377222.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>(228Th/228Ac) (Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds11377223" source="data" type="numeric">
+<md:parameter id="col14.ds11377223.param95160">
+<md:name>Thorium-228/Actinium-228 activity ratio, standard deviation</md:name>
+<md:shortName>(228Th/228Ac) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col14.ds11377223.param95160.term40027" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-228</md:name>
+<md:optionalName>228Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-228</md:URI>
+</md:term>
+<md:term endOffset="39" fragment="2" id="col14.ds11377223.param95160.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="34" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="59" fragment="3" id="col14.ds11377223.param95160.term37764" startOffset="41" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11377223.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col14.ds11377223.pi10186">
+<md:lastName>Kuptsov</md:lastName>
+<md:firstName>Vladimir M</md:firstName>
+</md:PI>
+<md:caption>(228Th/228Ac) std dev [±] (Calculated)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10186</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35626</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign164</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374888</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12529</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method244</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21027</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82441</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82442</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90735</md:techKeyword>
+<md:techKeyword type="autoGenerated">param95159</md:techKeyword>
+<md:techKeyword type="autoGenerated">param95160</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10186</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4026</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref33232</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst58</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20793</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299479</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43787</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:07:40Z"/>
+<md:entry key="lastModified" value="2015-04-12T19:41:33"/>
+<md:entry key="filename" value="Kuptsov_1980_Tab2_42-381"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-01-11T02:20:26"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

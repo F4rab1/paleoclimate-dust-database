@@ -1,0 +1,515 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset880551">
+<md:author id="dataset.author42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>(Tables 2-3, pages 365-366) Pb, Th, U, Ra isotope data for two cores of the Atlantic and Pacific Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.880551</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.880552</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref92794" relationType="Related to" relationTypeId="12">
+<md:author id="ref92794.author42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>230Th, 226Ra and 222Rn in abyssal sediments</md:title>
+<md:type id="ref92794.reftype1">journal article</md:type>
+<md:source id="ref92794.journal4644" relatedTermIds="34397" type="journal">Earth and Planetary Science Letters</md:source>
+<md:volume>49(2)</md:volume>
+<md:URI>https://doi.org/10.1016/0012-821X(80)90079-5</md:URI>
+<md:pages>360-380</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-137.405</md:westBoundLongitude>
+<md:eastBoundLongitude>-34.7</md:eastBoundLongitude>
+<md:southBoundLatitude>-29.3</md:southBoundLatitude>
+<md:northBoundLatitude>11.81</md:northBoundLatitude>
+<md:meanLongitude>-86.05250000000001</md:meanLongitude>
+<md:meanLatitude>-8.745000000000001</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1966-03-02T00:00:00</md:minDateTime>
+<md:maxDateTime>1975-11-09T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.005</md:min>
+<md:max>0.205</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4198" type="International">
+<md:label>NOAA-MMS</md:label>
+<md:name>NOAA and MMS Marine Minerals Geochemical Database</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/NOAA-MMS</md:URI>
+</md:project>
+<md:event displayTypeName="Event" id="event2843690" typeName="Generic Event">
+<md:label>RP8OC75-55-56</md:label>
+<md:latitude>11.81</md:latitude>
+<md:longitude>-137.405</md:longitude>
+<md:location id="event2843690.loc1.term39366">
+<md:name>DOMES Site B, Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4800.0</md:elevation>
+<md:dateTime>1975-11-09T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2843690.campaign3388955" legacyId="event2843690.campaign44724" typeName="Generic Campaign">
+<md:label>RP8OC7503</md:label>
+<md:optionalLabel>RP-8-OC-75</md:optionalLabel>
+<md:dateTime>1975-10-24T00:00:00</md:dateTime>
+<md:dateTime2>1975-11-30T00:00:00</md:dateTime2>
+<md:basis id="event2843690.campaign3388955.basis86">
+<md:name>Oceanographer</md:name>
+</md:basis>
+</md:campaign>
+<md:basis id="event2843690.basis86">
+<md:name>Oceanographer</md:name>
+</md:basis>
+<md:method id="event2843690.method10832">
+<md:name>Box corer</md:name>
+<md:optionalName>BC</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2843690.method10832.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.4572 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event20239" typeName="Generic Event">
+<md:label>V22-72</md:label>
+<md:latitude>-29.3</md:latitude>
+<md:longitude>-34.7</md:longitude>
+<md:elevation>-3120.0</md:elevation>
+<md:dateTime>1966-03-02T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event20239.campaign3372740" legacyId="event20239.campaign363" typeName="Generic Campaign">
+<md:label>V22</md:label>
+<md:dateTime>1966-01-11T00:00:00</md:dateTime>
+<md:dateTime2>1966-06-13T00:00:00</md:dateTime2>
+<md:basis id="event20239.campaign3372740.basis22">
+<md:name>Vema</md:name>
+<md:URI>https://en.wikipedia.org/wiki/SV_Mandalay</md:URI>
+</md:basis>
+</md:campaign>
+<md:basis id="event20239.basis22">
+<md:name>Vema</md:name>
+<md:URI>https://en.wikipedia.org/wiki/SV_Mandalay</md:URI>
+</md:basis>
+<md:method id="event20239.method10655">
+<md:name>Piston corer</md:name>
+<md:optionalName>PC</md:optionalName>
+</md:method>
+<md:attribute attid="19163" name="Recovery">8.75 m</md:attribute>
+<md:comment>Institute: LDEO</md:comment>
+</md:event>
+<md:size unit="data points">244</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>From 1983 until 1989 NOAA-NCEI compiled the NOAA-MMS Marine Minerals Geochemical Database from journal articles, technical reports and unpublished sources from other institutions. At the time it was the most extended data compilation on ferromanganese deposits world wide. Initially published in a proprietary format incompatible with present day standards it was jointly decided by AWI and NOAA to transcribe this legacy data into PANGAEA. This transfer is augmented by a careful checking of the original sources when available and the encoding of ancillary information (sample description, method of analysis...) not present in the NOAA-MMS database.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds13260696" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13260696.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds13260696" source="event" type="numeric">
+<md:parameter id="col1.ds13260696.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds13260696.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds13260696" source="event" type="numeric">
+<md:parameter id="col2.ds13260696.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds13260696.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="####0" id="col3.ds13260696" source="event" type="numeric">
+<md:parameter id="col3.ds13260696.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:PI id="col3.ds13260696.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds13260697" source="data" type="string">
+<md:parameter id="col4.ds13260697.param16065">
+<md:name>Sample ID</md:name>
+<md:shortName>Sample ID</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds13260697.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Sample ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="#0.000" id="col5.ds13260698" source="geocode" type="numeric">
+<md:parameter id="col5.ds13260698.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds13260698.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds13260698.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds13260698.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds13260698.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds13260698.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds13260699" source="data" type="numeric">
+<md:parameter id="col6.ds13260699.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col6.ds13260699.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col6.ds13260699.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds13260699.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds13260700" source="data" type="numeric">
+<md:parameter id="col7.ds13260700.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col7.ds13260700.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col7.ds13260700.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col7.ds13260700.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds13260700.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds13260701" source="data" type="numeric">
+<md:parameter id="col8.ds13260701.param52767">
+<md:name>Lead-210 excess</md:name>
+<md:shortName>210Pb xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col8.ds13260701.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col8.ds13260701.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>210Pb xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds13260702" source="data" type="numeric">
+<md:parameter id="col9.ds13260702.param31371">
+<md:name>Lead-210 excess, standard deviation</md:name>
+<md:shortName>210Pb xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="35" fragment="1" id="col9.ds13260702.param31371.term37764" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds13260702.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col9.ds13260702.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>210Pb xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds13260703" source="data" type="numeric">
+<md:parameter id="col10.ds13260703.param791">
+<md:name>Thorium-230 excess</md:name>
+<md:shortName>230Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col10.ds13260703.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col10.ds13260703.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>230Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds13260704" source="data" type="numeric">
+<md:parameter id="col11.ds13260704.param792">
+<md:name>Thorium-230 excess, standard deviation</md:name>
+<md:shortName>230Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="1" id="col11.ds13260704.param792.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds13260704.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col11.ds13260704.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>230Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds13260705" source="data" type="numeric">
+<md:parameter id="col12.ds13260705.param101">
+<md:name>Uranium-234</md:name>
+<md:shortName>234U</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col12.ds13260705.param101.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds13260705.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col12.ds13260705.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>234U [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds13260706" source="data" type="numeric">
+<md:parameter id="col13.ds13260706.param102">
+<md:name>Uranium-234, standard deviation</md:name>
+<md:shortName>234U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col13.ds13260706.param102.term41841" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-234</md:name>
+<md:optionalName>234U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col13.ds13260706.param102.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds13260706.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col13.ds13260706.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>234U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds13260707" source="data" type="numeric">
+<md:parameter id="col14.ds13260707.param103">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col14.ds13260707.param103.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds13260707.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col14.ds13260707.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>238U [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds13260708" source="data" type="numeric">
+<md:parameter id="col15.ds13260708.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col15.ds13260708.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col15.ds13260708.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds13260708.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col15.ds13260708.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds13260709" source="data" type="numeric">
+<md:parameter id="col16.ds13260709.param105">
+<md:name>Radium-226</md:name>
+<md:shortName>226Ra</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col16.ds13260709.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col16.ds13260709.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>226Ra [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds13260710" source="data" type="numeric">
+<md:parameter id="col17.ds13260710.param20715">
+<md:name>Radium-226, standard deviation</md:name>
+<md:shortName>226Ra std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="30" fragment="2" id="col17.ds13260710.param20715.term37764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds13260710.method9585">
+<md:name>Alpha counting</md:name>
+</md:method>
+<md:PI id="col17.ds13260710.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>226Ra std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds13260711" source="data" type="string">
+<md:parameter id="col18.ds13260711.param144749">
+<md:name>Deposit type</md:name>
+<md:shortName>Deposit type</md:shortName>
+</md:parameter>
+<md:PI id="col18.ds13260711.pi42965">
+<md:lastName>Kadko</md:lastName>
+<md:firstName>David</md:firstName>
+</md:PI>
+<md:caption>Deposit type</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author42965</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis22</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis86</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3372740</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3388955</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign363</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign44724</md:techKeyword>
+<md:techKeyword type="autoGenerated">event20239</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2843690</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal4644</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10655</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10832</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9585</md:techKeyword>
+<md:techKeyword type="autoGenerated">param101</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102</md:techKeyword>
+<md:techKeyword type="autoGenerated">param103</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param105</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144749</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20715</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31371</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52767</md:techKeyword>
+<md:techKeyword type="autoGenerated">param791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param792</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi42965</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4198</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref92794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term39366</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-09-14T10:28:36Z"/>
+<md:entry key="lastModified" value="2023-08-28T08:13:14"/>
+<md:entry key="filename" value="Kadko_1980_T2-3"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2017-10-10T03:10:09"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

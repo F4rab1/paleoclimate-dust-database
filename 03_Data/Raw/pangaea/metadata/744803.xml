@@ -1,0 +1,392 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset744803">
+<md:author id="dataset.author22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:author>
+<md:author id="dataset.author36556">
+<md:lastName>Legigan</md:lastName>
+<md:firstName>Philippe</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>(Table 1) Grain size distribution and various types of quartz grains in ODP Site 105-645</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.744803</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.744805</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref32442" relationType="Related to" relationTypeId="12">
+<md:author id="ref32442.author22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:author>
+<md:author id="ref32442.author36556">
+<md:lastName>Legigan</md:lastName>
+<md:firstName>Philippe</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>Morphology and surface texture of quartz grains from ODP Site 645, Baffin Bay</md:title>
+<md:type id="ref32442.reftype15">book chapter</md:type>
+<md:source>In: Srivastava, SP; Arthur, M; Clement, B; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>105</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.105.112.1989</md:URI>
+<md:pages>21-30</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-64.6548</md:westBoundLongitude>
+<md:eastBoundLongitude>-64.6548</md:eastBoundLongitude>
+<md:southBoundLatitude>70.45755</md:southBoundLatitude>
+<md:northBoundLatitude>70.45755</md:northBoundLatitude>
+<md:meanLongitude>-64.6548</md:meanLongitude>
+<md:meanLatitude>70.45755</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1985-09-03T00:00:00</md:minDateTime>
+<md:maxDateTime>1985-09-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>2.0</md:min>
+<md:max>1009.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2074620" typeName="Generic Event">
+<md:label>105-645</md:label>
+<md:latitude>70.45755</md:latitude>
+<md:longitude>-64.6548</md:longitude>
+<md:location id="event2074620.term20910">
+<md:name>Baffin Bay</md:name>
+</md:location>
+<md:elevation>-2018.1</md:elevation>
+<md:dateTime>1985-09-03T00:00:00</md:dateTime>
+<md:dateTime2>1985-09-28T00:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2074620.campaign3375416" legacyId="event2074620.campaign77" typeName="Generic Campaign">
+<md:label>Leg105</md:label>
+<md:name warning="deprecated">Leg105</md:name>
+<md:dateTime>1985-08-23T00:00:00</md:dateTime>
+<md:start warning="deprecated">1985-08-23</md:start>
+<md:dateTime2>1985-10-27T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1985-10-27</md:end>
+<md:basis id="event2074620.campaign3375416.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Srivastava, Surat P</md:responsible>
+<md:chiefScientist warning="deprecated">Srivastava, Surat P</md:chiefScientist>
+<md:responsible>Arthur, Michael A</md:responsible>
+<md:chiefScientist warning="deprecated">Arthur, Michael A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.105.1987</md:attribute>
+</md:campaign>
+<md:basis id="event2074620.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2074620.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">1980 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">850.8 m</md:attribute>
+<md:comment>139 cores; 1276.8 m cored; 0 m drilled; 66.6% recovery</md:comment>
+</md:event>
+<md:size unit="data points">612</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11167422" source="data" type="string">
+<md:parameter id="col0.ds11167422.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11167422.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11167422.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="###0" id="col1.ds1391159" source="geocode" type="numeric">
+<md:parameter id="col1.ds1391159.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1391159.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1391159.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1391159.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1391159.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0" id="col2.ds11167424" source="data" type="numeric">
+<md:parameter id="col2.ds11167424.param4867">
+<md:name>Size fraction &gt; 0.250 mm</md:name>
+<md:shortName>&gt;250 µm</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col2.ds11167424.param4867.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col2.ds11167424.param4867.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+<md:term id="col2.ds11167424.param4867.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11167424.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>&gt;250 µm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0" id="col3.ds11167425" source="data" type="numeric">
+<md:parameter id="col3.ds11167425.param27085">
+<md:name>Size fraction 0.250-0.063 mm, finer sand</md:name>
+<md:shortName>250-63 µm</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col3.ds11167425.param27085.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col3.ds11167425.param27085.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+<md:term id="col3.ds11167425.param27085.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11167425.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>250-63 µm [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds11167426" source="data" type="numeric">
+<md:parameter id="col4.ds11167426.param25665">
+<md:name>Grain size, mean</md:name>
+<md:shortName>Grain size mean</md:shortName>
+<md:unit>µm</md:unit>
+<md:term endOffset="10" fragment="2" id="col4.ds11167426.param25665.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="6" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="3" id="col4.ds11167426.param25665.term40958" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col4.ds11167426.param25665.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11167426.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>Grain size mean [µm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0" id="col5.ds11167427" source="data" type="numeric">
+<md:parameter id="col5.ds11167427.param6394">
+<md:name>Quartz, angular</md:name>
+<md:shortName>Qz ang</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col5.ds11167427.param6394.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds11167427.param6394.term1073554" semanticURI="urn:obo:pato:term:0001977" startOffset="8" terminologyId="14" terminologyLabel="PATO">
+<md:name>angular</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001977</md:URI>
+</md:term>
+<md:term id="col5.ds11167427.param6394.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11167427.method6183">
+<md:name>Counting 250-315 µm fraction</md:name>
+</md:method>
+<md:PI id="col5.ds11167427.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>Qz ang [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0" id="col6.ds11167428" source="data" type="numeric">
+<md:parameter id="col6.ds11167428.param91432">
+<md:name>Quartz, subangular</md:name>
+<md:shortName>Qz subang</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col6.ds11167428.param91432.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col6.ds11167428.param91432.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11167428.method6183">
+<md:name>Counting 250-315 µm fraction</md:name>
+</md:method>
+<md:PI id="col6.ds11167428.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>Qz subang [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0" id="col7.ds11167429" source="data" type="numeric">
+<md:parameter id="col7.ds11167429.param6395">
+<md:name>Quartz, rounded</md:name>
+<md:shortName>Qz round</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col7.ds11167429.param6395.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col7.ds11167429.param6395.term2662995" semanticURI="urn:pangaea:obo:pato:syn:1_0000411" startOffset="8" terminologyId="14" terminologyLabel="PATO">
+<md:name>rounded</md:name>
+</md:term>
+<md:term id="col7.ds11167429.param6395.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11167429.method6183">
+<md:name>Counting 250-315 µm fraction</md:name>
+</md:method>
+<md:PI id="col7.ds11167429.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>Qz round [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0" id="col8.ds11167430" source="data" type="numeric">
+<md:parameter id="col8.ds11167430.param91433">
+<md:name>Quartz, well-rounded</md:name>
+<md:shortName>Qua well-round</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col8.ds11167430.param91433.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col8.ds11167430.param91433.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11167430.method6183">
+<md:name>Counting 250-315 µm fraction</md:name>
+</md:method>
+<md:PI id="col8.ds11167430.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>Qua well-round [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0" id="col9.ds11167431" source="data" type="numeric">
+<md:parameter id="col9.ds11167431.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col9.ds11167431.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11167431.method6183">
+<md:name>Counting 250-315 µm fraction</md:name>
+</md:method>
+<md:PI id="col9.ds11167431.pi22807">
+<md:lastName>Cremer</md:lastName>
+<md:firstName>Michel</md:firstName>
+</md:PI>
+<md:caption>Grains [#]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22807</md:techKeyword>
+<md:techKeyword type="autoGenerated">author36556</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375416</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign77</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2074620</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10895</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6183</md:techKeyword>
+<md:techKeyword type="autoGenerated">param25665</md:techKeyword>
+<md:techKeyword type="autoGenerated">param27085</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4867</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6394</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6395</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param800</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91432</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91433</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi22807</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref32442</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073554</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20910</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2662995</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40958</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44034</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T03:58:23Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:31"/>
+<md:entry key="filename" value="105-645_quartz"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-09-27T01:09:48"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

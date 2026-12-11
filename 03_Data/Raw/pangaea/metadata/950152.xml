@@ -1,0 +1,1779 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset950152">
+<md:author id="dataset.author59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:author>
+<md:author id="dataset.author64057">
+<md:lastName>Wang</md:lastName>
+<md:firstName>Yi</md:firstName>
+<md:eMail>ywang@whoi.edu</md:eMail>
+<md:orcid>0000-0001-5633-3312</md:orcid>
+</md:author>
+<md:author id="dataset.author757">
+<md:lastName>Oppo</md:lastName>
+<md:firstName>Delia W</md:firstName>
+<md:eMail>doppo@whoi.edu</md:eMail>
+<md:orcid>0000-0003-2946-5904</md:orcid>
+</md:author>
+<md:author id="dataset.author34940">
+<md:lastName>Nielsen</md:lastName>
+<md:firstName>Sune G</md:firstName>
+<md:eMail>snielsen@whoi.edu</md:eMail>
+<md:orcid>0000-0002-0458-3739</md:orcid>
+</md:author>
+<md:author id="dataset.author67807">
+<md:lastName>Costa</md:lastName>
+<md:firstName>Kassandra M</md:firstName>
+<md:eMail>kassandra.costa@whoi.edu</md:eMail>
+<md:orcid>0000-0001-8715-638X</md:orcid>
+</md:author>
+<md:year>2022</md:year>
+<md:title>Geochemistry of sediment core TN041-8PG and TN041-8JPC from modern sediments and the glacial Arabian Sea</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.950152</md:URI>
+<md:dateTime>2022-11-02T13:10:36</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.950153</md:parentURI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>57.5</md:westBoundLongitude>
+<md:eastBoundLongitude>57.5</md:eastBoundLongitude>
+<md:southBoundLatitude>17.8</md:southBoundLatitude>
+<md:northBoundLatitude>17.8</md:northBoundLatitude>
+<md:meanLongitude>57.5</md:meanLongitude>
+<md:meanLatitude>17.8</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.005</md:min>
+<md:max>2.245</md:max>
+</md:elevation>
+<md:topoType id="topotype4">horizontal profile</md:topoType>
+</md:extent>
+<md:award id="award1698">
+<md:funder id="award1698.funder20211" semanticURI="http://doi.org/10.13039/100000001">
+<md:name>National Science Foundation</md:name>
+<md:optionalName>NSF</md:optionalName>
+<md:crossrefFunderId>https://doi.org/10.13039/100000001</md:crossrefFunderId>
+</md:funder>
+<md:number>OCE-1829406</md:number>
+<md:title>Collaborative Research: Experimental constraints on the rates and mechanisms of iodine redox transformations in seawater</md:title>
+<md:URI>https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1829406</md:URI>
+</md:award>
+<md:award id="award1697">
+<md:funder id="award1697.funder20211" semanticURI="http://doi.org/10.13039/100000001">
+<md:name>National Science Foundation</md:name>
+<md:optionalName>NSF</md:optionalName>
+<md:crossrefFunderId>https://doi.org/10.13039/100000001</md:crossrefFunderId>
+</md:funder>
+<md:number>OCE-1946185</md:number>
+<md:title>Variability in oxygen concentrations in Atlantic intermediate waters during the last deglaciation</md:title>
+<md:URI>https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1946185</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event3028977" typeName="Generic Event">
+<md:label>TN041-8JPC</md:label>
+<md:latitude>17.8</md:latitude>
+<md:longitude>57.5</md:longitude>
+<md:elevation>-761.0</md:elevation>
+<md:method id="event3028977.method11205">
+<md:name>Jumbo Piston Core</md:name>
+<md:optionalName>JPC</md:optionalName>
+<md:URI>http://www.whoi.edu/corelab/hardware/systems_jpc.html</md:URI>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3028978" typeName="Generic Event">
+<md:label>TN041-8PG</md:label>
+<md:latitude>17.8</md:latitude>
+<md:longitude>57.5</md:longitude>
+<md:elevation>-761.0</md:elevation>
+<md:method id="event3028978.method11098">
+<md:name>Grab</md:name>
+<md:optionalName>GRAB</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">1439</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14995009" source="data" type="string">
+<md:parameter id="col0.ds14995009.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14995009.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="0.000" id="col1.ds14995010" source="geocode" type="numeric">
+<md:parameter id="col1.ds14995010.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds14995010.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds14995010.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds14995010.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds14995010.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds14995010.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="2" format="0.0" id="col2.ds14995011" source="geocode" type="numeric">
+<md:parameter id="col2.ds14995011.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col2.ds14995011.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col2.ds14995011.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds14995011.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="0.00" id="col3.ds14995012" source="data" type="numeric">
+<md:parameter id="col3.ds14995012.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col3.ds14995012.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds14995012.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>SR [cm/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="0.00" id="col4.ds14995013" source="data" type="numeric">
+<md:parameter id="col4.ds14995013.param22">
+<md:name>Density, dry bulk</md:name>
+<md:shortName>DBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col4.ds14995013.param22.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14995013.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col4.ds14995013.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>DBD [g/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="0.00" id="col5.ds14995014" source="data" type="numeric">
+<md:parameter id="col5.ds14995014.param673">
+<md:name>Lithium</md:name>
+<md:shortName>Li</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col5.ds14995014.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col5.ds14995014.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Li [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0.00" id="col6.ds14995015" source="data" type="numeric">
+<md:parameter id="col6.ds14995015.param80">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col6.ds14995015.param80.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term id="col6.ds14995015.param80.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14995015.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col6.ds14995015.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Mg [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="0.00" id="col7.ds14995016" source="data" type="numeric">
+<md:parameter id="col7.ds14995016.param75">
+<md:name>Aluminium</md:name>
+<md:shortName>Al</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col7.ds14995016.param75.term40136" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aluminium</md:name>
+<md:optionalName>Al</md:optionalName>
+</md:term>
+<md:term id="col7.ds14995016.param75.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14995016.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col7.ds14995016.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Al [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="0.00" id="col8.ds14995017" source="data" type="numeric">
+<md:parameter id="col8.ds14995017.param88">
+<md:name>Phosphorus</md:name>
+<md:shortName>P</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="10" fragment="1" id="col8.ds14995017.param88.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14995017.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col8.ds14995017.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>P [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="0.00" id="col9.ds14995018" source="data" type="numeric">
+<md:parameter id="col9.ds14995018.param90">
+<md:name>Potassium</md:name>
+<md:shortName>K</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col9.ds14995018.param90.term40134" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>potassium</md:name>
+<md:optionalName>K</md:optionalName>
+</md:term>
+<md:term id="col9.ds14995018.param90.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14995018.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col9.ds14995018.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>K [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="0.00" id="col10.ds14995019" source="data" type="numeric">
+<md:parameter id="col10.ds14995019.param523341">
+<md:name>Calcium-43</md:name>
+<md:shortName>43Ca</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col10.ds14995019.param523341.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14995019.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col10.ds14995019.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>43Ca [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="0.00" id="col11.ds14995020" source="data" type="numeric">
+<md:parameter id="col11.ds14995020.param674">
+<md:name>Scandium</md:name>
+<md:shortName>Sc</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col11.ds14995020.param674.term42028" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>scandium</md:name>
+<md:optionalName>Sc</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds14995020.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col11.ds14995020.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Sc [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="0.00" id="col12.ds14995021" source="data" type="numeric">
+<md:parameter id="col12.ds14995021.param15389">
+<md:name>Titanium</md:name>
+<md:shortName>Ti</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col12.ds14995021.param15389.term38522" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33341" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>titanium</md:name>
+<md:optionalName>Ti</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33341</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14995021.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col12.ds14995021.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Ti [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="0.00" id="col13.ds14995022" source="data" type="numeric">
+<md:parameter id="col13.ds14995022.param817">
+<md:name>Vanadium</md:name>
+<md:shortName>V</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col13.ds14995022.param817.term41084" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>vanadium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14995022.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col13.ds14995022.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>V [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="0.00" id="col14.ds14995023" source="data" type="numeric">
+<md:parameter id="col14.ds14995023.param87">
+<md:name>Chromium</md:name>
+<md:shortName>Cr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col14.ds14995023.param87.term40848" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>chromium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14995023.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col14.ds14995023.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cr [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="0.00" id="col15.ds14995024" source="data" type="numeric">
+<md:parameter id="col15.ds14995024.param24619">
+<md:name>Manganese</md:name>
+<md:shortName>Mn</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col15.ds14995024.param24619.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds14995024.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col15.ds14995024.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Mn [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="0.00" id="col16.ds14995025" source="data" type="numeric">
+<md:parameter id="col16.ds14995025.param77">
+<md:name>Iron</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col16.ds14995025.param77.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds14995025.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col16.ds14995025.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Fe [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="0.00" id="col17.ds14995026" source="data" type="numeric">
+<md:parameter id="col17.ds14995026.param85">
+<md:name>Cobalt</md:name>
+<md:shortName>Co</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col17.ds14995026.param85.term44327" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>cobalt</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds14995026.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col17.ds14995026.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Co [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="0.00" id="col18.ds14995027" source="data" type="numeric">
+<md:parameter id="col18.ds14995027.param84">
+<md:name>Nickel</md:name>
+<md:shortName>Ni</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col18.ds14995027.param84.term40559" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>nickel</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds14995027.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col18.ds14995027.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Ni [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="0.00" id="col19.ds14995028" source="data" type="numeric">
+<md:parameter id="col19.ds14995028.param86">
+<md:name>Copper</md:name>
+<md:shortName>Cu</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col19.ds14995028.param86.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds14995028.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col19.ds14995028.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cu [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="0.00" id="col20.ds14995029" source="data" type="numeric">
+<md:parameter id="col20.ds14995029.param675">
+<md:name>Zinc</md:name>
+<md:shortName>Zn</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="4" fragment="1" id="col20.ds14995029.param675.term41047" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>zinc</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds14995029.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col20.ds14995029.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Zn [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="0.00" id="col21.ds14995030" source="data" type="numeric">
+<md:parameter id="col21.ds14995030.param676">
+<md:name>Gallium</md:name>
+<md:shortName>Ga</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col21.ds14995030.param676.term41156" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>gallium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds14995030.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col21.ds14995030.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Ga [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="0.00" id="col22.ds14995031" source="data" type="numeric">
+<md:parameter id="col22.ds14995031.param677">
+<md:name>Arsenic</md:name>
+<md:shortName>As</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col22.ds14995031.param677.term40847" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>arsenic</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds14995031.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col22.ds14995031.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>As [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="0.00" id="col23.ds14995032" source="data" type="numeric">
+<md:parameter id="col23.ds14995032.param678">
+<md:name>Rubidium</md:name>
+<md:shortName>Rb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col23.ds14995032.param678.term41045" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rubidium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds14995032.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col23.ds14995032.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Rb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="0.00" id="col24.ds14995033" source="data" type="numeric">
+<md:parameter id="col24.ds14995033.param81">
+<md:name>Strontium</md:name>
+<md:shortName>Sr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col24.ds14995033.param81.term40663" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds14995033.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col24.ds14995033.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Sr [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="0.00" id="col25.ds14995034" source="data" type="numeric">
+<md:parameter id="col25.ds14995034.param679">
+<md:name>Yttrium</md:name>
+<md:shortName>Y</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col25.ds14995034.param679.term42027" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>yttrium</md:name>
+<md:optionalName>Y</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds14995034.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col25.ds14995034.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Y [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="0.00" id="col26.ds14995035" source="data" type="numeric">
+<md:parameter id="col26.ds14995035.param680">
+<md:name>Zirconium</md:name>
+<md:shortName>Zr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col26.ds14995035.param680.term40752" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>zirconium</md:name>
+<md:optionalName>Zr</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds14995035.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col26.ds14995035.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Zr [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="0.00" id="col27.ds14995036" source="data" type="numeric">
+<md:parameter id="col27.ds14995036.param681">
+<md:name>Niobium</md:name>
+<md:shortName>Nb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col27.ds14995036.param681.term41181" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>niobium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds14995036.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col27.ds14995036.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Nb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="0.00" id="col28.ds14995037" source="data" type="numeric">
+<md:parameter id="col28.ds14995037.param515508">
+<md:name>Molybdenum-95</md:name>
+<md:shortName>95Mo</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="13" fragment="1" id="col28.ds14995037.param515508.term1074977" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52633" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>molybdenum-95</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52633</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds14995037.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col28.ds14995037.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>95Mo [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="0.00" id="col29.ds14995038" source="data" type="numeric">
+<md:parameter id="col29.ds14995038.param4493">
+<md:name>Silver</md:name>
+<md:shortName>Ag</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col29.ds14995038.param4493.term48152" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>silver</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds14995038.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col29.ds14995038.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Ag [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="0.00" id="col30.ds14995039" source="data" type="numeric">
+<md:parameter id="col30.ds14995039.param682">
+<md:name>Cadmium</md:name>
+<md:shortName>Cd</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col30.ds14995039.param682.term44256" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>cadmium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds14995039.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col30.ds14995039.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cd [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="0.00" id="col31.ds14995040" source="data" type="numeric">
+<md:parameter id="col31.ds14995040.param813">
+<md:name>Tin</md:name>
+<md:shortName>Sn</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col31.ds14995040.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col31.ds14995040.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Sn [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="0.00" id="col32.ds14995041" source="data" type="numeric">
+<md:parameter id="col32.ds14995041.param683">
+<md:name>Caesium</md:name>
+<md:shortName>Cs</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col32.ds14995041.param683.term41024" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>caesium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds14995041.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col32.ds14995041.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cs [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="0.00" id="col33.ds14995042" source="data" type="numeric">
+<md:parameter id="col33.ds14995042.param515503">
+<md:name>Barium-135</md:name>
+<md:shortName>135Ba</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col33.ds14995042.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col33.ds14995042.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>135Ba [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="0.00" id="col34.ds14995043" source="data" type="numeric">
+<md:parameter id="col34.ds14995043.param515504">
+<md:name>Barium-136</md:name>
+<md:shortName>136Ba</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col34.ds14995043.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col34.ds14995043.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>136Ba [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="0.00" id="col35.ds14995044" source="data" type="numeric">
+<md:parameter id="col35.ds14995044.param140442">
+<md:name>Barium-137</md:name>
+<md:shortName>137Ba</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col35.ds14995044.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col35.ds14995044.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>137Ba [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="0.00" id="col36.ds14995045" source="data" type="numeric">
+<md:parameter id="col36.ds14995045.param515505">
+<md:name>Barium-138</md:name>
+<md:shortName>138Ba</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col36.ds14995045.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col36.ds14995045.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>138Ba [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="0.00" id="col37.ds14995046" source="data" type="numeric">
+<md:parameter id="col37.ds14995046.param684">
+<md:name>Lanthanum</md:name>
+<md:shortName>La</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col37.ds14995046.param684.term42029" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lanthanum</md:name>
+<md:optionalName>La</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds14995046.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col37.ds14995046.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>La [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="0.00" id="col38.ds14995047" source="data" type="numeric">
+<md:parameter id="col38.ds14995047.param685">
+<md:name>Cerium</md:name>
+<md:shortName>Ce</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col38.ds14995047.param685.term1073359" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33369" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>cerium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33369</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds14995047.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col38.ds14995047.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Ce [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="0.00" id="col39.ds14995048" source="data" type="numeric">
+<md:parameter id="col39.ds14995048.param686">
+<md:name>Praseodymium</md:name>
+<md:shortName>Pr</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="12" fragment="1" id="col39.ds14995048.param686.term42030" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>praseodymium</md:name>
+<md:optionalName>Pr</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds14995048.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col39.ds14995048.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Pr [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="0.00" id="col40.ds14995049" source="data" type="numeric">
+<md:parameter id="col40.ds14995049.param687">
+<md:name>Neodymium</md:name>
+<md:shortName>Nd</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col40.ds14995049.param687.term42031" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>neodymium</md:name>
+<md:optionalName>Nd</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds14995049.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col40.ds14995049.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Nd [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="0.00" id="col41.ds14995050" source="data" type="numeric">
+<md:parameter id="col41.ds14995050.param688">
+<md:name>Samarium</md:name>
+<md:shortName>Sm</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col41.ds14995050.param688.term38532" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33374" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>samarium</md:name>
+<md:optionalName>Sm</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33374</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds14995050.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col41.ds14995050.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Sm [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="0.00" id="col42.ds14995051" source="data" type="numeric">
+<md:parameter id="col42.ds14995051.param689">
+<md:name>Europium</md:name>
+<md:shortName>Eu</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col42.ds14995051.param689.term38531" semanticURI="http://purl.obolibrary.org/obo/CHEBI_32999" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>europium</md:name>
+<md:optionalName>Eu</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:32999</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds14995051.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col42.ds14995051.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Eu [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="0.00" id="col43.ds14995052" source="data" type="numeric">
+<md:parameter id="col43.ds14995052.param690">
+<md:name>Gadolinium</md:name>
+<md:shortName>Gd</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="10" fragment="1" id="col43.ds14995052.param690.term42033" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>gadolinium</md:name>
+<md:optionalName>Gd</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds14995052.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col43.ds14995052.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Gd [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="0.00" id="col44.ds14995053" source="data" type="numeric">
+<md:parameter id="col44.ds14995053.param691">
+<md:name>Terbium</md:name>
+<md:shortName>Tb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col44.ds14995053.param691.term38530" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33376" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>terbium</md:name>
+<md:optionalName>Tb</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33376</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds14995053.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col44.ds14995053.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Tb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="0.00" id="col45.ds14995054" source="data" type="numeric">
+<md:parameter id="col45.ds14995054.param692">
+<md:name>Dysprosium</md:name>
+<md:shortName>Dy</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="10" fragment="1" id="col45.ds14995054.param692.term41188" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>dysprosium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds14995054.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col45.ds14995054.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Dy [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="0.00" id="col46.ds14995055" source="data" type="numeric">
+<md:parameter id="col46.ds14995055.param693">
+<md:name>Holmium</md:name>
+<md:shortName>Ho</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col46.ds14995055.param693.term42034" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>holmium</md:name>
+<md:optionalName>Ho</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds14995055.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col46.ds14995055.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Ho [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="0.00" id="col47.ds14995056" source="data" type="numeric">
+<md:parameter id="col47.ds14995056.param694">
+<md:name>Erbium</md:name>
+<md:shortName>Er</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="6" fragment="1" id="col47.ds14995056.param694.term1073376" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33379" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>erbium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33379</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds14995056.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col47.ds14995056.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Er [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="0.00" id="col48.ds14995057" source="data" type="numeric">
+<md:parameter id="col48.ds14995057.param695">
+<md:name>Thulium</md:name>
+<md:shortName>Tm</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col48.ds14995057.param695.term38529" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33380" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thulium</md:name>
+<md:optionalName>Tm</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33380</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds14995057.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col48.ds14995057.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Tm [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="0.00" id="col49.ds14995058" source="data" type="numeric">
+<md:parameter id="col49.ds14995058.param696">
+<md:name>Ytterbium</md:name>
+<md:shortName>Yb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="9" fragment="1" id="col49.ds14995058.param696.term1073379" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33381" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>ytterbium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33381</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds14995058.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col49.ds14995058.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Yb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="0.00" id="col50.ds14995059" source="data" type="numeric">
+<md:parameter id="col50.ds14995059.param697">
+<md:name>Lutetium</md:name>
+<md:shortName>Lu</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="8" fragment="1" id="col50.ds14995059.param697.term38528" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33382" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lutetium</md:name>
+<md:optionalName>Lu</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:33382</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds14995059.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col50.ds14995059.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Lu [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="0.00" id="col51.ds14995060" source="data" type="numeric">
+<md:parameter id="col51.ds14995060.param698">
+<md:name>Hafnium</md:name>
+<md:shortName>Hf</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col51.ds14995060.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col51.ds14995060.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Hf [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="0.00" id="col52.ds14995061" source="data" type="numeric">
+<md:parameter id="col52.ds14995061.param1552">
+<md:name>Tantalum</md:name>
+<md:shortName>Ta</md:shortName>
+<md:unit>mg/kg</md:unit>
+</md:parameter>
+<md:method id="col52.ds14995061.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col52.ds14995061.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Ta [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="0.00" id="col53.ds14995062" source="data" type="numeric">
+<md:parameter id="col53.ds14995062.param699">
+<md:name>Thallium</md:name>
+<md:shortName>Tl</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Thallium</md:URI>
+<md:term endOffset="8" fragment="1" id="col53.ds14995062.param699.term1073385" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30440" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thallium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30440</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds14995062.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col53.ds14995062.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Tl [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="0.00" id="col54.ds14995063" source="data" type="numeric">
+<md:parameter id="col54.ds14995063.param700">
+<md:name>Lead</md:name>
+<md:shortName>Pb</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="4" fragment="1" id="col54.ds14995063.param700.term44323" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds14995063.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col54.ds14995063.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Pb [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="0.00" id="col55.ds14995064" source="data" type="numeric">
+<md:parameter id="col55.ds14995064.param1546">
+<md:name>Thorium</md:name>
+<md:shortName>Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col55.ds14995064.param1546.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds14995064.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col55.ds14995064.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="0.00" id="col56.ds14995065" source="data" type="numeric">
+<md:parameter id="col56.ds14995065.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col56.ds14995065.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds14995065.method15018">
+<md:name>Geochemical analysis on bulk sediment</md:name>
+</md:method>
+<md:PI id="col56.ds14995065.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="0.00" id="col57.ds14995066" source="data" type="numeric">
+<md:parameter id="col57.ds14995066.param515525">
+<md:name>Cibicidoides spp., Iodine/Calcium ratio</md:name>
+<md:shortName>Cibicidoides spp. I/Ca</md:shortName>
+<md:unit>µmol/mol</md:unit>
+<md:term endOffset="25" fragment="1" id="col57.ds14995066.param515525.term41110" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>iodine</md:name>
+<md:optionalName>I</md:optionalName>
+</md:term>
+<md:term endOffset="33" fragment="2" id="col57.ds14995066.param515525.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term endOffset="39" fragment="3" id="col57.ds14995066.param515525.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="34" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col57.ds14995066.method10527">
+<md:name>Inductively Coupled Plasma Mass Spectrometry, Thermo Fisher Scientific, iCap Q ICP-MS</md:name>
+<md:term id="col57.ds14995066.method10527.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+<md:term id="col57.ds14995066.method10527.term2300861" semanticURI="SDN:L22::TOOL0462" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>Thermo Finnigan {Thermo Fisher Scientific} Neptune inductively coupled plasma mass spectrometer</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0462/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col57.ds14995066.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cibicidoides spp. I/Ca [µmol/mol]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" format="0.00" id="col58.ds14995067" source="data" type="numeric">
+<md:parameter id="col58.ds14995067.param515526">
+<md:name>Cibicidoides spp., Iodine/Calcium ratio, standard deviation</md:name>
+<md:shortName>Cibicidoides spp. I/Ca std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="25" fragment="1" id="col58.ds14995067.param515526.term41110" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>iodine</md:name>
+<md:optionalName>I</md:optionalName>
+</md:term>
+<md:term endOffset="33" fragment="2" id="col58.ds14995067.param515526.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term endOffset="39" fragment="3" id="col58.ds14995067.param515526.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="34" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="59" fragment="4" id="col58.ds14995067.param515526.term37764" startOffset="41" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col58.ds14995067.method10527">
+<md:name>Inductively Coupled Plasma Mass Spectrometry, Thermo Fisher Scientific, iCap Q ICP-MS</md:name>
+<md:term id="col58.ds14995067.method10527.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+<md:term id="col58.ds14995067.method10527.term2300861" semanticURI="SDN:L22::TOOL0462" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>Thermo Finnigan {Thermo Fisher Scientific} Neptune inductively coupled plasma mass spectrometer</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0462/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col58.ds14995067.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cibicidoides spp. I/Ca std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" format="0" id="col59.ds14995068" source="data" type="numeric">
+<md:parameter id="col59.ds14995068.param85931">
+<md:name>Planulina spp.</md:name>
+<md:shortName>Planulina spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col59.ds14995068.param85931.term1045099" semanticURI="urn:lsid:marinespecies.org:taxname:112091" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Planulina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112091</md:URI>
+</md:term>
+<md:term id="col59.ds14995068.param85931.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col59.ds14995068.method328">
+<md:name>Scanning electron microscope (SEM)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Scanning_electron_microscope</md:URI>
+</md:method>
+<md:PI id="col59.ds14995068.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Planulina spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" format="0" id="col60.ds14995069" source="data" type="numeric">
+<md:parameter id="col60.ds14995069.param515511">
+<md:name>Planulina spp., porosity</md:name>
+<md:shortName>Planulina spp. poros</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col60.ds14995069.param515511.term1045099" semanticURI="urn:lsid:marinespecies.org:taxname:112091" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Planulina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112091</md:URI>
+</md:term>
+<md:term endOffset="24" fragment="2" id="col60.ds14995069.param515511.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+<md:term id="col60.ds14995069.param515511.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col60.ds14995069.method328">
+<md:name>Scanning electron microscope (SEM)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Scanning_electron_microscope</md:URI>
+</md:method>
+<md:PI id="col60.ds14995069.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:comment>Average</md:comment>
+<md:caption>Planulina spp. poros [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" format="0" id="col61.ds14995070" source="data" type="numeric">
+<md:parameter id="col61.ds14995070.param515512">
+<md:name>Planulina spp., porosity, standard deviation</md:name>
+<md:shortName>Planulina spp. poros std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="9" fragment="1" id="col61.ds14995070.param515512.term1045099" semanticURI="urn:lsid:marinespecies.org:taxname:112091" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Planulina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112091</md:URI>
+</md:term>
+<md:term endOffset="24" fragment="2" id="col61.ds14995070.param515512.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+<md:term endOffset="44" fragment="3" id="col61.ds14995070.param515512.term37764" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col61.ds14995070.method328">
+<md:name>Scanning electron microscope (SEM)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Scanning_electron_microscope</md:URI>
+</md:method>
+<md:PI id="col61.ds14995070.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Planulina spp. poros std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" format="0" id="col62.ds14995071" source="data" type="numeric">
+<md:parameter id="col62.ds14995071.param59388">
+<md:name>Cibicidoides spp.</md:name>
+<md:shortName>Cibicidoides spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col62.ds14995071.param59388.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col62.ds14995071.method328">
+<md:name>Scanning electron microscope (SEM)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Scanning_electron_microscope</md:URI>
+</md:method>
+<md:PI id="col62.ds14995071.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cibicidoides spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" format="0" id="col63.ds14995072" source="data" type="numeric">
+<md:parameter id="col63.ds14995072.param515515">
+<md:name>Cibicidoides spp., porosity</md:name>
+<md:shortName>Cibicidoides spp. poros</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="27" fragment="1" id="col63.ds14995072.param515515.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="19" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+<md:term id="col63.ds14995072.param515515.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col63.ds14995072.method328">
+<md:name>Scanning electron microscope (SEM)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Scanning_electron_microscope</md:URI>
+</md:method>
+<md:PI id="col63.ds14995072.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:comment>Average</md:comment>
+<md:caption>Cibicidoides spp. poros [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" format="0" id="col64.ds14995073" source="data" type="numeric">
+<md:parameter id="col64.ds14995073.param515516">
+<md:name>Cibicidoides spp., porosity, standard deviation</md:name>
+<md:shortName>Cibicidoides spp. poros std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="27" fragment="1" id="col64.ds14995073.param515516.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="19" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+<md:term endOffset="47" fragment="2" id="col64.ds14995073.param515516.term37764" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col64.ds14995073.method328">
+<md:name>Scanning electron microscope (SEM)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Scanning_electron_microscope</md:URI>
+</md:method>
+<md:PI id="col64.ds14995073.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cibicidoides spp. poros std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" format="0.00" id="col65.ds14995074" source="data" type="numeric">
+<md:parameter id="col65.ds14995074.param119">
+<md:name>Cibicidoides spp., δ13C</md:name>
+<md:shortName>Cibicidoides spp. δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="23" fragment="2" id="col65.ds14995074.param119.term1073089" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col65.ds14995074.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cibicidoides spp. δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" format="0.00" id="col66.ds14995075" source="data" type="numeric">
+<md:parameter id="col66.ds14995075.param118">
+<md:name>Cibicidoides spp., δ18O</md:name>
+<md:shortName>Cibicidoides spp. δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="23" fragment="2" id="col66.ds14995075.param118.term1073093" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col66.ds14995075.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>Cibicidoides spp. δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" format="0.00" id="col67.ds14995076" source="data" type="numeric">
+<md:parameter id="col67.ds14995076.param30325">
+<md:name>Globobulimina affinis, δ13C</md:name>
+<md:shortName>G. affinis δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="21" fragment="1" id="col67.ds14995076.param30325.term1045406" semanticURI="urn:lsid:marinespecies.org:taxname:113060" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globobulimina affinis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113060</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col67.ds14995076.param30325.term1073089" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col67.ds14995076.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>G. affinis δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" format="0.00" id="col68.ds14995077" source="data" type="numeric">
+<md:parameter id="col68.ds14995077.param30324">
+<md:name>Globobulimina affinis, δ18O</md:name>
+<md:shortName>G. affinis δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="21" fragment="1" id="col68.ds14995077.param30324.term1045406" semanticURI="urn:lsid:marinespecies.org:taxname:113060" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globobulimina affinis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113060</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col68.ds14995077.param30324.term1073093" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col68.ds14995077.pi59399">
+<md:lastName>Lu</md:lastName>
+<md:firstName>Wanyi</md:firstName>
+<md:eMail>wlu@whoi.edu</md:eMail>
+<md:orcid>0000-0002-2837-654X</md:orcid>
+</md:PI>
+<md:caption>G. affinis δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term51409" type="fromDatabase">Arabian Sea</md:keyword>
+<md:keyword id="keywords.term67778" type="fromDatabase">authigenic uranium</md:keyword>
+<md:keyword id="keywords.term47315" type="fromDatabase">Benthic foraminifera</md:keyword>
+<md:keyword id="keywords.term71590" type="fromDatabase">benthic surface porosity</md:keyword>
+<md:keyword id="keywords.term71589" type="fromDatabase">Bottom-water oxygen</md:keyword>
+<md:keyword id="keywords.term71591" type="fromDatabase">iodine/calcium</md:keyword>
+<md:techKeyword type="autoGenerated">author34940</md:techKeyword>
+<md:techKeyword type="autoGenerated">author59399</md:techKeyword>
+<md:techKeyword type="autoGenerated">author64057</md:techKeyword>
+<md:techKeyword type="autoGenerated">author67807</md:techKeyword>
+<md:techKeyword type="autoGenerated">author757</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1697</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1698</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3028977</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3028978</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20211</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10527</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11098</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11205</md:techKeyword>
+<md:techKeyword type="autoGenerated">method15018</md:techKeyword>
+<md:techKeyword type="autoGenerated">method328</md:techKeyword>
+<md:techKeyword type="autoGenerated">param118</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119</md:techKeyword>
+<md:techKeyword type="autoGenerated">param140442</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15389</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1546</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1552</md:techKeyword>
+<md:techKeyword type="autoGenerated">param22</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24619</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30324</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30325</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4493</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515503</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515504</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515505</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515508</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515511</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515512</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515515</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515516</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515525</md:techKeyword>
+<md:techKeyword type="autoGenerated">param515526</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523341</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59388</md:techKeyword>
+<md:techKeyword type="autoGenerated">param673</md:techKeyword>
+<md:techKeyword type="autoGenerated">param674</md:techKeyword>
+<md:techKeyword type="autoGenerated">param675</md:techKeyword>
+<md:techKeyword type="autoGenerated">param676</md:techKeyword>
+<md:techKeyword type="autoGenerated">param677</md:techKeyword>
+<md:techKeyword type="autoGenerated">param678</md:techKeyword>
+<md:techKeyword type="autoGenerated">param679</md:techKeyword>
+<md:techKeyword type="autoGenerated">param680</md:techKeyword>
+<md:techKeyword type="autoGenerated">param681</md:techKeyword>
+<md:techKeyword type="autoGenerated">param682</md:techKeyword>
+<md:techKeyword type="autoGenerated">param683</md:techKeyword>
+<md:techKeyword type="autoGenerated">param684</md:techKeyword>
+<md:techKeyword type="autoGenerated">param685</md:techKeyword>
+<md:techKeyword type="autoGenerated">param686</md:techKeyword>
+<md:techKeyword type="autoGenerated">param687</md:techKeyword>
+<md:techKeyword type="autoGenerated">param688</md:techKeyword>
+<md:techKeyword type="autoGenerated">param689</md:techKeyword>
+<md:techKeyword type="autoGenerated">param690</md:techKeyword>
+<md:techKeyword type="autoGenerated">param691</md:techKeyword>
+<md:techKeyword type="autoGenerated">param692</md:techKeyword>
+<md:techKeyword type="autoGenerated">param693</md:techKeyword>
+<md:techKeyword type="autoGenerated">param694</md:techKeyword>
+<md:techKeyword type="autoGenerated">param695</md:techKeyword>
+<md:techKeyword type="autoGenerated">param696</md:techKeyword>
+<md:techKeyword type="autoGenerated">param697</md:techKeyword>
+<md:techKeyword type="autoGenerated">param698</md:techKeyword>
+<md:techKeyword type="autoGenerated">param699</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7</md:techKeyword>
+<md:techKeyword type="autoGenerated">param700</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param75</md:techKeyword>
+<md:techKeyword type="autoGenerated">param77</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param80</md:techKeyword>
+<md:techKeyword type="autoGenerated">param81</md:techKeyword>
+<md:techKeyword type="autoGenerated">param813</md:techKeyword>
+<md:techKeyword type="autoGenerated">param817</md:techKeyword>
+<md:techKeyword type="autoGenerated">param84</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85931</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86</md:techKeyword>
+<md:techKeyword type="autoGenerated">param87</md:techKeyword>
+<md:techKeyword type="autoGenerated">param88</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi59399</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045099</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045406</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073159</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073359</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073376</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073379</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073385</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074977</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2300861</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38521</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38522</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38528</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38529</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38530</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38531</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38532</md:techKeyword>
+<md:techKeyword type="autoGenerated">term39985</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40134</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40136</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40559</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40663</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40752</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40847</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40848</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41024</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41045</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41047</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41084</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41110</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41156</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41181</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41188</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42028</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42029</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42030</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42031</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42033</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44256</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44323</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44327</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47315</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48152</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51409</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67778</md:techKeyword>
+<md:techKeyword type="autoGenerated">term71589</md:techKeyword>
+<md:techKeyword type="autoGenerated">term71590</md:techKeyword>
+<md:techKeyword type="autoGenerated">term71591</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype4</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T17:44:30Z"/>
+<md:entry key="lastModified" value="2023-09-14T06:01:19"/>
+<md:entry key="filename" value="TN041-8PG-8JPC_geochem"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-12-03T05:31:26"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

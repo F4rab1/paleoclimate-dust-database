@@ -1,0 +1,64 @@
+/* DATA DESCRIPTION:
+Citation:	Serno, Sascha; Winckler, Gisela; Anderson, Robert F; Maier, Edith; Ren, Haojia Abby; Gersonde, Rainer; Haug, Gerald H (2015): Age determination of sediment core SO202-07-6 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.845972, 
+	In supplement to: Serno, S et al. (2015): Comparing dust flux records from the Subarctic North Pacific and Greenland: Implications for atmospheric transport to Greenland and for the application of dust as a chronostratigraphic tool. Paleoceanography, 30(6), 583-600, https://doi.org/10.1002/2014PA002748
+Coverage:	LATITUDE: 51.271500 * LONGITUDE: 167.699700
+	DATE/TIME START: 2009-07-17T04:01:00 * DATE/TIME END: 2009-07-17T04:01:00
+	MINIMUM DEPTH, sediment/rock: 0.045 m * MAXIMUM DEPTH, sediment/rock: 1.305 m
+Event(s):	SO202/1_07-6 * LATITUDE: 51.271500 * LONGITUDE: 167.699700 * DATE/TIME: 2009-07-17T04:01:00 * ELEVATION: -2345.0 m * RECOVERY: 4.77 m * LOCATION: North Pacific Ocean * CAMPAIGN: SO202/1 (INOPEX) * BASIS: Sonne (URI: https://en.wikipedia.org/wiki/RV_Sonne) * METHOD/DEVICE: Kasten corer (KAL) * COMMENT: core top slanted, resulting in core length between 4.69-4.77 m
+Comment:	The spatial and temporal variations of the thermohaline structure and dissolved oxygen and fluorescence along a tranesct form the mouth of the Isonzo river towards the centre of the trieste gulf (North Adriatic Sea) was followed during 12 cruises carried out from March 2011 to February 2013 in the framework of the FP7 MEDSEA Mediterranean Sea Acidification in a Changing Climate) project.
+Parameter(s):	Depth, top/min [m] (Depth top) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de)
+	Depth, bottom/max [m] (Depth bot) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de)
+	Laboratory code/label (Lab label) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de)
+	Age, dated [ka] (Age dated) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de) * METHOD/DEVICE: Age, 14C AMS (URI: https://doi.org/10.1146/annurev.ns.30.120180.002253)
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de) * METHOD/DEVICE: Age, 14C AMS (URI: https://doi.org/10.1146/annurev.ns.30.120180.002253) * COMMENT: analytical uncertainty
+	Calendar age [ka BP] (Cal age) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de) * METHOD/DEVICE: Age, 14C calibrated, CALIB 7.0.4 (Stuiver et al. 2015) (URI: http://calib.qub.ac.uk/calib/) * COMMENT: reported median of the 2sigma calibrated calendar age range of the probability distribution from Calib 7.0.4
+	Calendar age, standard deviation [±] (Cal age std dev) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de) * METHOD/DEVICE: Age, 14C calibrated, CALIB 7.0.4 (Stuiver et al. 2015) (URI: http://calib.qub.ac.uk/calib/) * COMMENT: lower limit calendar age uncertainty (2sigma range)
+	Calendar age, standard deviation [±] (Cal age std dev) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de) * METHOD/DEVICE: Age, 14C calibrated, CALIB 7.0.4 (Stuiver et al. 2015) (URI: http://calib.qub.ac.uk/calib/) * COMMENT: upper limit calendar age uncertainty (2sigma range)
+	Comment (Comment) * PI: Serno, Sascha (https://orcid.org/0000-0001-8915-0408, sascha_serno@hotmail.de)
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	318 data points
+*/
+Depth top [m]	Depth bot [m]	Depth sed [m]	Lab label	Age dated [ka] (Age, 14C AMS)	Age dated std dev [±] (analytical uncertainty, Age, ...)	Cal age [ka BP] (reported median of the 2sigma...)	Cal age std dev [±] (lower limit calendar age unce...)	Cal age std dev [±] (upper limit calendar age unce...)	Comment
+0.04	0.05	0.045	ETH54147	4.233	0.029	3.894	0.798	0.886	
+0.05	0.06	0.055	OS-93534	4.100	0.025	4.080			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.12	0.13	0.125	ETH54149	5.409	0.030	5.380	0.794	0.776	
+0.15	0.16	0.155	OS-93536	5.510	0.030	5.502	0.735	0.763	
+0.20	0.21	0.205	ETH54151	7.449	0.032	7.598	0.665	0.668	
+0.25	0.26	0.255	OS-93526	8.690	0.035	8.919	0.765	0.765	
+0.30	0.31	0.305	ETH54153	10.340	0.038	11.004	0.831	1.033	
+0.32	0.33	0.325	OS-102300	10.250	0.040	11.161			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.36	0.37	0.365	OS-102301	10.700	0.040	11.555	0.864	0.970	
+0.40	0.41	0.405	OS-102302	11.200	0.040	12.190	0.965	0.742	
+0.45	0.46	0.455	OS-93530	11.700	0.045	12.845	0.853	0.662	
+0.46	0.47	0.465	ETH54155	11.669	0.045	12.932			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.48	0.49	0.485	ETH54157	11.974	0.043	13.107	0.589	0.712	
+0.50	0.51	0.505	OS-102303	11.850	0.050	13.199	0.602	0.675	The calendar age is the result of converting the average of the 14C AMS ages of OS-102303 and ETH54159, with the 14C AMS age average uncertainty representing the deviation of the duplicates
+0.50	0.51	0.505	ETH54159	12.286	0.047				
+0.52	0.53	0.525	ETH54161	12.784	0.056	14.045	0.746	1.058	
+0.53	0.54	0.535	OS-93535	12.450	0.045	14.112			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.54	0.55	0.545	ETH54163	12.853	0.049	14.180			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.56	0.57	0.565	OS-102178	12.812	0.050	14.314			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.56	0.57	0.565	ETH54165	12.850	0.050	14.314			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.58	0.59	0.585	ETH54167	12.890	0.049	14.449			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.60	0.61	0.605	OS-102179	13.150	0.050	14.583	0.923	1.034	
+0.62	0.63	0.625	OS-102180	13.050	0.050	14.612			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.63	0.64	0.635	OS-93529	13.150	0.045	14.627			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.64	0.65	0.645	OS-102181	13.450	0.050	14.676			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.66	0.67	0.665	ETH54169	13.232	0.051	14.775			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.67	0.68	0.675	OS-93964	13.300	0.060	14.825			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.68	0.69	0.685	ETH54171	13.077	0.049	14.874			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.70	0.71	0.705	OS-102304	13.300	0.055	14.973			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.71	0.72	0.715	OS-93971	13.450	0.050	15.022	1.028	0.998	
+0.72	0.73	0.725	OS-102305	13.550	0.060	15.197	1.105	0.954	
+0.74	0.75	0.745	OS-102183	13.900	0.055	15.755	1.103	1.065	
+0.75	0.76	0.755	OS-93965	14.300	0.055	16.359	0.991	0.940	
+0.76	0.77	0.765	OS-102306	14.350	0.065	16.431	0.950	0.967	
+0.78	0.79	0.785	OS-102182	14.200	0.050	17.012			Calendar ages in depth ranges of constant radiocarbon ages derived from linear interpolation between the two age model tie points at beginning and end of these depth intervals
+0.82	0.83	0.825	OS-102184	15.700	0.065	18.175	0.750	0.699	
+0.86	0.87	0.865	OS-102185	16.400	0.055	18.947	0.753	0.760	
+0.89	0.90	0.895	OS-96036	16.500	0.110	19.061	0.719	0.781	
+0.98	0.99	0.985	OS-102186	18.550	0.070	21.534	0.809	0.809	
+1.04	1.05	1.045	ETH51935	19.362	0.071	22.491	0.744	0.820	
+1.18	1.19	1.185	ETH51936	22.069	0.082	25.609	0.839	0.622	
+1.30	1.31	1.305	ETH51937	23.848	0.104	27.359	0.735	0.483	

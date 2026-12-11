@@ -1,0 +1,663 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset63412">
+<md:author id="dataset.author8">
+<md:lastName>Gersonde</md:lastName>
+<md:firstName>Rainer</md:firstName>
+<md:eMail>rainer.gersonde@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/rainer-gersonde.html</md:URI>
+<md:orcid>0000-0002-7340-6269</md:orcid>
+</md:author>
+<md:author id="dataset.author20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:author>
+<md:year>2001</md:year>
+<md:title>Distribution of main calcareous nannofossils at Hole 1090B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.63412</md:URI>
+<md:dateTime>2001-11-06T18:09:00</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref21519" relationType="Related to" relationTypeId="12">
+<md:author id="ref21519.author8">
+<md:lastName>Gersonde</md:lastName>
+<md:firstName>Rainer</md:firstName>
+<md:eMail>rainer.gersonde@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/rainer-gersonde.html</md:URI>
+<md:orcid>0000-0002-7340-6269</md:orcid>
+</md:author>
+<md:author id="ref21519.author641">
+<md:lastName>Hodell</md:lastName>
+<md:firstName>David A</md:firstName>
+<md:eMail>dah73@cam.ac.uk</md:eMail>
+<md:orcid>0000-0001-8537-1588</md:orcid>
+</md:author>
+<md:author id="ref21519.author20358">
+<md:lastName>Blum</md:lastName>
+<md:firstName>Peter</md:firstName>
+<md:orcid>0000-0001-5282-0690</md:orcid>
+</md:author>
+<md:author id="ref21519.author27272">
+<md:lastName>et al.</md:lastName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>Proceedings of the Ocean Drilling Program, 177 Initial Reports</md:title>
+<md:type id="ref21519.reftype2">report</md:type>
+<md:source>Proceedings of the Ocean Drilling Program, Ocean Drilling Program</md:source>
+<md:volume>177</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.ir.177.1999</md:URI>
+<md:pages>online</md:pages>
+</md:reference>
+<md:reference dataciteRelType="IsDocumentedBy" group="640" id="ref39857" relationType="Further details" relationTypeId="17">
+<md:author id="ref39857.author20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>Explanatory notes</md:title>
+<md:type id="ref39857.reftype15">book chapter</md:type>
+<md:source>In: Gersonde, R.; Hodell, D.A.; Blum, P.; et al. (eds.), Proceedings of the Ocean Drilling Program, 177 Initial Reports, Proceedings of the Ocean Drilling Program, 177, Ocean Drilling Program</md:source>
+<md:URI>https://doi.org/10.2973/odp.proc.ir.177.102.1999</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>8.8997</md:westBoundLongitude>
+<md:eastBoundLongitude>8.8997</md:eastBoundLongitude>
+<md:southBoundLatitude>-42.9137</md:southBoundLatitude>
+<md:northBoundLatitude>-42.9137</md:northBoundLatitude>
+<md:meanLongitude>8.8997</md:meanLongitude>
+<md:meanLatitude>-42.9137</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-12-26T15:22:00</md:minDateTime>
+<md:maxDateTime>1997-12-28T14:55:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>3.8</md:min>
+<md:max>397.59</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event89567" typeName="Generic Event">
+<md:label>177-1090B</md:label>
+<md:latitude>-42.9137</md:latitude>
+<md:longitude>8.8997</md:longitude>
+<md:location id="event89567.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3699.4</md:elevation>
+<md:dateTime>1997-12-26T15:22:00</md:dateTime>
+<md:dateTime2>1997-12-28T14:55:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event89567.campaign3383443" legacyId="event89567.campaign10578" typeName="Generic Campaign">
+<md:label>Leg177</md:label>
+<md:dateTime>1997-12-09T00:00:00</md:dateTime>
+<md:dateTime2>1998-02-07T00:00:00</md:dateTime2>
+<md:basis id="event89567.campaign3383443.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:responsible>Hodell, David A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.177.1999</md:attribute>
+</md:campaign>
+<md:basis id="event89567.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event89567.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event89567.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">397.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">373.23 m</md:attribute>
+<md:comment>43 cores; 397.5 m cored; 0 m drilled; 93.9 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">4533</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.000" id="col0.ds1008935" source="geocode" type="numeric">
+<md:parameter id="col0.ds1008935.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1008935.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1008935.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1008935.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1008935.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds2189544" source="data" type="string">
+<md:parameter id="col1.ds2189544.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds2189544.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds2189544.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="####0.000" id="col2.ds2189546" source="data" type="numeric">
+<md:parameter id="col2.ds2189546.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds2189546.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col2.ds2189546.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds2189546.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds2189547" source="data" type="string">
+<md:parameter id="col3.ds2189547.param16101">
+<md:name>Abundance</md:name>
+<md:shortName>Abund</md:shortName>
+<md:term endOffset="9" fragment="1" id="col3.ds2189547.param16101.term38538" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>abundance</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/abundance</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds2189547.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Abund</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds2189548" source="data" type="string">
+<md:parameter id="col4.ds2189548.param16102">
+<md:name>Preservation</md:name>
+<md:shortName>Preserv</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds2189548.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Preserv</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds2189549" source="data" type="string">
+<md:parameter id="col5.ds2189549.param10614">
+<md:name>Reticulofenestra umbilicus</md:name>
+<md:shortName>R. umbilicus</md:shortName>
+<md:URI>http://nannotax.org/taxonomy/term/1617</md:URI>
+</md:parameter>
+<md:method id="col5.ds2189549.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col5.ds2189549.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>R. umbilicus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds2189550" source="data" type="string">
+<md:parameter id="col6.ds2189550.param10310">
+<md:name>Nannotetrina cristata</md:name>
+<md:shortName>N. cristata</md:shortName>
+</md:parameter>
+<md:method id="col6.ds2189550.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col6.ds2189550.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>N. cristata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds2189551" source="data" type="string">
+<md:parameter id="col7.ds2189551.param9888">
+<md:name>Discoaster saipanensis</md:name>
+<md:shortName>D. saipanensis</md:shortName>
+</md:parameter>
+<md:method id="col7.ds2189551.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col7.ds2189551.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>D. saipanensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds2189552" source="data" type="string">
+<md:parameter id="col8.ds2189552.param10606">
+<md:name>Reticulofenestra reticulata</md:name>
+<md:shortName>R. reticulata</md:shortName>
+</md:parameter>
+<md:method id="col8.ds2189552.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col8.ds2189552.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>R. reticulata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds2189553" source="data" type="string">
+<md:parameter id="col9.ds2189553.param17986">
+<md:name>Reticulofenestra bisecta</md:name>
+<md:shortName>R. bisecta</md:shortName>
+<md:term endOffset="24" fragment="1" id="col9.ds2189553.param17986.term1061855" semanticURI="urn:lsid:marinespecies.org:taxname:704674" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Reticulofenestra bisecta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=704674</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds2189553.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col9.ds2189553.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>R. bisecta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds2189554" source="data" type="string">
+<md:parameter id="col10.ds2189554.param9642">
+<md:name>Chiasmolithus oamaruensis</md:name>
+<md:shortName>C. oamaruensis</md:shortName>
+</md:parameter>
+<md:method id="col10.ds2189554.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col10.ds2189554.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>C. oamaruensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds2189555" source="data" type="string">
+<md:parameter id="col11.ds2189555.param10595">
+<md:name>Reticulofenestra oamaruensis</md:name>
+<md:shortName>R. oamaruensis</md:shortName>
+</md:parameter>
+<md:method id="col11.ds2189555.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col11.ds2189555.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>R. oamaruensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds2189556" source="data" type="string">
+<md:parameter id="col12.ds2189556.param10129">
+<md:name>Isthmolithus recurvus</md:name>
+<md:shortName>I. recurvus</md:shortName>
+</md:parameter>
+<md:method id="col12.ds2189556.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col12.ds2189556.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>I. recurvus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds2189557" source="data" type="string">
+<md:parameter id="col13.ds2189557.param9644">
+<md:name>Chiasmolithus spp.</md:name>
+<md:shortName>Chiasmolithus spp.</md:shortName>
+<md:term endOffset="13" fragment="1" id="col13.ds2189557.param9644.term1061853" semanticURI="urn:lsid:marinespecies.org:taxname:601452" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chiasmolithus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=601452</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds2189557.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col13.ds2189557.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Chiasmolithus spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds2189558" source="data" type="string">
+<md:parameter id="col14.ds2189558.param17987">
+<md:name>Clausicoccus spp.</md:name>
+<md:shortName>Clausicoccus spp.</md:shortName>
+</md:parameter>
+<md:method id="col14.ds2189558.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col14.ds2189558.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Clausicoccus spp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds2189559" source="data" type="string">
+<md:parameter id="col15.ds2189559.param9772">
+<md:name>Cyclicargolithus abisectus</md:name>
+<md:shortName>C. abisectus</md:shortName>
+<md:term endOffset="26" fragment="1" id="col15.ds2189559.param9772.term1062580" semanticURI="urn:lsid:marinespecies.org:taxname:626908" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyclicargolithus abisectus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=626908</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds2189559.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col15.ds2189559.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>C. abisectus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds2189560" source="data" type="string">
+<md:parameter id="col16.ds2189560.param9773">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:shortName>C. floridanus</md:shortName>
+<md:term endOffset="27" fragment="1" id="col16.ds2189560.param9773.term1061854" semanticURI="urn:lsid:marinespecies.org:taxname:627855" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627855</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds2189560.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col16.ds2189560.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>C. floridanus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds2189561" source="data" type="string">
+<md:parameter id="col17.ds2189561.param9674">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:shortName>C. miopelagicus</md:shortName>
+<md:term endOffset="24" fragment="1" id="col17.ds2189561.param9674.term1062543" semanticURI="urn:lsid:marinespecies.org:taxname:577852" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=577852</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds2189561.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col17.ds2189561.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>C. miopelagicus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds2189562" source="data" type="string">
+<md:parameter id="col18.ds2189562.param9832">
+<md:name>Discoaster deflandrei</md:name>
+<md:shortName>D. deflandrei</md:shortName>
+</md:parameter>
+<md:method id="col18.ds2189562.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col18.ds2189562.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>D. deflandrei</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds2189563" source="data" type="string">
+<md:parameter id="col19.ds2189563.param10775">
+<md:name>Sphenolithus belemnos</md:name>
+<md:shortName>S. belemnos</md:shortName>
+<md:term endOffset="21" fragment="1" id="col19.ds2189563.param10775.term1062839" semanticURI="urn:lsid:marinespecies.org:taxname:627853" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphenolithus belemnos</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627853</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds2189563.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col19.ds2189563.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>S. belemnos</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" id="col20.ds2189564" source="data" type="string">
+<md:parameter id="col20.ds2189564.param17988">
+<md:name>Sphenolithus belemnos-dissimilis</md:name>
+<md:shortName>S. belemnos-dissimilis</md:shortName>
+</md:parameter>
+<md:method id="col20.ds2189564.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col20.ds2189564.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>S. belemnos-dissimilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds2189565" source="data" type="string">
+<md:parameter id="col21.ds2189565.param17989">
+<md:name>Calcidiscus sp.</md:name>
+<md:shortName>Calcidiscus sp.</md:shortName>
+<md:term endOffset="11" fragment="1" id="col21.ds2189565.param17989.term1062264" semanticURI="urn:lsid:marinespecies.org:taxname:235804" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calcidiscus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235804</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds2189565.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col21.ds2189565.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Calcidiscus sp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds2189566" source="data" type="string">
+<md:parameter id="col22.ds2189566.param9878">
+<md:name>Discoaster pentaradiatus</md:name>
+<md:shortName>D. pentaradiatus</md:shortName>
+</md:parameter>
+<md:method id="col22.ds2189566.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col22.ds2189566.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>D. pentaradiatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" id="col23.ds2189567" source="data" type="string">
+<md:parameter id="col23.ds2189567.param9826">
+<md:name>Discoaster brouweri</md:name>
+<md:shortName>D. brouweri</md:shortName>
+<md:term endOffset="19" fragment="1" id="col23.ds2189567.param9826.term1181662" semanticURI="urn:lsid:itis.gov:itis_tsn:2274" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Discoaster brouweri</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=2274</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds2189567.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col23.ds2189567.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>D. brouweri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds2189568" source="data" type="string">
+<md:parameter id="col24.ds2189568.param10615">
+<md:name>Reticulofenestra pseudoumbilicus</md:name>
+<md:shortName>R. pseudoumbilicus</md:shortName>
+<md:URI>http://nannotax.org/content/reticulofenestra-pseudoumbilicus</md:URI>
+</md:parameter>
+<md:method id="col24.ds2189568.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col24.ds2189568.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>R. pseudoumbilicus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds2189569" source="data" type="string">
+<md:parameter id="col25.ds2189569.param10540">
+<md:name>Pseudoemiliania lacunosa</md:name>
+<md:shortName>P. lacunosa</md:shortName>
+</md:parameter>
+<md:method id="col25.ds2189569.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col25.ds2189569.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>P. lacunosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" id="col26.ds2189570" source="data" type="string">
+<md:parameter id="col26.ds2189570.param9572">
+<md:name>Calcidiscus macintyrei</md:name>
+<md:shortName>C. macintyrei</md:shortName>
+</md:parameter>
+<md:method id="col26.ds2189570.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col26.ds2189570.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>C. macintyrei</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" id="col27.ds2189571" source="data" type="string">
+<md:parameter id="col27.ds2189571.param15379">
+<md:name>Gephyrocapsa sp.</md:name>
+<md:shortName>Gephyrocapsa sp.</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235823</md:URI>
+<md:term endOffset="12" fragment="1" id="col27.ds2189571.param15379.term1061682" semanticURI="urn:lsid:marinespecies.org:taxname:235823" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235823</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds2189571.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col27.ds2189571.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Gephyrocapsa sp.</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" id="col28.ds2189572" source="data" type="string">
+<md:parameter id="col28.ds2189572.param10577">
+<md:name>Reticulofenestra asanoi</md:name>
+<md:shortName>R. asanoi</md:shortName>
+</md:parameter>
+<md:method id="col28.ds2189572.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col28.ds2189572.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>R. asanoi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" id="col29.ds2189573" source="data" type="string">
+<md:parameter id="col29.ds2189573.param9937">
+<md:name>Emiliania huxleyi acme</md:name>
+<md:shortName>E. huxleyi acme</md:shortName>
+</md:parameter>
+<md:method id="col29.ds2189573.method565">
+<md:name>Abundance estimate</md:name>
+</md:method>
+<md:PI id="col29.ds2189573.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>E. huxleyi acme</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20358</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27272</md:techKeyword>
+<md:techKeyword type="autoGenerated">author641</md:techKeyword>
+<md:techKeyword type="autoGenerated">author8</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10578</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383443</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89567</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method565</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10129</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10310</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10540</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10577</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10595</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10606</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10614</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10775</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16101</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16102</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17986</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17987</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17988</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17989</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9572</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9642</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9644</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9674</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9772</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9773</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9826</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9832</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9878</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9888</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9937</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref21519</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref39857</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061682</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061853</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061854</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061855</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062264</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062543</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062580</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062839</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1181662</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38538</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:13:24Z"/>
+<md:entry key="lastModified" value="2005-02-09T12:36:39"/>
+<md:entry key="filename" value="177-1090B_nanno"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-04-05T02:04:28"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

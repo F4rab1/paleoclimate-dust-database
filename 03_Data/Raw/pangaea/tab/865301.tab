@@ -1,0 +1,31 @@
+/* DATA DESCRIPTION:
+Citation:	Strobl, Christopher (1998): (Appendix D) Content of 230Th, 232Th, 238U of sediment core PS2185-3 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.865301, 
+	In supplement to: Strobl, C (1998): Datierung von Sedimentkernen und Rekonstruktion der Transportwege der Radionuklide 10Be, 230Th und 231 Pa in hohen nördlichen Breiten [dissertation]. Ruprecht-Karls-Universität, Heidelberg, 231 pp, hdl:10013/epic.48654.d001
+Coverage:	LATITUDE: 87.529300 * LONGITUDE: 144.166200
+	DATE/TIME START: 1991-09-02T00:00:00 * DATE/TIME END: 1991-09-02T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.000 m * MAXIMUM DEPTH, sediment/rock: 0.275 m
+Event(s):	PS2185-3 (PS19/186) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2185-stationcard.pdf) * LATITUDE: 87.529300 * LONGITUDE: 144.166200 * DATE/TIME: 1991-09-02T00:00:00 * ELEVATION: -1073.0 m * PENETRATION: 0.33 m * RECOVERY: 0.37 m * LOCATION: Lomonosov Ridge, Arctic Ocean (URI: http://en.wikipedia.org/wiki/Lomonosov_Ridge) * CAMPAIGN: ARK-VIII/3 (PS19 ARCTIC91) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Giant box corer (GKG) (URI: http://en.wikipedia.org/wiki/Box_corer)
+Comment:	2020-03-25: Parameters #4 and #5 erroneously labelled "Thorium 230, excess" and "Thorium 230, excess, standard deviation" corrected to "Thorium 230" and "Thorium 230, standard deviation".
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Depth, top/min [m] (Depth top) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Depth, bottom/max [m] (Depth bot) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-230 [dpm/g] (230Th) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-230, standard deviation [±] (230Th std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-232 [mg/kg] (232Th) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-232, standard deviation [±] (232Th std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-238 [dpm/g] (238U) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-238, standard deviation [±] (238U std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-234/Uranium-238 activity ratio ((234U/238U)) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-234/Uranium-238 activity ratio, standard deviation [±] ((234U/238U) std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+Change history:	2020-03-25T15:15:15 - Parameter "Thorium 230, excess" changed to "Thorium 230"
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	70 data points
+*/
+Depth sed [m]	Depth top [m]	Depth bot [m]	230Th [dpm/g]	230Th std dev [±]	232Th [mg/kg]	232Th std dev [±]	238U [dpm/g]	238U std dev [±]	(234U/238U)	(234U/238U) std dev [±]
+0.000	0.00	0.00	9.47	0.15	10.80	0.33	2.18	0.28	0.85	0.11
+0.025	0.00	0.05	7.63	0.21	11.40	0.50	2.16	0.15	0.89	0.09
+0.075	0.05	0.10	7.17	0.20	11.60	0.50	1.80	0.15	0.93	0.08
+0.125	0.10	0.15	11.30	0.30	11.90	0.70	2.16	0.15	0.87	0.09
+0.175	0.15	0.20	6.91	0.20	10.70	0.47	1.64	0.14	1.04	0.12
+0.225	0.20	0.25	5.16	0.26	13.60	0.85	1.85	0.21	0.95	0.11
+0.275	0.25	0.30	2.95	0.16	12.80	0.65	1.77	0.16	0.88	0.08

@@ -1,0 +1,37 @@
+/* DATA DESCRIPTION:
+Citation:	Censarek, Bernd; Gersonde, Rainer (2002): (Table 4) Age model of ODP Site 177-1088 of the Aguhlas Ridge, South Atlantic [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.79636, 
+	In supplement to: Censarek, B; Gersonde, R (2002): Miocene diatom biostratigraphy at ODP Site 689, 690, 1088, 1092 (Atlantic sector of the Southern Ocean). Marine Micropaleontology, 45(3-4), 309-356, https://doi.org/10.1016/S0377-8398(02)00034-8
+Related to:	Censarek, Bernd (2002): Thermal history of the Middle and Late Miocene Southern Ocean - Diatom Evidence (Die thermale Entwicklung des Südozeans im mittleren und oberen Miozän - eine Rekonstruktion anhand von Diatomeen). Berichte zur Polar- und Meeresforschung = Reports on Polar and Marine Research, 430, 172 pp, https://doi.org/10.2312/BzPM_0430_2002
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	MEDIAN LATITUDE: -41.136080 * MEDIAN LONGITUDE: 13.562865 * SOUTH-BOUND LATITUDE: -41.136100 * WEST-BOUND LONGITUDE: 13.562830 * NORTH-BOUND LATITUDE: -41.136060 * EAST-BOUND LONGITUDE: 13.562900
+	DATE/TIME START: 1997-12-17T09:45:00 * DATE/TIME END: 1997-12-17T23:15:00
+	MINIMUM DEPTH, sediment/rock: 33.65 m * MAXIMUM DEPTH, sediment/rock: 214.84 m
+Event(s):	177-1088B * LATITUDE: -41.136060 * LONGITUDE: 13.562830 * DATE/TIME START: 1997-12-17T09:45:00 * DATE/TIME END: 1997-12-17T23:15:00 * ELEVATION: -2081.2 m * PENETRATION: 129 m * RECOVERY: 125.55 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg177 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 14 cores; 129 m cored; 0 m drilled; 97.3 % recovery
+	177-1088C * LATITUDE: -41.136100 * LONGITUDE: 13.562900 * DATE/TIME: 1997-12-17T23:15:00 * ELEVATION: -2082.9 m * PENETRATION: 233.4 m * RECOVERY: 93.86 m * LOCATION: South Atlantic Ocean * CAMPAIGN: Leg177 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 13 cores; 114.9 m cored; 118.5 m drilled; 81.7 % recovery
+Comment:	depth is given in mcd
+Parameter(s):	Event label (Event)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Age model [ka] (Age model) * PI: Gersonde, Rainer (https://orcid.org/0000-0002-7340-6269, rainer.gersonde@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/rainer-gersonde.html) * METHOD/DEVICE: Age model, biostratigraphy
+	Age, comment (Comm) * PI: Gersonde, Rainer (https://orcid.org/0000-0002-7340-6269, rainer.gersonde@awi.de, https://www.awi.de/en/about-us/organisation/staff/single-view/rainer-gersonde.html) * METHOD/DEVICE: Age model, biostratigraphy
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	36 data points
+*/
+Event	Depth sed [m]	Age model [ka]	Comm
+177-1088B	33.65	3660	1/LOD R. pseudoumilicus
+177-1088B	37.06	4900	2/FOD T. inura
+177-1088B	46.05	5540	3/LOD D. quinqueramus
+177-1088B	71.29	7390	4/FOD Amaurolithus spp.
+177-1088B	89.45	7950	5/FOD F. reinholdii
+177-1088B	97.30	8600	6/FOD D. quinqueramus
+177-1088B	115.20	9630	7/LOD D. hamatus
+177-1088C	134.02	10300	8/FOD A. kennettii
+177-1088C	142.49	10470	9/FOD D. hamatus
+177-1088C	146.14	10600	10/LOD D. ovata
+177-1088C	169.84	10800	11/LOD C. miopelagicus
+177-1088C	181.56	11100	12/FOD D. ovata
+177-1088C	206.15	12100	13/LOD C. nitescens
+177-1088C	208.27	12300	14/FOD C. macintyeri
+177-1088C	208.82	12300	Hiatus
+177-1088C	208.82	12700	Hiatus
+177-1088C	209.37	12700	15/LOD C. premacintyeri
+177-1088C	214.84	13200	16/LOD C. floirdanus

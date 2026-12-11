@@ -1,0 +1,568 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset847779">
+<md:author id="dataset.author542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:author>
+<md:author id="dataset.author118">
+<md:lastName>Stein</md:lastName>
+<md:firstName>Ruediger</md:firstName>
+<md:eMail>ru_st@uni-bremen.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/ruediger-stein.html</md:URI>
+<md:orcid>0000-0002-4453-9564</md:orcid>
+</md:author>
+<md:author id="dataset.author21722">
+<md:lastName>Calvert</md:lastName>
+<md:firstName>Stephen E</md:firstName>
+<md:eMail>calvert@eos.ubc.ca</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>(Table 2) Age determination of Arctic Ocean sediment cores</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.847779</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.847782</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref70757" relationType="Related to" relationTypeId="12">
+<md:author id="ref70757.author542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:author>
+<md:author id="ref70757.author118">
+<md:lastName>Stein</md:lastName>
+<md:firstName>Ruediger</md:firstName>
+<md:eMail>ru_st@uni-bremen.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/ruediger-stein.html</md:URI>
+<md:orcid>0000-0002-4453-9564</md:orcid>
+</md:author>
+<md:author id="ref70757.author21722">
+<md:lastName>Calvert</md:lastName>
+<md:firstName>Stephen E</md:firstName>
+<md:eMail>calvert@eos.ubc.ca</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>Tracking nutrient and productivity variations over the Last Deglaciation in the Arctic Ocean</md:title>
+<md:type id="ref70757.reftype1">journal article</md:type>
+<md:source id="ref70757.journal12511" relatedTermIds="33974,34022,34030" type="journal">Paleoceanography</md:source>
+<md:volume>16(2)</md:volume>
+<md:URI>https://doi.org/10.1029/2000PA000503</md:URI>
+<md:pages>199-211</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>59.215</md:westBoundLongitude>
+<md:eastBoundLongitude>156.6757</md:eastBoundLongitude>
+<md:southBoundLatitude>86.2418</md:southBoundLatitude>
+<md:northBoundLatitude>87.626</md:northBoundLatitude>
+<md:meanLongitude>105.205675</md:meanLongitude>
+<md:meanLatitude>87.246725</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1991-08-13T00:00:00</md:minDateTime>
+<md:maxDateTime>1991-09-02T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.035</md:min>
+<md:max>0.255</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project1" type="National institution">
+<md:label>AWI_Paleo</md:label>
+<md:name>Paleoenvironmental Reconstructions from Marine Sediments @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geology.html</md:URI>
+<md:institution id="project1.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2959" typeName="Generic Event">
+<md:label>PS2163-1</md:label>
+<md:optionalLabel>PS19/157</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2163-stationcard.pdf</md:URI>
+<md:latitude>86.2418</md:latitude>
+<md:longitude>59.215</md:longitude>
+<md:location id="event2959.loc1.term20370">
+<md:name>Gakkel Ridge, Arctic Ocean</md:name>
+</md:location>
+<md:elevation>-3040.0</md:elevation>
+<md:dateTime>1991-08-13T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2959.campaign3383081" legacyId="event2959.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2959.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2959.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2959.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2959.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2959.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.3 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2987" typeName="Generic Event">
+<md:label>PS2170-4</md:label>
+<md:optionalLabel>PS19/165</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2170-stationcard.pdf</md:URI>
+<md:latitude>87.5898</md:latitude>
+<md:longitude>60.7658</md:longitude>
+<md:location id="event2987.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4226.0</md:elevation>
+<md:dateTime>1991-08-18T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2987.campaign3383081" legacyId="event2987.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2987.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2987.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2987.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2987.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2987.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.35 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.35 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3029" typeName="Generic Event">
+<md:label>PS2180-1</md:label>
+<md:optionalLabel>PS19/181</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2180-stationcard.pdf</md:URI>
+<md:latitude>87.626</md:latitude>
+<md:longitude>156.6757</md:longitude>
+<md:location id="event3029.loc1.term20382">
+<md:name>Makarov Basin</md:name>
+</md:location>
+<md:elevation>-4005.0</md:elevation>
+<md:dateTime>1991-08-31T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3029.campaign3383081" legacyId="event3029.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3029.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3029.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3029.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3029.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3029.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3029.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.48 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.51 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3049" typeName="Generic Event">
+<md:label>PS2185-3</md:label>
+<md:optionalLabel>PS19/186</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2185-stationcard.pdf</md:URI>
+<md:latitude>87.5293</md:latitude>
+<md:longitude>144.1662</md:longitude>
+<md:location id="event3049.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-1073.0</md:elevation>
+<md:dateTime>1991-09-02T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3049.campaign3383081" legacyId="event3049.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3049.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3049.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3049.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3049.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3049.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3049.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.33 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.37 m</md:attribute>
+</md:event>
+<md:size unit="data points">75</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Core PS2180-1 is located very close to PS2178-4.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds12680079" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds12680079.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds12680079" source="event" type="numeric">
+<md:parameter id="col1.ds12680079.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds12680079.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds12680079" source="event" type="numeric">
+<md:parameter id="col2.ds12680079.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds12680079.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="####0" id="col3.ds12680079" source="event" type="numeric">
+<md:parameter id="col3.ds12680079.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:PI id="col3.ds12680079.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="#0.000" id="col4.ds12680080" source="geocode" type="numeric">
+<md:parameter id="col4.ds12680080.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds12680080.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds12680080.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col4.ds12680080.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col4.ds12680080.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds12680080.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.000" id="col5.ds12680081" source="data" type="numeric">
+<md:parameter id="col5.ds12680081.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col5.ds12680081.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col5.ds12680081.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds12680081.method313">
+<md:name>Age, 14C milieu/reservoir corrected</md:name>
+</md:method>
+<md:PI id="col5.ds12680081.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Age dated [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds12680082" source="data" type="numeric">
+<md:parameter id="col6.ds12680082.param6165">
+<md:name>Age, dated, standard deviation</md:name>
+<md:shortName>Age dated std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col6.ds12680082.param6165.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col6.ds12680082.param6165.term37764" startOffset="11" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds12680082.method313">
+<md:name>Age, 14C milieu/reservoir corrected</md:name>
+</md:method>
+<md:PI id="col6.ds12680082.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Age dated std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds12680083" source="data" type="numeric">
+<md:parameter id="col7.ds12680083.param14698">
+<md:name>Calendar age</md:name>
+<md:shortName>Cal age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:term id="col7.ds12680083.param14698.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds12680083.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Cal age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds12680084" source="data" type="numeric">
+<md:parameter id="col8.ds12680084.param14698">
+<md:name>Calendar age</md:name>
+<md:shortName>Cal age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:term id="col8.ds12680084.param14698.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds12680084.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Cal age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds12680085" source="data" type="numeric">
+<md:parameter id="col9.ds12680085.param1679">
+<md:name>Depth, reference</md:name>
+<md:shortName>Depth ref</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col9.ds12680085.param1679.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col9.ds12680085.param1679.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds12680085.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Depth ref [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds12680086" source="data" type="string">
+<md:parameter id="col10.ds12680086.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col10.ds12680086.pi542">
+<md:lastName>Schubert</md:lastName>
+<md:firstName>Carsten J</md:firstName>
+<md:eMail>carsten.schubert@eawag.ch</md:eMail>
+<md:orcid>0000-0003-1668-5967</md:orcid>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author118</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21722</md:techKeyword>
+<md:techKeyword type="autoGenerated">author542</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign29</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383081</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2959</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2987</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3029</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3049</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12511</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10668</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11077</md:techKeyword>
+<md:techKeyword type="autoGenerated">method313</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14698</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1679</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6165</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi542</md:techKeyword>
+<md:techKeyword type="autoGenerated">project1</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref70757</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20343</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20370</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20380</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20382</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22636</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37889</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T15:06:30Z"/>
+<md:entry key="lastModified" value="2021-05-18T14:14:59"/>
+<md:entry key="filename" value="AO_age"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2021-06-16T01:28:59"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

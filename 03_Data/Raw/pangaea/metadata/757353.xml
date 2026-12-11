@@ -1,0 +1,578 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset757353">
+<md:author id="dataset.author807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:author>
+<md:author id="dataset.author27881">
+<md:lastName>Lallier-Verges</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+</md:author>
+<md:author id="dataset.author37787">
+<md:lastName>Grall</md:lastName>
+<md:firstName>Hervé</md:firstName>
+</md:author>
+<md:year>1991</md:year>
+<md:title>(Table 2) Lithology and organic geochemical results of samples of the Owen Ridge</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.757353</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.757357</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref33597" relationType="Related to" relationTypeId="12">
+<md:author id="ref33597.author807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:author>
+<md:author id="ref33597.author27881">
+<md:lastName>Lallier-Verges</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+</md:author>
+<md:author id="ref33597.author37787">
+<md:lastName>Grall</md:lastName>
+<md:firstName>Hervé</md:firstName>
+</md:author>
+<md:year>1991</md:year>
+<md:title>Organic petrology of neogene sediments from North Indian Ocean, Leg 117: amount, type, and preservation of organic matter</md:title>
+<md:type id="ref33597.reftype15">book chapter</md:type>
+<md:source>In: Prell, WL; Niitsuma, N; et al. (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>117</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.117.191.1991</md:URI>
+<md:pages>587-594</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>59.7025</md:westBoundLongitude>
+<md:eastBoundLongitude>59.8645</md:eastBoundLongitude>
+<md:southBoundLatitude>16.4705</md:southBoundLatitude>
+<md:northBoundLatitude>16.6778</md:northBoundLatitude>
+<md:meanLongitude>59.775299999999994</md:meanLongitude>
+<md:meanLatitude>16.572957142857142</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1987-09-03T12:00:00</md:minDateTime>
+<md:maxDateTime>1987-10-09T16:45:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.8</md:min>
+<md:max>556.44</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13464" typeName="Generic Event">
+<md:label>117-721A</md:label>
+<md:latitude>16.6778</md:latitude>
+<md:longitude>59.8645</md:longitude>
+<md:location id="event13464.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-1952.0</md:elevation>
+<md:dateTime>1987-09-03T12:00:00</md:dateTime>
+<md:dateTime2>1987-09-03T23:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13464.campaign3397806" legacyId="event13464.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13464.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13464.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13464.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13464.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">86.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">89.28 m</md:attribute>
+<md:comment>9 cores; 86.4 m cored; 0 m drilled; 103.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13465" typeName="Generic Event">
+<md:label>117-721B</md:label>
+<md:latitude>16.6778</md:latitude>
+<md:longitude>59.8645</md:longitude>
+<md:location id="event13465.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-1948.0</md:elevation>
+<md:dateTime>1987-09-03T23:30:00</md:dateTime>
+<md:dateTime2>1987-09-06T01:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13465.campaign3397806" legacyId="event13465.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13465.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13465.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13465.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13465.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">424.2 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">342.78 m</md:attribute>
+<md:comment>44 cores; 424.2 m cored; 0 m drilled; 80.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13467" typeName="Generic Event">
+<md:label>117-722A</md:label>
+<md:latitude>16.6218</md:latitude>
+<md:longitude>59.7953</md:longitude>
+<md:location id="event13467.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2034.0</md:elevation>
+<md:dateTime>1987-09-07T02:30:00</md:dateTime>
+<md:dateTime2>1987-09-08T12:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13467.campaign3397806" legacyId="event13467.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13467.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13467.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13467.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13467.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">280 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">225.98 m</md:attribute>
+<md:comment>29 cores; 280 m cored; 0 m drilled; 80.7 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13468" typeName="Generic Event">
+<md:label>117-722B</md:label>
+<md:latitude>16.6218</md:latitude>
+<md:longitude>59.7953</md:longitude>
+<md:location id="event13468.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2033.0</md:elevation>
+<md:dateTime>1987-09-08T12:00:00</md:dateTime>
+<md:dateTime2>1987-09-13T10:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13468.campaign3397806" legacyId="event13468.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13468.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13468.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13468.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13468.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">565.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">385.8 m</md:attribute>
+<md:comment>59 cores; 565.1 m cored; 0 m drilled; 68.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13485" typeName="Generic Event">
+<md:label>117-731A</md:label>
+<md:latitude>16.4705</md:latitude>
+<md:longitude>59.7025</md:longitude>
+<md:location id="event13485.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2371.0</md:elevation>
+<md:dateTime>1987-10-01T07:30:00</md:dateTime>
+<md:dateTime2>1987-10-04T00:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13485.campaign3397806" legacyId="event13485.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13485.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13485.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13485.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13485.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">409 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">359.28 m</md:attribute>
+<md:comment>43 cores; 409 m cored; 0 m drilled; 87.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13486" typeName="Generic Event">
+<md:label>117-731B</md:label>
+<md:latitude>16.4705</md:latitude>
+<md:longitude>59.7025</md:longitude>
+<md:location id="event13486.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2371.0</md:elevation>
+<md:dateTime>1987-10-04T00:45:00</md:dateTime>
+<md:dateTime2>1987-10-05T13:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13486.campaign3397806" legacyId="event13486.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13486.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13486.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13486.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13486.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">457.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">14.97 m</md:attribute>
+<md:comment>5 cores; 48.5 m cored; 0 m drilled; 30.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event13487" typeName="Generic Event">
+<md:label>117-731C</md:label>
+<md:latitude>16.4705</md:latitude>
+<md:longitude>59.7025</md:longitude>
+<md:location id="event13487.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2371.0</md:elevation>
+<md:dateTime>1987-10-05T13:30:00</md:dateTime>
+<md:dateTime2>1987-10-09T16:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13487.campaign3397806" legacyId="event13487.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13487.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13487.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13487.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13487.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">994.2 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">59.81 m</md:attribute>
+<md:comment>16 cores; 154.7 m cored; 0 m drilled; 38.7 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">282</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1414287" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds11410215" source="data" type="string">
+<md:parameter id="col1.ds11410215.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds11410215.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds11410215.pi807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="##0.00" id="col2.ds1414286" source="geocode" type="numeric">
+<md:parameter id="col2.ds1414286.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds1414286.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col2.ds1414286.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col2.ds1414286.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col2.ds1414286.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds11410217" source="data" type="string">
+<md:parameter id="col3.ds11410217.param2834">
+<md:name>Lithology/composition/facies</md:name>
+<md:shortName>Lithology</md:shortName>
+</md:parameter>
+<md:method id="col3.ds11410217.method268">
+<md:name>Visual description</md:name>
+</md:method>
+<md:PI id="col3.ds11410217.pi807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:PI>
+<md:caption>Lithology</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11410218" source="data" type="string">
+<md:parameter id="col4.ds11410218.param5440">
+<md:name>Lithologic unit/sequence</md:name>
+<md:shortName>Unit</md:shortName>
+<md:term endOffset="24" fragment="1" id="col4.ds11410218.param5440.term37737" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sequence</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11410218.pi807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:PI>
+<md:caption>Unit</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds11410219" source="data" type="string">
+<md:parameter id="col5.ds11410219.param20544">
+<md:name>Epoch</md:name>
+<md:shortName>Epoch</md:shortName>
+</md:parameter>
+<md:PI id="col5.ds11410219.pi807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:PI>
+<md:caption>Epoch</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11410220" source="data" type="numeric">
+<md:parameter id="col6.ds11410220.param67">
+<md:name>Carbon, organic, total</md:name>
+<md:shortName>TOC</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col6.ds11410220.param67.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col6.ds11410220.param67.term44419" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term endOffset="22" fragment="3" id="col6.ds11410220.param67.term38253" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col6.ds11410220.param67.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11410220.method33">
+<md:name>Rock eval pyrolysis (Behar et al., 2001)</md:name>
+<md:URI>https://doi.org/10.2516/ogst:2001013</md:URI>
+</md:method>
+<md:PI id="col6.ds11410220.pi807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:PI>
+<md:caption>TOC [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0" id="col7.ds11410221" source="data" type="numeric">
+<md:parameter id="col7.ds11410221.param68">
+<md:name>Hydrogen index, mass HC, per unit mass total organic carbon</md:name>
+<md:shortName>HI, HC/TOC</md:shortName>
+<md:unit>mg/g</md:unit>
+<md:term endOffset="58" fragment="1" id="col7.ds11410221.param68.term38303" startOffset="38" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total organic carbon</md:name>
+<md:optionalName>TOC</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11410221.method33">
+<md:name>Rock eval pyrolysis (Behar et al., 2001)</md:name>
+<md:URI>https://doi.org/10.2516/ogst:2001013</md:URI>
+</md:method>
+<md:PI id="col7.ds11410221.pi807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:PI>
+<md:caption>HI, HC/TOC [mg/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0" id="col8.ds11410222" source="data" type="numeric">
+<md:parameter id="col8.ds11410222.param752">
+<md:name>Pyrolysis temperature maximum</md:name>
+<md:shortName>Tmax</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="29" fragment="1" id="col8.ds11410222.param752.term38492" startOffset="22" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximum</md:name>
+</md:term>
+<md:term id="col8.ds11410222.param752.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11410222.method33">
+<md:name>Rock eval pyrolysis (Behar et al., 2001)</md:name>
+<md:URI>https://doi.org/10.2516/ogst:2001013</md:URI>
+</md:method>
+<md:PI id="col8.ds11410222.pi807">
+<md:lastName>Bertrand</md:lastName>
+<md:firstName>Philippe</md:firstName>
+<md:eMail>bertrand@geocean.u-bordeaux.fr</md:eMail>
+</md:PI>
+<md:caption>Tmax [°C]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27881</md:techKeyword>
+<md:techKeyword type="autoGenerated">author37787</md:techKeyword>
+<md:techKeyword type="autoGenerated">author807</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397806</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign89</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13464</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13465</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13467</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13468</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13485</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13486</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13487</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method268</md:techKeyword>
+<md:techKeyword type="autoGenerated">method33</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2834</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5440</md:techKeyword>
+<md:techKeyword type="autoGenerated">param67</md:techKeyword>
+<md:techKeyword type="autoGenerated">param68</md:techKeyword>
+<md:techKeyword type="autoGenerated">param752</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi807</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref33597</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37737</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38303</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38492</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43972</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44419</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:03:07Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:35"/>
+<md:entry key="filename" value="Owen_org_chem"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-03-16T02:08:55"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

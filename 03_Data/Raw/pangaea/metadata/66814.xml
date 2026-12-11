@@ -1,0 +1,797 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset66814">
+<md:author id="dataset.author22520">
+<md:lastName>Goldschmidt</md:lastName>
+<md:firstName>Peter Martin</md:firstName>
+</md:author>
+<md:author id="dataset.author74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:author>
+<md:year>2002</md:year>
+<md:title>Coarse fraction analysis of sediment core GIK23059-3</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.66814</md:URI>
+<md:dateTime>2002-01-29T14:34:00</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref322" relationType="Related to" relationTypeId="12">
+<md:author id="ref322.author22520">
+<md:lastName>Goldschmidt</md:lastName>
+<md:firstName>Peter Martin</md:firstName>
+</md:author>
+<md:year>1994</md:year>
+<md:title>The ice-rafting history in the Norwegian-Greenland Sea for the last two glacial/interglacial cycles</md:title>
+<md:source id="ref322.journal16642" relatedTermIds="33974" type="journal">Berichte aus dem Sonderforschungsbereich 313, Christian-Albrechts-Universität, Kiel</md:source>
+<md:volume>50</md:volume>
+<md:URI>https://doi.org/10.2312/reports-sfb313.1994.50</md:URI>
+<md:pages>103 pp</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-3.1233333333333</md:westBoundLongitude>
+<md:eastBoundLongitude>-3.1233333333333</md:eastBoundLongitude>
+<md:southBoundLatitude>70.305</md:southBoundLatitude>
+<md:northBoundLatitude>70.305</md:northBoundLatitude>
+<md:meanLongitude>-3.1233333333333</md:meanLongitude>
+<md:meanLatitude>70.305</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1986-07-06T00:00:00</md:minDateTime>
+<md:maxDateTime>1986-07-06T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.005</md:min>
+<md:max>3.64</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project58" type="National DFG">
+<md:label>SFB313</md:label>
+<md:name>Global Environmental Change: The Northern North Atlantic</md:name>
+<md:institution id="project58.inst9">
+<md:name>Geologisch-Paläontologisches Institut, Christian-Albrechts-Universität, Kiel</md:name>
+<md:optionalName>GIK</md:optionalName>
+<md:URI>http://www.ifg.uni-kiel.de/</md:URI>
+<md:ROR>https://ror.org/04v76ef78</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project6" type="National institution">
+<md:label>GIK/IfG</md:label>
+<md:name>Institute for Geosciences, Christian Albrechts University, Kiel</md:name>
+<md:URI>https://www.ifg.uni-kiel.de/</md:URI>
+<md:institution id="project6.inst546">
+<md:name>Institut für Geowissenschaften, Christian-Albrechts-Universität, Kiel</md:name>
+<md:optionalName>IfG</md:optionalName>
+<md:URI>http://www.ifg.uni-kiel.de/</md:URI>
+<md:ROR>https://ror.org/04v76ef78</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event7627" typeName="Generic Event">
+<md:label>GIK23059-3</md:label>
+<md:latitude>70.305</md:latitude>
+<md:longitude>-3.1233333333333</md:longitude>
+<md:location id="event7627.loc1.term20390">
+<md:name>Norwegian Sea</md:name>
+</md:location>
+<md:elevation>-2281.0</md:elevation>
+<md:dateTime>1986-07-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event7627.campaign3391804" legacyId="event7627.campaign267" typeName="Generic Campaign">
+<md:label>M2/2</md:label>
+<md:location id="event7627.campaign3391804.loc1.term76996">
+<md:name>Trondheim, Norway</md:name>
+</md:location>
+<md:dateTime>1986-07-03T00:00:00</md:dateTime>
+<md:location2 id="event7627.campaign3391804.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1986-07-16T00:00:00</md:dateTime2>
+<md:basis id="event7627.campaign3391804.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:responsible>Thiede, Jörn</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_m2</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19870096</md:attribute>
+</md:campaign>
+<md:basis id="event7627.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:method id="event7627.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event7627.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">7.05 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">5.7 m</md:attribute>
+<md:comment>offset to GIK23059-2 = 10 cm</md:comment>
+</md:event>
+<md:size unit="data points">780</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.000" id="col0.ds1010004" source="geocode" type="numeric">
+<md:parameter id="col0.ds1010004.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1010004.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1010004.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1010004.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1010004.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="##0.00" id="col1.ds4021873" source="data" type="numeric">
+<md:parameter id="col1.ds4021873.param276">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-3337.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col1.ds4021873.param276.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col1.ds4021873.param276.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds4021873.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col1.ds4021873.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Qz [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.0" id="col2.ds4021874" source="data" type="numeric">
+<md:parameter id="col2.ds4021874.param278">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1624.html</md:URI>
+<md:term endOffset="8" fragment="1" id="col2.ds4021874.param278.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+<md:term id="col2.ds4021874.param278.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds4021874.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col2.ds4021874.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Fsp [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00" id="col3.ds4021875" source="data" type="numeric">
+<md:parameter id="col3.ds4021875.param359">
+<md:name>Mica</md:name>
+<md:shortName>Mica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-6728.html</md:URI>
+<md:term endOffset="4" fragment="1" id="col3.ds4021875.param359.term1029793" semanticURI="urn:lsid:itis.gov:itis_tsn:593815" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Mica</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=593815</md:URI>
+</md:term>
+<md:term id="col3.ds4021875.param359.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds4021875.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col3.ds4021875.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Mica [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.0" id="col4.ds4021876" source="data" type="numeric">
+<md:parameter id="col4.ds4021876.param744">
+<md:name>Mafic minerals</md:name>
+<md:shortName>Mafic min</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col4.ds4021876.param744.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds4021876.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col4.ds4021876.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Mafic min [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.0" id="col5.ds4021877" source="data" type="numeric">
+<md:parameter id="col5.ds4021877.param14668">
+<md:name>Sandstone</md:name>
+<md:shortName>Sdst</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col5.ds4021877.param14668.term1073999" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002055" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>sandstone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002055</md:URI>
+</md:term>
+<md:term id="col5.ds4021877.param14668.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds4021877.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col5.ds4021877.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Sdst [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.00" id="col6.ds4021878" source="data" type="numeric">
+<md:parameter id="col6.ds4021878.param14666">
+<md:name>Siltstone</md:name>
+<md:shortName>Siltstone</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col6.ds4021878.param14666.term1073997" semanticURI="http://purl.obolibrary.org/obo/ENVO_01000269" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>siltstone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_01000269</md:URI>
+</md:term>
+<md:term id="col6.ds4021878.param14666.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds4021878.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col6.ds4021878.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>dark siltstone</md:comment>
+<md:caption>Siltstone [%] (dark siltstone)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds4021879" source="data" type="numeric">
+<md:parameter id="col7.ds4021879.param14666">
+<md:name>Siltstone</md:name>
+<md:shortName>Siltstone</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col7.ds4021879.param14666.term1073997" semanticURI="http://purl.obolibrary.org/obo/ENVO_01000269" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>siltstone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_01000269</md:URI>
+</md:term>
+<md:term id="col7.ds4021879.param14666.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds4021879.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col7.ds4021879.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>light siltstone</md:comment>
+<md:caption>Siltstone [%] (light siltstone)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.00" id="col8.ds4021880" source="data" type="numeric">
+<md:parameter id="col8.ds4021880.param14666">
+<md:name>Siltstone</md:name>
+<md:shortName>Siltstone</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col8.ds4021880.param14666.term1073997" semanticURI="http://purl.obolibrary.org/obo/ENVO_01000269" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>siltstone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_01000269</md:URI>
+</md:term>
+<md:term id="col8.ds4021880.param14666.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds4021880.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col8.ds4021880.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>red siltstone</md:comment>
+<md:caption>Siltstone [%] (red siltstone)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.00" id="col9.ds4021881" source="data" type="numeric">
+<md:parameter id="col9.ds4021881.param5196">
+<md:name>Chert</md:name>
+<md:shortName>Chert</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col9.ds4021881.param5196.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds4021881.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col9.ds4021881.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>spiculitic chert</md:comment>
+<md:caption>Chert [%] (spiculitic chert)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.00" id="col10.ds4021882" source="data" type="numeric">
+<md:parameter id="col10.ds4021882.param5196">
+<md:name>Chert</md:name>
+<md:shortName>Chert</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col10.ds4021882.param5196.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds4021882.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col10.ds4021882.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>other chert</md:comment>
+<md:caption>Chert [%] (other chert)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.00" id="col11.ds4021883" source="data" type="numeric">
+<md:parameter id="col11.ds4021883.param18583">
+<md:name>Limestone</md:name>
+<md:shortName>Lmst</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col11.ds4021883.param18583.term1074049" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002053" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>limestone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002053</md:URI>
+</md:term>
+<md:term id="col11.ds4021883.param18583.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds4021883.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col11.ds4021883.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>fossiliferous limestone</md:comment>
+<md:caption>Lmst [%] (fossiliferous limestone)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="##0.00" id="col12.ds4021884" source="data" type="numeric">
+<md:parameter id="col12.ds4021884.param18583">
+<md:name>Limestone</md:name>
+<md:shortName>Lmst</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col12.ds4021884.param18583.term1074049" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002053" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>limestone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002053</md:URI>
+</md:term>
+<md:term id="col12.ds4021884.param18583.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds4021884.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col12.ds4021884.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>light limestone</md:comment>
+<md:caption>Lmst [%] (light limestone)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.00" id="col13.ds4021885" source="data" type="numeric">
+<md:parameter id="col13.ds4021885.param18583">
+<md:name>Limestone</md:name>
+<md:shortName>Lmst</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col13.ds4021885.param18583.term1074049" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002053" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>limestone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002053</md:URI>
+</md:term>
+<md:term id="col13.ds4021885.param18583.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds4021885.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col13.ds4021885.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>dark limestone</md:comment>
+<md:caption>Lmst [%] (dark limestone)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0.00" id="col14.ds4021886" source="data" type="numeric">
+<md:parameter id="col14.ds4021886.param18583">
+<md:name>Limestone</md:name>
+<md:shortName>Lmst</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col14.ds4021886.param18583.term1074049" semanticURI="http://purl.obolibrary.org/obo/ENVO_00002053" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>limestone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002053</md:URI>
+</md:term>
+<md:term id="col14.ds4021886.param18583.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds4021886.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col14.ds4021886.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>chalk</md:comment>
+<md:caption>Lmst [%] (chalk)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.00" id="col15.ds4021887" source="data" type="numeric">
+<md:parameter id="col15.ds4021887.param5015">
+<md:name>Coal clasts or fragments</md:name>
+<md:shortName>Coal clasts</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col15.ds4021887.param5015.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds4021887.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col15.ds4021887.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Coal clasts [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="##0.00" id="col16.ds4021888" source="data" type="numeric">
+<md:parameter id="col16.ds4021888.param5284">
+<md:name>Quartzite</md:name>
+<md:shortName>Qzite</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="9" fragment="1" id="col16.ds4021888.param5284.term41406" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>quartzite</md:name>
+<md:URI>https://www.mindat.org/min-51087.html</md:URI>
+</md:term>
+<md:term id="col16.ds4021888.param5284.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds4021888.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col16.ds4021888.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Qzite [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="##0.00" id="col17.ds4021889" source="data" type="numeric">
+<md:parameter id="col17.ds4021889.param5285">
+<md:name>Mica schist</md:name>
+<md:shortName>Mica schist</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col17.ds4021889.param5285.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds4021889.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col17.ds4021889.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Mica schist [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="##0.00" id="col18.ds4021890" source="data" type="numeric">
+<md:parameter id="col18.ds4021890.param5286">
+<md:name>Phyllite</md:name>
+<md:shortName>Phyl</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col18.ds4021890.param5286.term41407" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phyllite</md:name>
+<md:URI>https://www.mindat.org/min-50064.html</md:URI>
+</md:term>
+<md:term id="col18.ds4021890.param5286.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds4021890.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col18.ds4021890.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Phyl [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="##0.0" id="col19.ds4021891" source="data" type="numeric">
+<md:parameter id="col19.ds4021891.param14665">
+<md:name>Schist</md:name>
+<md:shortName>Schist</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col19.ds4021891.param14665.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds4021891.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col19.ds4021891.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>crystalline schist</md:comment>
+<md:caption>Schist [%] (crystalline schist)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="##0.00" id="col20.ds4021892" source="data" type="numeric">
+<md:parameter id="col20.ds4021892.param350">
+<md:name>Rock fragments</md:name>
+<md:shortName>Rock fragm</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col20.ds4021892.param350.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds4021892.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col20.ds4021892.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>light crystalline rock</md:comment>
+<md:caption>Rock fragm [%] (light crystalline rock)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="##0.00" id="col21.ds4021893" source="data" type="numeric">
+<md:parameter id="col21.ds4021893.param350">
+<md:name>Rock fragments</md:name>
+<md:shortName>Rock fragm</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col21.ds4021893.param350.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds4021893.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col21.ds4021893.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>dark crystalline rock</md:comment>
+<md:caption>Rock fragm [%] (dark crystalline rock)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="##0.00" id="col22.ds4021894" source="data" type="numeric">
+<md:parameter id="col22.ds4021894.param350">
+<md:name>Rock fragments</md:name>
+<md:shortName>Rock fragm</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col22.ds4021894.param350.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds4021894.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col22.ds4021894.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>red crystalline rock</md:comment>
+<md:caption>Rock fragm [%] (red crystalline rock)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="##0.00" id="col23.ds4021895" source="data" type="numeric">
+<md:parameter id="col23.ds4021895.param350">
+<md:name>Rock fragments</md:name>
+<md:shortName>Rock fragm</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col23.ds4021895.param350.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds4021895.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col23.ds4021895.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>green crystalline rock</md:comment>
+<md:caption>Rock fragm [%] (green crystalline rock)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="##0.00" id="col24.ds4021896" source="data" type="numeric">
+<md:parameter id="col24.ds4021896.param2827">
+<md:name>Organic matter</md:name>
+<md:shortName>OM</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="14" fragment="1" id="col24.ds4021896.param2827.term38525" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic matter</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Organic_matter</md:URI>
+</md:term>
+<md:term id="col24.ds4021896.param2827.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds4021896.method3">
+<md:name>Coarse fraction/modal analysis</md:name>
+</md:method>
+<md:PI id="col24.ds4021896.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>biogenic matter</md:comment>
+<md:caption>OM [%] (biogenic matter)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22520</md:techKeyword>
+<md:techKeyword type="autoGenerated">author74</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis2</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign267</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391804</md:techKeyword>
+<md:techKeyword type="autoGenerated">event7627</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst546</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst9</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal16642</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">method3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14665</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14666</md:techKeyword>
+<md:techKeyword type="autoGenerated">param14668</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18583</md:techKeyword>
+<md:techKeyword type="autoGenerated">param276</md:techKeyword>
+<md:techKeyword type="autoGenerated">param278</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2827</md:techKeyword>
+<md:techKeyword type="autoGenerated">param350</md:techKeyword>
+<md:techKeyword type="autoGenerated">param359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5015</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5196</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5284</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5285</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5286</md:techKeyword>
+<md:techKeyword type="autoGenerated">param744</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi74</md:techKeyword>
+<md:techKeyword type="autoGenerated">project58</md:techKeyword>
+<md:techKeyword type="autoGenerated">project6</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref322</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1029793</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073997</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073999</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074049</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20390</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22636</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38525</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41406</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41407</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term76996</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:36:44Z"/>
+<md:entry key="lastModified" value="2004-06-07T10:59:56"/>
+<md:entry key="filename" value="GIK23059-3_coarse_frac_anal"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-04-01T04:03:57"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

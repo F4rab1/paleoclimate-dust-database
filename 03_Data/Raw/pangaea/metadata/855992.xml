@@ -1,0 +1,395 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset855992">
+<md:author id="dataset.author24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:author>
+<md:author id="dataset.author22867">
+<md:lastName>Dean</md:lastName>
+<md:firstName>Walter E</md:firstName>
+</md:author>
+<md:author id="dataset.author21542">
+<md:lastName>Krishnaswami</md:lastName>
+<md:firstName>Seth</md:firstName>
+<md:eMail>swami@prl.ernet.in</md:eMail>
+</md:author>
+<md:author id="dataset.author22993">
+<md:lastName>Borole</md:lastName>
+<md:firstName>D V</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>(Table 3, page 198) Results of the 230Th, 210Pb and 226RA measurements on a nodule from Station 123, Oneida Lake, New York</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.855992</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.855993</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref77870" relationType="Related to" relationTypeId="12">
+<md:author id="ref77870.author24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:author>
+<md:author id="ref77870.author22867">
+<md:lastName>Dean</md:lastName>
+<md:firstName>Walter E</md:firstName>
+</md:author>
+<md:author id="ref77870.author21542">
+<md:lastName>Krishnaswami</md:lastName>
+<md:firstName>Seth</md:firstName>
+<md:eMail>swami@prl.ernet.in</md:eMail>
+</md:author>
+<md:author id="ref77870.author22993">
+<md:lastName>Borole</md:lastName>
+<md:firstName>D V</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>Growth rates of manganese nodules in Oneida Lake, New York</md:title>
+<md:type id="ref77870.reftype1">journal article</md:type>
+<md:source id="ref77870.journal4644" relatedTermIds="34397" type="journal">Earth and Planetary Science Letters</md:source>
+<md:volume>46(2)</md:volume>
+<md:URI>https://doi.org/10.1016/0012-821X(80)90005-9</md:URI>
+<md:pages>191-200</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-75.919396</md:westBoundLongitude>
+<md:eastBoundLongitude>-75.919396</md:eastBoundLongitude>
+<md:southBoundLatitude>43.20606</md:southBoundLatitude>
+<md:northBoundLatitude>43.20606</md:northBoundLatitude>
+<md:meanLongitude>-75.919396</md:meanLongitude>
+<md:meanLatitude>43.20606</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode2920" name="DISTANCE" unit="cm">
+<md:min>0.1</md:min>
+<md:max>2.5</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4198" type="International">
+<md:label>NOAA-MMS</md:label>
+<md:name>NOAA and MMS Marine Minerals Geochemical Database</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/NOAA-MMS</md:URI>
+</md:project>
+<md:event displayTypeName="Event" id="event2791389" typeName="Generic Event">
+<md:label>Oneida-Lake-123</md:label>
+<md:latitude>43.20606</md:latitude>
+<md:longitude>-75.919396</md:longitude>
+<md:location id="event2791389.loc1.term33831">
+<md:name>Oneida Lake, NY, USA</md:name>
+</md:location>
+<md:elevation>-10.0</md:elevation>
+<md:method id="event2791389.method10654">
+<md:name>Dredge</md:name>
+<md:optionalName>DRG</md:optionalName>
+<md:term id="event2791389.method10654.term2299441" semanticURI="SDN:L05::24" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>benthos samplers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/24/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:size unit="data points">132</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Please note, that the distance from nucleus was recomputed to distance from surface on the hypothesis that the outside layer was reached.
+From 1983 until 1989 NOAA-NCEI compiled the NOAA-MMS Marine Minerals Geochemical Database from journal articles, technical reports and unpublished sources from other institutions. At the time it was the most extended data compilation on ferromanganese deposits world wide. Initially published in a proprietary format incompatible with present day standards it was jointly decided by AWI and NOAA to transcribe this legacy data into PANGAEA. This transfer is augmented by a careful checking of the original sources when available and the encoding of ancillary information (sample description, method of analysis...) not present in the NOAA-MMS database.</md:comment>
+<md:matrixColumn col="0" id="col0.ds12827784" source="data" type="string">
+<md:parameter id="col0.ds12827784.param16065">
+<md:name>Sample ID</md:name>
+<md:shortName>Sample ID</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds12827784.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>Sample ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds12827785" source="data" type="string">
+<md:parameter id="col1.ds12827785.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds12827785.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="#0.00" id="col2.ds12827786" source="geocode" type="numeric">
+<md:parameter id="col2.ds12827786.geocode2920">
+<md:name>DISTANCE</md:name>
+<md:shortName>Distance</md:shortName>
+<md:unit>cm</md:unit>
+<md:term endOffset="8" fragment="1" id="col2.ds12827786.geocode2920.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term id="col2.ds12827786.geocode2920.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds12827786.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:comment>from surface</md:comment>
+<md:caption>Distance [cm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0" id="col3.ds12827787" source="data" type="numeric">
+<md:parameter id="col3.ds12827787.param144378">
+<md:name>Distance, minimum</md:name>
+<md:shortName>Dist min</md:shortName>
+<md:unit>mm</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds12827787.param144378.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col3.ds12827787.param144378.term41019" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>minimum</md:name>
+</md:term>
+<md:term id="col3.ds12827787.param144378.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds12827787.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>Dist min [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds12827788" source="data" type="numeric">
+<md:parameter id="col4.ds12827788.param144379">
+<md:name>Distance, maximum</md:name>
+<md:shortName>Dist max</md:shortName>
+<md:unit>mm</md:unit>
+<md:term endOffset="8" fragment="1" id="col4.ds12827788.param144379.term1073628" semanticURI="urn:obo:pato:term:0000040" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>distance</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000040</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col4.ds12827788.param144379.term38492" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximum</md:name>
+</md:term>
+<md:term id="col4.ds12827788.param144379.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds12827788.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>Dist max [mm]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds12827789" source="data" type="numeric">
+<md:parameter id="col5.ds12827789.param1553">
+<md:name>Thorium-230</md:name>
+<md:shortName>230Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds12827789.param1553.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds12827789.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col5.ds12827789.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>230Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0" id="col6.ds12827790" source="data" type="numeric">
+<md:parameter id="col6.ds12827790.param1554">
+<md:name>Thorium-230, standard deviation</md:name>
+<md:shortName>230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds12827790.param1554.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col6.ds12827790.param1554.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds12827790.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col6.ds12827790.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>230Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0" id="col7.ds12827791" source="data" type="numeric">
+<md:parameter id="col7.ds12827791.param107">
+<md:name>Lead-210</md:name>
+<md:shortName>210Pb</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="8" fragment="1" id="col7.ds12827791.param107.term40018" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-210</md:name>
+<md:optionalName>210Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds12827791.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col7.ds12827791.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>210Pb [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0" id="col8.ds12827792" source="data" type="numeric">
+<md:parameter id="col8.ds12827792.param108">
+<md:name>Lead-210, standard deviation</md:name>
+<md:shortName>210Pb std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col8.ds12827792.param108.term40018" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-210</md:name>
+<md:optionalName>210Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="28" fragment="2" id="col8.ds12827792.param108.term37764" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds12827792.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col8.ds12827792.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>210Pb std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds12827793" source="data" type="numeric">
+<md:parameter id="col9.ds12827793.param21564">
+<md:name>Lead-210/Radium-226 ratio</md:name>
+<md:shortName>210Pb/226Ra</md:shortName>
+<md:term endOffset="8" fragment="1" id="col9.ds12827793.param21564.term40018" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-210</md:name>
+<md:optionalName>210Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="19" fragment="2" id="col9.ds12827793.param21564.term2627514" semanticURI="http://purl.obolibrary.org/obo/CHEBI_80504" startOffset="9" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>Radium-226</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_80504</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="3" id="col9.ds12827793.param21564.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="20" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds12827793.method8900">
+<md:name>Computed</md:name>
+</md:method>
+<md:PI id="col9.ds12827793.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:caption>210Pb/226Ra</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds12827794" source="data" type="numeric">
+<md:parameter id="col10.ds12827794.param21027">
+<md:name>Standard deviation</md:name>
+<md:shortName>Std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="18" fragment="1" id="col10.ds12827794.param21027.term37764" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds12827794.method8900">
+<md:name>Computed</md:name>
+</md:method>
+<md:PI id="col10.ds12827794.pi24798">
+<md:lastName>Moore</md:lastName>
+<md:firstName>Willard S</md:firstName>
+<md:orcid>0000-0001-5930-5325</md:orcid>
+</md:PI>
+<md:comment>210Pb/226Ra</md:comment>
+<md:caption>Std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21542</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22867</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22993</md:techKeyword>
+<md:techKeyword type="autoGenerated">author24798</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2791389</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2920</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal4644</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10654</md:techKeyword>
+<md:techKeyword type="autoGenerated">method57</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8900</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144378</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1553</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1554</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21027</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21564</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi24798</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4198</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref77870</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299441</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2627514</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term33831</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38492</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40018</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41019</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-10-14T14:55:26Z"/>
+<md:entry key="lastModified" value="2023-08-28T08:12:45"/>
+<md:entry key="filename" value="Oneida_lake_123_T3"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2016-01-15T03:07:21"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

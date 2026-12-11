@@ -1,0 +1,882 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset511855">
+<md:author id="dataset.author478">
+<md:lastName>Hartmann</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:author>
+<md:author id="dataset.author464">
+<md:lastName>Müller</md:lastName>
+<md:firstName>Peter J</md:firstName>
+</md:author>
+<md:author id="dataset.author30">
+<md:lastName>Suess</md:lastName>
+<md:firstName>Erwin</md:firstName>
+<md:eMail>esuess@geomar.de</md:eMail>
+</md:author>
+<md:author id="dataset.author22041">
+<md:lastName>van der Weijden</md:lastName>
+<md:firstName>Cornelis H</md:firstName>
+</md:author>
+<md:year>1976</md:year>
+<md:title>Sedimentation rates of late Quaternary sediments from the NW African continental margin (Table 2)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.511855</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.548430</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref430" relationType="Related to" relationTypeId="12">
+<md:author id="ref430.author478">
+<md:lastName>Hartmann</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:author>
+<md:author id="ref430.author464">
+<md:lastName>Müller</md:lastName>
+<md:firstName>Peter J</md:firstName>
+</md:author>
+<md:author id="ref430.author30">
+<md:lastName>Suess</md:lastName>
+<md:firstName>Erwin</md:firstName>
+<md:eMail>esuess@geomar.de</md:eMail>
+</md:author>
+<md:author id="ref430.author22041">
+<md:lastName>van der Weijden</md:lastName>
+<md:firstName>Cornelis H</md:firstName>
+</md:author>
+<md:year>1976</md:year>
+<md:title>Chemistry of Late Quaternary sediments and their interstitial waters from the northwest African continental margin</md:title>
+<md:source>Meteor Forschungsergebnisse, Deutsche Forschungsgemeinschaft, Reihe C Geologie und Geophysik, Gebrüder Bornträger, Berlin, Stuttgart</md:source>
+<md:volume>C24</md:volume>
+<md:pages>1-67</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-20.42500000000001</md:westBoundLongitude>
+<md:eastBoundLongitude>-16.845000000000027</md:eastBoundLongitude>
+<md:southBoundLatitude>15.4</md:southBoundLatitude>
+<md:northBoundLatitude>25.171666666667</md:northBoundLatitude>
+<md:meanLongitude>-18.146960784305918</md:meanLongitude>
+<md:meanLatitude>18.92108039215288</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1971-01-01T00:00:00</md:minDateTime>
+<md:maxDateTime>1971-12-03T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.01</md:min>
+<md:max>9.09</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project6" type="National institution">
+<md:label>GIK/IfG</md:label>
+<md:name>Institute for Geosciences, Christian Albrechts University, Kiel</md:name>
+<md:URI>https://www.ifg.uni-kiel.de/</md:URI>
+<md:institution id="project6.inst546">
+<md:name>Institut für Geowissenschaften, Christian-Albrechts-Universität, Kiel</md:name>
+<md:optionalName>IfG</md:optionalName>
+<md:URI>http://www.ifg.uni-kiel.de/</md:URI>
+<md:ROR>https://ror.org/04v76ef78</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event10923" typeName="Generic Event">
+<md:label>GIK12310-3</md:label>
+<md:latitude>23.498333333333</md:latitude>
+<md:longitude>-18.716666666667</md:longitude>
+<md:location id="event10923.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-3076.0</md:elevation>
+<md:dateTime>1971-11-02T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10923.campaign3391567" legacyId="event10923.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10923.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10923.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10923.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10923.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.4 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event10924" typeName="Generic Event">
+<md:label>GIK12310-4</md:label>
+<md:latitude>23.4983333333</md:latitude>
+<md:longitude>-18.7166666666</md:longitude>
+<md:location id="event10924.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-3080.0</md:elevation>
+<md:dateTime>1971-11-02T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10924.campaign3391567" legacyId="event10924.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10924.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10924.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10924.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event10924.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">5.57 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event89458" typeName="Generic Event">
+<md:label>GIK12327-4</md:label>
+<md:latitude>23.131666666667</md:latitude>
+<md:longitude>-17.735</md:longitude>
+<md:location id="event89458.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-2037.0</md:elevation>
+<md:dateTime>1971-11-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event89458.campaign3391567" legacyId="event89458.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event89458.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event89458.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event89458.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event89458.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.4 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event10952" typeName="Generic Event">
+<md:label>GIK12328-4</md:label>
+<md:latitude>21.145</md:latitude>
+<md:longitude>-18.573333333333</md:longitude>
+<md:location id="event10952.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-2798.0</md:elevation>
+<md:dateTime>1971-11-08T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10952.campaign3391567" legacyId="event10952.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10952.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10952.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10952.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10952.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10953" typeName="Generic Event">
+<md:label>GIK12328-5</md:label>
+<md:latitude>21.145</md:latitude>
+<md:longitude>-18.5733333333</md:longitude>
+<md:location id="event10953.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-2778.0</md:elevation>
+<md:dateTime>1971-11-08T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10953.campaign3391567" legacyId="event10953.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10953.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10953.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10953.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event10953.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">6.19 m</md:attribute>
+<md:comment>offset to GIK12328-4 = 22 cm</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event10955" typeName="Generic Event">
+<md:label>GIK12329-4</md:label>
+<md:latitude>19.3717</md:latitude>
+<md:longitude>-19.93</md:longitude>
+<md:location id="event10955.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-3315.0</md:elevation>
+<md:dateTime>1971-11-09T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10955.campaign3391567" legacyId="event10955.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10955.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10955.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10955.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10955.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.3 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event10970" typeName="Generic Event">
+<md:label>GIK12336-1</md:label>
+<md:latitude>16.238333333333</md:latitude>
+<md:longitude>-20.425</md:longitude>
+<md:location id="event10970.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-3645.0</md:elevation>
+<md:dateTime>1971-11-13T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10970.campaign3391567" legacyId="event10970.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10970.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10970.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10970.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10970.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10971" typeName="Generic Event">
+<md:label>GIK12337-4</md:label>
+<md:latitude>15.953333333333</md:latitude>
+<md:longitude>-18.133333333333</md:longitude>
+<md:location id="event10971.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-3094.0</md:elevation>
+<md:dateTime>1971-11-14T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10971.campaign3391567" legacyId="event10971.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10971.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10971.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10971.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10971.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10972" typeName="Generic Event">
+<md:label>GIK12337-5</md:label>
+<md:latitude>15.9533333333</md:latitude>
+<md:longitude>-18.1333333333</md:longitude>
+<md:location id="event10972.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-3082.0</md:elevation>
+<md:dateTime>1971-11-14T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10972.campaign3391567" legacyId="event10972.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10972.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10972.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10972.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event10972.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">1.43 m</md:attribute>
+<md:comment>offset to GIK12337-4 = 6 cm</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event10983" typeName="Generic Event">
+<md:label>GIK12343-2</md:label>
+<md:latitude>15.4</md:latitude>
+<md:longitude>-17.275</md:longitude>
+<md:location id="event10983.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-508.0</md:elevation>
+<md:dateTime>1971-11-16T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10983.campaign3391567" legacyId="event10983.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10983.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10983.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10983.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10983.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10986" typeName="Generic Event">
+<md:label>GIK12344-3</md:label>
+<md:latitude>15.443333333333</md:latitude>
+<md:longitude>-17.306666666667</md:longitude>
+<md:location id="event10986.loc1.term20640">
+<md:name>Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-711.0</md:elevation>
+<md:dateTime>1971-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10986.campaign3391567" legacyId="event10986.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10986.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10986.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10986.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10986.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10988" typeName="Generic Event">
+<md:label>GIK12344-6</md:label>
+<md:latitude>15.443333333333</md:latitude>
+<md:longitude>-17.306666666667</md:longitude>
+<md:location id="event10988.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-625.0</md:elevation>
+<md:dateTime>1971-01-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10988.campaign3391567" legacyId="event10988.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10988.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10988.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10988.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event10988.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10990" typeName="Generic Event">
+<md:label>GIK12345-4</md:label>
+<md:latitude>15.48</md:latitude>
+<md:longitude>-17.36</md:longitude>
+<md:location id="event10990.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-966.0</md:elevation>
+<md:dateTime>1971-11-17T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10990.campaign3391567" legacyId="event10990.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10990.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10990.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10990.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10990.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10993" typeName="Generic Event">
+<md:label>GIK12347-1</md:label>
+<md:latitude>15.825</md:latitude>
+<md:longitude>-17.861666666667</md:longitude>
+<md:location id="event10993.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-2710.0</md:elevation>
+<md:dateTime>1971-11-17T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10993.campaign3391567" legacyId="event10993.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10993.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10993.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10993.method10835">
+<md:name>Box corer (Reineck)</md:name>
+<md:optionalName>BCR</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event10993.method10835.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event10994" typeName="Generic Event">
+<md:label>GIK12347-2</md:label>
+<md:latitude>15.825</md:latitude>
+<md:longitude>-17.861666666667</md:longitude>
+<md:location id="event10994.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-2576.0</md:elevation>
+<md:dateTime>1971-11-17T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event10994.campaign3391567" legacyId="event10994.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event10994.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event10994.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event10994.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event10994.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">6 m</md:attribute>
+<md:comment>offset to GIK12347-1 = 30 cm</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event11094" typeName="Generic Event">
+<md:label>GIK12379-1</md:label>
+<md:latitude>23.135</md:latitude>
+<md:longitude>-17.745</md:longitude>
+<md:location id="event11094.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-2066.0</md:elevation>
+<md:dateTime>1971-11-30T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event11094.campaign3391567" legacyId="event11094.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event11094.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event11094.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event11094.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event11094.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">7.5 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event11121" typeName="Generic Event">
+<md:label>GIK12392-1</md:label>
+<md:optionalLabel>M12392-1</md:optionalLabel>
+<md:latitude>25.171666666667</md:latitude>
+<md:longitude>-16.845</md:longitude>
+<md:location id="event11121.loc1.term20628">
+<md:name>East Atlantic</md:name>
+</md:location>
+<md:elevation>-2575.0</md:elevation>
+<md:dateTime>1971-12-03T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event11121.campaign3391567" legacyId="event11121.campaign229" typeName="Generic Campaign">
+<md:label>M25</md:label>
+<md:dateTime>1971-10-19T00:00:00</md:dateTime>
+<md:dateTime2>1971-12-14T00:00:00</md:dateTime2>
+<md:basis id="event11121.campaign3391567.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:responsible>Seibold, Eugen</md:responsible>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.28097.d001</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19730046</md:attribute>
+</md:campaign>
+<md:basis id="event11121.basis23">
+<md:name>Meteor (1964)</md:name>
+<md:URI>https://de.wikipedia.org/wiki/Meteor_(Schiff,_1964)</md:URI>
+</md:basis>
+<md:method id="event11121.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event11121.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">9.5 m</md:attribute>
+</md:event>
+<md:size unit="data points">92</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1273771" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="##0.0000" id="col1.ds1273771" source="event" type="numeric">
+<md:parameter id="col1.ds1273771.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1273771" source="event" type="numeric">
+<md:parameter id="col2.ds1273771.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0.0" id="col3.ds1273771" source="event" type="numeric">
+<md:parameter id="col3.ds1273771.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="####0.000" id="col4.ds1273770" source="geocode" type="numeric">
+<md:parameter id="col4.ds1273770.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds1273770.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds1273770.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col4.ds1273770.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col4.ds1273770.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="####0.00" id="col5.ds8915213" source="data" type="numeric">
+<md:parameter id="col5.ds8915213.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds8915213.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col5.ds8915213.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds8915213.pi478">
+<md:lastName>Hartmann</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0.00" id="col6.ds8915214" source="data" type="numeric">
+<md:parameter id="col6.ds8915214.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col6.ds8915214.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col6.ds8915214.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col6.ds8915214.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds8915214.pi478">
+<md:lastName>Hartmann</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0" id="col7.ds8915215" source="data" type="numeric">
+<md:parameter id="col7.ds8915215.param5124">
+<md:name>Number of observations</md:name>
+<md:shortName>NOBS</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col7.ds8915215.param5124.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term id="col7.ds8915215.param5124.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds8915215.pi478">
+<md:lastName>Hartmann</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:PI>
+<md:comment>Number of samples</md:comment>
+<md:caption>NOBS [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds8915216" source="data" type="string">
+<md:parameter id="col8.ds8915216.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col8.ds8915216.pi478">
+<md:lastName>Hartmann</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22041</md:techKeyword>
+<md:techKeyword type="autoGenerated">author30</md:techKeyword>
+<md:techKeyword type="autoGenerated">author464</md:techKeyword>
+<md:techKeyword type="autoGenerated">author478</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis23</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign229</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391567</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10923</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10924</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10952</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10953</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10955</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10970</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10971</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10972</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10983</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10986</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10988</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10990</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10993</md:techKeyword>
+<md:techKeyword type="autoGenerated">event10994</md:techKeyword>
+<md:techKeyword type="autoGenerated">event11094</md:techKeyword>
+<md:techKeyword type="autoGenerated">event11121</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89458</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst546</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10835</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5124</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi478</md:techKeyword>
+<md:techKeyword type="autoGenerated">project6</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref430</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20628</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20640</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663481</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:34:50Z"/>
+<md:entry key="lastModified" value="2009-07-28T14:48:06"/>
+<md:entry key="filename" value="african_margin_sed_rate"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2006-10-26T01:34:27"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

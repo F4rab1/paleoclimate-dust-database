@@ -1,0 +1,673 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset904647">
+<md:author id="dataset.author34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:author>
+<md:author id="dataset.author70689">
+<md:lastName>Boston</md:lastName>
+<md:firstName>Kate R</md:firstName>
+</md:author>
+<md:author id="dataset.author41462">
+<md:lastName>Hermann</md:lastName>
+<md:firstName>Jörg</md:firstName>
+</md:author>
+<md:author id="dataset.author41457">
+<md:lastName>Engi</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:author>
+<md:author id="dataset.author70690">
+<md:lastName>Amelin</md:lastName>
+<md:firstName>Yuri V</md:firstName>
+</md:author>
+<md:year>2019</md:year>
+<md:title>(Table A6) Monazite U-Th-Pb analyses in the Barrovian metamorphic sequence</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.904647</md:URI>
+<md:dateTime>2019-08-08T07:02:40</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.904687</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref100607" relationType="Related to" relationTypeId="12">
+<md:author id="ref100607.author70689">
+<md:lastName>Boston</md:lastName>
+<md:firstName>Kate R</md:firstName>
+</md:author>
+<md:author id="ref100607.author34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:author>
+<md:author id="ref100607.author41462">
+<md:lastName>Hermann</md:lastName>
+<md:firstName>Jörg</md:firstName>
+</md:author>
+<md:author id="ref100607.author41457">
+<md:lastName>Engi</md:lastName>
+<md:firstName>Martin</md:firstName>
+</md:author>
+<md:author id="ref100607.author70690">
+<md:lastName>Amelin</md:lastName>
+<md:firstName>Yuri V</md:firstName>
+</md:author>
+<md:year>2017</md:year>
+<md:title>Geochronology of accessory allanite and monazite in the Barrovian metamorphic sequence of the Central Alps, Switzerland</md:title>
+<md:type id="ref100607.reftype1">journal article</md:type>
+<md:source id="ref100607.journal10649" relatedTermIds="33971,34011" type="journal">Lithos</md:source>
+<md:volume>286-287</md:volume>
+<md:URI>https://doi.org/10.1016/j.lithos.2017.06.025</md:URI>
+<md:pages>502-518</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>8.3014</md:westBoundLongitude>
+<md:eastBoundLongitude>8.7757</md:eastBoundLongitude>
+<md:southBoundLatitude>46.272</md:southBoundLatitude>
+<md:northBoundLatitude>46.4666</md:northBoundLatitude>
+<md:meanLongitude>8.629325</md:meanLongitude>
+<md:meanLatitude>46.4064</md:meanLatitude>
+</md:geographic>
+<md:topoType id="topotype8">time series</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event2912555" typeName="Generic Event">
+<md:label>CLM-5</md:label>
+<md:latitude>46.4666</md:latitude>
+<md:longitude>8.7151</md:longitude>
+<md:method id="event2912555.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2912556" typeName="Generic Event">
+<md:label>CLM-6</md:label>
+<md:latitude>46.464</md:latitude>
+<md:longitude>8.7251</md:longitude>
+<md:method id="event2912556.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2912550" typeName="Generic Event">
+<md:label>Ma9330</md:label>
+<md:latitude>46.272</md:latitude>
+<md:longitude>8.3014</md:longitude>
+<md:method id="event2912550.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2912558" typeName="Generic Event">
+<md:label>Sp9712</md:label>
+<md:latitude>46.423</md:latitude>
+<md:longitude>8.7757</md:longitude>
+<md:method id="event2912558.method11547">
+<md:name>Rock sample</md:name>
+<md:optionalName>ROCK</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">1367</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds13736459" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13736459.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds13736460" source="data" type="string">
+<md:parameter id="col1.ds13736460.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds13736460.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>Spot name</md:comment>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds13736461" source="data" type="string">
+<md:parameter id="col2.ds13736461.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds13736461.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>Outlier</md:comment>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0" id="col3.ds13736462" source="data" type="numeric">
+<md:parameter id="col3.ds13736462.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds13736462.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds13736462.method7690">
+<md:name>Sensitive high-resolution ion microprobe (SHRIMP)</md:name>
+</md:method>
+<md:PI id="col3.ds13736462.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>ppm</md:comment>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="####0.00" id="col4.ds13736463" source="data" type="numeric">
+<md:parameter id="col4.ds13736463.param91462">
+<md:name>Thorium</md:name>
+<md:shortName>Th</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="7" fragment="1" id="col4.ds13736463.param91462.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term id="col4.ds13736463.param91462.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds13736463.method7690">
+<md:name>Sensitive high-resolution ion microprobe (SHRIMP)</md:name>
+</md:method>
+<md:PI id="col4.ds13736463.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>wt %</md:comment>
+<md:caption>Th [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds13736464" source="data" type="numeric">
+<md:parameter id="col5.ds13736464.param78614">
+<md:name>Thorium/Uranium ratio</md:name>
+<md:shortName>Th/U</md:shortName>
+<md:term endOffset="7" fragment="1" id="col5.ds13736464.param78614.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds13736464.param78614.term40550" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col5.ds13736464.param78614.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds13736464.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:caption>Th/U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.000" id="col6.ds13736465" source="data" type="numeric">
+<md:parameter id="col6.ds13736465.param82124">
+<md:name>Uranium-238/Lead-206 ratio</md:name>
+<md:shortName>238U/206Pb</md:shortName>
+<md:term endOffset="11" fragment="1" id="col6.ds13736465.param82124.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col6.ds13736465.param82124.term40733" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col6.ds13736465.param82124.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds13736465.method7690">
+<md:name>Sensitive high-resolution ion microprobe (SHRIMP)</md:name>
+</md:method>
+<md:PI id="col6.ds13736465.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>total ratio (for TW diagram)</md:comment>
+<md:caption>238U/206Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds13736466" source="data" type="numeric">
+<md:parameter id="col7.ds13736466.param167324">
+<md:name>Uranium-238/Lead-206 ratio, error, relative</md:name>
+<md:shortName>238U/206Pb e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds13736466.param167324.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col7.ds13736466.param167324.term40733" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="37" fragment="3" id="col7.ds13736466.param167324.term42421" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col7.ds13736466.param167324.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds13736466.method7690">
+<md:name>Sensitive high-resolution ion microprobe (SHRIMP)</md:name>
+</md:method>
+<md:PI id="col7.ds13736466.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>1σ, total ratio (for TW diagram)</md:comment>
+<md:caption>238U/206Pb e rel [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00000" id="col8.ds13736467" source="data" type="numeric">
+<md:parameter id="col8.ds13736467.param18988">
+<md:name>Lead-207/Lead-206 ratio</md:name>
+<md:shortName>207Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col8.ds13736467.param18988.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds13736467.method7690">
+<md:name>Sensitive high-resolution ion microprobe (SHRIMP)</md:name>
+</md:method>
+<md:PI id="col8.ds13736467.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>total ratio (for TW diagram)</md:comment>
+<md:caption>207Pb/206Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.0" id="col9.ds13736468" source="data" type="numeric">
+<md:parameter id="col9.ds13736468.param106929">
+<md:name>Lead-207/Lead-206 ratio, error, relative</md:name>
+<md:shortName>207Pb/206Pb e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="34" fragment="2" id="col9.ds13736468.param106929.term42421" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col9.ds13736468.param106929.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds13736468.method7690">
+<md:name>Sensitive high-resolution ion microprobe (SHRIMP)</md:name>
+</md:method>
+<md:PI id="col9.ds13736468.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>total ratio (for TW diagram)</md:comment>
+<md:caption>207Pb/206Pb e rel [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000000" id="col10.ds13736469" source="data" type="numeric">
+<md:parameter id="col10.ds13736469.param171781">
+<md:name>Lead-207, radiogenic/Uranium-235 ratio</md:name>
+<md:shortName>207Pb*/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col10.ds13736469.param171781.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="3" id="col10.ds13736469.param171781.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds13736469.method10394">
+<md:name>Lead 204-corrected for Concordia</md:name>
+</md:method>
+<md:PI id="col10.ds13736469.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:caption>207Pb*/235U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.0" id="col11.ds13736470" source="data" type="numeric">
+<md:parameter id="col11.ds13736470.param171782">
+<md:name>Lead-207, radiogenic/Uranium-235 ratio, error, relative</md:name>
+<md:shortName>207Pb*/235U e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col11.ds13736470.param171782.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col11.ds13736470.param171782.term44362" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="49" fragment="3" id="col11.ds13736470.param171782.term42421" startOffset="41" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col11.ds13736470.param171782.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds13736470.method10394">
+<md:name>Lead 204-corrected for Concordia</md:name>
+</md:method>
+<md:PI id="col11.ds13736470.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>207Pb*/235U e rel [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.000000" id="col12.ds13736471" source="data" type="numeric">
+<md:parameter id="col12.ds13736471.param171779">
+<md:name>Lead-206, radiogenic/Uranium-238 ratio</md:name>
+<md:shortName>206Pb*/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col12.ds13736471.param171779.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="3" id="col12.ds13736471.param171779.term40744" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="38" fragment="4" id="col12.ds13736471.param171779.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds13736471.method10394">
+<md:name>Lead 204-corrected for Concordia</md:name>
+</md:method>
+<md:PI id="col12.ds13736471.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:caption>206Pb*/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds13736472" source="data" type="numeric">
+<md:parameter id="col13.ds13736472.param171780">
+<md:name>Lead-206, radiogenic/Uranium-238 ratio, error, relative</md:name>
+<md:shortName>206Pb*/238U e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col13.ds13736472.param171780.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="3" id="col13.ds13736472.param171780.term40744" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="49" fragment="4" id="col13.ds13736472.param171780.term42421" startOffset="41" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col13.ds13736472.param171780.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds13736472.method10394">
+<md:name>Lead 204-corrected for Concordia</md:name>
+</md:method>
+<md:PI id="col13.ds13736472.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>1σ</md:comment>
+<md:caption>206Pb*/238U e rel [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.000" id="col14.ds13736473" source="data" type="numeric">
+<md:parameter id="col14.ds13736473.param53358">
+<md:name>Error correction</md:name>
+<md:shortName>E cor</md:shortName>
+</md:parameter>
+<md:PI id="col14.ds13736473.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:caption>E cor</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.0" id="col15.ds13736474" source="data" type="numeric">
+<md:parameter id="col15.ds13736474.param101902">
+<md:name>Common 206Pb in total 206Pb</md:name>
+<md:shortName>f206</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col15.ds13736474.param101902.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds13736474.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:caption>f206 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.000000" id="col16.ds13736475" source="data" type="numeric">
+<md:parameter id="col16.ds13736475.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col16.ds13736475.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col16.ds13736475.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col16.ds13736475.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds13736475.method10395">
+<md:name>Lead 207-corrected</md:name>
+</md:method>
+<md:PI id="col16.ds13736475.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>206Pb*/238U</md:comment>
+<md:caption>206Pb/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds13736476" source="data" type="numeric">
+<md:parameter id="col17.ds13736476.param106928">
+<md:name>Lead-206/Uranium-238 ratio, error, relative</md:name>
+<md:shortName>206Pb/238U e rel</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col17.ds13736476.param106928.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col17.ds13736476.param106928.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="37" fragment="4" id="col17.ds13736476.param106928.term42421" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col17.ds13736476.param106928.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds13736476.method10395">
+<md:name>Lead 207-corrected</md:name>
+</md:method>
+<md:PI id="col17.ds13736476.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>206Pb*/238U, 1σ</md:comment>
+<md:caption>206Pb/238U e rel [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="##0.0" id="col18.ds13736477" source="data" type="numeric">
+<md:parameter id="col18.ds13736477.param102659">
+<md:name>Age, mineral</md:name>
+<md:shortName>Age mineral</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col18.ds13736477.param102659.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col18.ds13736477.param102659.term1073322" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46662" startOffset="5" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>mineral</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46662</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds13736477.method7271">
+<md:name>Age, 206Pb/238U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col18.ds13736477.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>207-corrected</md:comment>
+<md:caption>Age mineral [Ma]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.0" id="col19.ds13736478" source="data" type="numeric">
+<md:parameter id="col19.ds13736478.param8097">
+<md:name>Age, error</md:name>
+<md:shortName>Age e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col19.ds13736478.param8097.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds13736478.method7271">
+<md:name>Age, 206Pb/238U Lead-Uranium</md:name>
+</md:method>
+<md:PI id="col19.ds13736478.pi34803">
+<md:lastName>Rubatto</md:lastName>
+<md:firstName>Daniela</md:firstName>
+<md:eMail>daniela.rubatto@geo.unibe.ch</md:eMail>
+<md:orcid>0000-0002-7425-7904</md:orcid>
+</md:PI>
+<md:comment>1σ (abs.), 207-corrected</md:comment>
+<md:caption>Age e [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term50175" type="fromDatabase">monazite</md:keyword>
+<md:keyword id="keywords.term50172" type="fromDatabase">U-Pb geochronology</md:keyword>
+<md:techKeyword type="autoGenerated">author34803</md:techKeyword>
+<md:techKeyword type="autoGenerated">author41457</md:techKeyword>
+<md:techKeyword type="autoGenerated">author41462</md:techKeyword>
+<md:techKeyword type="autoGenerated">author70689</md:techKeyword>
+<md:techKeyword type="autoGenerated">author70690</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2912550</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2912555</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2912556</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2912558</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal10649</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10394</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10395</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11547</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7271</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7690</md:techKeyword>
+<md:techKeyword type="autoGenerated">param101902</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102659</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106928</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106929</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param167324</md:techKeyword>
+<md:techKeyword type="autoGenerated">param171779</md:techKeyword>
+<md:techKeyword type="autoGenerated">param171780</md:techKeyword>
+<md:techKeyword type="autoGenerated">param171781</md:techKeyword>
+<md:techKeyword type="autoGenerated">param171782</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18988</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53358</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78614</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8097</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82124</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91462</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi34803</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref100607</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073322</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40733</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42421</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50172</md:techKeyword>
+<md:techKeyword type="autoGenerated">term50175</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype8</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T22:06:08Z"/>
+<md:entry key="lastModified" value="2019-09-16T06:47:29"/>
+<md:entry key="filename" value="A6_Monazite_U-Th-Pb"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2019-10-15T03:10:20"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

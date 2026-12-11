@@ -1,0 +1,423 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset841214">
+<md:author id="dataset.author53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:author>
+<md:year>2004</md:year>
+<md:title>(Table 1) Mg/Ca paleotemperature estimates for ODP Sites 172-1055 and 172-1059</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.841214</md:URI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref66888" relationType="Related to" relationTypeId="12">
+<md:author id="ref66888.author53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:author>
+<md:author id="ref66888.author796">
+<md:lastName>Thunell</md:lastName>
+<md:firstName>Robert C</md:firstName>
+<md:URI>https://en.wikipedia.org/wiki/Robert_Thunell</md:URI>
+</md:author>
+<md:year>2004</md:year>
+<md:title>Millennial-scale variability in western subtropical North Atlantic surface and deep water circulation during marine isotope stages 11 and 12</md:title>
+<md:type id="ref66888.reftype1">journal article</md:type>
+<md:source id="ref66888.journal12511" relatedTermIds="33974,34022,34030" type="journal">Paleoceanography</md:source>
+<md:volume>19(1)</md:volume>
+<md:URI>https://doi.org/10.1029/2003PA000925</md:URI>
+<md:pages>PA1013</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-76.2862777777777</md:westBoundLongitude>
+<md:eastBoundLongitude>-75.4185277777777</md:eastBoundLongitude>
+<md:southBoundLatitude>31.6741944444444</md:southBoundLatitude>
+<md:northBoundLatitude>32.7843333333333</md:northBoundLatitude>
+<md:meanLongitude>-75.8524027777777</md:meanLongitude>
+<md:meanLatitude>32.22926388888885</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-02-21T00:00:00</md:minDateTime>
+<md:maxDateTime>1997-03-03T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2985.1</md:min>
+<md:max>-1798.1</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2075031" typeName="Generic Event">
+<md:label>172-1055</md:label>
+<md:latitude>32.784333333333</md:latitude>
+<md:longitude>-76.286277777778</md:longitude>
+<md:location id="event2075031.loc1.term21098">
+<md:name>Carolina Slope, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1798.1</md:elevation>
+<md:dateTime>1997-02-21T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2075031.campaign3375725" legacyId="event2075031.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:name warning="deprecated">Leg172</md:name>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:start warning="deprecated">1997-02-18</md:start>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1997-04-06</md:end>
+<md:basis id="event2075031.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:chiefScientist warning="deprecated">Keigwin, Lloyd D</md:chiefScientist>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:chiefScientist warning="deprecated">Rio, Domenico</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event2075031.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2075031.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">405.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">429.4 m</md:attribute>
+<md:comment>45 cores; 405.4 m cored; 0 m drilled; 105.9% recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2075035" typeName="Generic Event">
+<md:label>172-1059</md:label>
+<md:latitude>31.674194444444</md:latitude>
+<md:longitude>-75.418527777778</md:longitude>
+<md:location id="event2075035.loc1.term21102">
+<md:name>Blake Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2985.1</md:elevation>
+<md:dateTime>1997-03-03T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2075035.campaign3375725" legacyId="event2075035.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:name warning="deprecated">Leg172</md:name>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:start warning="deprecated">1997-02-18</md:start>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1997-04-06</md:end>
+<md:basis id="event2075035.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:chiefScientist warning="deprecated">Keigwin, Lloyd D</md:chiefScientist>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:chiefScientist warning="deprecated">Rio, Domenico</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event2075035.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2075035.method10895">
+<md:name>Composite Core</md:name>
+<md:optionalName>COMPCORE</md:optionalName>
+</md:method>
+<md:attribute attid="19162" name="Penetration">286 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">301.9 m</md:attribute>
+<md:comment>31 cores; 286 m cored; 0 m drilled; 105.6% recovery</md:comment>
+</md:event>
+<md:size unit="data points">392</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1503519" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="1" format="##0.000" id="col1.ds1503518" source="geocode" type="numeric">
+<md:parameter id="col1.ds1503518.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col1.ds1503518.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds1503518.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds12587000" source="data" type="string">
+<md:parameter id="col2.ds12587000.param16951">
+<md:name>Isotopic event</md:name>
+<md:shortName>Isotopic event</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds12587000.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:caption>Isotopic event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds12587001" source="data" type="numeric">
+<md:parameter id="col3.ds12587001.param50813">
+<md:name>Globigerinoides ruber, Magnesium/Calcium ratio</md:name>
+<md:shortName>G. ruber Mg/Ca</md:shortName>
+<md:unit>mmol/mol</md:unit>
+<md:term endOffset="21" fragment="1" id="col3.ds12587001.param50813.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col3.ds12587001.param50813.term40665" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term endOffset="40" fragment="3" id="col3.ds12587001.param50813.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="33" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term endOffset="46" fragment="4" id="col3.ds12587001.param50813.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="41" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds12587001.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:caption>G. ruber Mg/Ca [mmol/mol]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds12587002" source="data" type="numeric">
+<md:parameter id="col4.ds12587002.param1538">
+<md:name>Sea surface temperature, annual mean</md:name>
+<md:shortName>SST (1-12)</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="31" fragment="1" id="col4.ds12587002.param1538.term41091" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>annual</md:name>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col4.ds12587002.param1538.term40958" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col4.ds12587002.param1538.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds12587002.method5065">
+<md:name>Calculated from Mg/Ca ratios according to Elderfield &amp; Ganssen (2000)</md:name>
+<md:URI>https://doi.org/10.1038/35013033</md:URI>
+</md:method>
+<md:PI id="col4.ds12587002.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:caption>SST (1-12) [°C] (Calculated from Mg/Ca ratios ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds12587003" source="data" type="numeric">
+<md:parameter id="col5.ds12587003.param1538">
+<md:name>Sea surface temperature, annual mean</md:name>
+<md:shortName>SST (1-12)</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="31" fragment="1" id="col5.ds12587003.param1538.term41091" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>annual</md:name>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col5.ds12587003.param1538.term40958" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col5.ds12587003.param1538.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds12587003.method6397">
+<md:name>Calculated from Mg/Ca ratios (Dekens et al. 2002)</md:name>
+<md:URI>https://doi.org/10.1029/2001GC000200</md:URI>
+</md:method>
+<md:PI id="col5.ds12587003.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:caption>SST (1-12) [°C] (Calculated from Mg/Ca ratios ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds12587004" source="data" type="numeric">
+<md:parameter id="col6.ds12587004.param1538">
+<md:name>Sea surface temperature, annual mean</md:name>
+<md:shortName>SST (1-12)</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="31" fragment="1" id="col6.ds12587004.param1538.term41091" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>annual</md:name>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col6.ds12587004.param1538.term40958" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col6.ds12587004.param1538.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds12587004.method8728">
+<md:name>Calculated from Mg/Ca ratios (Lea et al. 2000)</md:name>
+<md:URI>https://doi.org/10.1126/science.289.5485.1719</md:URI>
+</md:method>
+<md:PI id="col6.ds12587004.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:caption>SST (1-12) [°C] (Calculated from Mg/Ca ratios ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds12587005" source="data" type="numeric">
+<md:parameter id="col7.ds12587005.param1538">
+<md:name>Sea surface temperature, annual mean</md:name>
+<md:shortName>SST (1-12)</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="31" fragment="1" id="col7.ds12587005.param1538.term41091" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>annual</md:name>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col7.ds12587005.param1538.term40958" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col7.ds12587005.param1538.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds12587005.method8579">
+<md:name>Calculated from Mg/Ca ratios (Nürnberg et al. 2000)</md:name>
+<md:URI>https://doi.org/10.1029/1999PA000370</md:URI>
+</md:method>
+<md:PI id="col7.ds12587005.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:caption>SST (1-12) [°C] (Calculated from Mg/Ca ratios ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds12587006" source="data" type="numeric">
+<md:parameter id="col8.ds12587006.param1538">
+<md:name>Sea surface temperature, annual mean</md:name>
+<md:shortName>SST (1-12)</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="31" fragment="1" id="col8.ds12587006.param1538.term41091" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>annual</md:name>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col8.ds12587006.param1538.term40958" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col8.ds12587006.param1538.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds12587006.method6397">
+<md:name>Calculated from Mg/Ca ratios (Dekens et al. 2002)</md:name>
+<md:URI>https://doi.org/10.1029/2001GC000200</md:URI>
+</md:method>
+<md:PI id="col8.ds12587006.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:comment>without depth correction</md:comment>
+<md:caption>SST (1-12) [°C] (without depth correction, Cal...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds12587007" source="data" type="numeric">
+<md:parameter id="col9.ds12587007.param1538">
+<md:name>Sea surface temperature, annual mean</md:name>
+<md:shortName>SST (1-12)</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="31" fragment="1" id="col9.ds12587007.param1538.term41091" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>annual</md:name>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col9.ds12587007.param1538.term40958" startOffset="32" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>mean</md:name>
+</md:term>
+<md:term id="col9.ds12587007.param1538.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds12587007.method6397">
+<md:name>Calculated from Mg/Ca ratios (Dekens et al. 2002)</md:name>
+<md:URI>https://doi.org/10.1029/2001GC000200</md:URI>
+</md:method>
+<md:PI id="col9.ds12587007.pi53582">
+<md:lastName>Healey</md:lastName>
+<md:firstName>Stephanie</md:firstName>
+</md:PI>
+<md:comment>with depth correction</md:comment>
+<md:caption>SST (1-12) [°C] (with depth correction, Calcul...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author53582</md:techKeyword>
+<md:techKeyword type="autoGenerated">author796</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10403</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375725</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2075031</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2075035</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12511</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10895</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5065</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6397</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8579</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8728</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1538</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16951</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50813</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi53582</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref66888</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047599</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21098</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21102</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40958</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41091</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43972</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T17:48:41Z"/>
+<md:entry key="lastModified" value="2017-02-08T09:19:21"/>
+<md:entry key="filename" value="172-1055_1059_paleotemp"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2015-02-03T03:06:32"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

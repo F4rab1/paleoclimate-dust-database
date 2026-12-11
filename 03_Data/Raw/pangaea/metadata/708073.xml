@@ -1,0 +1,553 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset708073">
+<md:author id="dataset.author33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:author>
+<md:author id="dataset.author902">
+<md:lastName>Delaney</md:lastName>
+<md:firstName>Margaret Lois</md:firstName>
+</md:author>
+<md:year>1996</md:year>
+<md:title>(Appendix A) Phosphorus partition and acumulation rates in ODP Hole 130-806B sediments</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.708073</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.708079</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29420" relationType="Related to" relationTypeId="12">
+<md:author id="ref29420.author33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:author>
+<md:author id="ref29420.author902">
+<md:lastName>Delaney</md:lastName>
+<md:firstName>Margaret Lois</md:firstName>
+</md:author>
+<md:year>1996</md:year>
+<md:title>Phosphorus geochemistry of Equatorial Pacific sediments</md:title>
+<md:type id="ref29420.reftype1">journal article</md:type>
+<md:source id="ref29420.journal6009" relatedTermIds="33971" type="journal">Geochimica et Cosmochimica Acta</md:source>
+<md:volume>60(9)</md:volume>
+<md:URI>https://doi.org/10.1016/0016-7037(96)00042-7</md:URI>
+<md:pages>1479-1495</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>159.361</md:westBoundLongitude>
+<md:eastBoundLongitude>159.361</md:eastBoundLongitude>
+<md:southBoundLatitude>0.3185</md:southBoundLatitude>
+<md:northBoundLatitude>0.3185</md:northBoundLatitude>
+<md:meanLongitude>159.361</md:meanLongitude>
+<md:meanLatitude>0.3185</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1990-02-18T21:00:00</md:minDateTime>
+<md:maxDateTime>1990-02-23T01:30:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>4.5</md:min>
+<md:max>765.1</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31145" typeName="Generic Event">
+<md:label>130-806B</md:label>
+<md:latitude>0.3185</md:latitude>
+<md:longitude>159.361</md:longitude>
+<md:location id="event31145.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2519.9</md:elevation>
+<md:dateTime>1990-02-18T21:00:00</md:dateTime>
+<md:dateTime2>1990-02-23T01:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31145.campaign3383392" legacyId="event31145.campaign102" typeName="Generic Campaign">
+<md:label>Leg130</md:label>
+<md:dateTime>1990-01-18T00:00:00</md:dateTime>
+<md:dateTime2>1990-03-26T00:00:00</md:dateTime2>
+<md:basis id="event31145.campaign3383392.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Berger, Wolfgang H</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.130.1991</md:attribute>
+</md:campaign>
+<md:basis id="event31145.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31145.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31145.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">743.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">666.36 m</md:attribute>
+<md:comment>78 cores; 743.1 m cored; 0 m drilled; 89.7 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">152</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.0" id="col0.ds1362139" source="geocode" type="numeric">
+<md:parameter id="col0.ds1362139.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1362139.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1362139.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1362139.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1362139.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds10673624" source="data" type="string">
+<md:parameter id="col1.ds10673624.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds10673624.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds10673624.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0" id="col2.ds10673625" source="data" type="numeric">
+<md:parameter id="col2.ds10673625.param6">
+<md:name>Age model</md:name>
+<md:shortName>Age model</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col2.ds10673625.param6.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds10673625.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:caption>Age model [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds10673626" source="data" type="numeric">
+<md:parameter id="col3.ds10673626.param22">
+<md:name>Density, dry bulk</md:name>
+<md:shortName>DBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds10673626.param22.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds10673626.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:caption>DBD [g/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.000" id="col4.ds10673627" source="data" type="numeric">
+<md:parameter id="col4.ds10673627.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col4.ds10673627.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds10673627.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:caption>SR [cm/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds10673628" source="data" type="numeric">
+<md:parameter id="col5.ds10673628.param49727">
+<md:name>Phosphorus, inorganic</md:name>
+<md:shortName>P inorg</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col5.ds10673628.param49727.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col5.ds10673628.param49727.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds10673628.method637">
+<md:name>Spectrophotometry</md:name>
+</md:method>
+<md:PI id="col5.ds10673628.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>adsorbed</md:comment>
+<md:caption>P inorg [µmol/g] (adsorbed, Spectrophotometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds10673629" source="data" type="numeric">
+<md:parameter id="col6.ds10673629.param49727">
+<md:name>Phosphorus, inorganic</md:name>
+<md:shortName>P inorg</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col6.ds10673629.param49727.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col6.ds10673629.param49727.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds10673629.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col6.ds10673629.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>adsorbed, error 2 sigma</md:comment>
+<md:caption>P inorg [µmol/g] (adsorbed, error 2 sigma, Calc...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds10673630" source="data" type="numeric">
+<md:parameter id="col7.ds10673630.param49727">
+<md:name>Phosphorus, inorganic</md:name>
+<md:shortName>P inorg</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col7.ds10673630.param49727.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col7.ds10673630.param49727.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds10673630.method637">
+<md:name>Spectrophotometry</md:name>
+</md:method>
+<md:PI id="col7.ds10673630.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>iron-bound</md:comment>
+<md:caption>P inorg [µmol/g] (iron-bound, Spectrophotometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds10673631" source="data" type="numeric">
+<md:parameter id="col8.ds10673631.param49727">
+<md:name>Phosphorus, inorganic</md:name>
+<md:shortName>P inorg</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col8.ds10673631.param49727.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col8.ds10673631.param49727.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds10673631.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col8.ds10673631.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>iron-bound, error 2 sigma</md:comment>
+<md:caption>P inorg [µmol/g] (iron-bound, error 2 sigma, Ca...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds10673632" source="data" type="numeric">
+<md:parameter id="col9.ds10673632.param49727">
+<md:name>Phosphorus, inorganic</md:name>
+<md:shortName>P inorg</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col9.ds10673632.param49727.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col9.ds10673632.param49727.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds10673632.method637">
+<md:name>Spectrophotometry</md:name>
+</md:method>
+<md:PI id="col9.ds10673632.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>authigenic</md:comment>
+<md:caption>P inorg [µmol/g] (authigenic, Spectrophotometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds10673633" source="data" type="numeric">
+<md:parameter id="col10.ds10673633.param49727">
+<md:name>Phosphorus, inorganic</md:name>
+<md:shortName>P inorg</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col10.ds10673633.param49727.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col10.ds10673633.param49727.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds10673633.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col10.ds10673633.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>authigenic, error 2 sigma</md:comment>
+<md:caption>P inorg [µmol/g] (authigenic, error 2 sigma, Ca...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.000" id="col11.ds10673634" source="data" type="numeric">
+<md:parameter id="col11.ds10673634.param49727">
+<md:name>Phosphorus, inorganic</md:name>
+<md:shortName>P inorg</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col11.ds10673634.param49727.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term id="col11.ds10673634.param49727.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds10673634.method637">
+<md:name>Spectrophotometry</md:name>
+</md:method>
+<md:PI id="col11.ds10673634.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>detrital</md:comment>
+<md:caption>P inorg [µmol/g] (detrital, Spectrophotometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds10673635" source="data" type="numeric">
+<md:parameter id="col12.ds10673635.param49728">
+<md:name>Phosphorus, organic</md:name>
+<md:shortName>P org</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col12.ds10673635.param49728.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term endOffset="19" fragment="2" id="col12.ds10673635.param49728.term44419" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term id="col12.ds10673635.param49728.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds10673635.method637">
+<md:name>Spectrophotometry</md:name>
+</md:method>
+<md:PI id="col12.ds10673635.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:caption>P org [µmol/g] (Spectrophotometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds10673636" source="data" type="numeric">
+<md:parameter id="col13.ds10673636.param49728">
+<md:name>Phosphorus, organic</md:name>
+<md:shortName>P org</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col13.ds10673636.param49728.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term endOffset="19" fragment="2" id="col13.ds10673636.param49728.term44419" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>organic</md:name>
+</md:term>
+<md:term id="col13.ds10673636.param49728.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds10673636.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col13.ds10673636.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>error 2 sigma</md:comment>
+<md:caption>P org [µmol/g] (error 2 sigma, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.0" id="col14.ds10673637" source="data" type="numeric">
+<md:parameter id="col14.ds10673637.param49726">
+<md:name>Phosphorus, total</md:name>
+<md:shortName>TP</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col14.ds10673637.param49726.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col14.ds10673637.param49726.term38253" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col14.ds10673637.param49726.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds10673637.method637">
+<md:name>Spectrophotometry</md:name>
+</md:method>
+<md:PI id="col14.ds10673637.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:caption>TP [µmol/g] (Spectrophotometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.0" id="col15.ds10673638" source="data" type="numeric">
+<md:parameter id="col15.ds10673638.param49726">
+<md:name>Phosphorus, total</md:name>
+<md:shortName>TP</md:shortName>
+<md:unit>µmol/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col15.ds10673638.param49726.term39985" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col15.ds10673638.param49726.term38253" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col15.ds10673638.param49726.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds10673638.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col15.ds10673638.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>error 2 sigma</md:comment>
+<md:caption>TP [µmol/g] (error 2 sigma, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00000" id="col16.ds10673639" source="data" type="numeric">
+<md:parameter id="col16.ds10673639.param79731">
+<md:name>Accumulation rate, phosphorus</md:name>
+<md:shortName>Acc rate P</md:shortName>
+<md:unit>g/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col16.ds10673639.param79731.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col16.ds10673639.param79731.term39985" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds10673639.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col16.ds10673639.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>reactive</md:comment>
+<md:caption>Acc rate P [g/cm**2/ka] (reactive, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00000" id="col17.ds10673640" source="data" type="numeric">
+<md:parameter id="col17.ds10673640.param79731">
+<md:name>Accumulation rate, phosphorus</md:name>
+<md:shortName>Acc rate P</md:shortName>
+<md:unit>g/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col17.ds10673640.param79731.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="29" fragment="2" id="col17.ds10673640.param79731.term39985" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>phosphorus</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds10673640.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col17.ds10673640.pi33379">
+<md:lastName>Filippelli</md:lastName>
+<md:firstName>Gabriel M</md:firstName>
+</md:PI>
+<md:comment>reactive, error 2 sigma</md:comment>
+<md:caption>Acc rate P [g/cm**2/ka] (reactive, error 2 sigma, Calc...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33379</md:techKeyword>
+<md:techKeyword type="autoGenerated">author902</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign102</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383392</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31145</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal6009</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method637</md:techKeyword>
+<md:techKeyword type="autoGenerated">param22</md:techKeyword>
+<md:techKeyword type="autoGenerated">param49726</md:techKeyword>
+<md:techKeyword type="autoGenerated">param49727</md:techKeyword>
+<md:techKeyword type="autoGenerated">param49728</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79731</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi33379</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29420</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term39985</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44028</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44419</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:34:23Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:24"/>
+<md:entry key="filename" value="Filippelli-1996_AppA-130-806B"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-12-24T02:10:23"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

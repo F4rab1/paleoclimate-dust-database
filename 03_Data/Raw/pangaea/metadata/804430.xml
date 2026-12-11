@@ -1,0 +1,682 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset804430">
+<md:author id="dataset.author36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:author>
+<md:author id="dataset.author22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:author>
+<md:author id="dataset.author25637">
+<md:lastName>Masqué</md:lastName>
+<md:firstName>Pere</md:firstName>
+<md:eMail>p.masque@ecu.edu.au</md:eMail>
+</md:author>
+<md:author id="dataset.author10649">
+<md:lastName>Geibert</md:lastName>
+<md:firstName>Walter</md:firstName>
+<md:eMail>walter.geibert@awi.de</md:eMail>
+<md:URI>http://www.awi.de/ueber-uns/organisation/mitarbeiter/walter-geibert.html</md:URI>
+<md:orcid>0000-0001-8646-2334</md:orcid>
+</md:author>
+<md:prepubStatus>validated</md:prepubStatus>
+<md:title>Dissolved Pa-231, Th-230, and Th-232 in the Western N-Atlantic during the expedition GEOTRACES A02 of RV Pelagia</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst32" semanticURI="https://ror.org/032e6b942" type="institution">Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:source>
+<md:URI>https://doi.pangaea.de/10.1594/PANGAEA.804430</md:URI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-64.16669999999999</md:westBoundLongitude>
+<md:eastBoundLongitude>-34.250699999999995</md:eastBoundLongitude>
+<md:southBoundLatitude>18.5721</md:southBoundLatitude>
+<md:northBoundLatitude>64.0</md:northBoundLatitude>
+<md:meanLongitude>-47.655719999999974</md:meanLongitude>
+<md:meanLatitude>43.537259999999996</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2010-05-02T17:36:00</md:minDateTime>
+<md:maxDateTime>2010-06-22T20:42:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>97.0</md:min>
+<md:max>5059.0</md:max>
+</md:elevation>
+<md:topoType id="topotype5">profile series</md:topoType>
+</md:extent>
+<md:project id="project4115" type="International">
+<md:label>GEOTRACES</md:label>
+<md:name>Global marine biogeochemical cycles of trace elements and their isotopes</md:name>
+<md:URI>https://www.geotraces.org/</md:URI>
+</md:project>
+<md:project id="project4275" type="National institution">
+<md:label>AWI_MarGeoChem</md:label>
+<md:name>Marine Geochemistry @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geochemistry.html</md:URI>
+<md:institution id="project4275.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2676985" typeName="Generic Event">
+<md:label>64PE319/2</md:label>
+<md:latitude>64.0</md:latitude>
+<md:longitude>-34.2507</md:longitude>
+<md:location id="event2676985.loc1.term20366">
+<md:name>Greenland Sea</md:name>
+</md:location>
+<md:dateTime>2010-05-02T17:36:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2676985.campaign3383183" legacyId="event2676985.campaign37528" typeName="Generic Campaign">
+<md:label>64PE319</md:label>
+<md:name warning="deprecated">64PE319</md:name>
+<md:URI>https://www.bodc.ac.uk/data/documents/cruise/10001/</md:URI>
+<md:dateTime>2010-04-28T00:00:00</md:dateTime>
+<md:start warning="deprecated">2010-04-28</md:start>
+<md:dateTime2>2010-05-25T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2010-05-25</md:end>
+<md:basis id="event2676985.campaign3383183.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:responsible>Gerringa, Loes J A</md:responsible>
+<md:chiefScientist warning="deprecated">Gerringa, Loes J A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.40509.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2676985.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:method id="event2676985.method10667">
+<md:name>Multiple investigations</md:name>
+<md:optionalName>MULT</md:optionalName>
+</md:method>
+<md:comment>CTD/RO, In situ pump</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2676986" typeName="Generic Event">
+<md:label>64PE319/6</md:label>
+<md:latitude>58.6032</md:latitude>
+<md:longitude>-39.7053</md:longitude>
+<md:location id="event2676986.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:dateTime>2010-05-05T13:11:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2676986.campaign3383183" legacyId="event2676986.campaign37528" typeName="Generic Campaign">
+<md:label>64PE319</md:label>
+<md:name warning="deprecated">64PE319</md:name>
+<md:URI>https://www.bodc.ac.uk/data/documents/cruise/10001/</md:URI>
+<md:dateTime>2010-04-28T00:00:00</md:dateTime>
+<md:start warning="deprecated">2010-04-28</md:start>
+<md:dateTime2>2010-05-25T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2010-05-25</md:end>
+<md:basis id="event2676986.campaign3383183.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:responsible>Gerringa, Loes J A</md:responsible>
+<md:chiefScientist warning="deprecated">Gerringa, Loes J A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.40509.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2676986.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:method id="event2676986.method10667">
+<md:name>Multiple investigations</md:name>
+<md:optionalName>MULT</md:optionalName>
+</md:method>
+<md:comment>CTD/RO, In situ pump</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2676987" typeName="Generic Event">
+<md:label>64PE319/13</md:label>
+<md:latitude>44.8444</md:latitude>
+<md:longitude>-42.5436</md:longitude>
+<md:location id="event2676987.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:dateTime>2010-05-13T19:48:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2676987.campaign3383183" legacyId="event2676987.campaign37528" typeName="Generic Campaign">
+<md:label>64PE319</md:label>
+<md:name warning="deprecated">64PE319</md:name>
+<md:URI>https://www.bodc.ac.uk/data/documents/cruise/10001/</md:URI>
+<md:dateTime>2010-04-28T00:00:00</md:dateTime>
+<md:start warning="deprecated">2010-04-28</md:start>
+<md:dateTime2>2010-05-25T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2010-05-25</md:end>
+<md:basis id="event2676987.campaign3383183.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:responsible>Gerringa, Loes J A</md:responsible>
+<md:chiefScientist warning="deprecated">Gerringa, Loes J A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.40509.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2676987.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:method id="event2676987.method10667">
+<md:name>Multiple investigations</md:name>
+<md:optionalName>MULT</md:optionalName>
+</md:method>
+<md:comment>CTD/RO, In situ pump</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2676988" typeName="Generic Event">
+<md:label>64PE321/21</md:label>
+<md:latitude>31.6666</md:latitude>
+<md:longitude>-64.1667</md:longitude>
+<md:location id="event2676988.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:dateTime>2010-06-13T02:07:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2676988.campaign3383788" legacyId="event2676988.campaign37529" typeName="Generic Campaign">
+<md:label>64PE321</md:label>
+<md:name warning="deprecated">64PE321</md:name>
+<md:dateTime>2010-06-11T00:00:00</md:dateTime>
+<md:start warning="deprecated">2010-06-11</md:start>
+<md:dateTime2>2010-08-07T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2010-08-07</md:end>
+<md:basis id="event2676988.campaign3383788.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:responsible>Rijkenberg, Micha J A</md:responsible>
+<md:chiefScientist warning="deprecated">Rijkenberg, Micha J A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.40515.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2676988.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:method id="event2676988.method10667">
+<md:name>Multiple investigations</md:name>
+<md:optionalName>MULT</md:optionalName>
+</md:method>
+<md:comment>CTD/RO, In situ pump</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2676989" typeName="Generic Event">
+<md:label>64PE321/30</md:label>
+<md:latitude>18.5721</md:latitude>
+<md:longitude>-57.6123</md:longitude>
+<md:location id="event2676989.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:dateTime>2010-06-22T20:42:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2676989.campaign3383788" legacyId="event2676989.campaign37529" typeName="Generic Campaign">
+<md:label>64PE321</md:label>
+<md:name warning="deprecated">64PE321</md:name>
+<md:dateTime>2010-06-11T00:00:00</md:dateTime>
+<md:start warning="deprecated">2010-06-11</md:start>
+<md:dateTime2>2010-08-07T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2010-08-07</md:end>
+<md:basis id="event2676989.campaign3383788.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:responsible>Rijkenberg, Micha J A</md:responsible>
+<md:chiefScientist warning="deprecated">Rijkenberg, Micha J A</md:chiefScientist>
+<md:attribute attid="76863" name="Report">hdl:10013/epic.40515.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2676989.basis341">
+<md:name>Pelagia</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Pelagia</md:URI>
+<md:callSign>PGRQ</md:callSign>
+<md:IMOnumber>9001461</md:IMOnumber>
+</md:basis>
+<md:method id="event2676989.method10667">
+<md:name>Multiple investigations</md:name>
+<md:optionalName>MULT</md:optionalName>
+</md:method>
+<md:comment>CTD/RO, In situ pump</md:comment>
+</md:event>
+<md:size unit="data points">414</md:size>
+<md:comment>Five water column profiles were sampled under trace metal clean conditions during the expedition of RV Pelagia (GEOTRACES Cruise A02) on a transect following the North Atlantic deep water (NADW) between 64°N to 18°N including also the crossover station Bermuda Atlantic Time-Series (BATS).</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1455113" source="event" type="string">
+<md:parameter id="col0.ds1455113.geocode500000">
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="4" col="1" format="yyyy-MM-dd'T'HH:mm" id="col1.ds1455113" source="event" type="datetime">
+<md:parameter id="col1.ds1455113.geocode1599">
+<md:name>Date/Time of event</md:name>
+<md:shortName>Date/Time</md:shortName>
+</md:parameter>
+<md:caption>Date/Time</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="2" format="###0.0000" id="col2.ds1455113" source="event" type="numeric">
+<md:parameter id="col2.ds1455113.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="3" format="###0.0000" id="col3.ds1455113" source="event" type="numeric">
+<md:parameter id="col3.ds1455113.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="###0" id="col4.ds1455112" source="geocode" type="numeric">
+<md:parameter id="col4.ds1455112.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds1455112.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col4.ds1455112.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col4.ds1455112.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0" id="col5.ds11961424" source="data" type="numeric">
+<md:parameter id="col5.ds11961424.param715">
+<md:name>Pressure, water</md:name>
+<md:shortName>Press</md:shortName>
+<md:unit>dbar</md:unit>
+<md:term endOffset="8" fragment="1" id="col5.ds11961424.param715.term43927" semanticURI="http://qudt.org/1.1/vocab/quantity#Pressure" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Pressure</md:name>
+<md:URI>http://dbpedia.org/resource/Pressure</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds11961424.param715.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="10" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col5.ds11961424.param715.term43821" semanticURI="http://qudt.org/1.1/vocab/quantity#EnergyDensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Energy Density</md:name>
+<md:URI>http://dbpedia.org/resource/Energy_density</md:URI>
+</md:term>
+<md:term id="col5.ds11961424.param715.term43834" semanticURI="http://qudt.org/1.1/vocab/quantity#ForcePerArea" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Force Per Area</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11961424.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>Press [dbar]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0000" id="col6.ds11961425" source="data" type="numeric">
+<md:parameter id="col6.ds11961425.param92761">
+<md:name>Thorium-232, dissolved</md:name>
+<md:shortName>232Th diss</md:shortName>
+<md:unit>dpm/m**3</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds11961425.param92761.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="22" fragment="2" id="col6.ds11961425.param92761.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11961425.method125">
+<md:name>Inductively coupled plasma - mass spectrometry (ICP-MS)</md:name>
+<md:term id="col6.ds11961425.method125.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds11961425.method125.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds11961425.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>232Th diss [dpm/m**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0000" id="col7.ds11961426" source="data" type="numeric">
+<md:parameter id="col7.ds11961426.param28070">
+<md:name>Thorium-232, dissolved, standard deviation</md:name>
+<md:shortName>232Th diss std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds11961426.param28070.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="22" fragment="2" id="col7.ds11961426.param28070.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term endOffset="42" fragment="3" id="col7.ds11961426.param28070.term37764" startOffset="24" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11961426.method125">
+<md:name>Inductively coupled plasma - mass spectrometry (ICP-MS)</md:name>
+<md:term id="col7.ds11961426.method125.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds11961426.method125.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds11961426.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>232Th diss std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds11961427" source="data" type="numeric">
+<md:parameter id="col8.ds11961427.param4940">
+<md:name>Thorium-230, dissolved</md:name>
+<md:shortName>230Th diss</md:shortName>
+<md:unit>dpm/m**3</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds11961427.param4940.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="22" fragment="2" id="col8.ds11961427.param4940.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11961427.method125">
+<md:name>Inductively coupled plasma - mass spectrometry (ICP-MS)</md:name>
+<md:term id="col8.ds11961427.method125.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds11961427.method125.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds11961427.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>230Th diss [dpm/m**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds11961428" source="data" type="numeric">
+<md:parameter id="col9.ds11961428.param4941">
+<md:name>Thorium-230, dissolved, standard deviation</md:name>
+<md:shortName>230Th diss std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds11961428.param4941.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="22" fragment="2" id="col9.ds11961428.param4941.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term endOffset="42" fragment="3" id="col9.ds11961428.param4941.term37764" startOffset="24" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11961428.method125">
+<md:name>Inductively coupled plasma - mass spectrometry (ICP-MS)</md:name>
+<md:term id="col9.ds11961428.method125.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds11961428.method125.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds11961428.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>230Th diss std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds11961429" source="data" type="numeric">
+<md:parameter id="col10.ds11961429.param4944">
+<md:name>Protactinium-231, dissolved</md:name>
+<md:shortName>231Pa diss</md:shortName>
+<md:unit>dpm/m**3</md:unit>
+<md:term endOffset="16" fragment="1" id="col10.ds11961429.param4944.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col10.ds11961429.param4944.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11961429.method125">
+<md:name>Inductively coupled plasma - mass spectrometry (ICP-MS)</md:name>
+<md:term id="col10.ds11961429.method125.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds11961429.method125.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds11961429.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>231Pa diss [dpm/m**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.000" id="col11.ds11961430" source="data" type="numeric">
+<md:parameter id="col11.ds11961430.param4945">
+<md:name>Protactinium-231, dissolved, standard deviation</md:name>
+<md:shortName>231Pa diss std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="16" fragment="1" id="col11.ds11961430.param4945.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col11.ds11961430.param4945.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term endOffset="47" fragment="3" id="col11.ds11961430.param4945.term37764" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11961430.method125">
+<md:name>Inductively coupled plasma - mass spectrometry (ICP-MS)</md:name>
+<md:term id="col11.ds11961430.method125.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col11.ds11961430.method125.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds11961430.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>231Pa diss std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.000" id="col12.ds11961431" source="data" type="numeric">
+<md:parameter id="col12.ds11961431.param106272">
+<md:name>Protactinium-231/Thorium-230 ratio</md:name>
+<md:shortName>231Pa/230Th</md:shortName>
+<md:term endOffset="16" fragment="1" id="col12.ds11961431.param106272.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+<md:term endOffset="28" fragment="2" id="col12.ds11961431.param106272.term40009" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="34" fragment="3" id="col12.ds11961431.param106272.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="29" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11961431.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col12.ds11961431.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>231Pa/230Th</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.000" id="col13.ds11961432" source="data" type="numeric">
+<md:parameter id="col13.ds11961432.param106273">
+<md:name>Protactinium-231/Thorium-230 ratio, standard deviation</md:name>
+<md:shortName>231Pa/230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="16" fragment="1" id="col13.ds11961432.param106273.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+<md:term endOffset="28" fragment="2" id="col13.ds11961432.param106273.term40009" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="34" fragment="3" id="col13.ds11961432.param106273.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="29" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="54" fragment="4" id="col13.ds11961432.param106273.term37764" startOffset="36" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11961432.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col13.ds11961432.pi36365">
+<md:lastName>Kretschmer</md:lastName>
+<md:firstName>Sven</md:firstName>
+<md:eMail>Sven.Kretschmer@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/sven-kretschmer.html</md:URI>
+</md:PI>
+<md:caption>231Pa/230Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword id="keywords.term33871" type="fromDatabase">deNBIchemical</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10649</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22</md:techKeyword>
+<md:techKeyword type="autoGenerated">author25637</md:techKeyword>
+<md:techKeyword type="autoGenerated">author36365</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis341</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383183</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383788</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign37528</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign37529</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2676985</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2676986</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2676987</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2676988</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2676989</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode500000</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10667</md:techKeyword>
+<md:techKeyword type="autoGenerated">method125</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106272</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106273</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28070</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4940</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4941</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4944</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4945</md:techKeyword>
+<md:techKeyword type="autoGenerated">param715</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92761</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi36365</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4115</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4275</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073493</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20366</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term33871</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40992</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43821</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43834</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43927</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype5</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-06-17T17:04:42Z"/>
+<md:entry key="lastModified" value="2024-02-16T11:46:33"/>
+<md:entry key="filename" value="64PE319_and_64PE321_dissolved_radionuclides"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="validated"/>
+<md:entry key="status_num" value="3"/>
+<md:entry key="DOIRegistryStatus" value="not to be registered"/>
+<md:entry key="DOIRegistryStatus_num" value="1"/>
+<md:entry key="loginOption" value="access rights needed"/>
+<md:entry key="loginOption_num" value="3"/>
+</md:technicalInfo>
+</md:MetaData>

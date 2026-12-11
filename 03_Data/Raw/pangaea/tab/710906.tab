@@ -1,0 +1,52 @@
+/* DATA DESCRIPTION:
+Citation:	Higgins, Sean M; Anderson, Robert F; Marcantonio, Franco; Schlosser, Peter; Stute, Martin (2002): (Table 1) Radioisotopic data of bulk sediment from ODP Hole 130-806C [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.710906, 
+	In supplement to: Higgins, SM et al. (2002): Sediment focusing creates 100-ka cycles in interplanetary dust accumulation on the Ontong Java Platea. Earth and Planetary Science Letters, 203(1), 383-397, https://doi.org/10.1016/S0012-821X(02)00864-6
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	LATITUDE: 0.318500 * LONGITUDE: 159.361000
+	DATE/TIME START: 1990-02-23T01:30:00 * DATE/TIME END: 1990-02-25T19:00:00
+	MINIMUM DEPTH, sediment/rock: 0.30 m * MAXIMUM DEPTH, sediment/rock: 4.20 m
+Event(s):	130-806C * LATITUDE: 0.318500 * LONGITUDE: 159.361000 * DATE/TIME START: 1990-02-23T01:30:00 * DATE/TIME END: 1990-02-25T19:00:00 * ELEVATION: -2520.8 m * PENETRATION: 776.4 m * RECOVERY: 523.62 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg130 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 62 cores; 587.6 m cored; 0 m drilled; 89.1 % recovery
+Comment:	Chronology is taken from Berger et al (1994, doi:10.1130/0091-7613(1994)022<0463:QTSFTO>2.3.CO;2). Mapping of depths between Site 130-806 Holes B and C is taken from Lyle et al. (1993, doi:10.2973/odp.proc.sr.130.043.1993) but little modification was required in the upper 4 m of the section. Depths shown mark midpoint of the sampled intervals
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Thorium-230 [dpm/g] (230Th) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2
+	Thorium-230, standard deviation [±] (230Th std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2 * COMMENT: 1-sigma error
+	Thorium-232 [dpm/g] (232Th) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2
+	Thorium-232, standard deviation [±] (232Th std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2 * COMMENT: 1-sigma error
+	Uranium-238 [dpm/g] (238U) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2
+	Uranium-238, standard deviation [±] (238U std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2 * COMMENT: 1-sigma error
+	Thorium-230 excess [dpm/g] (230Th xs) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: Calculated
+	Thorium-230 excess, standard deviation [±] (230Th xs std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: Calculated * COMMENT: 1-sigma error
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	232 data points
+*/
+Depth sed [m]	Age [ka BP]	230Th [dpm/g]	230Th std dev [±]	232Th [dpm/g]	232Th std dev [±]	238U [dpm/g]	238U std dev [±]	230Th xs [dpm/g]	230Th xs std dev [±]
+0.30	12	4.50	0.10	0.052	0.003	0.200	0.01	4.96	0.17
+0.48	19	5.14	0.11	0.205	0.010	0.214	0.03	5.93	0.21
+0.55	23	4.46	0.04	0.171	0.007	0.172	0.01	5.35	0.15
+0.55	23	4.20	0.23	0.193	0.008	0.209	0.01	5.01	0.22
+0.77	32	2.62	0.04	0.194	0.008	0.156	0.01	3.66	0.13
+1.00	40	3.27	0.01	0.154	0.006	0.306	0.02	4.47	0.11
+1.20	50	2.73	0.05	0.137	0.005	0.614	0.03	3.83	0.13
+1.62	72	2.28	0.02	0.115	0.007	0.209	0.01	4.14	0.14
+1.80	80	3.16	0.06	0.142	0.006	0.153	0.01	6.32	0.22
+1.92	87	2.58	0.04	0.154	0.006	0.447	0.02	5.05	0.18
+2.05	94	2.25	0.02	0.126	0.005	0.227	0.02	4.94	0.12
+2.27	103	2.24	0.06	0.152	0.006	0.219	0.01	5.33	0.19
+2.40	110	2.02	0.06	0.113	0.010	0.285	0.01	4.94	0.17
+2.50	115	2.06	0.03	0.119	0.005	0.305	0.02	5.23	0.21
+2.70	126	1.88	0.03	0.164	0.007	0.487	0.02	4.74	0.17
+2.81	139	1.71	0.04	0.166	0.007	0.653	0.03	4.18	0.19
+2.98	148	1.51	0.08	0.144	0.006	0.100	0.03	3.85	0.13
+3.11	155	1.76	0.04	0.222	0.009	1.002	0.05	3.73	0.18
+3.29	164	1.57	0.03	0.168	0.007	1.006	0.06	3.09	0.11
+3.48	173	3.03	0.03	0.124	0.005	2.373	0.12	4.57	0.16
+3.55	177	2.03	0.03	0.211	0.011	0.571	0.03	3.53	0.12
+3.70	184	0.86	0.01	0.139	0.006	0.256	0.01	3.36	0.09
+3.72	185	1.36	0.03	0.195	0.009	0.697	0.03	3.94	0.14
+3.85	190	0.92	0.02	0.142	0.006	0.341	0.02	3.44	0.12
+3.90	193	0.94	0.02	0.133	0.005	0.317	0.02	3.79	0.13
+4.00	197	0.77	0.03	0.106	0.004	0.240	0.01	3.34	0.08
+4.00	197	0.88	0.03	0.106	0.006	0.427	0.02	2.98	0.16
+4.15	202	0.85	0.02	0.145	0.006	0.460	0.02	2.70	0.12
+4.20	205	0.88	0.01	0.133	0.005	0.356	0.02	3.60	0.21

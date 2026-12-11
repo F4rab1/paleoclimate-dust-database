@@ -1,0 +1,103 @@
+/* DATA DESCRIPTION:
+Citation:	Dudley, Walter C; Nelson, Campbell S (1989): (Table I) Vital effect adjusted stable oxygen isotope ratios of Quaternary nannoplankton in DSDP Hole 90-593 from the Challenger Plateau, South Tasman Sea [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.683885, 
+	In supplement to: Dudley, WC; Nelson, CS (1989): Quaternary surface-water stable isotope signal from calcareous nannofossils at DSDP Site 593, southern Tasman Sea. Marine Micropaleontology, 13(4), 353-373, https://doi.org/10.1016/0377-8398(89)90025-X
+Project(s):	Deep Sea Drilling Project (DSDP) (URI: https://www.deepseadrilling.org/)
+Coverage:	LATITUDE: -40.507800 * LONGITUDE: 167.674500
+	DATE/TIME START: 1982-12-28T00:00:00 * DATE/TIME END: 1982-12-28T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.31 m * MAXIMUM DEPTH, sediment/rock: 32.61 m
+Event(s):	90-593 * LATITUDE: -40.507800 * LONGITUDE: 167.674500 * DATE/TIME: 1982-12-28T00:00:00 * ELEVATION: -1068.0 m * PENETRATION: 571.5 m * RECOVERY: 469.5 m * LOCATION: South Pacific/Tasman Sea/PLATEAU * CAMPAIGN: Leg90 * BASIS: Glomar Challenger (URI: https://www-odp.tamu.edu:443/glomar.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery
+Comment:	Weight correction factor (Sigma f) corrects the species-depending fractionation factors ranging from +1.6‰ to -2.5‰ for different coccolithophore species. Sigma f = (-1.2a-1.6b+2.5c+2.5d+2.2e-1.6g)/100, with a b c d e g represents estimates of the weigth percent of species. a = gephyrocapsids, b = Emiliana huxleyi, c = Calcidiscus leptoporus, d = Umbilicosphaera sp., e = Syracosphaera sp., g = Pseudoemiliana lacunosa. Vital effect adjustment is calculated from raw delta18O data (Nelsen et al., 1986, doi:10.1594/PANGAEA.683884): d18O(vea) = d18O(raw) + Sigma f
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Sample code/label (Sample label) * PI: Dudley, Walter C * METHOD/DEVICE: DSDP/ODP/IODP sample designation (URI: hdl:10013/epic.27914.d001)
+	δ18O, reconstructed [‰] (δ18O reconst) * PI: Dudley, Walter C * METHOD/DEVICE: Calculated * COMMENT: Sigma f, calcareous nannoplankton
+	δ18O, adjusted/corrected [‰] (δ18O corr) * PI: Dudley, Walter C * METHOD/DEVICE: Calculated * COMMENT: Vea d18O, vital effect adjustment, calcareous nannoplankton
+	Δδ13C [‰ PDB] (Δδ13C) * PI: Dudley, Walter C * METHOD/DEVICE: Calculated * COMMENT: nannoplankton-benthic foraminifera (data from Nelson et al., 1986)
+	Gephyrocapsa spp. [%] (Gephyrocapsa spp.) * PI: Dudley, Walter C * COMMENT: Weight pecent
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	412 data points
+*/
+Depth sed [m]	Sample label	δ18O reconst [‰]	δ18O corr [‰]	Δδ13C [‰ PDB]	Gephyrocapsa spp. [%]
+0.31	90-593-1-1,30	-0.83	2.36	1.14	50
+0.57	90-593-1-1,56	-0.02	2.73	0.90	30
+0.81	90-593-1-1,80	-0.39	1.81	0.18	40
+1.29	90-593-1-1,128	-0.30	1.97	0.35	40
+1.81	90-593-1-2,30	-0.35	1.35	0.53	30
+2.07	90-593-1-2,56	-0.18	1.64	0.09	30
+2.31	90-593-1-2,80	-0.19	2.33	1.09	40
+2.79	90-593-1-2,128	-0.19	2.50	0.76	40
+3.31	90-593-1-3,30	-0.47	2.51	2.30	50
+3.57	90-593-1-3,56	0.05	2.51	0.75	20
+3.81	90-593-1-3,80	0.10	2.14	1.08	20
+4.29	90-593-1-3,128	0.25	2.13	0.13	25
+4.81	90-593-1-4,30	0.46	3.50	1.45	20
+5.07	90-593-1-4,56	0.05	3.25	2.74	20
+5.41	90-593-2-1,30	-0.60	2.16		80
+5.91	90-593-2-1,80	-0.71	2.92	3.09	80
+6.39	90-593-2-1,128	-0.45	2.46	3.04	60
+6.54	90-593-2-1,143	-0.60	1.77	2.82	80
+6.91	90-593-2-2,30	-0.84	1.92	2.72	80
+7.41	90-593-2-2,80	-0.59	1.60		80
+7.89	90-593-2-2,128	-0.59	2.18		80
+8.04	90-593-2-2,143	-0.60	2.28		80
+8.41	90-593-2-3,30	-0.71	3.62	4.21	80
+8.91	90-593-2-3,80	-0.71	4.05	3.94	80
+9.39	90-593-2-3,128	-0.71	3.54	4.41	80
+9.54	90-593-2-3,143	-0.71	3.19	5.11	80
+9.91	90-593-2-4,30	-0.79	2.51	2.52	80
+10.41	90-593-2-4,80	-0.79	2.14	1.96	80
+10.89	90-593-2-4,128	-0.75	2.00	2.36	70
+11.04	90-593-2-4,143	-0.79	1.52	3.19	60
+11.41	90-593-2-5,30	-0.54	1.81	2.59	60
+11.91	90-593-2-5,80	-0.67	2.68	3.11	60
+12.39	90-593-2-5,128	-0.68	1.77	2.14	60
+12.54	90-593-2-5,143	-0.48	3.13	2.62	60
+12.91	90-593-2-6,30	-0.67	2.73	2.45	70
+13.41	90-593-2-6,80	-0.27	2.17	1.54	60
+13.89	90-593-2-6,128	-0.27	2.08	1.22	60
+15.00	90-593-3-1,30	-0.71	2.06	0.61	40
+15.26	90-593-3-1,56	0.27	2.17	0.20	10
+15.50	90-593-3-1,80	-0.18	2.21	0.73	30
+15.98	90-593-3-1,128	-0.02	2.22	0.89	30
+16.50	90-593-3-2,30	-0.71	2.86	2.03	80
+16.76	90-593-3-2,56	-0.92	2.90	2.72	80
+17.00	90-593-3-2,80	-0.75	1.53		70
+17.48	90-593-3-2,128	-0.43	1.16	1.16	50
+18.00	90-593-3-3,30	-0.30	2.12	1.30	40
+18.26	90-593-3-3,56	-0.51	2.02	1.10	50
+18.50	90-593-3-3,80	-0.71	1.84	1.58	50
+18.98	90-593-3-3,128	-0.30	2.41	1.61	40
+19.50	90-593-3-4,30	-0.35	2.17		40
+19.76	90-593-3-4,56	-0.01	2.43	0.92	50
+20.00	90-593-3-4,80	-0.83	1.21	0.75	50
+20.48	90-593-3-4,128	-0.08	1.39	0.97	40
+21.00	90-593-3-5,30	-0.71	1.22	1.53	50
+21.26	90-593-3-5,56	-0.46	1.71	1.40	40
+21.50	90-593-3-5,80	-0.06	1.78		40
+21.98	90-593-3-5,128	-0.17	2.26	1.41	50
+22.50	90-593-3-6,30	-0.83	1.02	1.66	50
+22.76	90-593-3-6,56	-0.71	1.94	1.66	40
+23.00	90-593-3-6,80	-0.67	2.39	1.44	50
+23.48	90-593-3-6,128	-0.09	2.44	1.94	30
+24.61	90-593-4-1,30	-0.44	3.00	0.82	20
+24.87	90-593-4-1,56	-0.03	2.49	1.55	20
+25.11	90-593-4-1,80	-0.03	2.19	1.30	20
+25.59	90-593-4-1,128	-0.28	2.50	0.81	20
+26.11	90-593-4-2,30	-0.12	3.42	1.34	20
+26.37	90-593-4-2,56	-0.50	2.42	1.43	30
+26.61	90-593-4-2,80	-0.63	1.23	1.29	20
+27.09	90-593-4-2,128	-0.75	0.98	1.68	30
+27.61	90-593-4-3,30	-0.26	1.23	0.55	10
+27.87	90-593-4-3,56	-0.22	1.43		20
+28.11	90-593-4-3,80	-0.09	2.92	1.35	30
+28.59	90-593-4-3-128	-0.13	1.37	1.22	20
+29.11	90-593-4-4,30	-0.59	0.56	0.83	30
+29.37	90-593-4-4,56	-0.38	1.09	0.81	20
+29.61	90-593-4-4,80	-0.17	1.07	0.26	10
+30.09	90-593-4-4,128	-0.70	0.98	0.70	20
+30.61	90-593-4-5,30	-0.67	1.33	0.96	50
+30.86	90-593-4-5,56	-0.58	0.62	0.57	50
+31.11	90-593-4-5,80	-0.42	1.09	0.59	50
+31.59	90-593-4-5,128	-0.38	0.97	0.00	20
+32.11	90-593-4-6,30	-0.17	1.11	-0.25	10
+32.37	90-593-4-6,56	-0.01	1.25	-0.89	10
+32.61	90-593-4-6,80	-0.90	1.37	0.69	5

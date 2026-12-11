@@ -1,0 +1,378 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset788039">
+<md:author id="dataset.author694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:author>
+<md:year>2001</md:year>
+<md:title>(Table T3) Stable isotope ratios and abundances of foraminifera from ODP Hole 172-1063D</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.788039</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.788040</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref37052" relationType="Related to" relationTypeId="12">
+<md:author id="ref37052.author694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:author>
+<md:year>2001</md:year>
+<md:title>Data report: Late Pleistocene stable isotope studies of ODP Sites 1054, 1055, and 1063</md:title>
+<md:type id="ref37052.reftype15">book chapter</md:type>
+<md:source>In: Keigwin, LD; Rio, D; Acton, GD; Arnold, E (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>172</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.172.213.2001</md:URI>
+<md:pages>1-14</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-57.61511</md:westBoundLongitude>
+<md:eastBoundLongitude>-57.61511</md:eastBoundLongitude>
+<md:southBoundLatitude>33.68619</md:southBoundLatitude>
+<md:northBoundLatitude>33.68619</md:northBoundLatitude>
+<md:meanLongitude>-57.61511</md:meanLongitude>
+<md:meanLatitude>33.68619</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-04-01T06:20:00</md:minDateTime>
+<md:maxDateTime>1997-04-01T06:20:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>35.5</md:min>
+<md:max>40.56</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event82502" typeName="Generic Event">
+<md:label>172-1063D</md:label>
+<md:latitude>33.68619</md:latitude>
+<md:longitude>-57.61511</md:longitude>
+<md:location id="event82502.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4584.3</md:elevation>
+<md:dateTime>1997-04-01T06:20:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event82502.campaign3375725" legacyId="event82502.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82502.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82502.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82502.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82502.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">173.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">176.54 m</md:attribute>
+<md:comment>19 cores; 173.1 m cored; 0 m drilled; 102 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1022</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Depth, sediment is given in mbsf.</md:comment>
+<md:matrixColumn col="0" id="col0.ds11831524" source="data" type="string">
+<md:parameter id="col0.ds11831524.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11831524.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11831524.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="#0.00" id="col1.ds1439286" source="geocode" type="numeric">
+<md:parameter id="col1.ds1439286.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1439286.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1439286.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1439286.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1439286.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds11831526" source="data" type="numeric">
+<md:parameter id="col2.ds11831526.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds11831526.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col2.ds11831526.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11831526.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00" id="col3.ds11831527" source="data" type="numeric">
+<md:parameter id="col3.ds11831527.param6">
+<md:name>Age model</md:name>
+<md:shortName>Age model</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col3.ds11831527.param6.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11831527.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:caption>Age model [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds11831528" source="data" type="numeric">
+<md:parameter id="col4.ds11831528.param89367">
+<md:name>Sample, dry mass</md:name>
+<md:shortName>Samp dm</md:shortName>
+<md:unit>g</md:unit>
+<md:term endOffset="16" fragment="1" id="col4.ds11831528.param89367.term38564" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>dry mass</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Dry_matter</md:URI>
+</md:term>
+<md:term id="col4.ds11831528.param89367.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11831528.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:caption>Samp dm [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0" id="col5.ds11831529" source="data" type="numeric">
+<md:parameter id="col5.ds11831529.param7392">
+<md:name>Globigerinoides ruber</md:name>
+<md:shortName>G. ruber</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+<md:term endOffset="21" fragment="1" id="col5.ds11831529.param7392.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term id="col5.ds11831529.param7392.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11831529.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:comment>picked</md:comment>
+<md:caption>G. ruber [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0" id="col6.ds11831530" source="data" type="numeric">
+<md:parameter id="col6.ds11831530.param59388">
+<md:name>Cibicidoides spp.</md:name>
+<md:shortName>Cibicidoides spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col6.ds11831530.param59388.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11831530.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:comment>total</md:comment>
+<md:caption>Cibicidoides spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0" id="col7.ds11831531" source="data" type="numeric">
+<md:parameter id="col7.ds11831531.param30203">
+<md:name>Nuttallides umbonifera</md:name>
+<md:shortName>N. umbonifera</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=466429</md:URI>
+<md:term id="col7.ds11831531.param30203.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11831531.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:caption>N. umbonifera [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds11831532" source="data" type="numeric">
+<md:parameter id="col8.ds11831532.param50005">
+<md:name>Globigerinoides ruber, δ18O</md:name>
+<md:shortName>G. ruber δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="21" fragment="1" id="col8.ds11831532.param50005.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col8.ds11831532.param50005.term1073093" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11831532.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col8.ds11831532.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:caption>G. ruber δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds11831533" source="data" type="numeric">
+<md:parameter id="col9.ds11831533.param50004">
+<md:name>Globigerinoides ruber, δ13C</md:name>
+<md:shortName>G. ruber δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="21" fragment="1" id="col9.ds11831533.param50004.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col9.ds11831533.param50004.term1073089" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11831533.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col9.ds11831533.pi694">
+<md:lastName>Keigwin</md:lastName>
+<md:firstName>Lloyd D</md:firstName>
+<md:eMail>lkeigwin@whoi.edu</md:eMail>
+<md:URI>https://www.whoi.edu/profile/lkeigwin/</md:URI>
+</md:PI>
+<md:caption>G. ruber δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author694</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10403</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375725</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82502</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method250</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30203</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50004</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50005</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59388</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7392</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param89367</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi694</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref37052</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047599</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38564</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:07:19Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:39"/>
+<md:entry key="filename" value="172-1063D_foram-isotopes"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-09-26T03:06:17"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

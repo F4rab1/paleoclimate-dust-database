@@ -1,0 +1,367 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset912760">
+<md:author id="dataset.author21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:author>
+<md:author id="dataset.author50649">
+<md:lastName>Caballero-Gill</md:lastName>
+<md:firstName>Rocio P</md:firstName>
+<md:eMail>rcaballe@gmu.edu</md:eMail>
+</md:author>
+<md:author id="dataset.author74257">
+<md:lastName>Novak</md:lastName>
+<md:firstName>Joseph B</md:firstName>
+<md:eMail>jobnovak@ucsc.edu</md:eMail>
+<md:orcid>0000-0002-8569-2645</md:orcid>
+</md:author>
+<md:year>2020</md:year>
+<md:title>Revised density analysis for the late Pliocene composite section from ODP Hole 138-850A and 138-850B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.912760</md:URI>
+<md:dateTime>2020-02-28T09:49:02</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.931478</md:parentURI>
+</md:citation>
+<md:abstract>Wet bulk density values obtained for the mid to late Pliocene composite section at ODP Site 138-850, determined by shipboard measurements using the GRAPE device.  Values are reported as wet bulk density and also as detrended and normalized values.</md:abstract>
+<md:reference dataciteRelType="IsSupplementTo" group="200" id="ref103344" relationType="Supplement to" relationTypeId="5">
+<md:author id="ref103344.author21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:author>
+<md:author id="ref103344.author50649">
+<md:lastName>Caballero-Gill</md:lastName>
+<md:firstName>Rocio P</md:firstName>
+<md:eMail>rcaballe@gmu.edu</md:eMail>
+</md:author>
+<md:author id="ref103344.author74257">
+<md:lastName>Novak</md:lastName>
+<md:firstName>Joseph B</md:firstName>
+<md:eMail>jobnovak@ucsc.edu</md:eMail>
+<md:orcid>0000-0002-8569-2645</md:orcid>
+</md:author>
+<md:year>2021</md:year>
+<md:title>A revised mid-Pliocene composite section centered on the M2 glacial event for ODP Site 846</md:title>
+<md:source id="ref103344.journal3567" relatedTermIds="33974,34008" type="journal">Climate of the Past</md:source>
+<md:volume>17(3)</md:volume>
+<md:URI>https://doi.org/10.5194/cp-17-1385-2021</md:URI>
+<md:pages>1385-1394</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-110.52143</md:westBoundLongitude>
+<md:eastBoundLongitude>-110.52138</md:eastBoundLongitude>
+<md:southBoundLatitude>1.29711</md:southBoundLatitude>
+<md:northBoundLatitude>1.29728</md:northBoundLatitude>
+<md:meanLongitude>-110.52140499999999</md:meanLongitude>
+<md:meanLatitude>1.2971949999999999</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1991-06-12T21:48:00</md:minDateTime>
+<md:maxDateTime>1991-06-16T12:04:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>49.206</md:min>
+<md:max>75.8</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event31266" typeName="Generic Event">
+<md:label>138-850A</md:label>
+<md:latitude>1.29728</md:latitude>
+<md:longitude>-110.52138</md:longitude>
+<md:location id="event31266.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3786.1</md:elevation>
+<md:dateTime>1991-06-12T21:48:00</md:dateTime>
+<md:dateTime2>1991-06-13T12:44:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31266.campaign3383403" legacyId="event31266.campaign110" typeName="Generic Campaign">
+<md:label>Leg138</md:label>
+<md:dateTime>1991-05-06T00:00:00</md:dateTime>
+<md:dateTime2>1991-07-05T00:00:00</md:dateTime2>
+<md:basis id="event31266.campaign3383403.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Mayer, Larry A</md:responsible>
+<md:responsible>Pisias, Nicklas G</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.138.1992</md:attribute>
+</md:campaign>
+<md:basis id="event31266.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31266.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31266.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">74.2 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">77.12 m</md:attribute>
+<md:comment>8 cores; 74.2 m cored; 0 m drilled; 103.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event31267" typeName="Generic Event">
+<md:label>138-850B</md:label>
+<md:latitude>1.29711</md:latitude>
+<md:longitude>-110.52143</md:longitude>
+<md:location id="event31267.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3786.1</md:elevation>
+<md:dateTime>1991-06-13T12:44:00</md:dateTime>
+<md:dateTime2>1991-06-16T12:04:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31267.campaign3383403" legacyId="event31267.campaign110" typeName="Generic Campaign">
+<md:label>Leg138</md:label>
+<md:dateTime>1991-05-06T00:00:00</md:dateTime>
+<md:dateTime2>1991-07-05T00:00:00</md:dateTime2>
+<md:basis id="event31267.campaign3383403.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Mayer, Larry A</md:responsible>
+<md:responsible>Pisias, Nicklas G</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.138.1992</md:attribute>
+</md:campaign>
+<md:basis id="event31267.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31267.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31267.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">399.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">393.58 m</md:attribute>
+<md:comment>42 cores; 396.8 m cored; 0 m drilled; 99.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">13420</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds13860646" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13860646.pi21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds13860647" source="data" type="string">
+<md:parameter id="col1.ds13860647.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds13860647.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds13860647.pi21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:PI>
+<md:comment>Section top</md:comment>
+<md:caption>Sample label (Section top, DSDP/ODP/IODP sa...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="##0.00" id="col2.ds13860648" source="geocode" type="numeric">
+<md:parameter id="col2.ds13860648.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds13860648.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col2.ds13860648.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col2.ds13860648.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col2.ds13860648.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds13860648.pi21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00000000" id="col3.ds13860649" source="data" type="numeric">
+<md:parameter id="col3.ds13860649.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds13860649.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col3.ds13860649.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds13860649.pi21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.0000" id="col4.ds13860650" source="data" type="numeric">
+<md:parameter id="col4.ds13860650.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds13860650.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col4.ds13860650.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds13860650.pi21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds13860651" source="data" type="numeric">
+<md:parameter id="col5.ds13860651.param23">
+<md:name>Density, wet bulk</md:name>
+<md:shortName>WBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col5.ds13860651.param23.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds13860651.pi21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:PI>
+<md:caption>WBD [g/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.0000" id="col6.ds13860652" source="data" type="numeric">
+<md:parameter id="col6.ds13860652.param23">
+<md:name>Density, wet bulk</md:name>
+<md:shortName>WBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col6.ds13860652.param23.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds13860652.method117">
+<md:name>Gamma-ray attenuation porosity evaluator (GRAPE)</md:name>
+<md:term id="col6.ds13860652.method117.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds13860652.method117.term2299479" semanticURI="SDN:L05::LAB22" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gamma-ray spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB22/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds13860652.pi21833">
+<md:lastName>Herbert</md:lastName>
+<md:firstName>Timothy D</md:firstName>
+<md:eMail>Timothy_Herbert@brown.edu</md:eMail>
+<md:orcid>0000-0003-1556-4290</md:orcid>
+</md:PI>
+<md:comment>normalized</md:comment>
+<md:caption>WBD [g/cm**3] (normalized, Gamma-ray attenua...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term52716" type="fromDatabase">M2 glaciation</md:keyword>
+<md:keyword id="keywords.term52715" type="fromDatabase">Pliocene Paleoceanography</md:keyword>
+<md:keyword id="keywords.term52717" type="fromDatabase">Pliocene stratigraphy</md:keyword>
+<md:techKeyword id="keywords.term233" type="fromDatabase">GFBio</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21833</md:techKeyword>
+<md:techKeyword type="autoGenerated">author50649</md:techKeyword>
+<md:techKeyword type="autoGenerated">author74257</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign110</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383403</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31266</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31267</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal3567</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method117</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi21833</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref103344</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299479</md:techKeyword>
+<md:techKeyword type="autoGenerated">term233</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52715</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52716</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52717</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:51:12Z"/>
+<md:entry key="lastModified" value="2021-05-17T05:31:32"/>
+<md:entry key="filename" value="138-850_TS11_composite_density"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2021-06-15T06:38:35"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

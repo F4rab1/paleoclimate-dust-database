@@ -1,0 +1,346 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset816141">
+<md:author id="dataset.author10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:author>
+<md:year>1983</md:year>
+<md:title>(Table 11) Pore-water chemistry of samples from DSDP Hole 70-509B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.816141</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.816145</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref59547" relationType="Related to" relationTypeId="12">
+<md:author id="ref59547.author10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:author>
+<md:year>1983</md:year>
+<md:title>Pore-water chemistry, Sites 506 - 509, Deep Sea Drilling Project</md:title>
+<md:type id="ref59547.reftype15">book chapter</md:type>
+<md:source>In: Honnorez, J; Von Herzen, RP; et al. (eds.), Initial Reports of the Deep Sea Drilling Project (U.S. Govt. Printing Office)</md:source>
+<md:volume>70</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.70.119.1983</md:URI>
+<md:pages>343-353</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.1322</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.1322</md:eastBoundLongitude>
+<md:southBoundLatitude>0.5888</md:southBoundLatitude>
+<md:northBoundLatitude>0.5888</md:northBoundLatitude>
+<md:meanLongitude>-86.1322</md:meanLongitude>
+<md:meanLatitude>0.5888</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1979-11-27T00:00:00</md:minDateTime>
+<md:maxDateTime>1979-11-27T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>1.5</md:min>
+<md:max>33.29</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12795" typeName="Generic Event">
+<md:label>70-509B</md:label>
+<md:latitude>0.5888</md:latitude>
+<md:longitude>-86.1322</md:longitude>
+<md:location id="event12795.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2687.0</md:elevation>
+<md:dateTime>1979-11-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12795.campaign3374938" legacyId="event12795.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12795.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12795.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12795.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12795.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">33.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">32.5 m</md:attribute>
+<md:comment>8 cores; 33.8 m cored; 0 m drilled; 96.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">119</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.00" id="col0.ds1475610" source="geocode" type="numeric">
+<md:parameter id="col0.ds1475610.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1475610.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1475610.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1475610.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1475610.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:comment>mbsf</md:comment>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds12131667" source="data" type="string">
+<md:parameter id="col1.ds12131667.param7056">
+<md:name>Identification</md:name>
+<md:shortName>ID</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds12131667.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds12131668" source="data" type="string">
+<md:parameter id="col2.ds12131668.param16065">
+<md:name>Sample ID</md:name>
+<md:shortName>Sample ID</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds12131668.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Sample ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0" id="col3.ds12131669" source="data" type="numeric">
+<md:parameter id="col3.ds12131669.param80002">
+<md:name>Silicon dioxide</md:name>
+<md:shortName>SiO2</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Silicon_dioxide</md:URI>
+<md:term endOffset="15" fragment="1" id="col3.ds12131669.param80002.term1073224" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30563" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>silicon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30563</md:URI>
+</md:term>
+<md:term id="col3.ds12131669.param80002.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds12131669.method6386">
+<md:name>Colorimetry</md:name>
+</md:method>
+<md:PI id="col3.ds12131669.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>SiO2 [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds12131670" source="data" type="numeric">
+<md:parameter id="col4.ds12131670.param20788">
+<md:name>Ammonia</md:name>
+<md:shortName>NH3</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:term id="col4.ds12131670.param20788.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds12131670.method6386">
+<md:name>Colorimetry</md:name>
+</md:method>
+<md:PI id="col4.ds12131670.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>NH3 [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds12131671" source="data" type="numeric">
+<md:parameter id="col5.ds12131671.param59">
+<md:name>Calcium</md:name>
+<md:shortName>Ca</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="7" fragment="1" id="col5.ds12131671.param59.term38520" semanticURI="http://purl.obolibrary.org/obo/CHEBI_22984" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>calcium</md:name>
+<md:optionalName>Ca</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:22984</md:URI>
+</md:term>
+<md:term id="col5.ds12131671.param59.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds12131671.method713">
+<md:name>EGTA titration (Tsunogai et al., 1968)</md:name>
+<md:URI>https://doi.org/10.1016/0039-9140(68)80247-4%C2%A0</md:URI>
+</md:method>
+<md:PI id="col5.ds12131671.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Ca [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds12131672" source="data" type="numeric">
+<md:parameter id="col6.ds12131672.param60">
+<md:name>Magnesium</md:name>
+<md:shortName>Mg</md:shortName>
+<md:unit>mmol/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col6.ds12131672.param60.term40665" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>magnesium</md:name>
+</md:term>
+<md:term id="col6.ds12131672.param60.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds12131672.method713">
+<md:name>EGTA titration (Tsunogai et al., 1968)</md:name>
+<md:URI>https://doi.org/10.1016/0039-9140(68)80247-4%C2%A0</md:URI>
+</md:method>
+<md:PI id="col6.ds12131672.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Mg [mmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0" id="col7.ds12131673" source="data" type="numeric">
+<md:parameter id="col7.ds12131673.param64">
+<md:name>Manganese</md:name>
+<md:shortName>Mn</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:term endOffset="9" fragment="1" id="col7.ds12131673.param64.term38521" semanticURI="http://purl.obolibrary.org/obo/CHEBI_18291" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese</md:name>
+<md:optionalName>Mn</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18291</md:URI>
+</md:term>
+<md:term id="col7.ds12131673.param64.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds12131673.method7754">
+<md:name>Flame atomic absorption spectrometry (FAAS)</md:name>
+</md:method>
+<md:PI id="col7.ds12131673.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Mn [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0" id="col8.ds12131674" source="data" type="numeric">
+<md:parameter id="col8.ds12131674.param63">
+<md:name>Iron</md:name>
+<md:shortName>Fe</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:term id="col8.ds12131674.param63.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds12131674.method7754">
+<md:name>Flame atomic absorption spectrometry (FAAS)</md:name>
+</md:method>
+<md:PI id="col8.ds12131674.pi10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:PI>
+<md:caption>Fe [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10466</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign192</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374938</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12795</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6386</md:techKeyword>
+<md:techKeyword type="autoGenerated">method713</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7754</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20788</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59</md:techKeyword>
+<md:techKeyword type="autoGenerated">param60</md:techKeyword>
+<md:techKeyword type="autoGenerated">param63</md:techKeyword>
+<md:techKeyword type="autoGenerated">param64</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7056</md:techKeyword>
+<md:techKeyword type="autoGenerated">param80002</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi10466</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref59547</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073224</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38520</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38521</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40665</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:05:22Z"/>
+<md:entry key="lastModified" value="2016-01-05T15:41:56"/>
+<md:entry key="filename" value="70-509B_pore-water_chemistry"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-07-26T03:05:16"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

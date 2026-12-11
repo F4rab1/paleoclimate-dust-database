@@ -1,0 +1,942 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset706802">
+<md:author id="dataset.author33162">
+<md:lastName>Grigorov</md:lastName>
+<md:firstName>Ivo</md:firstName>
+<md:eMail>ivo_grigorov@hotmail.com</md:eMail>
+<md:orcid>0000-0001-6264-802X</md:orcid>
+</md:author>
+<md:author id="dataset.author22406">
+<md:lastName>Pearce</md:lastName>
+<md:firstName>Richard B</md:firstName>
+<md:eMail>rpl@noc.soton.ac.uk</md:eMail>
+</md:author>
+<md:author id="dataset.author10638">
+<md:lastName>Kemp</md:lastName>
+<md:firstName>Alan E S</md:firstName>
+<md:eMail>aesk@noc.soton.ac.uk</md:eMail>
+</md:author>
+<md:year>2002</md:year>
+<md:title>(Table 3) Relative diatom abundances in MIS12/11 of ODP Hole 177-1093A</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.706802</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.706805</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29272" relationType="Related to" relationTypeId="12">
+<md:author id="ref29272.author33162">
+<md:lastName>Grigorov</md:lastName>
+<md:firstName>Ivo</md:firstName>
+<md:eMail>ivo_grigorov@hotmail.com</md:eMail>
+<md:orcid>0000-0001-6264-802X</md:orcid>
+</md:author>
+<md:author id="ref29272.author22406">
+<md:lastName>Pearce</md:lastName>
+<md:firstName>Richard B</md:firstName>
+<md:eMail>rpl@noc.soton.ac.uk</md:eMail>
+</md:author>
+<md:author id="ref29272.author10638">
+<md:lastName>Kemp</md:lastName>
+<md:firstName>Alan E S</md:firstName>
+<md:eMail>aesk@noc.soton.ac.uk</md:eMail>
+</md:author>
+<md:year>2002</md:year>
+<md:title>Southern Ocean laminated diatom ooze: mat deposits and potential for palaeo-flux studies, ODP leg 177, Site 1093</md:title>
+<md:type id="ref29272.reftype1">journal article</md:type>
+<md:source id="ref29272.journal4350" relatedTermIds="34022" type="journal">Deep Sea Research Part II: Topical Studies in Oceanography</md:source>
+<md:volume>49(16)</md:volume>
+<md:URI>https://doi.org/10.1016/S0967-0645(02)00089-9</md:URI>
+<md:pages>3391-3407</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>5.8654</md:westBoundLongitude>
+<md:eastBoundLongitude>5.8654</md:eastBoundLongitude>
+<md:southBoundLatitude>-49.9766</md:southBoundLatitude>
+<md:northBoundLatitude>-49.9766</md:northBoundLatitude>
+<md:meanLongitude>5.8654</md:meanLongitude>
+<md:meanLatitude>-49.9766</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1998-01-10T16:24:00</md:minDateTime>
+<md:maxDateTime>1998-01-12T12:45:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode6262" name="ORDINAL NUMBER">
+<md:min>1.0</md:min>
+<md:max>27.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event89580" typeName="Generic Event">
+<md:label>177-1093A</md:label>
+<md:latitude>-49.9766</md:latitude>
+<md:longitude>5.8654</md:longitude>
+<md:location id="event89580.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3623.9</md:elevation>
+<md:dateTime>1998-01-10T16:24:00</md:dateTime>
+<md:dateTime2>1998-01-12T12:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event89580.campaign3383443" legacyId="event89580.campaign10578" typeName="Generic Campaign">
+<md:label>Leg177</md:label>
+<md:dateTime>1997-12-09T00:00:00</md:dateTime>
+<md:dateTime2>1998-02-07T00:00:00</md:dateTime2>
+<md:basis id="event89580.campaign3383443.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:responsible>Hodell, David A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.177.1999</md:attribute>
+</md:campaign>
+<md:basis id="event89580.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event89580.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event89580.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">309.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">263.69 m</md:attribute>
+<md:comment>34 cores; 309.4 m cored; 0 m drilled; 85.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">810</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="######0" id="col0.ds1360943" source="geocode" type="numeric">
+<md:parameter id="col0.ds1360943.geocode6262">
+<md:name>ORDINAL NUMBER</md:name>
+<md:shortName>Ord No</md:shortName>
+</md:parameter>
+<md:caption>Ord No</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds10658149" source="data" type="string">
+<md:parameter id="col1.ds10658149.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds10658149.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds10658149.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0" id="col2.ds10658150" source="data" type="numeric">
+<md:parameter id="col2.ds10658150.param833">
+<md:name>Actinocyclus actinochilus</md:name>
+<md:shortName>A. actinochilus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="25" fragment="1" id="col2.ds10658150.param833.term1050264" semanticURI="urn:lsid:marinespecies.org:taxname:341488" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus actinochilus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341488</md:URI>
+</md:term>
+<md:term id="col2.ds10658150.param833.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds10658150.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col2.ds10658150.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>A. actinochilus [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0" id="col3.ds10658151" source="data" type="numeric">
+<md:parameter id="col3.ds10658151.param835">
+<md:name>Actinocyclus ingens</md:name>
+<md:shortName>A. ingens</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="19" fragment="1" id="col3.ds10658151.param835.term1050043" semanticURI="urn:lsid:marinespecies.org:taxname:577848" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus ingens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=577848</md:URI>
+</md:term>
+<md:term id="col3.ds10658151.param835.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds10658151.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col3.ds10658151.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>A. ingens [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0" id="col4.ds10658152" source="data" type="numeric">
+<md:parameter id="col4.ds10658152.param8233">
+<md:name>Asteromphalus spp.</md:name>
+<md:shortName>Asteromphalus spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+<md:term endOffset="13" fragment="1" id="col4.ds10658152.param8233.term1050270" semanticURI="urn:lsid:marinespecies.org:taxname:162254" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+</md:term>
+<md:term id="col4.ds10658152.param8233.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds10658152.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col4.ds10658152.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:comment>var. 5</md:comment>
+<md:caption>Asteromphalus spp. [%] (var. 5, Counting, light micro...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0" id="col5.ds10658153" source="data" type="numeric">
+<md:parameter id="col5.ds10658153.param8233">
+<md:name>Asteromphalus spp.</md:name>
+<md:shortName>Asteromphalus spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+<md:term endOffset="13" fragment="1" id="col5.ds10658153.param8233.term1050270" semanticURI="urn:lsid:marinespecies.org:taxname:162254" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+</md:term>
+<md:term id="col5.ds10658153.param8233.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds10658153.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col5.ds10658153.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:comment>var. 6</md:comment>
+<md:caption>Asteromphalus spp. [%] (var. 6, Counting, light micro...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0" id="col6.ds10658154" source="data" type="numeric">
+<md:parameter id="col6.ds10658154.param8233">
+<md:name>Asteromphalus spp.</md:name>
+<md:shortName>Asteromphalus spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+<md:term endOffset="13" fragment="1" id="col6.ds10658154.param8233.term1050270" semanticURI="urn:lsid:marinespecies.org:taxname:162254" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+</md:term>
+<md:term id="col6.ds10658154.param8233.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds10658154.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col6.ds10658154.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:comment>var. 7</md:comment>
+<md:caption>Asteromphalus spp. [%] (var. 7, Counting, light micro...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0" id="col7.ds10658155" source="data" type="numeric">
+<md:parameter id="col7.ds10658155.param880">
+<md:name>Asteromphalus hookeri</md:name>
+<md:shortName>A. hookeri</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162259</md:URI>
+<md:term endOffset="21" fragment="1" id="col7.ds10658155.param880.term1049913" semanticURI="urn:lsid:marinespecies.org:taxname:162259" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus hookeri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162259</md:URI>
+</md:term>
+<md:term id="col7.ds10658155.param880.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds10658155.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col7.ds10658155.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>A. hookeri [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="####0.00" id="col8.ds10658156" source="data" type="numeric">
+<md:parameter id="col8.ds10658156.param79556">
+<md:name>Azpeitia endoi</md:name>
+<md:shortName>A. endoi</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col8.ds10658156.param79556.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds10658156.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col8.ds10658156.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>A. endoi [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.00" id="col9.ds10658157" source="data" type="numeric">
+<md:parameter id="col9.ds10658157.param890">
+<md:name>Azpeitia tabularis</md:name>
+<md:shortName>A. tabularis</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341494</md:URI>
+<md:term endOffset="18" fragment="1" id="col9.ds10658157.param890.term1049915" semanticURI="urn:lsid:marinespecies.org:taxname:341494" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Azpeitia tabularis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341494</md:URI>
+</md:term>
+<md:term id="col9.ds10658157.param890.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds10658157.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col9.ds10658157.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>A. tabularis [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="###0" id="col10.ds10658158" source="data" type="numeric">
+<md:parameter id="col10.ds10658158.param6487">
+<md:name>Chaetoceros spores</md:name>
+<md:shortName>Chaet spores</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col10.ds10658158.param6487.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds10658158.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col10.ds10658158.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Chaet spores [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0.00" id="col11.ds10658159" source="data" type="numeric">
+<md:parameter id="col11.ds10658159.param1059">
+<md:name>Eucampia antarctica</md:name>
+<md:shortName>E. antarctica</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="19" fragment="1" id="col11.ds10658159.param1059.term1049843" semanticURI="urn:lsid:marinespecies.org:taxname:341381" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Eucampia antarctica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341381</md:URI>
+</md:term>
+<md:term id="col11.ds10658159.param1059.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds10658159.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col11.ds10658159.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>E. antarctica [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="###0" id="col12.ds10658160" source="data" type="numeric">
+<md:parameter id="col12.ds10658160.param5255">
+<md:name>Fragilariopsis curta</md:name>
+<md:shortName>F. curta</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="20" fragment="1" id="col12.ds10658160.param5255.term1050067" semanticURI="urn:lsid:marinespecies.org:taxname:341554" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fragilariopsis curta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341554</md:URI>
+</md:term>
+<md:term id="col12.ds10658160.param5255.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds10658160.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col12.ds10658160.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>F. curta [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0" id="col13.ds10658161" source="data" type="numeric">
+<md:parameter id="col13.ds10658161.param5259">
+<md:name>Fragilariopsis rhombica</md:name>
+<md:shortName>F. rhombica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341559</md:URI>
+<md:term endOffset="23" fragment="1" id="col13.ds10658161.param5259.term1049923" semanticURI="urn:lsid:marinespecies.org:taxname:341559" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fragilariopsis rhombica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341559</md:URI>
+</md:term>
+<md:term id="col13.ds10658161.param5259.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds10658161.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col13.ds10658161.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>F. rhombica [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="###0.0" id="col14.ds10658162" source="data" type="numeric">
+<md:parameter id="col14.ds10658162.param5257">
+<md:name>Fragilariopsis kerguelensis</md:name>
+<md:shortName>F. kerguelensis</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341555</md:URI>
+<md:term endOffset="27" fragment="1" id="col14.ds10658162.param5257.term1050290" semanticURI="urn:lsid:marinespecies.org:taxname:341555" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fragilariopsis kerguelensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341555</md:URI>
+</md:term>
+<md:term id="col14.ds10658162.param5257.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds10658162.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col14.ds10658162.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>F. kerguelensis [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="###0.0" id="col15.ds10658163" source="data" type="numeric">
+<md:parameter id="col15.ds10658163.param5261">
+<md:name>Fragilariopsis separanda</md:name>
+<md:shortName>F. separanda</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341561</md:URI>
+<md:term endOffset="24" fragment="1" id="col15.ds10658163.param5261.term1050077" semanticURI="urn:lsid:marinespecies.org:taxname:341561" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fragilariopsis separanda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341561</md:URI>
+</md:term>
+<md:term id="col15.ds10658163.param5261.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds10658163.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col15.ds10658163.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>F. separanda [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="###0" id="col16.ds10658164" source="data" type="numeric">
+<md:parameter id="col16.ds10658164.param7296">
+<md:name>Navicula spp.</md:name>
+<md:shortName>Navicula spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col16.ds10658164.param7296.term1049198" semanticURI="urn:lsid:marinespecies.org:taxname:149142" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Navicula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149142</md:URI>
+</md:term>
+<md:term id="col16.ds10658164.param7296.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds10658164.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col16.ds10658164.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Navicula spp. [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="###0" id="col17.ds10658165" source="data" type="numeric">
+<md:parameter id="col17.ds10658165.param5464">
+<md:name>Pleurosigma spp.</md:name>
+<md:shortName>Pleurosigma spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col17.ds10658165.param5464.term1049897" semanticURI="urn:lsid:marinespecies.org:taxname:149181" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pleurosigma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149181</md:URI>
+</md:term>
+<md:term id="col17.ds10658165.param5464.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds10658165.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col17.ds10658165.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Pleurosigma spp. [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="###0" id="col18.ds10658166" source="data" type="numeric">
+<md:parameter id="col18.ds10658166.param1337">
+<md:name>Rhizosolenia styliformis</md:name>
+<md:shortName>R. styliformis</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149629</md:URI>
+<md:term endOffset="24" fragment="1" id="col18.ds10658166.param1337.term1050089" semanticURI="urn:lsid:marinespecies.org:taxname:149629" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia styliformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149629</md:URI>
+</md:term>
+<md:term id="col18.ds10658166.param1337.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds10658166.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col18.ds10658166.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>R. styliformis [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="####0.00" id="col19.ds10658167" source="data" type="numeric">
+<md:parameter id="col19.ds10658167.param57662">
+<md:name>Rouxia spp.</md:name>
+<md:shortName>Rouxia spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col19.ds10658167.param57662.term1049497" semanticURI="urn:lsid:marinespecies.org:taxname:593818" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rouxia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=593818</md:URI>
+</md:term>
+<md:term id="col19.ds10658167.param57662.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds10658167.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col19.ds10658167.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Rouxia spp. [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="###0.00" id="col20.ds10658168" source="data" type="numeric">
+<md:parameter id="col20.ds10658168.param1418">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:shortName>T. nitzschioides</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+<md:term endOffset="27" fragment="1" id="col20.ds10658168.param1418.term1049933" semanticURI="urn:lsid:marinespecies.org:taxname:149093" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+</md:term>
+<md:term id="col20.ds10658168.param1418.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds10658168.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col20.ds10658168.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>T. nitzschioides [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="####0" id="col21.ds10658169" source="data" type="numeric">
+<md:parameter id="col21.ds10658169.param23978">
+<md:name>Thalassionema spp.</md:name>
+<md:shortName>Thalassionema spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="13" fragment="1" id="col21.ds10658169.param23978.term1049739" semanticURI="urn:lsid:marinespecies.org:taxname:149092" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassionema</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149092</md:URI>
+</md:term>
+<md:term id="col21.ds10658169.param23978.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds10658169.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col21.ds10658169.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Thalassionema spp. [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="###0.00" id="col22.ds10658170" source="data" type="numeric">
+<md:parameter id="col22.ds10658170.param1424">
+<md:name>Thalassiosira gracilis</md:name>
+<md:shortName>T. gracilis</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341367</md:URI>
+<md:term endOffset="22" fragment="1" id="col22.ds10658170.param1424.term1049934" semanticURI="urn:lsid:marinespecies.org:taxname:341367" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira gracilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341367</md:URI>
+</md:term>
+<md:term id="col22.ds10658170.param1424.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds10658170.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col22.ds10658170.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>T. gracilis [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="###0.00" id="col23.ds10658171" source="data" type="numeric">
+<md:parameter id="col23.ds10658171.param1428">
+<md:name>Thalassiosira lentiginosa</md:name>
+<md:shortName>T. lentiginosa</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341515</md:URI>
+<md:term endOffset="25" fragment="1" id="col23.ds10658171.param1428.term1049935" semanticURI="urn:lsid:marinespecies.org:taxname:341515" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira lentiginosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341515</md:URI>
+</md:term>
+<md:term id="col23.ds10658171.param1428.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds10658171.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col23.ds10658171.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>T. lentiginosa [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="###0" id="col24.ds10658172" source="data" type="numeric">
+<md:parameter id="col24.ds10658172.param8258">
+<md:name>Thalassiosira leptopus</md:name>
+<md:shortName>T. leptopus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col24.ds10658172.param8258.term1050880" semanticURI="urn:lsid:marinespecies.org:taxname:149103" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira leptopus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149103</md:URI>
+</md:term>
+<md:term id="col24.ds10658172.param8258.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds10658172.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col24.ds10658172.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>T. leptopus [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="###0" id="col25.ds10658173" source="data" type="numeric">
+<md:parameter id="col25.ds10658173.param8259">
+<md:name>Thalassiosira lineata</md:name>
+<md:shortName>T. lineata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345546</md:URI>
+<md:term endOffset="21" fragment="1" id="col25.ds10658173.param8259.term1050881" semanticURI="urn:lsid:marinespecies.org:taxname:345546" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira lineata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345546</md:URI>
+</md:term>
+<md:term id="col25.ds10658173.param8259.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds10658173.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col25.ds10658173.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>T. lineata [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="###0.00" id="col26.ds10658174" source="data" type="numeric">
+<md:parameter id="col26.ds10658174.param1430">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:shortName>T. oestrupii</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col26.ds10658174.param1430.term1050098" semanticURI="urn:lsid:marinespecies.org:taxname:156691" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156691</md:URI>
+</md:term>
+<md:term id="col26.ds10658174.param1430.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds10658174.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col26.ds10658174.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>T. oestrupii [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="###0" id="col27.ds10658175" source="data" type="numeric">
+<md:parameter id="col27.ds10658175.param7340">
+<md:name>Thalassiosira spp.</md:name>
+<md:shortName>Thalassiosira spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148912</md:URI>
+<md:term endOffset="13" fragment="1" id="col27.ds10658175.param7340.term1049353" semanticURI="urn:lsid:marinespecies.org:taxname:148912" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148912</md:URI>
+</md:term>
+<md:term id="col27.ds10658175.param7340.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds10658175.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col27.ds10658175.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Thalassiosira spp. [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="####0.00" id="col28.ds10658176" source="data" type="numeric">
+<md:parameter id="col28.ds10658176.param18790">
+<md:name>Thalassiothrix antarctica</md:name>
+<md:shortName>T. antarctica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341540</md:URI>
+<md:term endOffset="25" fragment="1" id="col28.ds10658176.param18790.term1049938" semanticURI="urn:lsid:marinespecies.org:taxname:341540" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiothrix antarctica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341540</md:URI>
+</md:term>
+<md:term id="col28.ds10658176.param18790.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds10658176.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col28.ds10658176.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>T. antarctica [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="####0" id="col29.ds10658177" source="data" type="numeric">
+<md:parameter id="col29.ds10658177.param79557">
+<md:name>Trichotoxon spp.</md:name>
+<md:shortName>Trichotoxon spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col29.ds10658177.param79557.term1050377" semanticURI="urn:lsid:marinespecies.org:taxname:149645" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Trichotoxon</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149645</md:URI>
+</md:term>
+<md:term id="col29.ds10658177.param79557.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds10658177.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col29.ds10658177.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:comment>questionable</md:comment>
+<md:caption>Trichotoxon spp. [%] (questionable, Counting, light...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="##0.0" id="col30.ds10658178" source="data" type="numeric">
+<md:parameter id="col30.ds10658178.param426">
+<md:name>Diatoms</md:name>
+<md:shortName>Diatoms</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col30.ds10658178.param426.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds10658178.method6132">
+<md:name>Counting, light microscope</md:name>
+</md:method>
+<md:PI id="col30.ds10658178.pi28930">
+<md:lastName>Spezzaferri</md:lastName>
+<md:firstName>Silvia</md:firstName>
+<md:eMail>silvia.spezzaferri@unifr.ch</md:eMail>
+</md:PI>
+<md:caption>Diatoms [%] (Counting, light microscope)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10638</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22406</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33162</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10578</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383443</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89580</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode6262</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal4350</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6132</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1337</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1418</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1424</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1428</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1430</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23978</md:techKeyword>
+<md:techKeyword type="autoGenerated">param426</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5255</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5257</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5259</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5261</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5464</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57662</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6487</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7296</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7340</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79556</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79557</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8233</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8258</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8259</md:techKeyword>
+<md:techKeyword type="autoGenerated">param833</md:techKeyword>
+<md:techKeyword type="autoGenerated">param835</md:techKeyword>
+<md:techKeyword type="autoGenerated">param880</md:techKeyword>
+<md:techKeyword type="autoGenerated">param890</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi28930</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29272</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049198</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049353</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049497</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049739</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049843</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049897</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049913</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049915</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049923</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049933</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049934</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049935</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049938</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050043</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050067</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050077</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050098</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050264</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050270</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050290</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050377</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050880</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050881</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:07:55Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:24"/>
+<md:entry key="filename" value="177-1093A_diatom_1"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-11-27T03:33:44"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

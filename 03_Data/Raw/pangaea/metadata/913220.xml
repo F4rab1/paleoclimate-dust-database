@@ -1,0 +1,903 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset913220">
+<md:author id="dataset.author67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:author>
+<md:author id="dataset.author20442">
+<md:lastName>Anderson</md:lastName>
+<md:firstName>Robert F</md:firstName>
+<md:eMail>boba@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0002-8472-2494</md:orcid>
+</md:author>
+<md:author id="dataset.author23854">
+<md:lastName>Fleisher</md:lastName>
+<md:firstName>Martin Q</md:firstName>
+<md:eMail>martyq@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0002-1141-8723</md:orcid>
+</md:author>
+<md:year>2020</md:year>
+<md:title>Particulate thorium isotopes from SONNE cruise SO245 (UltraPac)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.913220</md:URI>
+<md:dateTime>2020-03-09T10:34:52</md:dateTime>
+</md:citation>
+<md:abstract>This dataset contains full depth profiles of particulate 230Th and 232Th collected on the UltraPac expedition (RV Sonne SO245 cruise) in the South Pacific Ocean in 2015-2016. The samples were collected and measured according to GEOTRACES protocols. The long-lived Th and Pa isotope data can be used to assess trace element supply and removal rates across the South Pacific.</md:abstract>
+<md:reference dataciteRelType="IsSupplementTo" group="200" id="ref103475" relationType="Supplement to" relationTypeId="5">
+<md:author id="ref103475.author67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:author>
+<md:author id="ref103475.author20442">
+<md:lastName>Anderson</md:lastName>
+<md:firstName>Robert F</md:firstName>
+<md:eMail>boba@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0002-8472-2494</md:orcid>
+</md:author>
+<md:author id="ref103475.author36417">
+<md:lastName>Winckler</md:lastName>
+<md:firstName>Gisela</md:firstName>
+<md:eMail>winckler@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0001-8718-2684</md:orcid>
+</md:author>
+<md:author id="ref103475.author23854">
+<md:lastName>Fleisher</md:lastName>
+<md:firstName>Martin Q</md:firstName>
+<md:eMail>martyq@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0002-1141-8723</md:orcid>
+</md:author>
+<md:prepubStatus>in review</md:prepubStatus>
+<md:title>Atmospheric Dust Inputs, Iron Cycling, and Biogeochemical Connections in the South Pacific Ocean from Thorium Isotopes</md:title>
+</md:reference>
+<md:reference dataciteRelType="References" group="210" id="refds913219" relationType="Related to" relationTypeId="12">
+<md:author id="refds913219.author67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:author>
+<md:author id="refds913219.author20442">
+<md:lastName>Anderson</md:lastName>
+<md:firstName>Robert F</md:firstName>
+<md:eMail>boba@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0002-8472-2494</md:orcid>
+</md:author>
+<md:author id="refds913219.author23854">
+<md:lastName>Fleisher</md:lastName>
+<md:firstName>Martin Q</md:firstName>
+<md:eMail>martyq@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0002-1141-8723</md:orcid>
+</md:author>
+<md:year>2020</md:year>
+<md:title>Dissolved thorium isotopes from SONNE cruise SO245 (UltraPac)</md:title>
+<md:type id="refds913219.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.913219</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-170.0</md:westBoundLongitude>
+<md:eastBoundLongitude>-90.03</md:eastBoundLongitude>
+<md:southBoundLatitude>-39.3105</md:southBoundLatitude>
+<md:northBoundLatitude>-23.5</md:northBoundLatitude>
+<md:meanLongitude>-127.44257894736843</md:meanLongitude>
+<md:meanLatitude>-31.271570175438598</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2015-12-27T23:32:00</md:minDateTime>
+<md:maxDateTime>2016-01-23T14:31:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>20.0</md:min>
+<md:max>5000.0</md:max>
+</md:elevation>
+<md:topoType id="topotype6">irregular surface</md:topoType>
+</md:extent>
+<md:project id="project4115" type="International">
+<md:label>GEOTRACES</md:label>
+<md:name>Global marine biogeochemical cycles of trace elements and their isotopes</md:name>
+<md:URI>https://www.geotraces.org/</md:URI>
+</md:project>
+<md:event displayTypeName="Event" id="event2817133" typeName="Generic Event">
+<md:label>SO245_2-13</md:label>
+<md:latitude>-23.49175</md:latitude>
+<md:longitude>-90.0293</md:longitude>
+<md:location id="event2817133.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3903.2</md:elevation>
+<md:dateTime>2015-12-27T23:32:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817133.campaign3385154" legacyId="event2817133.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817133.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817133.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817133.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817133.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817133.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817133.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817133.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817133.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2817147" typeName="Generic Event">
+<md:label>SO245_4-3</md:label>
+<md:latitude>-23.50012</md:latitude>
+<md:longitude>-100.00002</md:longitude>
+<md:location id="event2817147.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3889.9</md:elevation>
+<md:dateTime>2015-12-31T00:16:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817147.campaign3385154" legacyId="event2817147.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817147.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817147.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817147.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817147.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817147.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817147.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817147.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817147.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2817178" typeName="Generic Event">
+<md:label>SO245_6-9</md:label>
+<md:latitude>-23.49818</md:latitude>
+<md:longitude>-110.04728</md:longitude>
+<md:location id="event2817178.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3604.1</md:elevation>
+<md:dateTime>2016-01-04T00:48:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817178.campaign3385154" legacyId="event2817178.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817178.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817178.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817178.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817178.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817178.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817178.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817178.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817178.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2817209" typeName="Generic Event">
+<md:label>SO245_8-17</md:label>
+<md:latitude>-27.7412</md:latitude>
+<md:longitude>-117.61965</md:longitude>
+<md:location id="event2817209.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3693.2</md:elevation>
+<md:dateTime>2016-01-07T23:06:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817209.campaign3385154" legacyId="event2817209.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817209.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817209.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817209.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817209.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817209.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817209.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817209.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817209.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2817238" typeName="Generic Event">
+<md:label>SO245_10-14</md:label>
+<md:latitude>-33.50345</md:latitude>
+<md:longitude>-126.00762</md:longitude>
+<md:location id="event2817238.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4081.9</md:elevation>
+<md:dateTime>2016-01-11T21:46:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817238.campaign3385154" legacyId="event2817238.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817238.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817238.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817238.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817238.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817238.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817238.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817238.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817238.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2817249" typeName="Generic Event">
+<md:label>SO245_12-8</md:label>
+<md:latitude>-39.31018</md:latitude>
+<md:longitude>-139.81022</md:longitude>
+<md:location id="event2817249.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-5275.9</md:elevation>
+<md:dateTime>2016-01-15T23:55:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817249.campaign3385154" legacyId="event2817249.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817249.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817249.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817249.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817249.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817249.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817249.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817249.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817249.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2817272" typeName="Generic Event">
+<md:label>SO245_14-10</md:label>
+<md:latitude>-39.0005</md:latitude>
+<md:longitude>-160.00065</md:longitude>
+<md:location id="event2817272.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-5036.1</md:elevation>
+<md:dateTime>2016-01-21T00:36:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817272.campaign3385154" legacyId="event2817272.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817272.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817272.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817272.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817272.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817272.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817272.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817272.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817272.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2817280" typeName="Generic Event">
+<md:label>SO245_15-4</md:label>
+<md:latitude>-39.00007</md:latitude>
+<md:longitude>-170.00013</md:longitude>
+<md:location id="event2817280.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4634.6</md:elevation>
+<md:dateTime>2016-01-23T14:31:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2817280.campaign3385154" legacyId="event2817280.campaign40130" typeName="Generic Campaign">
+<md:label>SO245</md:label>
+<md:name warning="deprecated">SO245</md:name>
+<md:optionalLabel>UltraPac, GEOTRACES</md:optionalLabel>
+<md:optionalName warning="deprecated">UltraPac, GEOTRACES</md:optionalName>
+<md:location id="event2817280.campaign3385154.loc1.term23970">
+<md:name>Antofagasta, Chile</md:name>
+</md:location>
+<md:dateTime>2015-12-17T00:00:00</md:dateTime>
+<md:start warning="deprecated">2015-12-17</md:start>
+<md:location2 id="event2817280.campaign3385154.loc2.term37891">
+<md:name>Wellington, New Zealand</md:name>
+</md:location2>
+<md:dateTime2>2016-01-28T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2016-01-28</md:end>
+<md:basis id="event2817280.campaign3385154.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Ferdelman, Timothy G</md:responsible>
+<md:chiefScientist warning="deprecated">Ferdelman, Timothy G</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_so245</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20160006</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.46850.d001</md:attribute>
+</md:campaign>
+<md:basis id="event2817280.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2817280.method10923">
+<md:name>CTD/Rosette</md:name>
+<md:optionalName>CTD-RO</md:optionalName>
+<md:term id="event2817280.method10923.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2817280.method10923.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="event2817280.method10923.term68026" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Water samplers</md:name>
+</md:term>
+</md:method>
+<md:comment>In Situ Pumps deployed on wire with CTD/Rosette at the bottom</md:comment>
+</md:event>
+<md:size unit="data points">399</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds13864250" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13864250.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0" id="col1.ds13864251" source="data" type="string">
+<md:parameter id="col1.ds13864251.param102005">
+<md:name>Station label</md:name>
+<md:shortName>Station</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds13864251.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>Station</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="2" format="##0.0000" id="col2.ds13864252" source="geocode" type="numeric">
+<md:parameter id="col2.ds13864252.geocode1600">
+<md:name>LATITUDE</md:name>
+<md:shortName>Latitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col2.ds13864252.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="3" format="###0.000" id="col3.ds13864253" source="geocode" type="numeric">
+<md:parameter id="col3.ds13864253.geocode1601">
+<md:name>LONGITUDE</md:name>
+<md:shortName>Longitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col3.ds13864253.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="###0" id="col4.ds13864254" source="geocode" type="numeric">
+<md:parameter id="col4.ds13864254.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds13864254.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col4.ds13864254.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col4.ds13864254.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds13864254.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0000" id="col5.ds13864255" source="data" type="numeric">
+<md:parameter id="col5.ds13864255.param181600">
+<md:name>Thorium-232, particulate</md:name>
+<md:shortName>232Th part</md:shortName>
+<md:unit>pmol/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col5.ds13864255.param181600.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="24" fragment="2" id="col5.ds13864255.param181600.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+<md:term id="col5.ds13864255.param181600.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds13864255.method12203">
+<md:name>according to GEOTRACES protocols</md:name>
+<md:URI>hdl:10013/epic.668f482f-c869-42ba-8d64-ab6ca8ae011f</md:URI>
+</md:method>
+<md:PI id="col5.ds13864255.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>232Th part [pmol/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0000" id="col6.ds13864256" source="data" type="numeric">
+<md:parameter id="col6.ds13864256.param28072">
+<md:name>Thorium-232, particulate, standard deviation</md:name>
+<md:shortName>232Th part std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds13864256.param28072.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="24" fragment="2" id="col6.ds13864256.param28072.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+<md:term endOffset="44" fragment="3" id="col6.ds13864256.param28072.term37764" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds13864256.method12203">
+<md:name>according to GEOTRACES protocols</md:name>
+<md:URI>hdl:10013/epic.668f482f-c869-42ba-8d64-ab6ca8ae011f</md:URI>
+</md:method>
+<md:PI id="col6.ds13864256.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:comment>1 sigma</md:comment>
+<md:caption>232Th part std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000000000" id="col7.ds13864257" source="data" type="numeric">
+<md:parameter id="col7.ds13864257.param181599">
+<md:name>Thorium-230, particulate</md:name>
+<md:shortName>230Th part</md:shortName>
+<md:unit>μBq/kg</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds13864257.param181599.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="24" fragment="2" id="col7.ds13864257.param181599.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds13864257.method12203">
+<md:name>according to GEOTRACES protocols</md:name>
+<md:URI>hdl:10013/epic.668f482f-c869-42ba-8d64-ab6ca8ae011f</md:URI>
+</md:method>
+<md:PI id="col7.ds13864257.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>230Th part [μBq/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000000000" id="col8.ds13864258" source="data" type="numeric">
+<md:parameter id="col8.ds13864258.param4943">
+<md:name>Thorium-230, particulate, standard deviation</md:name>
+<md:shortName>230Th part std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds13864258.param4943.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="24" fragment="2" id="col8.ds13864258.param4943.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+<md:term endOffset="44" fragment="3" id="col8.ds13864258.param4943.term37764" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds13864258.method12203">
+<md:name>according to GEOTRACES protocols</md:name>
+<md:URI>hdl:10013/epic.668f482f-c869-42ba-8d64-ab6ca8ae011f</md:URI>
+</md:method>
+<md:PI id="col8.ds13864258.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:comment>1 sigma</md:comment>
+<md:caption>230Th part std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds13864259" source="data" type="numeric">
+<md:parameter id="col9.ds13864259.param181598">
+<md:name>Thorium-230 excess, particulate</md:name>
+<md:shortName>230Th xs part</md:shortName>
+<md:unit>μBq/kg</md:unit>
+<md:term endOffset="31" fragment="1" id="col9.ds13864259.param181598.term38338" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds13864259.method12203">
+<md:name>according to GEOTRACES protocols</md:name>
+<md:URI>hdl:10013/epic.668f482f-c869-42ba-8d64-ab6ca8ae011f</md:URI>
+</md:method>
+<md:PI id="col9.ds13864259.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:caption>230Th xs part [μBq/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds13864260" source="data" type="numeric">
+<md:parameter id="col10.ds13864260.param28076">
+<md:name>Thorium-230 excess, particulate, standard deviation</md:name>
+<md:shortName>230Th xs part std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="31" fragment="1" id="col10.ds13864260.param28076.term38338" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+<md:term endOffset="51" fragment="2" id="col10.ds13864260.param28076.term37764" startOffset="33" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds13864260.method12203">
+<md:name>according to GEOTRACES protocols</md:name>
+<md:URI>hdl:10013/epic.668f482f-c869-42ba-8d64-ab6ca8ae011f</md:URI>
+</md:method>
+<md:PI id="col10.ds13864260.pi67809">
+<md:lastName>Pavia</md:lastName>
+<md:firstName>Frank J</md:firstName>
+<md:eMail>fjpavia@uw.edu</md:eMail>
+<md:orcid>0000-0003-3627-0179</md:orcid>
+</md:PI>
+<md:comment>1 sigma</md:comment>
+<md:caption>230Th xs part std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term51315" type="fromDatabase">GEOTRACES</md:keyword>
+<md:keyword id="keywords.term52792" type="fromDatabase">South Pacific Ocean</md:keyword>
+<md:keyword id="keywords.term51061" type="fromDatabase">Thorium</md:keyword>
+<md:keyword id="keywords.term52793" type="fromDatabase">UltraPac</md:keyword>
+<md:techKeyword type="autoGenerated">author20442</md:techKeyword>
+<md:techKeyword type="autoGenerated">author23854</md:techKeyword>
+<md:techKeyword type="autoGenerated">author36417</md:techKeyword>
+<md:techKeyword type="autoGenerated">author67809</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3385154</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign40130</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817133</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817147</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817178</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817209</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817238</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817249</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817272</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2817280</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10923</md:techKeyword>
+<md:techKeyword type="autoGenerated">method12203</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102005</md:techKeyword>
+<md:techKeyword type="autoGenerated">param181598</md:techKeyword>
+<md:techKeyword type="autoGenerated">param181599</md:techKeyword>
+<md:techKeyword type="autoGenerated">param181600</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28072</md:techKeyword>
+<md:techKeyword type="autoGenerated">param28076</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4943</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi67809</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4115</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref103475</md:techKeyword>
+<md:techKeyword type="autoGenerated">refds913219</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299371</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23970</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37891</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38338</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51061</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51315</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52793</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67626</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68026</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype6</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-08-13T09:39:33Z"/>
+<md:entry key="lastModified" value="2020-03-11T16:36:24"/>
+<md:entry key="filename" value="SO245_particulate-Th"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2020-03-11T16:35:59"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

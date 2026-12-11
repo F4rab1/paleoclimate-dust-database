@@ -1,0 +1,2114 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset971793">
+<md:author id="dataset.author38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+<md:affiliation id="dataset.author38362.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:affiliation>
+</md:author>
+<md:year>2024</md:year>
+<md:title>Porosity of sediment cores during SONNE cruises SO268/1 and SO268/2</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.971793</md:URI>
+<md:dateTime>2024-08-19T13:41:50</md:dateTime>
+</md:citation>
+<md:abstract>This dataset comprises measurements of porosity from sediment cores (GC, MUC, ROV-operated PUC) retrieved in polymetallic nodule areas of the Clarion-Clipperton-Zone, NE Pacific. The research was carried out in the framework of the European collaborative JPI Oceans project MiningImpact onboard RV SONNE cruise SO268 in February-May 2019 to collect environmental baseline data prior to a nodule collector test in the German (BGR) and Belgian (GSR) contract areas for polymetallic nodule exploration. Wet sediment samples were subsampled in tightly closed pre-weighed plastic vessels. Water content of the samples was determined by weight difference before and after freeze-drying. Conversion to volume fraction of porewater in the sediment (porosity) assumed a water density of 1.023 g/cm3 and a dry sediment density of 2.5 g/cm3. Salt-correction assumed a salinity of 35.</md:abstract>
+<md:reference dataciteRelType="References" group="210" id="ref110896" relationType="Related to" relationTypeId="12">
+<md:author id="ref110896.author38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:author>
+<md:author id="ref110896.author716">
+<md:lastName>Linke</md:lastName>
+<md:firstName>Peter</md:firstName>
+<md:eMail>plinke@geomar.de</md:eMail>
+<md:orcid>0000-0001-7373-7335</md:orcid>
+</md:author>
+<md:year>2021</md:year>
+<md:title>RV SONNE Fahrtbericht/Cruise Report SO268 - Assessing the Impacts of Nodule Mining on the Deep-sea Environment: NoduleMonitoring, Manzanillo (Mexico) - Vancouver (Canada), 17.02. - 27.05.2019</md:title>
+<md:type id="ref110896.reftype2">report</md:type>
+<md:source id="ref110896.journal16662" relatedTermIds="33974" type="journal">GEOMAR Report (N. Ser.)</md:source>
+<md:volume>59</md:volume>
+<md:URI>https://doi.org/10.3289/GEOMAR_REP_NS_59_20</md:URI>
+<md:pages>359pp+App</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-125.9245167</md:westBoundLongitude>
+<md:eastBoundLongitude>-117.01168330000002</md:eastBoundLongitude>
+<md:southBoundLatitude>11.84476667</md:southBoundLatitude>
+<md:northBoundLatitude>14.1354166</md:northBoundLatitude>
+<md:meanLongitude>-119.70309490500003</md:meanLongitude>
+<md:meanLatitude>12.540484496749999</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2019-02-28T15:52:24</md:minDateTime>
+<md:maxDateTime>2019-05-16T10:39:25</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.001</md:min>
+<md:max>5.5</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2913132" typeName="Generic Event">
+<md:label>SO268/1_5-1</md:label>
+<md:optionalLabel>MUC-01</md:optionalLabel>
+<md:latitude>11.9312</md:latitude>
+<md:longitude>-117.0264667</md:longitude>
+<md:location id="event2913132.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4081.5</md:elevation>
+<md:dateTime>2019-02-28T15:52:24</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913132.campaign3390155" legacyId="event2913132.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913132.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913132.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913132.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913132.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913132.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Trial; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913146" typeName="Generic Event">
+<md:label>SO268/1_16-1</md:label>
+<md:optionalLabel>GC-01</md:optionalLabel>
+<md:latitude>11.93105</md:latitude>
+<md:longitude>-117.0256167</md:longitude>
+<md:location id="event2913146.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4083.5</md:elevation>
+<md:dateTime>2019-03-03T03:01:43</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913146.campaign3390155" legacyId="event2913146.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913146.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913146.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913146.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913146.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913146.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913146.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GELH201</md:attribute>
+<md:comment>GER Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913149" typeName="Generic Event">
+<md:label>SO268/1_19-1</md:label>
+<md:optionalLabel>MUC-05</md:optionalLabel>
+<md:latitude>11.92148333</md:latitude>
+<md:longitude>-117.01365</md:longitude>
+<md:location id="event2913149.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4106.9</md:elevation>
+<md:dateTime>2019-03-03T12:45:30</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913149.campaign3390155" legacyId="event2913149.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913149.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913149.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913149.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913149.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913149.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913159" typeName="Generic Event">
+<md:label>SO268/1_26-1</md:label>
+<md:optionalLabel>MUC-06</md:optionalLabel>
+<md:latitude>11.93391667</md:latitude>
+<md:longitude>-117.0295833</md:longitude>
+<md:location id="event2913159.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4087.3</md:elevation>
+<md:dateTime>2019-03-06T04:03:20</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913159.campaign3390155" legacyId="event2913159.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913159.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913159.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913159.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913159.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913159.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913170" typeName="Generic Event">
+<md:label>SO268/1_37-1</md:label>
+<md:optionalLabel>GC-02</md:optionalLabel>
+<md:latitude>11.8451333</md:latitude>
+<md:longitude>-117.0598833</md:longitude>
+<md:location id="event2913170.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4131.9</md:elevation>
+<md:dateTime>2019-03-09T06:04:22</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913170.campaign3390155" legacyId="event2913170.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913170.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913170.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913170.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913170.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913170.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913170.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GEMH201</md:attribute>
+<md:comment>GER Reference; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913171" typeName="Generic Event">
+<md:label>SO268/1_38-1</md:label>
+<md:optionalLabel>MUC-07</md:optionalLabel>
+<md:latitude>11.84476667</md:latitude>
+<md:longitude>-117.0602</md:longitude>
+<md:location id="event2913171.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4130.2</md:elevation>
+<md:dateTime>2019-03-09T09:03:21</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913171.campaign3390155" legacyId="event2913171.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913171.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913171.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913171.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913171.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913171.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Reference; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913176" typeName="Generic Event">
+<md:label>SO268/1_43-1</md:label>
+<md:optionalLabel>MUC-10</md:optionalLabel>
+<md:latitude>11.93056667</md:latitude>
+<md:longitude>-117.0224333</md:longitude>
+<md:location id="event2913176.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4087.8</md:elevation>
+<md:dateTime>2019-03-10T10:48:26</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913176.campaign3390155" legacyId="event2913176.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913176.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913176.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913176.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913176.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913176.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913191" typeName="Generic Event">
+<md:label>SO268/1_56-1</md:label>
+<md:optionalLabel>MUC-13</md:optionalLabel>
+<md:latitude>14.10998333</md:latitude>
+<md:longitude>-125.8683167</md:longitude>
+<md:location id="event2913191.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4501.9</md:elevation>
+<md:dateTime>2019-03-15T12:21:02</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913191.campaign3390155" legacyId="event2913191.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913191.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913191.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913191.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913191.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913191.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913200" typeName="Generic Event">
+<md:label>SO268/1_65-1</md:label>
+<md:optionalLabel>MUC-14</md:optionalLabel>
+<md:latitude>14.11286667</md:latitude>
+<md:longitude>-125.8716167</md:longitude>
+<md:location id="event2913200.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4495.3</md:elevation>
+<md:dateTime>2019-03-18T05:05:24</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913200.campaign3390155" legacyId="event2913200.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913200.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913200.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913200.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913200.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913200.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913202" typeName="Generic Event">
+<md:label>SO268/1_67-1</md:label>
+<md:optionalLabel>MUC-16</md:optionalLabel>
+<md:latitude>14.10486667</md:latitude>
+<md:longitude>-125.8613</md:longitude>
+<md:location id="event2913202.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4514.1</md:elevation>
+<md:dateTime>2019-03-18T11:51:49</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913202.campaign3390155" legacyId="event2913202.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913202.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913202.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913202.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913202.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913202.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913206" typeName="Generic Event">
+<md:label>SO268/1_71-1</md:label>
+<md:optionalLabel>GC-03</md:optionalLabel>
+<md:latitude>14.1116</md:latitude>
+<md:longitude>-125.8728</md:longitude>
+<md:location id="event2913206.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4487.3</md:elevation>
+<md:dateTime>2019-03-19T08:38:33</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913206.campaign3390155" legacyId="event2913206.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913206.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913206.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913206.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913206.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913206.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913206.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GENH201</md:attribute>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913209" typeName="Generic Event">
+<md:label>SO268/1_74-1</md:label>
+<md:optionalLabel>MUC-17</md:optionalLabel>
+<md:latitude>14.13508333</md:latitude>
+<md:longitude>-125.86365</md:longitude>
+<md:location id="event2913209.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4518.1</md:elevation>
+<md:dateTime>2019-03-20T02:30:12</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913209.campaign3390155" legacyId="event2913209.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913209.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913209.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913209.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913209.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913209.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913210" typeName="Generic Event">
+<md:label>SO268/1_75-1</md:label>
+<md:optionalLabel>MUC-18</md:optionalLabel>
+<md:latitude>14.11653333</md:latitude>
+<md:longitude>-125.8757333</md:longitude>
+<md:location id="event2913210.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4500.2</md:elevation>
+<md:dateTime>2019-03-20T06:01:21</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913210.campaign3390155" legacyId="event2913210.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913210.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913210.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913210.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913210.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913210.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913213" typeName="Generic Event">
+<md:label>SO268/1_78-1</md:label>
+<md:optionalLabel>GC-04</md:optionalLabel>
+<md:latitude>14.1354166</md:latitude>
+<md:longitude>-125.8636167</md:longitude>
+<md:location id="event2913213.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4502.1</md:elevation>
+<md:dateTime>2019-03-21T05:03:22</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913213.campaign3390155" legacyId="event2913213.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913213.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913213.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913213.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913213.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913213.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913213.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GEOH201</md:attribute>
+<md:comment>BEL Trial</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913214" typeName="Generic Event">
+<md:label>SO268/1_79-1</md:label>
+<md:optionalLabel>MUC-19</md:optionalLabel>
+<md:latitude>14.03645</md:latitude>
+<md:longitude>-125.9245167</md:longitude>
+<md:location id="event2913214.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4535.2</md:elevation>
+<md:dateTime>2019-03-21T09:38:39</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913214.campaign3390155" legacyId="event2913214.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913214.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913214.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913214.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913214.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913214.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Reference</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913219" typeName="Generic Event">
+<md:label>SO268/1_84-1</md:label>
+<md:optionalLabel>GC-05</md:optionalLabel>
+<md:latitude>14.03605</md:latitude>
+<md:longitude>-125.9245167</md:longitude>
+<md:location id="event2913219.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4539.6</md:elevation>
+<md:dateTime>2019-03-22T13:18:35</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913219.campaign3390155" legacyId="event2913219.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913219.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913219.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913219.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913219.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913219.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913219.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0219GEPH201</md:attribute>
+<md:comment>BEL Reference; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913240" typeName="Generic Event">
+<md:label>SO268/2_104-1</md:label>
+<md:optionalLabel>GC-06</md:optionalLabel>
+<md:latitude>11.863</md:latitude>
+<md:longitude>-117.0123667</md:longitude>
+<md:location id="event2913240.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4119.7</md:elevation>
+<md:dateTime>2019-04-07T14:33:55</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913240.campaign3390190" legacyId="event2913240.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913240.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913240.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913240.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913240.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913240.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913240.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GEQH201</md:attribute>
+<md:comment>GER Dredge; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913242" typeName="Generic Event">
+<md:label>SO268/2_106-1</md:label>
+<md:optionalLabel>MUC-22</md:optionalLabel>
+<md:latitude>11.86288333</md:latitude>
+<md:longitude>-117.0123333</md:longitude>
+<md:location id="event2913242.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4122.3</md:elevation>
+<md:dateTime>2019-04-07T19:48:44</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913242.campaign3390190" legacyId="event2913242.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913242.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913242.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913242.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913242.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913242.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913258" typeName="Generic Event">
+<md:label>SO268/2_122-1</md:label>
+<md:optionalLabel>MUC-24</md:optionalLabel>
+<md:latitude>11.86288333</md:latitude>
+<md:longitude>-117.0131667</md:longitude>
+<md:location id="event2913258.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4123.7</md:elevation>
+<md:dateTime>2019-04-12T10:51:48</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913258.campaign3390190" legacyId="event2913258.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913258.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913258.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913258.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913258.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913258.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3183764" typeName="Generic Event">
+<md:label>SO268/2_124-1_PUC-13</md:label>
+<md:latitude>11.86313</md:latitude>
+<md:longitude>-117.012138</md:longitude>
+<md:location id="event3183764.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4126.0</md:elevation>
+<md:dateTime>2019-04-12T23:03:26</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3183764.campaign3390190" legacyId="event3183764.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3183764.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3183764.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3183764.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3183764.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3183764.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3183765" typeName="Generic Event">
+<md:label>SO268/2_124-1_PUC-16</md:label>
+<md:latitude>11.863172</md:latitude>
+<md:longitude>-117.012792</md:longitude>
+<md:location id="event3183765.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4127.0</md:elevation>
+<md:dateTime>2019-04-12T22:06:38</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3183765.campaign3390190" legacyId="event3183765.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3183765.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3183765.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3183765.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3183765.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3183765.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2913262" typeName="Generic Event">
+<md:label>SO268/2_125-2</md:label>
+<md:optionalLabel>MUC-26</md:optionalLabel>
+<md:latitude>11.86321667</md:latitude>
+<md:longitude>-117.0132833</md:longitude>
+<md:location id="event2913262.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4120.3</md:elevation>
+<md:dateTime>2019-04-13T11:57:31</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913262.campaign3390190" legacyId="event2913262.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913262.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913262.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913262.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913262.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913262.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913267" typeName="Generic Event">
+<md:label>SO268/2_130-1</md:label>
+<md:optionalLabel>GC-07</md:optionalLabel>
+<md:latitude>14.08695</md:latitude>
+<md:longitude>-125.8342167</md:longitude>
+<md:location id="event2913267.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4487.3</md:elevation>
+<md:dateTime>2019-04-16T21:42:10</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913267.campaign3390190" legacyId="event2913267.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913267.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913267.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913267.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913267.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913267.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913267.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GERH201</md:attribute>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913280" typeName="Generic Event">
+<md:label>SO268/2_143-1</md:label>
+<md:optionalLabel>GC-08</md:optionalLabel>
+<md:latitude>14.1093333</md:latitude>
+<md:longitude>-125.8899667</md:longitude>
+<md:location id="event2913280.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4501.7</md:elevation>
+<md:dateTime>2019-04-20T02:10:32</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913280.campaign3390190" legacyId="event2913280.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913280.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913280.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913280.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913280.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913280.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913280.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GESH201</md:attribute>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913281" typeName="Generic Event">
+<md:label>SO268/2_144-1</md:label>
+<md:optionalLabel>GC-09</md:optionalLabel>
+<md:latitude>14.1021</md:latitude>
+<md:longitude>-125.8591667</md:longitude>
+<md:location id="event2913281.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4521.5</md:elevation>
+<md:dateTime>2019-04-20T05:40:05</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913281.campaign3390190" legacyId="event2913281.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913281.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913281.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913281.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913281.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913281.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913281.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GETH201</md:attribute>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913294" typeName="Generic Event">
+<md:label>SO268/2_157-1</md:label>
+<md:optionalLabel>GC-10</md:optionalLabel>
+<md:latitude>11.8496</md:latitude>
+<md:longitude>-117.3826</md:longitude>
+<md:location id="event2913294.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4275.0</md:elevation>
+<md:dateTime>2019-04-26T12:24:04</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913294.campaign3390190" legacyId="event2913294.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913294.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913294.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913294.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913294.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913294.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event2913294.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="40411" name="IGSN">https://doi.org/10.58031/KIEL0220GEUH201</md:attribute>
+<md:comment>GER NoNodule; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3183766" typeName="Generic Event">
+<md:label>SO268/2_158-1_PUC-23</md:label>
+<md:latitude>11.849711</md:latitude>
+<md:longitude>-117.383157</md:longitude>
+<md:location id="event3183766.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4278.0</md:elevation>
+<md:dateTime>2019-04-26T18:16:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3183766.campaign3390190" legacyId="event3183766.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3183766.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3183766.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3183766.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3183766.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3183766.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3001761" typeName="Generic Event">
+<md:label>SO268/2_158-1_PUC-81</md:label>
+<md:latitude>11.849516</md:latitude>
+<md:longitude>-117.382163</md:longitude>
+<md:location id="event3001761.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4278.0</md:elevation>
+<md:dateTime>2019-04-26T18:59:34</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3001761.campaign3390190" legacyId="event3001761.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3001761.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3001761.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3001761.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3001761.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3001761.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>German nodule-free; undisturbed</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913321" typeName="Generic Event">
+<md:label>SO268/2_184-1</md:label>
+<md:optionalLabel>MUC-35</md:optionalLabel>
+<md:latitude>11.86308333</md:latitude>
+<md:longitude>-117.0116833</md:longitude>
+<md:location id="event2913321.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4116.1</md:elevation>
+<md:dateTime>2019-05-11T11:18:07</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913321.campaign3390190" legacyId="event2913321.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913321.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913321.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913321.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913321.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913321.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913323" typeName="Generic Event">
+<md:label>SO268/2_186-1</md:label>
+<md:optionalLabel>MUC-37</md:optionalLabel>
+<md:latitude>11.86321667</md:latitude>
+<md:longitude>-117.01245</md:longitude>
+<md:location id="event2913323.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4116.5</md:elevation>
+<md:dateTime>2019-05-12T04:47:29</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913323.campaign3390190" legacyId="event2913323.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913323.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913323.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913323.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913323.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913323.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3006613" typeName="Generic Event">
+<md:label>SO268/2_193-1_PUC-8</md:label>
+<md:latitude>11.863146</md:latitude>
+<md:longitude>-117.012899</md:longitude>
+<md:location id="event3006613.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4127.0</md:elevation>
+<md:dateTime>2019-05-13T19:52:46</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3006613.campaign3390190" legacyId="event3006613.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3006613.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3006613.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3006613.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3006613.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3006613.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>taken 1 month after the dredge experiment, in dredge track</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3006614" typeName="Generic Event">
+<md:label>SO268/2_193-1_PUC-18</md:label>
+<md:latitude>11.863123</md:latitude>
+<md:longitude>-117.01294</md:longitude>
+<md:location id="event3006614.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4127.0</md:elevation>
+<md:dateTime>2019-05-13T21:23:50</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3006614.campaign3390190" legacyId="event3006614.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3006614.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3006614.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3006614.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3006614.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3006614.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>taken 1 month after the dredge experiment, in sediment cover</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3006615" typeName="Generic Event">
+<md:label>SO268/2_193-1_PUC-38</md:label>
+<md:latitude>11.862975</md:latitude>
+<md:longitude>-117.012896</md:longitude>
+<md:location id="event3006615.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4127.0</md:elevation>
+<md:dateTime>2019-05-13T20:41:16</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3006615.campaign3390190" legacyId="event3006615.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3006615.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3006615.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3006615.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3006615.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3006615.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>taken 1 month after the dredge experiment, in dredge track</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3006616" typeName="Generic Event">
+<md:label>SO268/2_197-1_PUC-7</md:label>
+<md:latitude>11.862968</md:latitude>
+<md:longitude>-117.012741</md:longitude>
+<md:location id="event3006616.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4128.0</md:elevation>
+<md:dateTime>2019-05-14T23:25:44</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3006616.campaign3390190" legacyId="event3006616.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3006616.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3006616.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3006616.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3006616.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3006616.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>taken 1 month after the dredge experiment, in sediment-covered dredge track</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3006617" typeName="Generic Event">
+<md:label>SO268/2_197-1_PUC-17</md:label>
+<md:latitude>11.863145</md:latitude>
+<md:longitude>-117.013041</md:longitude>
+<md:location id="event3006617.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4128.0</md:elevation>
+<md:dateTime>2019-05-14T22:35:55</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3006617.campaign3390190" legacyId="event3006617.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3006617.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3006617.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3006617.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3006617.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3006617.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>taken 1 month after the dredge experiment, in sediment-covered dredge track</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3006618" typeName="Generic Event">
+<md:label>SO268/2_197-1_PUC-25</md:label>
+<md:latitude>11.863593</md:latitude>
+<md:longitude>-117.013115</md:longitude>
+<md:location id="event3006618.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4128.0</md:elevation>
+<md:dateTime>2019-05-15T00:04:10</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3006618.campaign3390190" legacyId="event3006618.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3006618.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3006618.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3006618.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3006618.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3006618.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>taken 1 month after the dredge experiment, in sediment cover</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event3006619" typeName="Generic Event">
+<md:label>SO268/2_197-1_PUC-36</md:label>
+<md:latitude>11.863101</md:latitude>
+<md:longitude>-117.012764</md:longitude>
+<md:location id="event3006619.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4128.0</md:elevation>
+<md:dateTime>2019-05-14T23:10:41</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3006619.campaign3390190" legacyId="event3006619.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event3006619.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event3006619.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event3006619.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event3006619.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event3006619.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>taken 1 month after the dredge experiment, in sediment cover</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913335" typeName="Generic Event">
+<md:label>SO268/2_198-1</md:label>
+<md:optionalLabel>MUC-38</md:optionalLabel>
+<md:latitude>11.86271667</md:latitude>
+<md:longitude>-117.0119167</md:longitude>
+<md:location id="event2913335.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4145.5</md:elevation>
+<md:dateTime>2019-05-15T05:28:36</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913335.campaign3390190" legacyId="event2913335.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913335.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913335.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913335.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913335.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913335.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913337" typeName="Generic Event">
+<md:label>SO268/2_200-1</md:label>
+<md:optionalLabel>MUC-40</md:optionalLabel>
+<md:latitude>11.86268333</md:latitude>
+<md:longitude>-117.01295</md:longitude>
+<md:location id="event2913337.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4128.5</md:elevation>
+<md:dateTime>2019-05-15T12:05:16</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913337.campaign3390190" legacyId="event2913337.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913337.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913337.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913337.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913337.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913337.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913345" typeName="Generic Event">
+<md:label>SO268/2_207-1</md:label>
+<md:optionalLabel>MUC-41</md:optionalLabel>
+<md:latitude>11.86316667</md:latitude>
+<md:longitude>-117.01315</md:longitude>
+<md:location id="event2913345.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4117.8</md:elevation>
+<md:dateTime>2019-05-16T10:39:25</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913345.campaign3390190" legacyId="event2913345.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913345.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913345.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913345.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913345.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913345.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:size unit="data points">1846</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds15320036" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds15320036.pi38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="4" col="1" format="yyyy-MM-dd'T'HH:mm:ss" id="col1.ds15320036" source="event" type="datetime">
+<md:parameter id="col1.ds15320036.geocode1599">
+<md:name>Date/Time of event</md:name>
+<md:shortName>Date/Time</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds15320036.pi38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:PI>
+<md:caption>Date/Time</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="2" format="###0.0000" id="col2.ds15320036" source="event" type="numeric">
+<md:parameter id="col2.ds15320036.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds15320036.pi38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="3" format="###0.0000" id="col3.ds15320036" source="event" type="numeric">
+<md:parameter id="col3.ds15320036.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds15320036.pi38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="0.0000" id="col4.ds15320037" source="geocode" type="numeric">
+<md:parameter id="col4.ds15320037.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds15320037.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds15320037.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col4.ds15320037.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col4.ds15320037.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds15320037.pi38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="0.0000" id="col5.ds15320038" source="data" type="numeric">
+<md:parameter id="col5.ds15320038.param126818">
+<md:name>Porosity, volume</md:name>
+<md:shortName>Poros vol</md:shortName>
+<md:URI>https://en.wikipedia.org/wiki/Porosity</md:URI>
+<md:term endOffset="8" fragment="1" id="col5.ds15320038.param126818.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col5.ds15320038.param126818.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="10" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds15320038.pi38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:PI>
+<md:caption>Poros vol</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0.0000" id="col6.ds15320039" source="data" type="numeric">
+<md:parameter id="col6.ds15320039.param126818">
+<md:name>Porosity, volume</md:name>
+<md:shortName>Poros vol</md:shortName>
+<md:URI>https://en.wikipedia.org/wiki/Porosity</md:URI>
+<md:term endOffset="8" fragment="1" id="col6.ds15320039.param126818.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col6.ds15320039.param126818.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" startOffset="10" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds15320039.method8564">
+<md:name>Salt-corrected</md:name>
+</md:method>
+<md:PI id="col6.ds15320039.pi38362">
+<md:lastName>Haeckel</md:lastName>
+<md:firstName>Matthias</md:firstName>
+<md:eMail>mhaeckel@geomar.de</md:eMail>
+<md:orcid>0000-0001-9506-0716</md:orcid>
+</md:PI>
+<md:comment>calculated assuming a pore water density of 1.023 g/cm3, a sediment density of 2.5 g/cm3 and a salinity of 35</md:comment>
+<md:caption>Poros vol (calculated assuming a pore wa...)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term49772" type="fromDatabase">Clarion Clipperton Fracture Zone</md:keyword>
+<md:keyword id="keywords.term67507" type="fromDatabase">deep sea mining</md:keyword>
+<md:keyword id="keywords.term51350" type="fromDatabase">deep sea sediment</md:keyword>
+<md:keyword id="keywords.term47232" type="fromDatabase">porosity</md:keyword>
+<md:techKeyword id="keywords.term242" type="fromDatabase">geomar</md:techKeyword>
+<md:techKeyword type="autoGenerated">author38362</md:techKeyword>
+<md:techKeyword type="autoGenerated">author716</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390155</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390190</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46191</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46192</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913132</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913146</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913149</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913159</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913170</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913171</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913176</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913191</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913200</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913202</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913206</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913209</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913210</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913213</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913214</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913219</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913240</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913242</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913258</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913262</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913267</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913280</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913281</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913294</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913321</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913323</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913335</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913337</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913345</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3001761</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3006613</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3006614</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3006615</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3006616</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3006617</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3006618</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3006619</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3183764</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3183765</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3183766</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal16662</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10668</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11107</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11340</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11494</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8564</md:techKeyword>
+<md:techKeyword type="autoGenerated">param126818</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi38362</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref110896</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073159</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term242</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43984</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47232</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49772</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51350</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67507</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-06T14:14:40Z"/>
+<md:entry key="lastModified" value="2025-02-06T16:25:38"/>
+<md:entry key="filename" value="SO268_porosity"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2024-09-18T01:09:09"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

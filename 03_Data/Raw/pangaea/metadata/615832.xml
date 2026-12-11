@@ -1,0 +1,515 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset615832">
+<md:author id="dataset.author22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:author>
+<md:year>2007</md:year>
+<md:title>Manual determination of Thorium 234 and Uranium 238 in surface water during cruise ANT-XXIII/3</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst32" semanticURI="https://ror.org/032e6b942" type="institution">Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.615832</md:URI>
+<md:dateTime>2007-06-15T13:18:02</md:dateTime>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-65.37129999999999</md:westBoundLongitude>
+<md:eastBoundLongitude>-53.6413</md:eastBoundLongitude>
+<md:southBoundLatitude>-63.31439999999999</md:southBoundLatitude>
+<md:northBoundLatitude>-55.23290000000001</md:northBoundLatitude>
+<md:meanLongitude>-59.56672857142858</md:meanLongitude>
+<md:meanLatitude>-58.61679285714285</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2006-01-16T09:30:00</md:minDateTime>
+<md:maxDateTime>2006-01-30T20:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>0.0</md:min>
+<md:max>0.0</md:max>
+</md:elevation>
+<md:topoType id="topotype6">irregular surface</md:topoType>
+</md:extent>
+<md:project id="project4275" type="National institution">
+<md:label>AWI_MarGeoChem</md:label>
+<md:name>Marine Geochemistry @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geochemistry.html</md:URI>
+<md:institution id="project4275.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2467308" typeName="Generic Event">
+<md:label>PS69/3-track</md:label>
+<md:latitude>-53.1447</md:latitude>
+<md:longitude>-70.9091</md:longitude>
+<md:dateTime>2006-01-13T00:00:00</md:dateTime>
+<md:latitude2>-53.1447</md:latitude2>
+<md:longitude2>-70.9091</md:longitude2>
+<md:dateTime2>2006-02-08T09:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2467308.campaign3390916" legacyId="event2467308.campaign24907" typeName="Generic Campaign">
+<md:label>ANT-XXIII/3</md:label>
+<md:name warning="deprecated">ANT-XXIII/3</md:name>
+<md:optionalLabel>PS69</md:optionalLabel>
+<md:optionalName warning="deprecated">PS69</md:optionalName>
+<md:location id="event2467308.campaign3390916.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2006-01-14T00:00:00</md:dateTime>
+<md:start warning="deprecated">2006-01-14</md:start>
+<md:location2 id="event2467308.campaign3390916.loc2.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location2>
+<md:dateTime2>2006-02-08T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2006-02-08</md:end>
+<md:basis id="event2467308.campaign3390916.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Provost, Christine</md:responsible>
+<md:chiefScientist warning="deprecated">Provost, Christine</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzPM_0558_2007</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20060168</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37258.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XXIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44533.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.847879</md:attribute>
+</md:campaign>
+<md:basis id="event2467308.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2467308.method11752">
+<md:name>Underway cruise track measurements</md:name>
+<md:optionalName>CT</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">196</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="4" col="0" format="yyyy-MM-dd'T'HH:mm" id="col0.ds1327044" source="geocode" type="datetime">
+<md:parameter id="col0.ds1327044.geocode1599">
+<md:name>DATE/TIME</md:name>
+<md:shortName>Date/Time</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+<md:term endOffset="9" fragment="2" id="col0.ds1327044.geocode1599.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Date/Time</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="##0.0000" id="col1.ds1327045" source="geocode" type="numeric">
+<md:parameter id="col1.ds1327045.geocode1600">
+<md:name>LATITUDE</md:name>
+<md:shortName>Latitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="##0.0000" id="col2.ds1327046" source="geocode" type="numeric">
+<md:parameter id="col2.ds1327046.geocode1601">
+<md:name>LONGITUDE</md:name>
+<md:shortName>Longitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1327043" source="geocode" type="numeric">
+<md:parameter id="col3.ds1327043.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds1327043.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col3.ds1327043.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col3.ds1327043.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds9627055" source="data" type="string">
+<md:parameter id="col4.ds9627055.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds9627055.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds9627056" source="data" type="numeric">
+<md:parameter id="col5.ds9627056.param716">
+<md:name>Salinity</md:name>
+<md:shortName>Sal</md:shortName>
+<md:term endOffset="8" fragment="1" id="col5.ds9627056.param716.term2698012" semanticURI="urn:obo:pato:term:0085001" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>salinity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0085001</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds9627056.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Sal</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0" id="col6.ds9627057" source="data" type="numeric">
+<md:parameter id="col6.ds9627057.param6858">
+<md:name>Sample volume</md:name>
+<md:shortName>Samp vol</md:shortName>
+<md:unit>l</md:unit>
+<md:term id="col6.ds9627057.param6858.term43984" semanticURI="http://qudt.org/1.1/vocab/quantity#Volume" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Volume</md:name>
+<md:URI>http://dbpedia.org/resource/Volume</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds9627057.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Samp vol [l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds9627058" source="data" type="numeric">
+<md:parameter id="col7.ds9627058.param21539">
+<md:name>Thorium-234, particulate</md:name>
+<md:shortName>234Th part</md:shortName>
+<md:unit>dpm/l</md:unit>
+<md:term endOffset="24" fragment="2" id="col7.ds9627058.param21539.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds9627058.method680">
+<md:name>Non-destructive beta-counting (Rutgers van der Loeff &amp; Moore, 1999)</md:name>
+<md:URI>hdl:10013/epic.14980</md:URI>
+</md:method>
+<md:PI id="col7.ds9627058.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>234Th part [dpm/l] (Non-destructive beta-counting...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0000" id="col8.ds9627059" source="data" type="numeric">
+<md:parameter id="col8.ds9627059.param21540">
+<md:name>Thorium-234, particulate, standard deviation</md:name>
+<md:shortName>234Th part std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="24" fragment="2" id="col8.ds9627059.param21540.term38338" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+<md:term endOffset="44" fragment="3" id="col8.ds9627059.param21540.term37764" startOffset="26" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds9627059.method680">
+<md:name>Non-destructive beta-counting (Rutgers van der Loeff &amp; Moore, 1999)</md:name>
+<md:URI>hdl:10013/epic.14980</md:URI>
+</md:method>
+<md:PI id="col8.ds9627059.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>234Th part std dev [±] (Non-destructive beta-counting...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds9627060" source="data" type="numeric">
+<md:parameter id="col9.ds9627060.param21542">
+<md:name>Thorium-234/Uranium-238 activity ratio, particulate</md:name>
+<md:shortName>(234Th/238U) part</md:shortName>
+<md:term endOffset="38" fragment="2" id="col9.ds9627060.param21542.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="51" fragment="3" id="col9.ds9627060.param21542.term38338" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds9627060.method5397">
+<md:name>Calculated, using 238U=2.4dpm/kg at Salinity 35</md:name>
+</md:method>
+<md:PI id="col9.ds9627060.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>(234Th/238U) part (Calculated, using 238U=2.4dpm...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.000" id="col10.ds9627061" source="data" type="numeric">
+<md:parameter id="col10.ds9627061.param21544">
+<md:name>Thorium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234Th/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="2" id="col10.ds9627061.param21544.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col10.ds9627061.param21544.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds9627061.method5397">
+<md:name>Calculated, using 238U=2.4dpm/kg at Salinity 35</md:name>
+</md:method>
+<md:PI id="col10.ds9627061.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:comment>particulate</md:comment>
+<md:caption>(234Th/238U) std dev [±] (particulate, Calculated, usin...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.000" id="col11.ds9627066" source="data" type="numeric">
+<md:parameter id="col11.ds9627066.param21544">
+<md:name>Thorium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234Th/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="2" id="col11.ds9627066.param21544.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col11.ds9627066.param21544.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds9627066.method5397">
+<md:name>Calculated, using 238U=2.4dpm/kg at Salinity 35</md:name>
+</md:method>
+<md:PI id="col11.ds9627066.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:comment>dissolved</md:comment>
+<md:caption>(234Th/238U) std dev [±] (dissolved, Calculated, using ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.000" id="col12.ds9627068" source="data" type="numeric">
+<md:parameter id="col12.ds9627068.param21544">
+<md:name>Thorium-234/Uranium-238 activity ratio, standard deviation</md:name>
+<md:shortName>(234Th/238U) std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="2" id="col12.ds9627068.param21544.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="58" fragment="3" id="col12.ds9627068.param21544.term37764" startOffset="40" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds9627068.method5397">
+<md:name>Calculated, using 238U=2.4dpm/kg at Salinity 35</md:name>
+</md:method>
+<md:PI id="col12.ds9627068.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:comment>total</md:comment>
+<md:caption>(234Th/238U) std dev [±] (total, Calculated, using 238U...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="####0" id="col13.ds9627062" source="data" type="numeric">
+<md:parameter id="col13.ds9627062.param17">
+<md:name>Mass, brutto</md:name>
+<md:shortName>Brutto</md:shortName>
+<md:unit>g</md:unit>
+<md:term endOffset="4" fragment="1" id="col13.ds9627062.param17.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds9627062.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Brutto [g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.000" id="col14.ds9627063" source="data" type="numeric">
+<md:parameter id="col14.ds9627063.param21537">
+<md:name>Thorium-234, dissolved</md:name>
+<md:shortName>234Th diss</md:shortName>
+<md:unit>dpm/l</md:unit>
+<md:term endOffset="22" fragment="2" id="col14.ds9627063.param21537.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds9627063.method680">
+<md:name>Non-destructive beta-counting (Rutgers van der Loeff &amp; Moore, 1999)</md:name>
+<md:URI>hdl:10013/epic.14980</md:URI>
+</md:method>
+<md:PI id="col14.ds9627063.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>234Th diss [dpm/l] (Non-destructive beta-counting...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.000" id="col15.ds9627064" source="data" type="numeric">
+<md:parameter id="col15.ds9627064.param21538">
+<md:name>Thorium-234, dissolved, standard deviation</md:name>
+<md:shortName>234Th diss std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="22" fragment="2" id="col15.ds9627064.param21538.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term endOffset="42" fragment="3" id="col15.ds9627064.param21538.term37764" startOffset="24" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds9627064.method680">
+<md:name>Non-destructive beta-counting (Rutgers van der Loeff &amp; Moore, 1999)</md:name>
+<md:URI>hdl:10013/epic.14980</md:URI>
+</md:method>
+<md:PI id="col15.ds9627064.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>234Th diss std dev [±] (Non-destructive beta-counting...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.000" id="col16.ds9627065" source="data" type="numeric">
+<md:parameter id="col16.ds9627065.param21541">
+<md:name>Thorium-234/Uranium-238 activity ratio, dissolved</md:name>
+<md:shortName>(234Th/238U) diss</md:shortName>
+<md:term endOffset="38" fragment="2" id="col16.ds9627065.param21541.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+<md:term endOffset="49" fragment="3" id="col16.ds9627065.param21541.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="40" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds9627065.method5397">
+<md:name>Calculated, using 238U=2.4dpm/kg at Salinity 35</md:name>
+</md:method>
+<md:PI id="col16.ds9627065.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>(234Th/238U) diss (Calculated, using 238U=2.4dpm...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.000" id="col17.ds9627067" source="data" type="numeric">
+<md:parameter id="col17.ds9627067.param21543">
+<md:name>Thorium-234/Uranium-238 activity ratio</md:name>
+<md:shortName>(234Th/238U)</md:shortName>
+<md:term endOffset="38" fragment="2" id="col17.ds9627067.param21543.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="33" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds9627067.method5397">
+<md:name>Calculated, using 238U=2.4dpm/kg at Salinity 35</md:name>
+</md:method>
+<md:PI id="col17.ds9627067.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:comment>total</md:comment>
+<md:caption>(234Th/238U) (total, Calculated, using 238U...)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign24907</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390916</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2467308</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11752</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5397</md:techKeyword>
+<md:techKeyword type="autoGenerated">method680</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21537</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21538</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21539</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21540</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21541</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21542</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21543</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6858</md:techKeyword>
+<md:techKeyword type="autoGenerated">param716</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi22</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4275</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073493</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2698012</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38338</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43984</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype6</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-06-17T16:30:59Z"/>
+<md:entry key="lastModified" value="2015-04-10T10:51:10"/>
+<md:entry key="filename" value="ANT-XXIII_3_234Th_238U_manual"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2007-07-13T01:07:30"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

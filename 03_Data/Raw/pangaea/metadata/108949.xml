@@ -1,0 +1,564 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset108949">
+<md:author id="dataset.author685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:author>
+<md:author id="dataset.author21730">
+<md:lastName>Lackschewitz</md:lastName>
+<md:firstName>Klas Sven</md:firstName>
+<md:eMail>klackschewitz@geomar.de</md:eMail>
+</md:author>
+<md:year>2003</md:year>
+<md:title>Chemical composition of tephra of sediment core GIK23059-3</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.108949</md:URI>
+<md:dateTime>2003-07-23T11:48:00</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.736516</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref23897" relationType="Related to" relationTypeId="12">
+<md:author id="ref23897.author685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:author>
+<md:author id="ref23897.author21730">
+<md:lastName>Lackschewitz</md:lastName>
+<md:firstName>Klas Sven</md:firstName>
+<md:eMail>klackschewitz@geomar.de</md:eMail>
+</md:author>
+<md:year>2003</md:year>
+<md:title>Chemical composition, distribution, and origin of silicic volcanic ash layers in the Greenland–Iceland–Norwegian Sea: explosive volcanism from 10 to 300 ka as recorded in deep-sea sediments</md:title>
+<md:source id="ref23897.journal10819" relatedTermIds="33974,34022" type="journal">Marine Geology</md:source>
+<md:volume>193(3-4)</md:volume>
+<md:URI>https://doi.org/10.1016/S0025-3227(02)00661-8</md:URI>
+<md:pages>273-293</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-3.1233333333333</md:westBoundLongitude>
+<md:eastBoundLongitude>-3.1233333333333</md:eastBoundLongitude>
+<md:southBoundLatitude>70.305</md:southBoundLatitude>
+<md:northBoundLatitude>70.305</md:northBoundLatitude>
+<md:meanLongitude>-3.1233333333333</md:meanLongitude>
+<md:meanLatitude>70.305</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1986-07-06T00:00:00</md:minDateTime>
+<md:maxDateTime>1986-07-06T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>4.52</md:min>
+<md:max>4.52</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event7627" typeName="Generic Event">
+<md:label>GIK23059-3</md:label>
+<md:latitude>70.305</md:latitude>
+<md:longitude>-3.1233333333333</md:longitude>
+<md:location id="event7627.loc1.term20390">
+<md:name>Norwegian Sea</md:name>
+</md:location>
+<md:elevation>-2281.0</md:elevation>
+<md:dateTime>1986-07-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event7627.campaign3391804" legacyId="event7627.campaign267" typeName="Generic Campaign">
+<md:label>M2/2</md:label>
+<md:location id="event7627.campaign3391804.loc1.term76996">
+<md:name>Trondheim, Norway</md:name>
+</md:location>
+<md:dateTime>1986-07-03T00:00:00</md:dateTime>
+<md:location2 id="event7627.campaign3391804.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1986-07-16T00:00:00</md:dateTime2>
+<md:basis id="event7627.campaign3391804.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:responsible>Thiede, Jörn</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/cr_m2</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19870096</md:attribute>
+</md:campaign>
+<md:basis id="event7627.basis2">
+<md:name>Meteor (1986)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Meteor_(1986)</md:URI>
+<md:callSign>DBBH</md:callSign>
+<md:IMOnumber>8411279</md:IMOnumber>
+</md:basis>
+<md:method id="event7627.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event7627.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">7.05 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">5.7 m</md:attribute>
+<md:comment>offset to GIK23059-2 = 10 cm</md:comment>
+</md:event>
+<md:size unit="data points">60</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Single tephra particle analysis used to compile the average composition of tephra layers of each core and Oxygen isotope stage listed in Table 2</md:comment>
+<md:matrixColumn behaviour="1" col="0" format="####0.00" id="col0.ds1023015" source="geocode" type="numeric">
+<md:parameter id="col0.ds1023015.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1023015.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1023015.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1023015.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1023015.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds6214730" source="data" type="string">
+<md:parameter id="col1.ds6214730.param643">
+<md:name>Age, comment</md:name>
+<md:shortName>Comm</md:shortName>
+<md:term endOffset="3" fragment="1" id="col1.ds6214730.param643.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col1.ds6214730.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>Comm</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.00" id="col2.ds6214731" source="data" type="numeric">
+<md:parameter id="col2.ds6214731.param702">
+<md:name>Silicon dioxide</md:name>
+<md:shortName>SiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Silicon_dioxide</md:URI>
+<md:term endOffset="15" fragment="1" id="col2.ds6214731.param702.term1073224" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30563" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>silicon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30563</md:URI>
+</md:term>
+<md:term id="col2.ds6214731.param702.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds6214731.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col2.ds6214731.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col2.ds6214731.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col2.ds6214731.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>SiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00" id="col3.ds6214732" source="data" type="numeric">
+<md:parameter id="col3.ds6214732.param703">
+<md:name>Titanium dioxide</md:name>
+<md:shortName>TiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Titanium_dioxide</md:URI>
+<md:term endOffset="16" fragment="1" id="col3.ds6214732.param703.term1074190" semanticURI="http://purl.obolibrary.org/obo/CHEBI_32234" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>titanium dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_32234</md:URI>
+</md:term>
+<md:term id="col3.ds6214732.param703.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds6214732.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col3.ds6214732.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col3.ds6214732.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col3.ds6214732.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>TiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.00" id="col4.ds6214733" source="data" type="numeric">
+<md:parameter id="col4.ds6214733.param704">
+<md:name>Aluminium oxide</md:name>
+<md:shortName>Al2O3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col4.ds6214733.param704.term1074034" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30187" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>aluminium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30187</md:URI>
+</md:term>
+<md:term id="col4.ds6214733.param704.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds6214733.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col4.ds6214733.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col4.ds6214733.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds6214733.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>Al2O3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.00" id="col5.ds6214734" source="data" type="numeric">
+<md:parameter id="col5.ds6214734.param6160">
+<md:name>Iron oxide, FeO</md:name>
+<md:shortName>FeO</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col5.ds6214734.param6160.term1073388" semanticURI="http://purl.obolibrary.org/obo/CHEBI_50816" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>iron oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_50816</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds6214734.param6160.term48173" semanticURI="http://purl.obolibrary.org/obo/CHEBI_50820" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>ferrous oxide</md:name>
+<md:optionalName>FeO</md:optionalName>
+</md:term>
+<md:term id="col5.ds6214734.param6160.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds6214734.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col5.ds6214734.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col5.ds6214734.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds6214734.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>FeO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.00" id="col6.ds6214735" source="data" type="numeric">
+<md:parameter id="col6.ds6214735.param706">
+<md:name>Manganese oxide</md:name>
+<md:shortName>MnO</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col6.ds6214735.param706.term40753" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>manganese oxide</md:name>
+</md:term>
+<md:term id="col6.ds6214735.param706.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds6214735.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col6.ds6214735.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col6.ds6214735.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds6214735.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>MnO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds6214736" source="data" type="numeric">
+<md:parameter id="col7.ds6214736.param707">
+<md:name>Magnesium oxide</md:name>
+<md:shortName>MgO</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col7.ds6214736.param707.term1074058" semanticURI="http://purl.obolibrary.org/obo/CHEBI_31794" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>magnesium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_31794</md:URI>
+</md:term>
+<md:term id="col7.ds6214736.param707.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds6214736.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col7.ds6214736.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col7.ds6214736.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds6214736.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>MgO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.00" id="col8.ds6214737" source="data" type="numeric">
+<md:parameter id="col8.ds6214737.param708">
+<md:name>Calcium oxide</md:name>
+<md:shortName>CaO</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Calcium_oxide</md:URI>
+<md:term endOffset="13" fragment="1" id="col8.ds6214737.param708.term1074050" semanticURI="http://purl.obolibrary.org/obo/CHEBI_31344" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_31344</md:URI>
+</md:term>
+<md:term id="col8.ds6214737.param708.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds6214737.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col8.ds6214737.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col8.ds6214737.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds6214737.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>CaO [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.00" id="col9.ds6214738" source="data" type="numeric">
+<md:parameter id="col9.ds6214738.param1825">
+<md:name>Sodium oxide</md:name>
+<md:shortName>Na2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col9.ds6214738.param1825.term49257" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium oxide</md:name>
+<md:optionalName>Na2O</md:optionalName>
+<md:URI>https://pubchem.ncbi.nlm.nih.gov/compound/73971</md:URI>
+</md:term>
+<md:term id="col9.ds6214738.param1825.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds6214738.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col9.ds6214738.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col9.ds6214738.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds6214738.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>Na2O [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.00" id="col10.ds6214739" source="data" type="numeric">
+<md:parameter id="col10.ds6214739.param811">
+<md:name>Potassium oxide</md:name>
+<md:shortName>K2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col10.ds6214739.param811.term2632269" semanticURI="http://purl.obolibrary.org/obo/CHEBI_88321" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>potassium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_88321</md:URI>
+</md:term>
+<md:term id="col10.ds6214739.param811.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds6214739.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col10.ds6214739.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col10.ds6214739.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds6214739.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>K2O [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.00" id="col11.ds6214740" source="data" type="numeric">
+<md:parameter id="col11.ds6214740.param709">
+<md:name>Phosphorus pentoxide</md:name>
+<md:shortName>P2O5</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="16" fragment="1" id="col11.ds6214740.param709.term1074191" semanticURI="http://purl.obolibrary.org/obo/CHEBI_37349" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>phosphorus oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_37349</md:URI>
+</md:term>
+<md:term id="col11.ds6214740.param709.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds6214740.method766">
+<md:name>Electron microprobe (EMP)</md:name>
+<md:term id="col11.ds6214740.method766.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col11.ds6214740.method766.term2299466" semanticURI="SDN:L05::LAB08" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>electron microprobes</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB08/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds6214740.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>P2O5 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds6214741" source="data" type="string">
+<md:parameter id="col12.ds6214741.param18011">
+<md:name>Sample comment</md:name>
+<md:shortName>Sample comment</md:shortName>
+</md:parameter>
+<md:PI id="col12.ds6214741.pi685">
+<md:lastName>Wallrabe-Adams</md:lastName>
+<md:firstName>Hans-Joachim</md:firstName>
+<md:eMail>hwallrabe@uni-bremen.de</md:eMail>
+<md:orcid>0000-0002-7403-6968</md:orcid>
+</md:PI>
+<md:caption>Sample comment</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21730</md:techKeyword>
+<md:techKeyword type="autoGenerated">author685</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis2</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign267</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391804</md:techKeyword>
+<md:techKeyword type="autoGenerated">event7627</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal10819</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">method766</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18011</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1825</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6160</md:techKeyword>
+<md:techKeyword type="autoGenerated">param643</md:techKeyword>
+<md:techKeyword type="autoGenerated">param702</md:techKeyword>
+<md:techKeyword type="autoGenerated">param703</md:techKeyword>
+<md:techKeyword type="autoGenerated">param704</md:techKeyword>
+<md:techKeyword type="autoGenerated">param706</md:techKeyword>
+<md:techKeyword type="autoGenerated">param707</md:techKeyword>
+<md:techKeyword type="autoGenerated">param708</md:techKeyword>
+<md:techKeyword type="autoGenerated">param709</md:techKeyword>
+<md:techKeyword type="autoGenerated">param811</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi685</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref23897</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073224</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073388</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074050</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074058</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074190</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074191</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20390</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22636</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299466</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2632269</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40753</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48173</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49257</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67625</md:techKeyword>
+<md:techKeyword type="autoGenerated">term76996</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:39:57Z"/>
+<md:entry key="lastModified" value="2010-04-21T15:35:02"/>
+<md:entry key="filename" value="GIK23059-3_tephra_chemistry"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-02-21T08:58:49"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

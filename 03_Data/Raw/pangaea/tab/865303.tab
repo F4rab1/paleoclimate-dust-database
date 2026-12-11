@@ -1,0 +1,62 @@
+/* DATA DESCRIPTION:
+Citation:	Strobl, Christopher (1998): (Appendix D) Content of 230Th, 232Th, 238U of sediment core PS2200-5 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.865303, 
+	In supplement to: Strobl, C (1998): Datierung von Sedimentkernen und Rekonstruktion der Transportwege der Radionuklide 10Be, 230Th und 231 Pa in hohen nördlichen Breiten [dissertation]. Ruprecht-Karls-Universität, Heidelberg, 231 pp, hdl:10013/epic.48654.d001
+Coverage:	LATITUDE: 85.327700 * LONGITUDE: -14.022000
+	DATE/TIME START: 1991-09-16T00:00:00 * DATE/TIME END: 1991-09-16T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.025 m * MAXIMUM DEPTH, sediment/rock: 6.365 m
+Event(s):	PS2200-5 (PS19/218) (URI: https://store.pangaea.de/Images/Cores/PS-stationcard/PS2200-stationcard.pdf) * LATITUDE: 85.327700 * LONGITUDE: -14.022000 * DATE/TIME: 1991-09-16T00:00:00 * ELEVATION: -1073.0 m * PENETRATION: 7.7 m * RECOVERY: 7.25 m * LOCATION: Morris Jesup Rise * CAMPAIGN: ARK-VIII/3 (PS19 ARCTIC91) * BASIS: Polarstern (URI: https://doi.org/10.17815/jlsrf-3-163) * METHOD/DEVICE: Kasten corer (KAL)
+Comment:	2020-03-25: Parameters #4 and #5 erroneously labelled "Thorium 230, excess" and "Thorium 230, excess, standard deviation" corrected to "Thorium 230" and "Thorium 230, standard deviation".
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Depth, top/min [m] (Depth top) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Depth, bottom/max [m] (Depth bot) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-230 [dpm/g] (230Th) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-230, standard deviation [±] (230Th std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-232 [mg/kg] (232Th) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Thorium-232, standard deviation [±] (232Th std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-238 [dpm/g] (238U) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-238, standard deviation [±] (238U std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-234/Uranium-238 activity ratio ((234U/238U)) * PI: Strobl, Christopher (cstrobl@bfs.de)
+	Uranium-234/Uranium-238 activity ratio, standard deviation [±] ((234U/238U) std dev) * PI: Strobl, Christopher (cstrobl@bfs.de)
+Change history:	2020-03-25T15:14:13 - Parameter "Thorium 230, excess" changed to "Thorium 230"
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	380 data points
+*/
+Depth sed [m]	Depth top [m]	Depth bot [m]	230Th [dpm/g]	230Th std dev [±]	232Th [mg/kg]	232Th std dev [±]	238U [dpm/g]	238U std dev [±]	(234U/238U)	(234U/238U) std dev [±]
+0.025	0.00	0.05	8.88	0.31	10.40	0.69	1.79	0.19	0.95	0.10
+0.075	0.05	0.10	6.17	0.26	8.80	0.62	1.31	0.15	0.93	0.11
+0.125	0.10	0.15	4.38	0.16	8.27	0.46	1.40	0.16	1.07	0.12
+0.175	0.15	0.20	2.93	0.15	7.82	0.50	1.42	0.16	1.18	0.13
+0.225	0.20	0.25	1.95	0.10	7.93	0.42	1.65	0.13	0.86	0.07
+0.275	0.25	0.30	1.54	0.10	7.79	0.44	1.48	0.12	1.23	0.10
+0.315	0.30	0.33	1.59	0.10	7.90	0.47	1.70	0.18	0.96	0.10
+0.355	0.33	0.38	1.66	0.10	6.78	0.43	1.79	0.17	0.93	0.09
+0.445	0.38	0.51	1.71	0.12	8.42	0.54	1.51	0.21	0.87	0.12
+0.432	0.41	0.46	1.59	0.11	6.90	0.47	1.78	0.19	0.96	0.10
+0.472	0.46	0.49	1.49	0.11	7.19	0.46	1.98	0.22	0.91	0.10
+0.505	0.49	0.52	1.71	0.11	8.95	0.53	1.54	0.16	1.05	0.11
+0.535	0.52	0.55	1.81	0.10	7.47	0.42	1.69	0.08	1.01	0.05
+0.575	0.55	0.60	2.97	0.14	10.50	0.53	1.85	0.19	0.97	0.10
+0.625	0.60	0.65	1.60	0.09	7.37	0.41	1.67	0.13	0.99	0.08
+0.675	0.65	0.70	1.28	0.09	5.31	0.37	1.41	0.15	1.02	0.11
+0.725	0.70	0.75	1.51	0.08	7.69	0.35	1.41	0.10	1.02	0.07
+0.775	0.75	0.80	1.63	0.10	9.70	0.51	1.52	0.12	0.87	0.07
+0.820	0.80	0.84	1.54	0.09	5.78	0.37	1.46	0.11	0.97	0.07
+0.853	0.84	0.86	2.03	0.07	7.17	0.27	1.54	0.09	0.83	0.05
+0.880	0.86	0.90	4.78	0.12	11.40	0.36	1.79	0.10	1.03	0.06
+0.922	0.90	0.95	3.14	0.09	10.70	0.34	1.67	0.10	0.97	0.06
+0.975	0.95	1.00	2.32	0.12	11.10	0.55	1.60	0.12	0.94	0.07
+1.025	1.00	1.05	1.55	0.13	9.63	0.64	1.53	0.11	0.98	0.07
+1.080	1.05	1.11	1.75	0.09	7.96	0.40	1.49	0.10	0.92	0.06
+1.145	1.11	1.18	1.45	0.03	7.51	0.16	1.05	0.12	1.08	0.12
+1.235	1.20	1.27	1.08	0.06	7.43	0.31	1.12	0.11	1.01	0.10
+1.305	1.27	1.34	1.51	0.04	9.01	0.17	1.56	0.06	0.99	0.04
+1.735	1.70	1.77	1.48	0.03	10.10	0.17	0.71	0.06	0.83	0.03
+2.085	2.05	2.12	1.56	0.04	8.71	0.18	1.80	0.07	0.83	0.03
+2.595	2.56	2.63	1.29	0.09	8.03	0.44	1.53	0.15	0.93	0.09
+3.445	3.41	3.48	1.43	0.06	10.10	0.31	1.66	0.13	0.89	0.07
+4.510	4.48	4.54	1.54	0.05	9.99	0.27	1.59	0.12	0.91	0.07
+4.950	4.92	4.98	1.83	0.06	10.30	0.27	1.87	0.15	0.90	0.07
+5.260	5.22	5.30	1.54	0.09	7.66	0.39	1.54	0.06	1.00	0.04
+5.940	5.90	5.98	2.01	0.09	11.30	0.44	2.00	0.08	1.00	0.04
+6.085	6.05	6.12	1.52	0.08	8.08	0.38	1.95	0.09	0.91	0.04
+6.365	6.33	6.40	1.88	0.10	10.90	0.46	2.00	0.15	0.93	0.07

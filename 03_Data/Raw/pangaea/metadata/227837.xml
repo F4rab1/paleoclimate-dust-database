@@ -1,0 +1,1179 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset227837">
+<md:author id="dataset.author28317">
+<md:lastName>Knaack</md:lastName>
+<md:firstName>Jens-Jörg</md:firstName>
+</md:author>
+<md:author id="dataset.author86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:author>
+<md:year>2005</md:year>
+<md:title>Distribution of diatoms of ODP Hole 108-658C</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.227837</md:URI>
+<md:dateTime>2005-01-10T10:50:46</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref26341" relationType="Related to" relationTypeId="12">
+<md:author id="ref26341.author28317">
+<md:lastName>Knaack</md:lastName>
+<md:firstName>Jens-Jörg</md:firstName>
+</md:author>
+<md:year>1997</md:year>
+<md:title>Eine neue Transferfunktion zur Rekonstruktion der Paläoproduktivität aus Gemeinschaften mariner Diatomeen</md:title>
+<md:source id="ref26341.journal16567" type="journal">Berichte-Reports, Geologisch-Paläontologisches Institut der Universität Kiel</md:source>
+<md:volume>83</md:volume>
+<md:URI>https://doi.org/10.2312/reports-gpi.1997.83</md:URI>
+<md:pages>125 pp</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-18.5808</md:westBoundLongitude>
+<md:eastBoundLongitude>-18.5808</md:eastBoundLongitude>
+<md:southBoundLatitude>20.7492</md:southBoundLatitude>
+<md:northBoundLatitude>20.7492</md:northBoundLatitude>
+<md:meanLongitude>-18.5808</md:meanLongitude>
+<md:meanLatitude>20.7492</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1986-03-08T00:45:00</md:minDateTime>
+<md:maxDateTime>1986-03-08T16:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.05</md:min>
+<md:max>6.3500000000000005</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project6" type="National institution">
+<md:label>GIK/IfG</md:label>
+<md:name>Institute for Geosciences, Christian Albrechts University, Kiel</md:name>
+<md:URI>https://www.ifg.uni-kiel.de/</md:URI>
+<md:institution id="project6.inst546">
+<md:name>Institut für Geowissenschaften, Christian-Albrechts-Universität, Kiel</md:name>
+<md:optionalName>IfG</md:optionalName>
+<md:URI>http://www.ifg.uni-kiel.de/</md:URI>
+<md:ROR>https://ror.org/04v76ef78</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13330" typeName="Generic Event">
+<md:label>108-658C</md:label>
+<md:latitude>20.7492</md:latitude>
+<md:longitude>-18.5808</md:longitude>
+<md:location id="event13330.loc1.term22477">
+<md:name>Canarias Sea</md:name>
+</md:location>
+<md:elevation>-2273.0</md:elevation>
+<md:dateTime>1986-03-08T00:45:00</md:dateTime>
+<md:dateTime2>1986-03-08T16:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13330.campaign3397797" legacyId="event13330.campaign80" typeName="Generic Campaign">
+<md:label>Leg108</md:label>
+<md:dateTime>1986-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1986-04-17T00:00:00</md:dateTime2>
+<md:basis id="event13330.campaign3397797.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Ruddiman, William F</md:responsible>
+<md:responsible>Sarnthein, Michael</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.108.1988</md:attribute>
+</md:campaign>
+<md:basis id="event13330.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13330.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13330.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">72.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">70.38 m</md:attribute>
+<md:comment>8 cores; 72.9 m cored; 0 m drilled; 96.5 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">3382</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.00" id="col0.ds1075387" source="geocode" type="numeric">
+<md:parameter id="col0.ds1075387.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1075387.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1075387.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1075387.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1075387.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds7064930" source="data" type="string">
+<md:parameter id="col1.ds7064930.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds7064930.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds7064930.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="######0.00" id="col2.ds7064931" source="data" type="numeric">
+<md:parameter id="col2.ds7064931.param6">
+<md:name>Age model</md:name>
+<md:shortName>Age model</md:shortName>
+<md:unit>ka</md:unit>
+<md:term id="col2.ds7064931.param6.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds7064931.method259">
+<md:name>Age model in radiocarbon 14C ages</md:name>
+</md:method>
+<md:PI id="col2.ds7064931.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Age model [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0.00" id="col3.ds7064932" source="data" type="numeric">
+<md:parameter id="col3.ds7064932.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col3.ds7064932.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds7064932.method135">
+<md:name>Calculated, see reference(s)</md:name>
+</md:method>
+<md:PI id="col3.ds7064932.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>SR [cm/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0.00" id="col4.ds7064933" source="data" type="numeric">
+<md:parameter id="col4.ds7064933.param12">
+<md:name>Paleoproductivity as carbon</md:name>
+<md:shortName>PP C</md:shortName>
+<md:unit>g/m**2/a</md:unit>
+<md:term endOffset="27" fragment="1" id="col4.ds7064933.param12.term38477" semanticURI="http://purl.obolibrary.org/obo/CHEBI_27594" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>carbon</md:name>
+<md:optionalName>C</md:optionalName>
+<md:URI>https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:27594</md:URI>
+</md:term>
+<md:term id="col4.ds7064933.param12.term44027" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass Accumulation Rate/Flux</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds7064933.method135">
+<md:name>Calculated, see reference(s)</md:name>
+</md:method>
+<md:PI id="col4.ds7064933.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>PP C [g/m**2/a]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.000" id="col5.ds7064934" source="data" type="numeric">
+<md:parameter id="col5.ds7064934.param4864">
+<md:name>Similarity index</md:name>
+<md:shortName>Similarity</md:shortName>
+</md:parameter>
+<md:method id="col5.ds7064934.method100">
+<md:name>Modern analog technique (MAT)</md:name>
+</md:method>
+<md:PI id="col5.ds7064934.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Similarity</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0.00" id="col6.ds7064935" source="data" type="numeric">
+<md:parameter id="col6.ds7064935.param31719">
+<md:name>Accumulation rate, diatoms including resting stage</md:name>
+<md:shortName>Acc rate diatom i rs</md:shortName>
+<md:unit>10**6 #/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col6.ds7064935.param31719.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds7064935.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col6.ds7064935.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Acc rate diatom i rs [10**6 #/cm**2/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0.00" id="col7.ds7064936" source="data" type="numeric">
+<md:parameter id="col7.ds7064936.param31720">
+<md:name>Accumulation rate, diatoms excluding resting stage</md:name>
+<md:shortName>Acc rate diatom e rest</md:shortName>
+<md:unit>10**6 #/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col7.ds7064936.param31720.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds7064936.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col7.ds7064936.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Acc rate diatom e rest [10**6 #/cm**2/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="####0.00" id="col8.ds7064937" source="data" type="numeric">
+<md:parameter id="col8.ds7064937.param31721">
+<md:name>Diatoms abundance, including resting stage, per unit sediment dry mass</md:name>
+<md:shortName>Diatom abund i rs/sed dm</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="9" fragment="1" id="col8.ds7064937.param31721.term38538" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>abundance</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/abundance</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds7064937.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col8.ds7064937.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Diatom abund i rs/sed dm [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="####0.00" id="col9.ds7064938" source="data" type="numeric">
+<md:parameter id="col9.ds7064938.param31722">
+<md:name>Diatoms abundance, excluding resting stage, per unit sediment dry mass</md:name>
+<md:shortName>Diatom abund e rs/sed dm</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="9" fragment="1" id="col9.ds7064938.param31722.term38538" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>abundance</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/abundance</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds7064938.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col9.ds7064938.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Diatom abund e rs/sed dm [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.0" id="col10.ds7064939" source="data" type="numeric">
+<md:parameter id="col10.ds7064939.param8230">
+<md:name>Azpeitia nodulifera</md:name>
+<md:shortName>A. nodulifera</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="19" fragment="1" id="col10.ds7064939.param8230.term1050271" semanticURI="urn:lsid:marinespecies.org:taxname:149651" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Azpeitia nodulifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149651</md:URI>
+</md:term>
+<md:term id="col10.ds7064939.param8230.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds7064939.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col10.ds7064939.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>A. nodulifera [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.0" id="col11.ds7064940" source="data" type="numeric">
+<md:parameter id="col11.ds7064940.param18673">
+<md:name>Azpeitia africana</md:name>
+<md:shortName>A. africana</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col11.ds7064940.param18673.term1049944" semanticURI="urn:lsid:marinespecies.org:taxname:418543" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Azpeitia africana</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418543</md:URI>
+</md:term>
+<md:term id="col11.ds7064940.param18673.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds7064940.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col11.ds7064940.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>A. africana [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="##0.0" id="col12.ds7064941" source="data" type="numeric">
+<md:parameter id="col12.ds7064941.param18675">
+<md:name>Azpeitia neocrenulata</md:name>
+<md:shortName>A. neocrenulata</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="21" fragment="1" id="col12.ds7064941.param18675.term1049503" semanticURI="urn:lsid:marinespecies.org:taxname:418544" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Azpeitia neocrenulata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418544</md:URI>
+</md:term>
+<md:term id="col12.ds7064941.param18675.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds7064941.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col12.ds7064941.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>A. neocrenulata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.0" id="col13.ds7064942" source="data" type="numeric">
+<md:parameter id="col13.ds7064942.param890">
+<md:name>Azpeitia tabularis</md:name>
+<md:shortName>A. tabularis</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341494</md:URI>
+<md:term endOffset="18" fragment="1" id="col13.ds7064942.param890.term1049915" semanticURI="urn:lsid:marinespecies.org:taxname:341494" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Azpeitia tabularis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341494</md:URI>
+</md:term>
+<md:term id="col13.ds7064942.param890.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds7064942.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col13.ds7064942.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>A. tabularis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0.0" id="col14.ds7064943" source="data" type="numeric">
+<md:parameter id="col14.ds7064943.param5444">
+<md:name>Coscinodiscus spp.</md:name>
+<md:shortName>Coscinodiscus spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148917</md:URI>
+<md:term endOffset="13" fragment="1" id="col14.ds7064943.param5444.term1049338" semanticURI="urn:lsid:marinespecies.org:taxname:148917" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148917</md:URI>
+</md:term>
+<md:term id="col14.ds7064943.param5444.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds7064943.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col14.ds7064943.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Coscinodiscus spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.0" id="col15.ds7064944" source="data" type="numeric">
+<md:parameter id="col15.ds7064944.param1430">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:shortName>T. oestrupii</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col15.ds7064944.param1430.term1050098" semanticURI="urn:lsid:marinespecies.org:taxname:156691" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156691</md:URI>
+</md:term>
+<md:term id="col15.ds7064944.param1430.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds7064944.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col15.ds7064944.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>T. oestrupii [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="##0.0" id="col16.ds7064945" source="data" type="numeric">
+<md:parameter id="col16.ds7064945.param5087">
+<md:name>Thalassiosira eccentrica</md:name>
+<md:shortName>T. eccentrica</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148922</md:URI>
+<md:term endOffset="24" fragment="1" id="col16.ds7064945.param5087.term1049615" semanticURI="urn:lsid:marinespecies.org:taxname:148922" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira eccentrica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148922</md:URI>
+</md:term>
+<md:term id="col16.ds7064945.param5087.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds7064945.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col16.ds7064945.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>T. eccentrica [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="##0.0" id="col17.ds7064946" source="data" type="numeric">
+<md:parameter id="col17.ds7064946.param8259">
+<md:name>Thalassiosira lineata</md:name>
+<md:shortName>T. lineata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345546</md:URI>
+<md:term endOffset="21" fragment="1" id="col17.ds7064946.param8259.term1050881" semanticURI="urn:lsid:marinespecies.org:taxname:345546" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira lineata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345546</md:URI>
+</md:term>
+<md:term id="col17.ds7064946.param8259.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds7064946.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col17.ds7064946.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>T. lineata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="##0.0" id="col18.ds7064947" source="data" type="numeric">
+<md:parameter id="col18.ds7064947.param7340">
+<md:name>Thalassiosira spp.</md:name>
+<md:shortName>Thalassiosira spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148912</md:URI>
+<md:term endOffset="13" fragment="1" id="col18.ds7064947.param7340.term1049353" semanticURI="urn:lsid:marinespecies.org:taxname:148912" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148912</md:URI>
+</md:term>
+<md:term id="col18.ds7064947.param7340.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds7064947.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col18.ds7064947.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Thalassiosira spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="##0.0" id="col19.ds7064948" source="data" type="numeric">
+<md:parameter id="col19.ds7064948.param7233">
+<md:name>Cyclotella striata</md:name>
+<md:shortName>C. striata</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="18" fragment="1" id="col19.ds7064948.param7233.term1049839" semanticURI="urn:lsid:marinespecies.org:taxname:148911" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyclotella striata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148911</md:URI>
+</md:term>
+<md:term id="col19.ds7064948.param7233.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds7064948.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col19.ds7064948.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>C. striata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="##0.0" id="col20.ds7064949" source="data" type="numeric">
+<md:parameter id="col20.ds7064949.param4828">
+<md:name>Paralia sulcata</md:name>
+<md:shortName>P. sulcata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149055</md:URI>
+<md:term endOffset="15" fragment="1" id="col20.ds7064949.param4828.term1049390" semanticURI="urn:lsid:marinespecies.org:taxname:149055" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Paralia sulcata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149055</md:URI>
+</md:term>
+<md:term id="col20.ds7064949.param4828.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds7064949.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col20.ds7064949.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>P. sulcata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="##0.0" id="col21.ds7064950" source="data" type="numeric">
+<md:parameter id="col21.ds7064950.param31726">
+<md:name>Triceratium spp.</md:name>
+<md:shortName>Triceratium spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col21.ds7064950.param31726.term1049840" semanticURI="urn:lsid:marinespecies.org:taxname:149154" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Triceratium</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149154</md:URI>
+</md:term>
+<md:term id="col21.ds7064950.param31726.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds7064950.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col21.ds7064950.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Triceratium spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="##0.0" id="col22.ds7064951" source="data" type="numeric">
+<md:parameter id="col22.ds7064951.param1145">
+<md:name>Hemidiscus cuneiformis</md:name>
+<md:shortName>H. cuneiformis</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col22.ds7064951.param1145.term1050293" semanticURI="urn:lsid:marinespecies.org:taxname:180367" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Hemidiscus cuneiformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=180367</md:URI>
+</md:term>
+<md:term id="col22.ds7064951.param1145.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds7064951.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col22.ds7064951.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>H. cuneiformis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="##0.0" id="col23.ds7064952" source="data" type="numeric">
+<md:parameter id="col23.ds7064952.param1342">
+<md:name>Roperia tessellata</md:name>
+<md:shortName>R. tessellata</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="18" fragment="1" id="col23.ds7064952.param1342.term1181921" semanticURI="urn:lsid:itis.gov:itis_tsn:2653" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Roperia tessellata</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=2653</md:URI>
+</md:term>
+<md:term id="col23.ds7064952.param1342.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds7064952.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col23.ds7064952.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>R. tessellata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="##0.0" id="col24.ds7064953" source="data" type="numeric">
+<md:parameter id="col24.ds7064953.param836">
+<md:name>Actinocyclus octonarius</md:name>
+<md:shortName>A. octonarius</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149164</md:URI>
+<md:term endOffset="23" fragment="1" id="col24.ds7064953.param836.term1049405" semanticURI="urn:lsid:marinespecies.org:taxname:149164" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus octonarius</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149164</md:URI>
+</md:term>
+<md:term id="col24.ds7064953.param836.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds7064953.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col24.ds7064953.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>A. octonarius [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="##0.0" id="col25.ds7064954" source="data" type="numeric">
+<md:parameter id="col25.ds7064954.param18665">
+<md:name>Actinocyclus elongatus</md:name>
+<md:shortName>A. elongatus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col25.ds7064954.param18665.term1049841" semanticURI="urn:lsid:marinespecies.org:taxname:636312" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus elongatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=636312</md:URI>
+</md:term>
+<md:term id="col25.ds7064954.param18665.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds7064954.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col25.ds7064954.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>A. elongatus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="##0.0" id="col26.ds7064955" source="data" type="numeric">
+<md:parameter id="col26.ds7064955.param834">
+<md:name>Actinocyclus curvatulus</md:name>
+<md:shortName>A. curvatulus</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345847</md:URI>
+<md:term endOffset="23" fragment="1" id="col26.ds7064955.param834.term1049912" semanticURI="urn:lsid:marinespecies.org:taxname:345847" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus curvatulus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345847</md:URI>
+</md:term>
+<md:term id="col26.ds7064955.param834.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds7064955.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col26.ds7064955.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>A. curvatulus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="##0.0" id="col27.ds7064956" source="data" type="numeric">
+<md:parameter id="col27.ds7064956.param23964">
+<md:name>Actinocyclus spp.</md:name>
+<md:shortName>Actinocyclus spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col27.ds7064956.param23964.term1049328" semanticURI="urn:lsid:marinespecies.org:taxname:148944" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148944</md:URI>
+</md:term>
+<md:term id="col27.ds7064956.param23964.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds7064956.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col27.ds7064956.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Actinocyclus spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="##0.0" id="col28.ds7064957" source="data" type="numeric">
+<md:parameter id="col28.ds7064957.param8233">
+<md:name>Asteromphalus spp.</md:name>
+<md:shortName>Asteromphalus spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+<md:term endOffset="13" fragment="1" id="col28.ds7064957.param8233.term1050270" semanticURI="urn:lsid:marinespecies.org:taxname:162254" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+</md:term>
+<md:term id="col28.ds7064957.param8233.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds7064957.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col28.ds7064957.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Asteromphalus spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="##0.0" id="col29.ds7064958" source="data" type="numeric">
+<md:parameter id="col29.ds7064958.param1273">
+<md:name>Proboscia alata</md:name>
+<md:shortName>P. alata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149168</md:URI>
+<md:term endOffset="15" fragment="1" id="col29.ds7064958.param1273.term1049692" semanticURI="urn:lsid:marinespecies.org:taxname:149168" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Proboscia alata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149168</md:URI>
+</md:term>
+<md:term id="col29.ds7064958.param1273.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds7064958.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col29.ds7064958.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>P. alata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="##0.0" id="col30.ds7064959" source="data" type="numeric">
+<md:parameter id="col30.ds7064959.param23976">
+<md:name>Rhizosolenia spp.</md:name>
+<md:shortName>Rhizosolenia spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col30.ds7064959.param23976.term1049348" semanticURI="urn:lsid:marinespecies.org:taxname:707645" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=707645</md:URI>
+</md:term>
+<md:term id="col30.ds7064959.param23976.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds7064959.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col30.ds7064959.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Rhizosolenia spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="##0.0" id="col31.ds7064960" source="data" type="numeric">
+<md:parameter id="col31.ds7064960.param8234">
+<md:name>Bacteriastrum hyalinum</md:name>
+<md:shortName>B. hyalinum</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149119</md:URI>
+<md:term endOffset="22" fragment="1" id="col31.ds7064960.param8234.term1050272" semanticURI="urn:lsid:marinespecies.org:taxname:149119" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Bacteriastrum hyalinum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149119</md:URI>
+</md:term>
+<md:term id="col31.ds7064960.param8234.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds7064960.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col31.ds7064960.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>B. hyalinum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="##0.0" id="col32.ds7064961" source="data" type="numeric">
+<md:parameter id="col32.ds7064961.param1207">
+<md:name>Nitzschia marina</md:name>
+<md:shortName>N. marina</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="16" fragment="1" id="col32.ds7064961.param1207.term1050071" semanticURI="urn:lsid:marinespecies.org:taxname:418205" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia marina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418205</md:URI>
+</md:term>
+<md:term id="col32.ds7064961.param1207.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds7064961.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col32.ds7064961.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>N. marina [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="##0.0" id="col33.ds7064962" source="data" type="numeric">
+<md:parameter id="col33.ds7064962.param5263">
+<md:name>Nitzschia bicapitata</md:name>
+<md:shortName>N. bicapitata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341566</md:URI>
+<md:term endOffset="20" fragment="1" id="col33.ds7064962.param5263.term1049958" semanticURI="urn:lsid:marinespecies.org:taxname:341566" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia bicapitata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341566</md:URI>
+</md:term>
+<md:term id="col33.ds7064962.param5263.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds7064962.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col33.ds7064962.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>N. bicapitata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="##0.0" id="col34.ds7064963" source="data" type="numeric">
+<md:parameter id="col34.ds7064963.param4825">
+<md:name>Nitzschia spp.</md:name>
+<md:shortName>Nitzschia spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149045</md:URI>
+<md:term endOffset="9" fragment="1" id="col34.ds7064963.param4825.term1070004" semanticURI="urn:lsid:marinespecies.org:taxname:149045" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149045</md:URI>
+</md:term>
+<md:term id="col34.ds7064963.param4825.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds7064963.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col34.ds7064963.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Nitzschia spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="##0.0" id="col35.ds7064964" source="data" type="numeric">
+<md:parameter id="col35.ds7064964.param1418">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:shortName>T. nitzschioides</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+<md:term endOffset="27" fragment="1" id="col35.ds7064964.param1418.term1049933" semanticURI="urn:lsid:marinespecies.org:taxname:149093" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+</md:term>
+<md:term id="col35.ds7064964.param1418.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds7064964.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col35.ds7064964.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>T. nitzschioides [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="##0.0" id="col36.ds7064965" source="data" type="numeric">
+<md:parameter id="col36.ds7064965.param5265">
+<md:name>Thalassionema nitzschioides var. parva</md:name>
+<md:shortName>T. nitzschioides var. parva</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col36.ds7064965.param5265.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds7064965.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col36.ds7064965.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>T. nitzschioides var. parva [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="##0.0" id="col37.ds7064966" source="data" type="numeric">
+<md:parameter id="col37.ds7064966.param5256">
+<md:name>Fragilariopsis doliolus</md:name>
+<md:shortName>F. doliolus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col37.ds7064966.param5256.term1050085" semanticURI="urn:lsid:marinespecies.org:taxname:366281" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fragilariopsis doliolus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=366281</md:URI>
+</md:term>
+<md:term id="col37.ds7064966.param5256.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds7064966.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col37.ds7064966.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>F. doliolus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="##0.0" id="col38.ds7064967" source="data" type="numeric">
+<md:parameter id="col38.ds7064967.param23981">
+<md:name>Thalassiothrix spp.</md:name>
+<md:shortName>Thalassiothrix spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="14" fragment="1" id="col38.ds7064967.param23981.term1050102" semanticURI="urn:lsid:marinespecies.org:taxname:157081" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiothrix</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=157081</md:URI>
+</md:term>
+<md:term id="col38.ds7064967.param23981.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds7064967.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col38.ds7064967.pi86">
+<md:lastName>Sarnthein</md:lastName>
+<md:firstName>Michael</md:firstName>
+<md:eMail>michael.sarnthein@ifg.uni-kiel.de</md:eMail>
+<md:orcid>0000-0002-8106-000X</md:orcid>
+</md:PI>
+<md:caption>Thalassiothrix spp. [%]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28317</md:techKeyword>
+<md:techKeyword type="autoGenerated">author86</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397797</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign80</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13330</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst546</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal16567</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method100</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method135</md:techKeyword>
+<md:techKeyword type="autoGenerated">method234</md:techKeyword>
+<md:techKeyword type="autoGenerated">method259</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1145</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1207</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1273</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1342</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1418</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1430</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18665</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18673</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18675</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23964</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23976</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23981</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31719</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31720</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31721</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31722</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31726</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4825</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4828</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4864</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5087</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5256</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5263</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5265</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5444</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7233</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7340</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8230</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8233</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8234</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8259</md:techKeyword>
+<md:techKeyword type="autoGenerated">param834</md:techKeyword>
+<md:techKeyword type="autoGenerated">param836</md:techKeyword>
+<md:techKeyword type="autoGenerated">param890</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi86</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">project6</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref26341</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049328</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049338</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049348</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049353</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049390</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049405</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049503</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049615</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049692</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049839</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049840</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049912</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049915</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049933</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049944</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049958</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050071</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050085</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050098</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050102</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050270</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050271</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050272</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050293</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050881</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1070004</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1181921</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38477</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38538</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44028</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:47:15Z"/>
+<md:entry key="lastModified" value="2012-10-09T20:32:59"/>
+<md:entry key="filename" value="108-658C_diatoms"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-02-07T03:46:43"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

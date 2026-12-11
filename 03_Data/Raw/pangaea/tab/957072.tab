@@ -1,0 +1,52 @@
+/* DATA DESCRIPTION:
+Citation:	Hättig, Katrin; Varma, Devika; van der Meer, Marcel T J; Reichart, Gert-Jan; Schouten, Stefan (2023): Input data of Foraminifera 14C ages, tie-points, reservoir age and calculation settings to generate the age-depth model of ODP Site 202-1234 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.957072, 
+	In: Hättig, K et al. (2023): Age model for ODP Leg 202 Site 1235 and Site 1234 [dataset bundled publication]. PANGAEA, https://doi.org/10.1594/PANGAEA.957070
+Keyword(s):	Aage depth model; chilean margin; Foraminifera; radiocarbon age model
+References:	Mix, Alan C; Tiedemann, Ralf; Blum, Peter; et al. (2003): Proceedings of the Ocean Drilling Program, 202 Initial Reports. Proceedings of the Ocean Drilling Program, Ocean Drilling Program, 202, online, https://doi.org/10.2973/odp.proc.ir.202.2003
+	Muratli, Jesse M; Chase, Zanna; Mix, Alan C; McManus, James (2010): Increased glacial-age ventilation of the Chilean margin by Antarctic Intermediate Water. Nature Geoscience, 3, 23-26, https://doi.org/10.1038/ngeo715
+Project(s):	NIOZ Royal Netherlands Institute for Sea Research, and Utrecht University (NIOZ_UU) (URI: https://www.nioz.nl/en)
+	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Funding:	European Commission (EC) (URI: https://commission.europa.eu/index_en), grant/award no. 847504: Local training network: Netherlands Earth System Science Centre: “NESSC” (URI: https://doi.org/10.3030/847504)
+Coverage:	LATITUDE: -36.219217 * LONGITUDE: -73.681700
+	DATE/TIME START: 2002-04-15T00:00:00 * DATE/TIME END: 2002-04-15T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.130 m * MAXIMUM DEPTH, sediment/rock: 27.000 m
+Event(s):	202-1234 * LATITUDE: -36.219217 * LONGITUDE: -73.681700 * DATE/TIME: 2002-04-15T00:00:00 * ELEVATION: -1014.7 m * PENETRATION: 466.7 m * RECOVERY: 435.2 m * LOCATION: South Pacific Ocean * CAMPAIGN: Leg202 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: 49 cores; 461.6 m cored; 5.1 m drilled; 94.3 % recovery
+Parameter(s):	Laboratory code/label (Lab label) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl)
+	Age, dated [ka] (Age dated) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl) * METHOD/DEVICE: Age model, Bacon (Blaauw & Christen, 2011) (URI: https://doi.org/10.1214/11-BA618) * COMMENT: the age of the datum. For radiocarbon dates, the unit is radiocarbon kiloyears before present. For all other datum types, the unit is kiloyears before present
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl) * METHOD/DEVICE: calculated, 1 sigma * COMMENT: the 1-sigma error associated with the datum, in the same units as RawAg
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl)
+	rbacon calibration curve choice (cc) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl) * METHOD/DEVICE: Age model, Bacon (Blaauw & Christen, 2011) (URI: https://doi.org/10.1214/11-BA618) * COMMENT: calendar dates receive a 0, marine 14C dates a 2
+	Reservoir age [ka] (Res age) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl) * METHOD/DEVICE: Age model, Bacon (Blaauw & Christen, 2011) (URI: https://doi.org/10.1214/11-BA618)
+	Reservoir age, standard deviation [±] (Res age std dev) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl) * METHOD/DEVICE: Age model, Bacon (Blaauw & Christen, 2011) (URI: https://doi.org/10.1214/11-BA618) * COMMENT: Reservoir ages according to Muratli et a., 2010
+	Student's t-test (t-test) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl) * METHOD/DEVICE: Age model, Bacon (Blaauw & Christen, 2011) (URI: https://doi.org/10.1214/11-BA618) * COMMENT: t.a
+	Student's t-test (t-test) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl) * METHOD/DEVICE: Age model, Bacon (Blaauw & Christen, 2011) (URI: https://doi.org/10.1214/11-BA618) * COMMENT: t.b
+	Reference/source (Reference) * PI: Hättig, Katrin (https://orcid.org/0000-0001-7701-6180, katrin.haettig@nioz.nl)
+License:	Creative Commons Attribution 4.0 International (CC-BY-4.0) (URI: https://creativecommons.org/licenses/by/4.0/)
+Status:	Curation Level: Enhanced curation (URI: https://wiki.pangaea.de/wiki/Curation_levels)
+Size:	215 data points
+*/
+Lab label	Age dated [ka] (the age of the datum. For rad...)	Age dated std dev [±] (the 1-sigma error associated ...)	Depth sed [m]	cc (calendar dates receive a 0, m...)	Res age [ka] (Age model, Bacon (Blaauw & Ch...)	Res age std dev [±] (Reservoir ages according to M...)	t-test (t.a, Age model, Bacon (Blaauw...)	t-test (t.b, Age model, Bacon (Blaauw...)	Reference
+OS-48800	3110	130	0.130	2	1268	0	3	4	Muratli et al., 2010
+UCI-50692	3290	100	0.530	2	1268	5	3	4	Muratli et al., 2010
+OS-47113	5201	100	1.030	2	1268	5	3	4	Muratli et al., 2010
+UCI-50693	9455	100	1.540	2	1208	5	3	4	Muratli et al., 2010
+UCI-50694 + UCI-51874	10790	117	2.140	0	1208	5	3	4	Muratli et al., 2010
+UCI-54378	11480	100	2.540	2	1188	5	3	4	Muratli et al., 2010
+UCI-51926	13340	100	3.155	2	1158	5	3	4	Muratli et al., 2010
+OS-47114	13500	100	3.355	2	1158	5	3	4	Muratli et al., 2010
+OS-47117	13600	100	3.485	2	1158	5	3	4	Muratli et al., 2010
+UCI-51927	13775	100	3.785	2	1158	5	3	4	Muratli et al., 2010
+UCI-51875	14250	100	4.185	2	1148	5	3	4	Muratli et al., 2010
+UCI-51879	14600	100	4.590	2	1148	5	3	4	Muratli et al., 2010
+UCI-51880	15160	100	4.990	2	1138	5	3	4	Muratli et al., 2010
+UCI-54380	15170	100	5.195	2	1138	5	3	4	Muratli et al., 2010
+OS-47118	15200	100	5.395	2	1128	5	3	4	Muratli et al., 2010
+UCI-54464	16630	100	6.405	2	1118	5	3	4	Muratli et al., 2010
+OS-47119	17000	100	6.605	2	1118	5	3	4	Muratli et al., 2010
+OS-47115	17350	100	6.895	2	1118	5	3	4	Muratli et al., 2010
+UCI-54458	18040	100	7.595	2	1118	5	3	4	Muratli et al., 2010
+UCI-54459	18650	100	8.230	2	1108	5	3	4	Muratli et al., 2010
+UCI-54461	19580	100	9.030	2	1108	5	3	4	Muratli et al., 2010
+OS-47120 + OS-47122	22649	830	10.010	0	1108	5	3	4	Muratli et al., 2010
+OS-47116 + OS-47121	31319	150	16.050	0	1108	5	3	4	Muratli et al., 2010
+	41000	500	27.000	0	0	0	33	34	202-JR-F40, see Mix et al., 2003

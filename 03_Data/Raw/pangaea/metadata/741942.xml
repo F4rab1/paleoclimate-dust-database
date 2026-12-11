@@ -1,0 +1,585 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset741942">
+<md:author id="dataset.author35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:author>
+<md:author id="dataset.author35508">
+<md:lastName>Timofeev</md:lastName>
+<md:firstName>Pyotr P</md:firstName>
+</md:author>
+<md:author id="dataset.author35512">
+<md:lastName>Renngarten</md:lastName>
+<md:firstName>N V</md:firstName>
+</md:author>
+<md:year>1983</md:year>
+<md:title>(Table 2) Chemical composition of K,Fe-montmorillonites of hydrothermal origin from sediments of DSDP Hole 54-424B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.741942</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.741964</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref32121" relationType="Related to" relationTypeId="12">
+<md:author id="ref32121.author35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:author>
+<md:author id="ref32121.author35508">
+<md:lastName>Timofeev</md:lastName>
+<md:firstName>Pyotr P</md:firstName>
+</md:author>
+<md:author id="ref32121.author35512">
+<md:lastName>Renngarten</md:lastName>
+<md:firstName>N V</md:firstName>
+</md:author>
+<md:year>1983</md:year>
+<md:title>Minerals of clay fraction from Pliocene-Pleistocene deposits</md:title>
+<md:type id="ref32121.reftype15">book chapter</md:type>
+<md:source>In: Timofeev, P.P. (Ed.), Problemy litologii Mirovogo okeana: Litologiya i geokhimiya Tikhogo okeana (Problems of Lithology of the World Ocean: Lithology and Geochemistry of the Pacific Ocean); Nauka Publ. (Moscow): in Russian</md:source>
+<md:pages>15-34</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.1303</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.1303</md:eastBoundLongitude>
+<md:southBoundLatitude>0.597</md:southBoundLatitude>
+<md:northBoundLatitude>0.597</md:northBoundLatitude>
+<md:meanLongitude>-86.1303</md:meanLongitude>
+<md:meanLatitude>0.597</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1977-05-23T00:00:00</md:minDateTime>
+<md:maxDateTime>1977-05-23T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>5.91</md:min>
+<md:max>17.71</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4026" type="International">
+<md:label>ARCOD</md:label>
+<md:name>Archive of Ocean Data</md:name>
+<md:institution id="project4026.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12606" typeName="Generic Event">
+<md:label>54-424B</md:label>
+<md:latitude>0.597</md:latitude>
+<md:longitude>-86.1303</md:longitude>
+<md:location id="event12606.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2705.0</md:elevation>
+<md:dateTime>1977-05-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12606.campaign3374900" legacyId="event12606.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12606.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12606.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12606.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12606.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">46.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">30.3 m</md:attribute>
+<md:comment>6 cores; 46.5 m cored; 0 m drilled; 65.1 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">96</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11134297" source="data" type="string">
+<md:parameter id="col0.ds11134297.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11134297.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11134297.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="#0.00" id="col1.ds1388596" source="geocode" type="numeric">
+<md:parameter id="col1.ds1388596.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1388596.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1388596.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1388596.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1388596.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds11134299" source="data" type="numeric">
+<md:parameter id="col2.ds11134299.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds11134299.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col2.ds11134299.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11134299.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds11134300" source="data" type="numeric">
+<md:parameter id="col3.ds11134300.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds11134300.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col3.ds11134300.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col3.ds11134300.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11134300.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11134301" source="data" type="string">
+<md:parameter id="col4.ds11134301.param30323">
+<md:name>Size fraction</md:name>
+<md:shortName>Size fraction</md:shortName>
+<md:term endOffset="4" fragment="1" id="col4.ds11134301.param30323.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col4.ds11134301.param30323.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11134301.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Size fraction</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds11134302" source="data" type="numeric">
+<md:parameter id="col5.ds11134302.param702">
+<md:name>Silicon dioxide</md:name>
+<md:shortName>SiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Silicon_dioxide</md:URI>
+<md:term endOffset="15" fragment="1" id="col5.ds11134302.param702.term1073224" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30563" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>silicon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30563</md:URI>
+</md:term>
+<md:term id="col5.ds11134302.param702.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11134302.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col5.ds11134302.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>SiO2 [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11134303" source="data" type="numeric">
+<md:parameter id="col6.ds11134303.param703">
+<md:name>Titanium dioxide</md:name>
+<md:shortName>TiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Titanium_dioxide</md:URI>
+<md:term endOffset="16" fragment="1" id="col6.ds11134303.param703.term1074190" semanticURI="http://purl.obolibrary.org/obo/CHEBI_32234" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>titanium dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_32234</md:URI>
+</md:term>
+<md:term id="col6.ds11134303.param703.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11134303.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col6.ds11134303.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>TiO2 [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds11134304" source="data" type="numeric">
+<md:parameter id="col7.ds11134304.param704">
+<md:name>Aluminium oxide</md:name>
+<md:shortName>Al2O3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col7.ds11134304.param704.term1074034" semanticURI="http://purl.obolibrary.org/obo/CHEBI_30187" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>aluminium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_30187</md:URI>
+</md:term>
+<md:term id="col7.ds11134304.param704.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11134304.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col7.ds11134304.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Al2O3 [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds11134305" source="data" type="numeric">
+<md:parameter id="col8.ds11134305.param705">
+<md:name>Iron oxide, Fe2O3</md:name>
+<md:shortName>Fe2O3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="10" fragment="1" id="col8.ds11134305.param705.term1073388" semanticURI="http://purl.obolibrary.org/obo/CHEBI_50816" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>iron oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_50816</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col8.ds11134305.param705.term40802" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>ferric oxide</md:name>
+<md:optionalName>Fe2O3</md:optionalName>
+</md:term>
+<md:term id="col8.ds11134305.param705.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11134305.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col8.ds11134305.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Fe2O3 [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds11134306" source="data" type="numeric">
+<md:parameter id="col9.ds11134306.param1660">
+<md:name>Hysteresis, saturation remanence</md:name>
+<md:shortName>Mrs</md:shortName>
+<md:unit>mA m**2/kg</md:unit>
+</md:parameter>
+<md:method id="col9.ds11134306.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col9.ds11134306.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Mrs [mA m**2/kg] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds11134307" source="data" type="numeric">
+<md:parameter id="col10.ds11134307.param708">
+<md:name>Calcium oxide</md:name>
+<md:shortName>CaO</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://en.wikipedia.org/wiki/Calcium_oxide</md:URI>
+<md:term endOffset="13" fragment="1" id="col10.ds11134307.param708.term1074050" semanticURI="http://purl.obolibrary.org/obo/CHEBI_31344" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_31344</md:URI>
+</md:term>
+<md:term id="col10.ds11134307.param708.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11134307.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col10.ds11134307.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>CaO [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds11134308" source="data" type="numeric">
+<md:parameter id="col11.ds11134308.param707">
+<md:name>Magnesium oxide</md:name>
+<md:shortName>MgO</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col11.ds11134308.param707.term1074058" semanticURI="http://purl.obolibrary.org/obo/CHEBI_31794" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>magnesium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_31794</md:URI>
+</md:term>
+<md:term id="col11.ds11134308.param707.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11134308.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col11.ds11134308.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>MgO [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds11134309" source="data" type="numeric">
+<md:parameter id="col12.ds11134309.param1825">
+<md:name>Sodium oxide</md:name>
+<md:shortName>Na2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col12.ds11134309.param1825.term49257" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sodium oxide</md:name>
+<md:optionalName>Na2O</md:optionalName>
+<md:URI>https://pubchem.ncbi.nlm.nih.gov/compound/73971</md:URI>
+</md:term>
+<md:term id="col12.ds11134309.param1825.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11134309.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col12.ds11134309.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Na2O [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds11134310" source="data" type="numeric">
+<md:parameter id="col13.ds11134310.param811">
+<md:name>Potassium oxide</md:name>
+<md:shortName>K2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col13.ds11134310.param811.term2632269" semanticURI="http://purl.obolibrary.org/obo/CHEBI_88321" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>potassium oxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_88321</md:URI>
+</md:term>
+<md:term id="col13.ds11134310.param811.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11134310.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col13.ds11134310.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>K2O [%] (Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds11134311" source="data" type="numeric">
+<md:parameter id="col14.ds11134311.param51056">
+<md:name>Water in rock</md:name>
+<md:shortName>H2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="5" fragment="1" id="col14.ds11134311.param51056.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col14.ds11134311.param51056.term41056" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col14.ds11134311.param51056.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11134311.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col14.ds11134311.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:comment>H2O+, structural part, similar to LOI</md:comment>
+<md:caption>H2O [%] (H2O+, structural part, simila...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds11134312" source="data" type="numeric">
+<md:parameter id="col15.ds11134312.param51056">
+<md:name>Water in rock</md:name>
+<md:shortName>H2O</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="5" fragment="1" id="col15.ds11134312.param51056.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col15.ds11134312.param51056.term41056" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col15.ds11134312.param51056.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds11134312.method6629">
+<md:name>Wet chemistry</md:name>
+</md:method>
+<md:PI id="col15.ds11134312.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:comment>H2O-</md:comment>
+<md:caption>H2O [%] (H2O-, Wet chemistry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds11134313" source="data" type="numeric">
+<md:parameter id="col16.ds11134313.param6166">
+<md:name>Sum</md:name>
+<md:shortName>Sum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="3" fragment="1" id="col16.ds11134313.param6166.term38380" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sum</md:name>
+<md:URI>http://www.oxforddictionaries.com/definition/american_english/sum</md:URI>
+</md:term>
+<md:term id="col16.ds11134313.param6166.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds11134313.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col16.ds11134313.pi35509">
+<md:lastName>Rateev</md:lastName>
+<md:firstName>Mikhail A</md:firstName>
+</md:PI>
+<md:caption>Sum [%] (Calculated)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35508</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35509</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35512</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign176</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374900</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12606</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6629</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1660</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1825</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30323</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param51056</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6166</md:techKeyword>
+<md:techKeyword type="autoGenerated">param702</md:techKeyword>
+<md:techKeyword type="autoGenerated">param703</md:techKeyword>
+<md:techKeyword type="autoGenerated">param704</md:techKeyword>
+<md:techKeyword type="autoGenerated">param705</md:techKeyword>
+<md:techKeyword type="autoGenerated">param707</md:techKeyword>
+<md:techKeyword type="autoGenerated">param708</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param811</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi35509</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4026</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref32121</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073224</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073388</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074050</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074058</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074190</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2632269</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38380</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40802</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49257</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:17:07Z"/>
+<md:entry key="lastModified" value="2022-12-07T12:32:57"/>
+<md:entry key="filename" value="GIN387-Tab2"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-07-15T01:09:05"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

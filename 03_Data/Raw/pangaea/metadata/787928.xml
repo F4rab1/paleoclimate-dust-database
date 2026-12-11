@@ -1,0 +1,667 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset787928">
+<md:author id="dataset.author27631">
+<md:lastName>Borowski</md:lastName>
+<md:firstName>Walter S</md:firstName>
+</md:author>
+<md:author id="dataset.author35602">
+<md:lastName>Çagatay</md:lastName>
+<md:firstName>M Namik</md:firstName>
+<md:eMail>cagatay@itu.edu.tr</md:eMail>
+</md:author>
+<md:author id="dataset.author27577">
+<md:lastName>Ternois</md:lastName>
+<md:firstName>Yann</md:firstName>
+</md:author>
+<md:author id="dataset.author602">
+<md:lastName>Paull</md:lastName>
+<md:firstName>Charles K</md:firstName>
+</md:author>
+<md:year>2000</md:year>
+<md:title>(Table T1) Concentration and isotopic composition of dissolved interstitial carbon dioxide in sediments of ODP Leg 172 sites</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.787928</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.787930</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref37042" relationType="Related to" relationTypeId="12">
+<md:author id="ref37042.author27631">
+<md:lastName>Borowski</md:lastName>
+<md:firstName>Walter S</md:firstName>
+</md:author>
+<md:author id="ref37042.author35602">
+<md:lastName>Çagatay</md:lastName>
+<md:firstName>M Namik</md:firstName>
+<md:eMail>cagatay@itu.edu.tr</md:eMail>
+</md:author>
+<md:author id="ref37042.author27577">
+<md:lastName>Ternois</md:lastName>
+<md:firstName>Yann</md:firstName>
+</md:author>
+<md:author id="ref37042.author602">
+<md:lastName>Paull</md:lastName>
+<md:firstName>Charles K</md:firstName>
+</md:author>
+<md:year>2000</md:year>
+<md:title>Data report: Carbon isotopic composition of dissolved CO2, CO2 gas, and methane, Blake-Bahama Ridge and northeast Bermuda Rise, ODP Leg 172</md:title>
+<md:type id="ref37042.reftype15">book chapter</md:type>
+<md:source>In: Keigwin, LD; Rio, D; Acton, GD; Arnold, E (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>172</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.172.201.2000</md:URI>
+<md:pages>1-16</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-76.3</md:westBoundLongitude>
+<md:eastBoundLongitude>-57.61494</md:eastBoundLongitude>
+<md:southBoundLatitude>28.24636</md:southBoundLatitude>
+<md:northBoundLatitude>33.68672</md:northBoundLatitude>
+<md:meanLongitude>-73.15302800000002</md:meanLongitude>
+<md:meanLatitude>31.003891999999997</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1997-02-19T18:17:00</md:minDateTime>
+<md:maxDateTime>1997-11-03T13:25:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>1.4</md:min>
+<md:max>415.95</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event82468" typeName="Generic Event">
+<md:label>172-1054A</md:label>
+<md:latitude>33.0</md:latitude>
+<md:longitude>-76.3</md:longitude>
+<md:location id="event82468.loc1.term21098">
+<md:name>Carolina Slope, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1291.3</md:elevation>
+<md:dateTime>1997-02-19T18:17:00</md:dateTime>
+<md:dateTime2>1997-02-20T20:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82468.campaign3375725" legacyId="event82468.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82468.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82468.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82468.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82468.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">200 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">182.55 m</md:attribute>
+<md:comment>22 cores; 200 m cored; 0 m drilled; 91.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82472" typeName="Generic Event">
+<md:label>172-1055B</md:label>
+<md:latitude>32.784</md:latitude>
+<md:longitude>-76.2863</md:longitude>
+<md:location id="event82472.loc1.term21098">
+<md:name>Carolina Slope, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1797.7</md:elevation>
+<md:dateTime>1997-02-22T00:45:00</md:dateTime>
+<md:dateTime2>1997-02-22T09:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82472.campaign3375725" legacyId="event82472.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82472.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82472.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82472.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82472.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">128 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">137.99 m</md:attribute>
+<md:comment>14 cores; 128 m cored; 0 m drilled; 107.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82483" typeName="Generic Event">
+<md:label>172-1058A</md:label>
+<md:latitude>31.69025</md:latitude>
+<md:longitude>-75.43008</md:longitude>
+<md:location id="event82483.loc1.term21102">
+<md:name>Blake Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2984.5</md:elevation>
+<md:dateTime>1997-02-27T21:06:00</md:dateTime>
+<md:dateTime2>1997-02-28T16:59:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82483.campaign3375725" legacyId="event82483.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82483.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82483.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82483.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82483.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">152 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">164.56 m</md:attribute>
+<md:comment>16 cores; 152 m cored; 0 m drilled; 108.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82486" typeName="Generic Event">
+<md:label>172-1059A</md:label>
+<md:latitude>31.67433</md:latitude>
+<md:longitude>-75.41877</md:longitude>
+<md:location id="event82486.loc1.term21102">
+<md:name>Blake Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2985.4</md:elevation>
+<md:dateTime>1997-03-03T23:07:00</md:dateTime>
+<md:dateTime2>1997-03-04T14:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82486.campaign3375725" legacyId="event82486.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82486.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82486.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82486.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82486.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">98.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">105.49 m</md:attribute>
+<md:comment>11 core; 98.8 m cored; 0 m drilled; 106.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82489" typeName="Generic Event">
+<md:label>172-1060A</md:label>
+<md:latitude>30.75994</md:latitude>
+<md:longitude>-74.4665</md:longitude>
+<md:location id="event82489.loc1.term21103">
+<md:name>Blake-Bahama Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3481.2</md:elevation>
+<md:dateTime>1997-03-05T23:00:00</md:dateTime>
+<md:dateTime2>1997-03-06T22:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82489.campaign3375725" legacyId="event82489.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82489.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82489.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82489.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82489.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">170.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">177.74 m</md:attribute>
+<md:comment>18 cores; 170.1 m cored; 0 m drilled; 104.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82491" typeName="Generic Event">
+<md:label>172-1061A</md:label>
+<md:latitude>29.97494</md:latitude>
+<md:longitude>-73.59986</md:longitude>
+<md:location id="event82491.loc1.term21103">
+<md:name>Blake-Bahama Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4046.6</md:elevation>
+<md:dateTime>1997-03-08T13:25:00</md:dateTime>
+<md:dateTime2>1997-11-03T13:25:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82491.campaign3375725" legacyId="event82491.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82491.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82491.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82491.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82491.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">350.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">298.2 m</md:attribute>
+<md:comment>37 cores; 350.3 m cored; 0 m drilled; 85.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2042177" typeName="Generic Event">
+<md:label>172-1061E</md:label>
+<md:latitude>29.97591</md:latitude>
+<md:longitude>-73.59986</md:longitude>
+<md:location id="event2042177.loc1.term21103">
+<md:name>Blake-Bahama Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4035.7</md:elevation>
+<md:dateTime>1997-03-13T08:37:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2042177.campaign3375725" legacyId="event2042177.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event2042177.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event2042177.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2042177.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2042177.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">18.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">19.53 m</md:attribute>
+<md:comment>2 cores; 18.9 m cored; 0 m drilled; 103.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82495" typeName="Generic Event">
+<md:label>172-1062A</md:label>
+<md:latitude>28.24636</md:latitude>
+<md:longitude>-74.40697</md:longitude>
+<md:location id="event82495.loc1.term21103">
+<md:name>Blake-Bahama Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4763.3</md:elevation>
+<md:dateTime>1997-03-14T10:45:00</md:dateTime>
+<md:dateTime2>1997-03-15T23:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82495.campaign3375725" legacyId="event82495.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82495.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82495.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82495.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82495.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">180.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">181.24 m</md:attribute>
+<md:comment>20 cores; 180.7 m cored; 0 m drilled; 100.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82496" typeName="Generic Event">
+<md:label>172-1062B</md:label>
+<md:latitude>28.24647</md:latitude>
+<md:longitude>-74.407</md:longitude>
+<md:location id="event82496.loc1.term21103">
+<md:name>Blake-Bahama Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4763.0</md:elevation>
+<md:dateTime>1997-03-15T23:45:00</md:dateTime>
+<md:dateTime2>1997-03-17T06:25:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82496.campaign3375725" legacyId="event82496.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82496.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82496.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82496.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82496.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">248.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">239.08 m</md:attribute>
+<md:comment>26 cores; 239 m cored; 9.6 m drilled; 100 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82499" typeName="Generic Event">
+<md:label>172-1063A</md:label>
+<md:latitude>33.68672</md:latitude>
+<md:longitude>-57.61494</md:longitude>
+<md:location id="event82499.loc1.term21103">
+<md:name>Blake-Bahama Outer Ridge, North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4583.5</md:elevation>
+<md:dateTime>1997-03-25T01:19:00</md:dateTime>
+<md:dateTime2>1997-03-28T23:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82499.campaign3375725" legacyId="event82499.campaign10403" typeName="Generic Campaign">
+<md:label>Leg172</md:label>
+<md:dateTime>1997-02-18T00:00:00</md:dateTime>
+<md:dateTime2>1997-04-06T00:00:00</md:dateTime2>
+<md:basis id="event82499.campaign3375725.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Keigwin, Lloyd D</md:responsible>
+<md:responsible>Rio, Domenico</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.172.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82499.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82499.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82499.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">418.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">400.4 m</md:attribute>
+<md:comment>45 cores; 418.4 m cored; 0 m drilled; 95.7 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">553</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>DEPTH, sediment is given in mbsf. For alkalinity and sulphate concentration see Keigwin et al. datasets: doi:10.1594/PANGAEA.256150, doi:10.1594/PANGAEA.256151, doi:10.1594/PANGAEA.256154, doi:10.1594/PANGAEA.256155, doi:10.1594/PANGAEA.256156, doi:10.1594/PANGAEA.256157, doi:10.1594/PANGAEA.256158, doi:10.1594/PANGAEA.256159, doi:10.1594/PANGAEA.256160, and doi:10.1594/PANGAEA.256161.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1439090" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1439090" source="event" type="numeric">
+<md:parameter id="col1.ds1439090.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1439090" source="event" type="numeric">
+<md:parameter id="col2.ds1439090.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1439090" source="event" type="numeric">
+<md:parameter id="col3.ds1439090.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11829988" source="data" type="string">
+<md:parameter id="col4.ds11829988.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds11829988.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds11829988.pi27631">
+<md:lastName>Borowski</md:lastName>
+<md:firstName>Walter S</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="##0.00" id="col5.ds1439089" source="geocode" type="numeric">
+<md:parameter id="col5.ds1439089.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds1439089.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds1439089.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds1439089.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds1439089.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.00" id="col6.ds11829990" source="data" type="numeric">
+<md:parameter id="col6.ds11829990.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col6.ds11829990.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col6.ds11829990.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11829990.pi27631">
+<md:lastName>Borowski</md:lastName>
+<md:firstName>Walter S</md:firstName>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0" id="col7.ds11829991" source="data" type="numeric">
+<md:parameter id="col7.ds11829991.param7632">
+<md:name>Carbon dioxide, dissolved</md:name>
+<md:shortName>CO2 diss</md:shortName>
+<md:unit>µmol/l</md:unit>
+<md:term endOffset="14" fragment="1" id="col7.ds11829991.param7632.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col7.ds11829991.param7632.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term id="col7.ds11829991.param7632.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11829991.pi27631">
+<md:lastName>Borowski</md:lastName>
+<md:firstName>Walter S</md:firstName>
+</md:PI>
+<md:caption>CO2 diss [µmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.000" id="col8.ds11829992" source="data" type="numeric">
+<md:parameter id="col8.ds11829992.param79735">
+<md:name>δ13C, carbon dioxide, aquatic</md:name>
+<md:shortName>δ13C CO2 aq</md:shortName>
+<md:unit>‰</md:unit>
+<md:term endOffset="4" fragment="1" id="col8.ds11829992.param79735.term1073089" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col8.ds11829992.param79735.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="6" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col8.ds11829992.param79735.term48174" startOffset="22" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aquatic</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11829992.pi27631">
+<md:lastName>Borowski</md:lastName>
+<md:firstName>Walter S</md:firstName>
+</md:PI>
+<md:comment>dissolved interstitial</md:comment>
+<md:caption>δ13C CO2 aq [‰]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27577</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27631</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35602</md:techKeyword>
+<md:techKeyword type="autoGenerated">author602</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10403</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375725</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2042177</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82468</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82472</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82483</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82486</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82489</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82491</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82495</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82496</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82499</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7632</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79735</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi27631</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref37042</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073490</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073493</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21098</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21102</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21103</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48174</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:29:02Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:39"/>
+<md:entry key="filename" value="Leg172_CO2"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-09-26T03:08:38"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

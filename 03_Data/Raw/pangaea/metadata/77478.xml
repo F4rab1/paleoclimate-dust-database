@@ -1,0 +1,1609 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset77478">
+<md:author id="dataset.author22525">
+<md:lastName>Dettmer</md:lastName>
+<md:firstName>A</md:firstName>
+</md:author>
+<md:author id="dataset.author74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:author>
+<md:year>2002</md:year>
+<md:title>Diatom assemblage in ODP Hole 105-646B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.77478</md:URI>
+<md:dateTime>2002-09-06T00:47:00</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref340" relationType="Related to" relationTypeId="12">
+<md:author id="ref340.author22525">
+<md:lastName>Dettmer</md:lastName>
+<md:firstName>A</md:firstName>
+</md:author>
+<md:year>1993</md:year>
+<md:title>Diatomen-Taphozönosen als Anzeiger palaeo-ozeanographischer Entwicklungen im pliozaenen und quartären Nordatlantik</md:title>
+<md:source>GEOMAR Report, GEOMAR Research Center for Marine Geosciences, Christian Albrechts University in Kiel</md:source>
+<md:volume>24</md:volume>
+<md:pages>147 pp</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-48.3691</md:westBoundLongitude>
+<md:eastBoundLongitude>-48.3691</md:eastBoundLongitude>
+<md:southBoundLatitude>58.2093</md:southBoundLatitude>
+<md:northBoundLatitude>58.2093</md:northBoundLatitude>
+<md:meanLongitude>-48.3691</md:meanLongitude>
+<md:meanLatitude>58.2093</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1985-10-04T08:45:00</md:minDateTime>
+<md:maxDateTime>1985-10-13T21:01:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-3459.0</md:min>
+<md:max>-3459.0</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project9" type="National institution">
+<md:label>GEOMAR</md:label>
+<md:name>Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:URI>https://www.geomar.de/en/</md:URI>
+<md:institution id="project9.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13300" typeName="Generic Event">
+<md:label>105-646B</md:label>
+<md:latitude>58.2093</md:latitude>
+<md:longitude>-48.3691</md:longitude>
+<md:location id="event13300.loc1.term21123">
+<md:name>Labrador Sea</md:name>
+</md:location>
+<md:elevation>-3459.0</md:elevation>
+<md:dateTime>1985-10-04T08:45:00</md:dateTime>
+<md:dateTime2>1985-10-13T21:01:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13300.campaign3375416" legacyId="event13300.campaign77" typeName="Generic Campaign">
+<md:label>Leg105</md:label>
+<md:dateTime>1985-08-23T00:00:00</md:dateTime>
+<md:dateTime2>1985-10-27T00:00:00</md:dateTime2>
+<md:basis id="event13300.campaign3375416.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Srivastava, Surat P</md:responsible>
+<md:responsible>Arthur, Michael A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.105.1987</md:attribute>
+</md:campaign>
+<md:basis id="event13300.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13300.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13300.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">766.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">404.25 m</md:attribute>
+<md:comment>80 cores; 766.2 m cored; 0 m drilled; 52.8 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">3416</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>no sediment depth given by the author !</md:comment>
+<md:matrixColumn behaviour="2" col="0" format="##0.0000" id="col0" source="event" type="numeric">
+<md:parameter id="col0.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="1" format="###0.0000" id="col1" source="event" type="numeric">
+<md:parameter id="col1.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds4137824" source="data" type="string">
+<md:parameter id="col2.ds4137824.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col2.ds4137824.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col2.ds4137824.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0" id="col3.ds4137825" source="data" type="numeric">
+<md:parameter id="col3.ds4137825.param7900">
+<md:name>Actinocyclus curvatulus</md:name>
+<md:shortName>A. curvatulus</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345847</md:URI>
+<md:term endOffset="23" fragment="1" id="col3.ds4137825.param7900.term1049912" semanticURI="urn:lsid:marinespecies.org:taxname:345847" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus curvatulus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345847</md:URI>
+</md:term>
+<md:term id="col3.ds4137825.param7900.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds4137825.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col3.ds4137825.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>A. curvatulus [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="###0" id="col4.ds4137826" source="data" type="numeric">
+<md:parameter id="col4.ds4137826.param20341">
+<md:name>Actinocyclus ehrenbergii</md:name>
+<md:shortName>A. ehrenbergii</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="24" fragment="1" id="col4.ds4137826.param20341.term1049498" semanticURI="urn:lsid:marinespecies.org:taxname:149283" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus ehrenbergii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149283</md:URI>
+</md:term>
+<md:term id="col4.ds4137826.param20341.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds4137826.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col4.ds4137826.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>A. ehrenbergii [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0" id="col5.ds4137827" source="data" type="numeric">
+<md:parameter id="col5.ds4137827.param20343">
+<md:name>Actinocyclus oculatus</md:name>
+<md:shortName>A. oculatus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col5.ds4137827.param20343.term1050409" semanticURI="urn:lsid:marinespecies.org:taxname:645680" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Actinocyclus oculatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=645680</md:URI>
+</md:term>
+<md:term id="col5.ds4137827.param20343.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds4137827.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col5.ds4137827.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>A. oculatus [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0" id="col6.ds4137828" source="data" type="numeric">
+<md:parameter id="col6.ds4137828.param20012">
+<md:name>Asteromphalus hookeri</md:name>
+<md:shortName>A. hookeri</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162259</md:URI>
+<md:term endOffset="21" fragment="1" id="col6.ds4137828.param20012.term1049913" semanticURI="urn:lsid:marinespecies.org:taxname:162259" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus hookeri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162259</md:URI>
+</md:term>
+<md:term id="col6.ds4137828.param20012.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds4137828.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col6.ds4137828.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>A. hookeri [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0" id="col7.ds4137829" source="data" type="numeric">
+<md:parameter id="col7.ds4137829.param20344">
+<md:name>Asteromphalus spp.</md:name>
+<md:shortName>Asteromphalus spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+<md:term endOffset="13" fragment="1" id="col7.ds4137829.param20344.term1050270" semanticURI="urn:lsid:marinespecies.org:taxname:162254" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Asteromphalus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=162254</md:URI>
+</md:term>
+<md:term id="col7.ds4137829.param20344.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds4137829.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col7.ds4137829.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Asteromphalus spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0" id="col8.ds4137830" source="data" type="numeric">
+<md:parameter id="col8.ds4137830.param19126">
+<md:name>Bacteriastrum hyalinum</md:name>
+<md:shortName>B. hyalinum</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149119</md:URI>
+<md:term endOffset="22" fragment="1" id="col8.ds4137830.param19126.term1050272" semanticURI="urn:lsid:marinespecies.org:taxname:149119" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Bacteriastrum hyalinum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149119</md:URI>
+</md:term>
+<md:term id="col8.ds4137830.param19126.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds4137830.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col8.ds4137830.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>B. hyalinum [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0" id="col9.ds4137831" source="data" type="numeric">
+<md:parameter id="col9.ds4137831.param20347">
+<md:name>Bacteriosira fragilis</md:name>
+<md:shortName>B. fragilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col9.ds4137831.param20347.term1032776" semanticURI="urn:lsid:itis.gov:itis_tsn:2539" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Bacteriosira fragilis</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=2539</md:URI>
+</md:term>
+<md:term id="col9.ds4137831.param20347.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds4137831.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col9.ds4137831.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>B. fragilis [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="###0" id="col10.ds4137832" source="data" type="numeric">
+<md:parameter id="col10.ds4137832.param20348">
+<md:name>Biddulphia spp.</md:name>
+<md:shortName>Biddulphia spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="10" fragment="1" id="col10.ds4137832.param20348.term1049445" semanticURI="urn:lsid:marinespecies.org:taxname:148967" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Biddulphia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148967</md:URI>
+</md:term>
+<md:term id="col10.ds4137832.param20348.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds4137832.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col10.ds4137832.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Biddulphia spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0" id="col11.ds4137833" source="data" type="numeric">
+<md:parameter id="col11.ds4137833.param20349">
+<md:name>Coscinodiscus decrescens</md:name>
+<md:shortName>C. decrescens</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="24" fragment="1" id="col11.ds4137833.param20349.term1050422" semanticURI="urn:lsid:marinespecies.org:taxname:149270" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus decrescens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149270</md:URI>
+</md:term>
+<md:term id="col11.ds4137833.param20349.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds4137833.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col11.ds4137833.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>C. decrescens [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="####0" id="col12.ds4137834" source="data" type="numeric">
+<md:parameter id="col12.ds4137834.param7920">
+<md:name>Coscinodiscus marginatus</md:name>
+<md:shortName>C. marginatus</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156629</md:URI>
+<md:term endOffset="24" fragment="1" id="col12.ds4137834.param7920.term1050874" semanticURI="urn:lsid:marinespecies.org:taxname:156629" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus marginatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156629</md:URI>
+</md:term>
+<md:term id="col12.ds4137834.param7920.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds4137834.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col12.ds4137834.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>C. marginatus [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="####0" id="col13.ds4137835" source="data" type="numeric">
+<md:parameter id="col13.ds4137835.param7922">
+<md:name>Coscinodiscus spp.</md:name>
+<md:shortName>Coscinodiscus spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148917</md:URI>
+<md:term endOffset="13" fragment="1" id="col13.ds4137835.param7922.term1049338" semanticURI="urn:lsid:marinespecies.org:taxname:148917" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coscinodiscus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148917</md:URI>
+</md:term>
+<md:term id="col13.ds4137835.param7922.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds4137835.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col13.ds4137835.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Coscinodiscus spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="###0" id="col14.ds4137836" source="data" type="numeric">
+<md:parameter id="col14.ds4137836.param20352">
+<md:name>Cosmiodiscus insignis</md:name>
+<md:shortName>C. insignis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col14.ds4137836.param20352.term1050045" semanticURI="urn:lsid:marinespecies.org:taxname:656887" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cosmiodiscus insignis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=656887</md:URI>
+</md:term>
+<md:term id="col14.ds4137836.param20352.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds4137836.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col14.ds4137836.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>C. insignis [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="###0" id="col15.ds4137837" source="data" type="numeric">
+<md:parameter id="col15.ds4137837.param20358">
+<md:name>Melosira islandica</md:name>
+<md:shortName>M. islandica</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="18" fragment="1" id="col15.ds4137837.param20358.term1050411" semanticURI="urn:lsid:marinespecies.org:taxname:149247" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Melosira islandica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149247</md:URI>
+</md:term>
+<md:term id="col15.ds4137837.param20358.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds4137837.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col15.ds4137837.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>M. islandica [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="###0" id="col16.ds4137838" source="data" type="numeric">
+<md:parameter id="col16.ds4137838.param20357">
+<md:name>Melosira granulata</md:name>
+<md:shortName>M. granulata</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="18" fragment="1" id="col16.ds4137838.param20357.term1050425" semanticURI="urn:lsid:marinespecies.org:taxname:149246" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Melosira granulata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149246</md:URI>
+</md:term>
+<md:term id="col16.ds4137838.param20357.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds4137838.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col16.ds4137838.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>M. granulata [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="####0" id="col17.ds4137839" source="data" type="numeric">
+<md:parameter id="col17.ds4137839.param7939">
+<md:name>Navicula spp.</md:name>
+<md:shortName>Navicula spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149142</md:URI>
+<md:term endOffset="8" fragment="1" id="col17.ds4137839.param7939.term1049198" semanticURI="urn:lsid:marinespecies.org:taxname:149142" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Navicula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149142</md:URI>
+</md:term>
+<md:term id="col17.ds4137839.param7939.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds4137839.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col17.ds4137839.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Navicula spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="###0" id="col18.ds4137840" source="data" type="numeric">
+<md:parameter id="col18.ds4137840.param20360">
+<md:name>Nitzschia grunowii</md:name>
+<md:shortName>N. grunowii</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="18" fragment="1" id="col18.ds4137840.param20360.term1049522" semanticURI="urn:lsid:marinespecies.org:taxname:172439" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia grunowii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=172439</md:URI>
+</md:term>
+<md:term id="col18.ds4137840.param20360.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds4137840.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col18.ds4137840.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>N. grunowii [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="###0" id="col19.ds4137841" source="data" type="numeric">
+<md:parameter id="col19.ds4137841.param19092">
+<md:name>Nitzschia marina</md:name>
+<md:shortName>N. marina</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="16" fragment="1" id="col19.ds4137841.param19092.term1050071" semanticURI="urn:lsid:marinespecies.org:taxname:418205" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia marina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418205</md:URI>
+</md:term>
+<md:term id="col19.ds4137841.param19092.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds4137841.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col19.ds4137841.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>N. marina [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="####0" id="col20.ds4137842" source="data" type="numeric">
+<md:parameter id="col20.ds4137842.param7941">
+<md:name>Nitzschia spp.</md:name>
+<md:shortName>Nitzschia spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149045</md:URI>
+<md:term endOffset="9" fragment="1" id="col20.ds4137842.param7941.term1070004" semanticURI="urn:lsid:marinespecies.org:taxname:149045" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Nitzschia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149045</md:URI>
+</md:term>
+<md:term id="col20.ds4137842.param7941.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds4137842.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col20.ds4137842.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Nitzschia spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="####0" id="col21.ds4137843" source="data" type="numeric">
+<md:parameter id="col21.ds4137843.param7943">
+<md:name>Paralia sulcata</md:name>
+<md:shortName>P. sulcata</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149055</md:URI>
+<md:term endOffset="15" fragment="1" id="col21.ds4137843.param7943.term1049390" semanticURI="urn:lsid:marinespecies.org:taxname:149055" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Paralia sulcata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149055</md:URI>
+</md:term>
+<md:term id="col21.ds4137843.param7943.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds4137843.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col21.ds4137843.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>P. sulcata [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="####0" id="col22.ds4137844" source="data" type="numeric">
+<md:parameter id="col22.ds4137844.param7949">
+<md:name>Porosira glacialis</md:name>
+<md:shortName>P. glacialis</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156689</md:URI>
+<md:term endOffset="18" fragment="1" id="col22.ds4137844.param7949.term1051257" semanticURI="urn:lsid:marinespecies.org:taxname:156689" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Porosira glacialis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156689</md:URI>
+</md:term>
+<md:term id="col22.ds4137844.param7949.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds4137844.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col22.ds4137844.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>P. glacialis [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="###0" id="col23.ds4137845" source="data" type="numeric">
+<md:parameter id="col23.ds4137845.param20368">
+<md:name>Pseudopyxilla spp.</md:name>
+<md:shortName>Pseudopyxilla spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col23.ds4137845.param20368.term1050350" semanticURI="urn:lsid:marinespecies.org:taxname:602014" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pseudopyxilla</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=602014</md:URI>
+</md:term>
+<md:term id="col23.ds4137845.param20368.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds4137845.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col23.ds4137845.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Pseudopyxilla spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="###0" id="col24.ds4137846" source="data" type="numeric">
+<md:parameter id="col24.ds4137846.param20373">
+<md:name>Rhizosolenia barboi</md:name>
+<md:shortName>R. barboi</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col24.ds4137846.param20373.term1050432" semanticURI="urn:lsid:marinespecies.org:taxname:627831" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia barboi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627831</md:URI>
+</md:term>
+<md:term id="col24.ds4137846.param20373.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds4137846.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col24.ds4137846.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>R. barboi [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="####0" id="col25.ds4137847" source="data" type="numeric">
+<md:parameter id="col25.ds4137847.param7953">
+<md:name>Rhizosolenia hebetata forma hiemalis</md:name>
+<md:shortName>R. hebetata f hiemalis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col25.ds4137847.param7953.term1049536" semanticURI="urn:lsid:marinespecies.org:taxname:149070" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia hebetata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149070</md:URI>
+</md:term>
+<md:term id="col25.ds4137847.param7953.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds4137847.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col25.ds4137847.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>R. hebetata f hiemalis [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="####0" id="col26.ds4137848" source="data" type="numeric">
+<md:parameter id="col26.ds4137848.param7954">
+<md:name>Rhizosolenia hebetata forma semispina</md:name>
+<md:shortName>R. hebetata f semispina</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149071</md:URI>
+<md:term endOffset="21" fragment="1" id="col26.ds4137848.param7954.term1049536" semanticURI="urn:lsid:marinespecies.org:taxname:149070" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia hebetata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149070</md:URI>
+</md:term>
+<md:term id="col26.ds4137848.param7954.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds4137848.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col26.ds4137848.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>R. hebetata f semispina [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="####0" id="col27.ds4137849" source="data" type="numeric">
+<md:parameter id="col27.ds4137849.param7955">
+<md:name>Rhizosolenia styliformis</md:name>
+<md:shortName>R. styliformis</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149629</md:URI>
+<md:term endOffset="24" fragment="1" id="col27.ds4137849.param7955.term1050089" semanticURI="urn:lsid:marinespecies.org:taxname:149629" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia styliformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149629</md:URI>
+</md:term>
+<md:term id="col27.ds4137849.param7955.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds4137849.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col27.ds4137849.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>R. styliformis [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="###0" id="col28.ds4137850" source="data" type="numeric">
+<md:parameter id="col28.ds4137850.param19249">
+<md:name>Rhizosolenia spp.</md:name>
+<md:shortName>Rhizosolenia spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="12" fragment="1" id="col28.ds4137850.param19249.term1049348" semanticURI="urn:lsid:marinespecies.org:taxname:707645" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhizosolenia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=707645</md:URI>
+</md:term>
+<md:term id="col28.ds4137850.param19249.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds4137850.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col28.ds4137850.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Rhizosolenia spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="###0" id="col29.ds4137851" source="data" type="numeric">
+<md:parameter id="col29.ds4137851.param19254">
+<md:name>Stellarima microtrias</md:name>
+<md:shortName>S: microtrias</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col29.ds4137851.param19254.term1050090" semanticURI="urn:lsid:marinespecies.org:taxname:163394" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stellarima microtrias</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=163394</md:URI>
+</md:term>
+<md:term id="col29.ds4137851.param19254.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds4137851.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col29.ds4137851.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>S: microtrias [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="###0" id="col30.ds4137852" source="data" type="numeric">
+<md:parameter id="col30.ds4137852.param20375">
+<md:name>Stephanogonia hanazawae</md:name>
+<md:shortName>S. hanazawae</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col30.ds4137852.param20375.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds4137852.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col30.ds4137852.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>S. hanazawae [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="###0" id="col31.ds4137853" source="data" type="numeric">
+<md:parameter id="col31.ds4137853.param20376">
+<md:name>Stephanogonia spp.</md:name>
+<md:shortName>Stephanogonia spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col31.ds4137853.param20376.term1050434" semanticURI="urn:lsid:marinespecies.org:taxname:602111" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stephanogonia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=602111</md:URI>
+</md:term>
+<md:term id="col31.ds4137853.param20376.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds4137853.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col31.ds4137853.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Stephanogonia spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="###0" id="col32.ds4137854" source="data" type="numeric">
+<md:parameter id="col32.ds4137854.param20377">
+<md:name>Stephanopyxis dimorpha</md:name>
+<md:shortName>S. dimorpha</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="22" fragment="1" id="col32.ds4137854.param20377.term1050435" semanticURI="urn:lsid:marinespecies.org:taxname:613817" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stephanopyxis dimorpha</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=613817</md:URI>
+</md:term>
+<md:term id="col32.ds4137854.param20377.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds4137854.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col32.ds4137854.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>S. dimorpha [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="###0" id="col33.ds4137855" source="data" type="numeric">
+<md:parameter id="col33.ds4137855.param20378">
+<md:name>Stephanopyxis horridus</md:name>
+<md:shortName>S. horridus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="22" fragment="1" id="col33.ds4137855.param20378.term1050436" semanticURI="urn:lsid:marinespecies.org:taxname:613820" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stephanopyxis horridus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=613820</md:URI>
+</md:term>
+<md:term id="col33.ds4137855.param20378.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds4137855.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col33.ds4137855.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>S. horridus [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="###0" id="col34.ds4137856" source="data" type="numeric">
+<md:parameter id="col34.ds4137856.param20379">
+<md:name>Stephanopyxis turris</md:name>
+<md:shortName>S. turris</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149631</md:URI>
+<md:term endOffset="20" fragment="1" id="col34.ds4137856.param20379.term1049727" semanticURI="urn:lsid:marinespecies.org:taxname:149631" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stephanopyxis turris</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149631</md:URI>
+</md:term>
+<md:term id="col34.ds4137856.param20379.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds4137856.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col34.ds4137856.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>S. turris [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="####0" id="col35.ds4137857" source="data" type="numeric">
+<md:parameter id="col35.ds4137857.param7958">
+<md:name>Stephanopyxis spp.</md:name>
+<md:shortName>Stephanopyxis spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col35.ds4137857.param7958.term1050464" semanticURI="urn:lsid:marinespecies.org:taxname:149630" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Stephanopyxis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149630</md:URI>
+</md:term>
+<md:term id="col35.ds4137857.param7958.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds4137857.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col35.ds4137857.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Stephanopyxis spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="####0" id="col36.ds4137858" source="data" type="numeric">
+<md:parameter id="col36.ds4137858.param7960">
+<md:name>Synedra spp.</md:name>
+<md:shortName>Synedra spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="7" fragment="1" id="col36.ds4137858.param7960.term1049815" semanticURI="urn:lsid:marinespecies.org:taxname:149186" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Synedra</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149186</md:URI>
+</md:term>
+<md:term id="col36.ds4137858.param7960.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds4137858.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col36.ds4137858.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Synedra spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="###0" id="col37.ds4137859" source="data" type="numeric">
+<md:parameter id="col37.ds4137859.param19098">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:shortName>T. nitzschioides</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+<md:term endOffset="27" fragment="1" id="col37.ds4137859.param19098.term1049933" semanticURI="urn:lsid:marinespecies.org:taxname:149093" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassionema nitzschioides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149093</md:URI>
+</md:term>
+<md:term id="col37.ds4137859.param19098.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds4137859.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col37.ds4137859.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. nitzschioides [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="###0" id="col38.ds4137860" source="data" type="numeric">
+<md:parameter id="col38.ds4137860.param7964">
+<md:name>Thalassionema nitzschioides var. parva</md:name>
+<md:shortName>T. nitzschioides var. parva</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col38.ds4137860.param7964.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds4137860.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col38.ds4137860.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. nitzschioides var. parva [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="####0" id="col39.ds4137861" source="data" type="numeric">
+<md:parameter id="col39.ds4137861.param7967">
+<md:name>Thalassiosira antarctica</md:name>
+<md:shortName>T. antarctica</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149099</md:URI>
+<md:term endOffset="24" fragment="1" id="col39.ds4137861.param7967.term1050092" semanticURI="urn:lsid:marinespecies.org:taxname:666449" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira antarctica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=666449</md:URI>
+</md:term>
+<md:term id="col39.ds4137861.param7967.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds4137861.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col39.ds4137861.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. antarctica [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="###0" id="col40.ds4137862" source="data" type="numeric">
+<md:parameter id="col40.ds4137862.param7971">
+<md:name>Thalassiosira ferelineata</md:name>
+<md:shortName>T. ferelineata</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="25" fragment="1" id="col40.ds4137862.param7971.term1050227" semanticURI="urn:lsid:marinespecies.org:taxname:341511" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira ferelineata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341511</md:URI>
+</md:term>
+<md:term id="col40.ds4137862.param7971.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds4137862.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col40.ds4137862.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. ferelineata [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="####0" id="col41.ds4137863" source="data" type="numeric">
+<md:parameter id="col41.ds4137863.param7972">
+<md:name>Thalassiosira gravida</md:name>
+<md:shortName>T. gravida</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149102</md:URI>
+<md:term endOffset="21" fragment="1" id="col41.ds4137863.param7972.term1050096" semanticURI="urn:lsid:marinespecies.org:taxname:149102" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira gravida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149102</md:URI>
+</md:term>
+<md:term id="col41.ds4137863.param7972.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds4137863.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col41.ds4137863.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>veget.</md:comment>
+<md:caption>T. gravida [#] (veget., Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="####0" id="col42.ds4137864" source="data" type="numeric">
+<md:parameter id="col42.ds4137864.param7972">
+<md:name>Thalassiosira gravida</md:name>
+<md:shortName>T. gravida</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149102</md:URI>
+<md:term endOffset="21" fragment="1" id="col42.ds4137864.param7972.term1050096" semanticURI="urn:lsid:marinespecies.org:taxname:149102" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira gravida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149102</md:URI>
+</md:term>
+<md:term id="col42.ds4137864.param7972.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds4137864.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col42.ds4137864.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>spore</md:comment>
+<md:caption>T. gravida [#] (spore, Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="###0" id="col43.ds4137865" source="data" type="numeric">
+<md:parameter id="col43.ds4137865.param8649">
+<md:name>Thalassiosira hyalina</md:name>
+<md:shortName>T. hyalina</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col43.ds4137865.param8649.term1049400" semanticURI="urn:lsid:marinespecies.org:taxname:149100" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira hyalina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149100</md:URI>
+</md:term>
+<md:term id="col43.ds4137865.param8649.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds4137865.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col43.ds4137865.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. hyalina [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="####0" id="col44.ds4137866" source="data" type="numeric">
+<md:parameter id="col44.ds4137866.param7976">
+<md:name>Thalassiosira leptopus</md:name>
+<md:shortName>T. leptopus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="22" fragment="1" id="col44.ds4137866.param7976.term1050880" semanticURI="urn:lsid:marinespecies.org:taxname:149103" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira leptopus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149103</md:URI>
+</md:term>
+<md:term id="col44.ds4137866.param7976.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds4137866.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col44.ds4137866.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. leptopus [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="###0" id="col45.ds4137867" source="data" type="numeric">
+<md:parameter id="col45.ds4137867.param20401">
+<md:name>Thalassiosira lindstroemii</md:name>
+<md:shortName>T. lindstroemii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col45.ds4137867.param20401.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds4137867.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col45.ds4137867.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. lindstroemii [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="###0" id="col46.ds4137868" source="data" type="numeric">
+<md:parameter id="col46.ds4137868.param20402">
+<md:name>Thalassiosira nordenskioeldii</md:name>
+<md:shortName>T. nordenskioeldii</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148931</md:URI>
+<md:term endOffset="29" fragment="1" id="col46.ds4137868.param20402.term1049402" semanticURI="urn:lsid:marinespecies.org:taxname:148931" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira nordenskioeldii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148931</md:URI>
+</md:term>
+<md:term id="col46.ds4137868.param20402.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds4137868.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col46.ds4137868.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. nordenskioeldii [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="####0" id="col47.ds4137869" source="data" type="numeric">
+<md:parameter id="col47.ds4137869.param7979">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:shortName>T. oestrupii</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col47.ds4137869.param7979.term1050098" semanticURI="urn:lsid:marinespecies.org:taxname:156691" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira oestrupii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=156691</md:URI>
+</md:term>
+<md:term id="col47.ds4137869.param7979.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds4137869.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col47.ds4137869.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. oestrupii [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="####0" id="col48.ds4137870" source="data" type="numeric">
+<md:parameter id="col48.ds4137870.param7980">
+<md:name>Thalassiosira poroseriata</md:name>
+<md:shortName>T. poroseriata</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="25" fragment="1" id="col48.ds4137870.param7980.term1051182" semanticURI="urn:lsid:marinespecies.org:taxname:341522" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira poroseriata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341522</md:URI>
+</md:term>
+<md:term id="col48.ds4137870.param7980.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds4137870.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col48.ds4137870.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. poroseriata [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="###0" id="col49.ds4137871" source="data" type="numeric">
+<md:parameter id="col49.ds4137871.param20400">
+<md:name>Thalassiosira cf. tenera</md:name>
+<md:shortName>T. cf. tenera</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="24" fragment="1" id="col49.ds4137871.param20400.term1050437" semanticURI="urn:lsid:marinespecies.org:taxname:345550" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira tenera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=345550</md:URI>
+</md:term>
+<md:term id="col49.ds4137871.param20400.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds4137871.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col49.ds4137871.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. cf. tenera [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="###0" id="col50.ds4137872" source="data" type="numeric">
+<md:parameter id="col50.ds4137872.param20403">
+<md:name>Thalassiosira trifulta</md:name>
+<md:shortName>T. trifulta</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="22" fragment="1" id="col50.ds4137872.param20403.term1050101" semanticURI="urn:lsid:marinespecies.org:taxname:341526" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira trifulta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341526</md:URI>
+</md:term>
+<md:term id="col50.ds4137872.param20403.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds4137872.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col50.ds4137872.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. trifulta [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="###0" id="col51.ds4137873" source="data" type="numeric">
+<md:parameter id="col51.ds4137873.param20404">
+<md:name>Thalassiosira zabelinae</md:name>
+<md:shortName>T. zabelinae</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col51.ds4137873.param20404.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col51.ds4137873.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col51.ds4137873.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. zabelinae [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="####0" id="col52.ds4137874" source="data" type="numeric">
+<md:parameter id="col52.ds4137874.param19288">
+<md:name>Thalassiosira spp.</md:name>
+<md:shortName>Thalassiosira spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148912</md:URI>
+<md:term endOffset="13" fragment="1" id="col52.ds4137874.param19288.term1049353" semanticURI="urn:lsid:marinespecies.org:taxname:148912" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiosira</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148912</md:URI>
+</md:term>
+<md:term id="col52.ds4137874.param19288.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds4137874.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col52.ds4137874.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Thalassiosira spp. [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="####0" id="col53.ds4137875" source="data" type="numeric">
+<md:parameter id="col53.ds4137875.param7984">
+<md:name>Thalassiothrix longissima</md:name>
+<md:shortName>T. longissima</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="25" fragment="1" id="col53.ds4137875.param7984.term1049354" semanticURI="urn:lsid:marinespecies.org:taxname:157083" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiothrix longissima</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=157083</md:URI>
+</md:term>
+<md:term id="col53.ds4137875.param7984.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds4137875.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col53.ds4137875.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. longissima [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="###0" id="col54.ds4137876" source="data" type="numeric">
+<md:parameter id="col54.ds4137876.param20405">
+<md:name>Thalassiothrix miocenica</md:name>
+<md:shortName>T. miocenica</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="24" fragment="1" id="col54.ds4137876.param20405.term1050438" semanticURI="urn:lsid:marinespecies.org:taxname:495265" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Thalassiothrix miocenica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=495265</md:URI>
+</md:term>
+<md:term id="col54.ds4137876.param20405.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds4137876.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col54.ds4137876.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>T. miocenica [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="####0.0" id="col55.ds4137877" source="data" type="numeric">
+<md:parameter id="col55.ds4137877.param5267">
+<md:name>Diatoms</md:name>
+<md:shortName>Diatoms</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col55.ds4137877.param5267.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds4137877.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col55.ds4137877.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:comment>other undetermined species</md:comment>
+<md:caption>Diatoms [#] (other undetermined species, C...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="####0" id="col56.ds4137878" source="data" type="numeric">
+<md:parameter id="col56.ds4137878.param7911">
+<md:name>Chaetoceros spp., resting spores</md:name>
+<md:shortName>Chaetoceros spp. rs</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148985</md:URI>
+<md:term endOffset="11" fragment="1" id="col56.ds4137878.param7911.term1049364" semanticURI="urn:lsid:marinespecies.org:taxname:148985" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chaetoceros</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=148985</md:URI>
+</md:term>
+<md:term id="col56.ds4137878.param7911.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds4137878.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col56.ds4137878.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Chaetoceros spp. rs [#] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="######0" id="col57.ds4137879" source="data" type="numeric">
+<md:parameter id="col57.ds4137879.param4896">
+<md:name>Diatoms</md:name>
+<md:shortName>Diatoms</md:shortName>
+<md:unit>#/g</md:unit>
+</md:parameter>
+<md:method id="col57.ds4137879.method234">
+<md:name>Counting, diatoms</md:name>
+</md:method>
+<md:PI id="col57.ds4137879.pi74">
+<md:lastName>Thiede</md:lastName>
+<md:firstName>Jörn</md:firstName>
+<md:eMail>jt@geo.ku.dk</md:eMail>
+<md:orcid>0000-0002-3452-2208</md:orcid>
+</md:PI>
+<md:caption>Diatoms [#/g] (Counting, diatoms)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term43999" type="fromDatabase">Red Sea</md:keyword>
+<md:keyword id="keywords.term37602" type="fromDatabase">Respiration</md:keyword>
+<md:techKeyword type="autoGenerated">author22525</md:techKeyword>
+<md:techKeyword type="autoGenerated">author74</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375416</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign77</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13300</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method234</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19092</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19098</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19126</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19249</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19254</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19288</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20012</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20341</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20343</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20344</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20347</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20348</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20349</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20352</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20358</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20360</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20368</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20373</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20375</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20376</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20377</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20378</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20400</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20401</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20402</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20403</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20404</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20405</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4896</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5267</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7900</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7911</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7920</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7922</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7939</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7941</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7943</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7953</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7954</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7955</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7958</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7960</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7964</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7967</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7971</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7972</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7976</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7979</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7980</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7984</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8649</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi74</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">project9</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref340</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1032776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049198</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049338</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049348</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049353</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049354</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049364</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049390</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049400</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049402</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049445</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049498</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049522</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049536</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049727</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049815</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049912</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049913</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049933</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050045</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050071</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050090</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050092</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050096</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050098</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050101</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050227</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050270</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050272</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050350</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050409</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050411</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050422</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050425</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050432</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050435</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050436</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050437</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050438</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050464</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050874</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1050880</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051182</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051257</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1070004</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21123</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37602</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43999</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:20:01Z"/>
+<md:entry key="lastModified" value="2016-05-02T13:11:27"/>
+<md:entry key="filename" value="105-646B_diatom"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-04-11T01:29:58"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

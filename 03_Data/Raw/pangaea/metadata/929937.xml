@@ -1,0 +1,1005 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset929937">
+<md:author id="dataset.author62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:author>
+<md:author id="dataset.author59030">
+<md:lastName>Zitoun</md:lastName>
+<md:firstName>Rebecca</md:firstName>
+<md:eMail>rzitoun@geomar.de</md:eMail>
+<md:orcid>0000-0001-5539-7701</md:orcid>
+</md:author>
+<md:author id="dataset.author61338">
+<md:lastName>Noowong</md:lastName>
+<md:firstName>Ann</md:firstName>
+<md:eMail>a.noowong@jacobs-university.de</md:eMail>
+</md:author>
+<md:author id="dataset.author80285">
+<md:lastName>Manirajah</md:lastName>
+<md:firstName>Mythili</md:firstName>
+<md:eMail>mythili.manirajah@charite.de</md:eMail>
+</md:author>
+<md:author id="dataset.author661">
+<md:lastName>Koschinsky</md:lastName>
+<md:firstName>Andrea</md:firstName>
+<md:eMail>akoschinsky@constructor.university</md:eMail>
+<md:orcid>0000-0002-9224-0663</md:orcid>
+</md:author>
+<md:author id="dataset.author32100">
+<md:lastName>Schmidt</md:lastName>
+<md:firstName>Katja</md:firstName>
+<md:eMail>katja.schmidt@bgr.de</md:eMail>
+<md:orcid>0000-0001-8332-4366</md:orcid>
+</md:author>
+<md:year>2021</md:year>
+<md:title>Dissolved copper and copper-binding organic ligands in deep-sea pore waters of the central equatorial Pacific Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.929937</md:URI>
+<md:dateTime>2021-03-31T11:19:30</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.932940</md:parentURI>
+</md:citation>
+<md:abstract>This data set presents dissolved copper (dCu) and copper-binding ligand (L) data for deep-sea pore waters in the Peru Basin, south east equatorial Pacific Ocean and the Clarion Clipperton Zone (CCZ) in the central equatorial Pacific Ocean. Samples were taken during cruises SO242, SO262, and SO268 using rhizons with a pore size of 0.12-0.18 µm. Several depths from one multicorer liner were pooled to get sufficient sample volume. dCu was determined by either ICP-MS analysis in kinetic energy discrimination mode or by competitive ligand equilibration–adsorptive stripping voltammetry (CLE-AdCSV). Cu speciation in the samples was also determined with CLE-AdCSV using salicylaldoxime (SA) as the added ligand. For each titration, the concentration of complexing ligands ([L]) and corresponding conditional stability constants (logK) were determined using the fitting software named ProMCC. The free copper ion (Cu2+) and bioavailable Cu' (Cu2+ + inorganic copper) were also calculated. Data was fitted using both the one-ligand and two-ligand complete complexation-fitting model. The model with the best fit and thus the least fitting error was used for data interpretation - this was always the one-ligand model. Side reaction coefficients and stability constants of SA of each sample were provided by van den Berg's ion-pairing model for seawater (EXCEL worksheet - ion-pairing model for seawater, written by C.M.G. van den Berg in 2014) using sample specific salinity values measured in the lab, a SA concentration of 5 µM, an ambient temperature of 21˚C, and a pH of 8.1.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-125.9245167</md:westBoundLongitude>
+<md:eastBoundLongitude>-88.45067896</md:eastBoundLongitude>
+<md:southBoundLatitude>-7.125089899</md:southBoundLatitude>
+<md:northBoundLatitude>14.13508333</md:northBoundLatitude>
+<md:meanLongitude>-109.65153891833332</md:meanLongitude>
+<md:meanLatitude>6.1168405009999995</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2015-09-01T17:05:53</md:minDateTime>
+<md:maxDateTime>2019-05-11T11:18:07</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>0.27</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4206" type="EU">
+<md:label>JPIO-MiningImpact</md:label>
+<md:name>JPI Oceans - Ecological Aspects of Deep-Sea Mining</md:name>
+<md:URI>https://miningimpact.geomar.de</md:URI>
+<md:institution id="project4206.inst20147">
+<md:name>GEOMAR - Helmholtz Centre for Ocean Research Kiel</md:name>
+<md:optionalName>GEOMAR</md:optionalName>
+<md:URI>http://www.geomar.de</md:URI>
+<md:ROR>https://ror.org/02h2x0161</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2784821" typeName="Generic Event">
+<md:label>SO242/2_146_NIS-1</md:label>
+<md:latitude>-7.073490125</md:latitude>
+<md:longitude>-88.46394301</md:longitude>
+<md:location id="event2784821.loc1.term33469">
+<md:name>South Pacific Ocean, Peru Basin</md:name>
+</md:location>
+<md:elevation>-4139.4</md:elevation>
+<md:dateTime>2015-09-01T21:07:45</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2784821.campaign3392330" legacyId="event2784821.campaign40126" typeName="Generic Campaign">
+<md:label>SO242/2</md:label>
+<md:optionalLabel>JPI-OCEANS</md:optionalLabel>
+<md:location id="event2784821.campaign3392330.loc1.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location>
+<md:dateTime>2015-08-28T00:00:00</md:dateTime>
+<md:location2 id="event2784821.campaign3392330.loc2.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location2>
+<md:dateTime2>2015-10-01T00:00:00</md:dateTime2>
+<md:basis id="event2784821.campaign3392330.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Boetius, Antje</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_27_2015</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20150120</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d002</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44912.d026</md:attribute>
+</md:campaign>
+<md:basis id="event2784821.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2784821.method10809">
+<md:name>Bottle, Niskin 5-L</md:name>
+<md:optionalName>NIS_5L</md:optionalName>
+<md:term id="event2784821.method10809.term2299462" semanticURI="SDN:L05::30" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>discrete water samplers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/30/</md:URI>
+</md:term>
+<md:term id="event2784821.method10809.term2300203" semanticURI="SDN:L22::TOOL0427" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>Lever Action Niskin Bottle</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0427/</md:URI>
+</md:term>
+</md:method>
+<md:comment>Action: on ground/max depth; Position sensor: USBL; Comment: SAMPLE: SO242-2_D146_NIS1 (ROV Niskin bottle) closed in track near PUC58 and PUC77</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2784802" typeName="Generic Event">
+<md:label>SO242/2_146_PUC-28</md:label>
+<md:latitude>-7.073490125</md:latitude>
+<md:longitude>-88.46394301</md:longitude>
+<md:location id="event2784802.loc1.term33469">
+<md:name>South Pacific Ocean, Peru Basin</md:name>
+</md:location>
+<md:elevation>-4138.6</md:elevation>
+<md:dateTime>2015-09-01T17:05:53</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2784802.campaign3392330" legacyId="event2784802.campaign40126" typeName="Generic Campaign">
+<md:label>SO242/2</md:label>
+<md:optionalLabel>JPI-OCEANS</md:optionalLabel>
+<md:location id="event2784802.campaign3392330.loc1.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location>
+<md:dateTime>2015-08-28T00:00:00</md:dateTime>
+<md:location2 id="event2784802.campaign3392330.loc2.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location2>
+<md:dateTime2>2015-10-01T00:00:00</md:dateTime2>
+<md:basis id="event2784802.campaign3392330.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Boetius, Antje</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_27_2015</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20150120</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d002</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44912.d026</md:attribute>
+</md:campaign>
+<md:basis id="event2784802.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2784802.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>Action: on ground/max depth; Position sensor: USBL; Comment: SAMPLE: SO242-2_D146_PUC28; PC diameter = 7.4 cm</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2785136" typeName="Generic Event">
+<md:label>SO242/2_196_PUC-28</md:label>
+<md:latitude>-7.125089899</md:latitude>
+<md:longitude>-88.45067896</md:longitude>
+<md:location id="event2785136.loc1.term33469">
+<md:name>South Pacific Ocean, Peru Basin</md:name>
+</md:location>
+<md:elevation>-4195.8</md:elevation>
+<md:dateTime>2015-09-15T16:41:44</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2785136.campaign3392330" legacyId="event2785136.campaign40126" typeName="Generic Campaign">
+<md:label>SO242/2</md:label>
+<md:optionalLabel>JPI-OCEANS</md:optionalLabel>
+<md:location id="event2785136.campaign3392330.loc1.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location>
+<md:dateTime>2015-08-28T00:00:00</md:dateTime>
+<md:location2 id="event2785136.campaign3392330.loc2.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location2>
+<md:dateTime2>2015-10-01T00:00:00</md:dateTime2>
+<md:basis id="event2785136.campaign3392330.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Boetius, Antje</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_27_2015</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20150120</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d002</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44912.d026</md:attribute>
+</md:campaign>
+<md:basis id="event2785136.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2785136.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>Action: on ground/max depth; Position sensor: USBL; Comment: photo of PC 28 in sediment (SO242-2_D196_PUC28); PC diameter = 7.4 cm</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2785402" typeName="Generic Event">
+<md:label>SO242/2_219_PUC-28</md:label>
+<md:latitude>-7.078217169</md:latitude>
+<md:longitude>-88.45756864</md:longitude>
+<md:location id="event2785402.loc1.term33469">
+<md:name>South Pacific Ocean, Peru Basin</md:name>
+</md:location>
+<md:elevation>-4193.7</md:elevation>
+<md:dateTime>2015-09-23T21:25:31</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2785402.campaign3392330" legacyId="event2785402.campaign40126" typeName="Generic Campaign">
+<md:label>SO242/2</md:label>
+<md:optionalLabel>JPI-OCEANS</md:optionalLabel>
+<md:location id="event2785402.campaign3392330.loc1.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location>
+<md:dateTime>2015-08-28T00:00:00</md:dateTime>
+<md:location2 id="event2785402.campaign3392330.loc2.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location2>
+<md:dateTime2>2015-10-01T00:00:00</md:dateTime2>
+<md:basis id="event2785402.campaign3392330.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Boetius, Antje</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_27_2015</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20150120</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.48493.d002</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44912.d026</md:attribute>
+</md:campaign>
+<md:basis id="event2785402.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2785402.method11494">
+<md:name>Push corer</md:name>
+<md:optionalName>PUC</md:optionalName>
+</md:method>
+<md:comment>Action: on ground/max depth; Position sensor: USBL; Comment: PUC #28 taken on white patch; PC diameter = 7.4 cm</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2965449" typeName="Generic Event">
+<md:label>SO262_26-1</md:label>
+<md:latitude>11.922</md:latitude>
+<md:longitude>-117.00725</md:longitude>
+<md:location id="event2965449.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4103.9</md:elevation>
+<md:dateTime>2018-04-17T14:54:46</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2965449.campaign3392325" legacyId="event2965449.campaign45552" typeName="Generic Campaign">
+<md:label>SO262</md:label>
+<md:location id="event2965449.campaign3392325.loc1.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location>
+<md:dateTime>2018-04-06T00:00:00</md:dateTime>
+<md:location2 id="event2965449.campaign3392325.loc2.term77529">
+<md:name>Suva, Fiji</md:name>
+</md:location2>
+<md:dateTime2>2018-05-29T00:00:00</md:dateTime2>
+<md:basis id="event2965449.campaign3392325.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Rühlemann, Carsten</md:responsible>
+<md:attribute attid="2055" name="BSH ID">20180047</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">http://epic.awi.de/46279/1/expeditionsheft-so-260-262.pdf</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">http://epic.awi.de/47180/2/wr_SO262.pdf</md:attribute>
+</md:campaign>
+<md:basis id="event2965449.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2965449.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2965486" typeName="Generic Event">
+<md:label>SO262_63-1</md:label>
+<md:latitude>11.85452</md:latitude>
+<md:longitude>-117.03947</md:longitude>
+<md:location id="event2965486.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4131.5</md:elevation>
+<md:dateTime>2018-04-23T21:19:55</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2965486.campaign3392325" legacyId="event2965486.campaign45552" typeName="Generic Campaign">
+<md:label>SO262</md:label>
+<md:location id="event2965486.campaign3392325.loc1.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location>
+<md:dateTime>2018-04-06T00:00:00</md:dateTime>
+<md:location2 id="event2965486.campaign3392325.loc2.term77529">
+<md:name>Suva, Fiji</md:name>
+</md:location2>
+<md:dateTime2>2018-05-29T00:00:00</md:dateTime2>
+<md:basis id="event2965486.campaign3392325.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Rühlemann, Carsten</md:responsible>
+<md:attribute attid="2055" name="BSH ID">20180047</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">http://epic.awi.de/46279/1/expeditionsheft-so-260-262.pdf</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">http://epic.awi.de/47180/2/wr_SO262.pdf</md:attribute>
+</md:campaign>
+<md:basis id="event2965486.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2965486.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2965572" typeName="Generic Event">
+<md:label>SO262_149-1</md:label>
+<md:latitude>11.89717</md:latitude>
+<md:longitude>-116.23768</md:longitude>
+<md:location id="event2965572.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4106.7</md:elevation>
+<md:dateTime>2018-05-07T21:02:50</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2965572.campaign3392325" legacyId="event2965572.campaign45552" typeName="Generic Campaign">
+<md:label>SO262</md:label>
+<md:location id="event2965572.campaign3392325.loc1.term77901">
+<md:name>Guayaquil, Ecuador</md:name>
+</md:location>
+<md:dateTime>2018-04-06T00:00:00</md:dateTime>
+<md:location2 id="event2965572.campaign3392325.loc2.term77529">
+<md:name>Suva, Fiji</md:name>
+</md:location2>
+<md:dateTime2>2018-05-29T00:00:00</md:dateTime2>
+<md:basis id="event2965572.campaign3392325.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Rühlemann, Carsten</md:responsible>
+<md:attribute attid="2055" name="BSH ID">20180047</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">http://epic.awi.de/46279/1/expeditionsheft-so-260-262.pdf</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">http://epic.awi.de/47180/2/wr_SO262.pdf</md:attribute>
+</md:campaign>
+<md:basis id="event2965572.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2965572.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2913132" typeName="Generic Event">
+<md:label>SO268/1_5-1</md:label>
+<md:optionalLabel>MUC-01</md:optionalLabel>
+<md:latitude>11.9312</md:latitude>
+<md:longitude>-117.0264667</md:longitude>
+<md:location id="event2913132.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4081.5</md:elevation>
+<md:dateTime>2019-02-28T15:52:24</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913132.campaign3390155" legacyId="event2913132.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913132.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913132.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913132.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913132.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913132.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Trial; TV-MUC</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913200" typeName="Generic Event">
+<md:label>SO268/1_65-1</md:label>
+<md:optionalLabel>MUC-14</md:optionalLabel>
+<md:latitude>14.11286667</md:latitude>
+<md:longitude>-125.8716167</md:longitude>
+<md:location id="event2913200.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4495.3</md:elevation>
+<md:dateTime>2019-03-18T05:05:24</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913200.campaign3390155" legacyId="event2913200.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913200.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913200.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913200.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913200.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913200.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913209" typeName="Generic Event">
+<md:label>SO268/1_74-1</md:label>
+<md:optionalLabel>MUC-17</md:optionalLabel>
+<md:latitude>14.13508333</md:latitude>
+<md:longitude>-125.86365</md:longitude>
+<md:location id="event2913209.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4518.1</md:elevation>
+<md:dateTime>2019-03-20T02:30:12</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913209.campaign3390155" legacyId="event2913209.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913209.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913209.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913209.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913209.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913209.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Trial; Position USBL</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913214" typeName="Generic Event">
+<md:label>SO268/1_79-1</md:label>
+<md:optionalLabel>MUC-19</md:optionalLabel>
+<md:latitude>14.03645</md:latitude>
+<md:longitude>-125.9245167</md:longitude>
+<md:location id="event2913214.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4535.2</md:elevation>
+<md:dateTime>2019-03-21T09:38:39</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913214.campaign3390155" legacyId="event2913214.campaign46191" typeName="Generic Campaign">
+<md:label>SO268/1</md:label>
+<md:location id="event2913214.campaign3390155.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-02-17T00:00:00</md:dateTime>
+<md:location2 id="event2913214.campaign3390155.loc2.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location2>
+<md:dateTime2>2019-03-27T00:00:00</md:dateTime2>
+<md:basis id="event2913214.campaign3390155.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Linke, Peter</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190056</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/1</md:attribute>
+</md:campaign>
+<md:basis id="event2913214.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913214.method10668">
+<md:name>MultiCorer</md:name>
+<md:optionalName>MUC</md:optionalName>
+</md:method>
+<md:comment>BEL Reference</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2913321" typeName="Generic Event">
+<md:label>SO268/2_184-1</md:label>
+<md:optionalLabel>MUC-35</md:optionalLabel>
+<md:latitude>11.86308333</md:latitude>
+<md:longitude>-117.0116833</md:longitude>
+<md:location id="event2913321.loc1.term28162">
+<md:name>Clarion-Clipperton Fraction Zone, North East Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-4116.1</md:elevation>
+<md:dateTime>2019-05-11T11:18:07</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2913321.campaign3390190" legacyId="event2913321.campaign46192" typeName="Generic Campaign">
+<md:label>SO268/2</md:label>
+<md:location id="event2913321.campaign3390190.loc1.term77594">
+<md:name>Manzanillo, Mexico</md:name>
+</md:location>
+<md:dateTime>2019-03-30T00:00:00</md:dateTime>
+<md:location2 id="event2913321.campaign3390190.loc2.term26027">
+<md:name>Vancouver, Canada</md:name>
+</md:location2>
+<md:dateTime2>2019-05-27T00:00:00</md:dateTime2>
+<md:basis id="event2913321.campaign3390190.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:responsible>Haeckel, Matthias</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.3289/GEOMAR_REP_NS_59_20</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20190057</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">https://www.ldf.uni-hamburg.de/sonne/wochenberichte/wochenberichte-sonne/so267-2-268-3/expeditionsheft-so-267-2-268-3.pdf</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">https://maps.geomar.de/mapgen_ds/maps/legMap?lang=en&amp;render=true&amp;leg=SO268/2</md:attribute>
+</md:campaign>
+<md:basis id="event2913321.basis5064">
+<md:name>Sonne_2</md:name>
+<md:URI>https://uol.de/icbm/forschungsplattformen-schiffe/sonne</md:URI>
+<md:callSign>DBBE</md:callSign>
+<md:IMOnumber>9633927</md:IMOnumber>
+</md:basis>
+<md:method id="event2913321.method11340">
+<md:name>Multicorer with television</md:name>
+<md:optionalName>TVMUC</md:optionalName>
+</md:method>
+<md:comment>GER Dredge; Position USBL; TV-MUC</md:comment>
+</md:event>
+<md:size unit="data points">261</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds14216631" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14216631.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds14216632" source="data" type="string">
+<md:parameter id="col1.ds14216632.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds14216632.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="2" format="###0.0000" id="col2.ds14216631" source="event" type="numeric">
+<md:parameter id="col2.ds14216631.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds14216631.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="3" format="###0.0000" id="col3.ds14216631" source="event" type="numeric">
+<md:parameter id="col3.ds14216631.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds14216631.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="#0.000" id="col4.ds14216633" source="geocode" type="numeric">
+<md:parameter id="col4.ds14216633.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds14216633.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds14216633.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col4.ds14216633.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col4.ds14216633.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds14216633.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000" id="col5.ds14216634" source="data" type="numeric">
+<md:parameter id="col5.ds14216634.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds14216634.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col5.ds14216634.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds14216634.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds14216635" source="data" type="numeric">
+<md:parameter id="col6.ds14216635.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col6.ds14216635.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col6.ds14216635.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col6.ds14216635.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds14216635.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds14216636" source="data" type="string">
+<md:parameter id="col7.ds14216636.param16090">
+<md:name>Depth comment</md:name>
+<md:shortName>Depth comm</md:shortName>
+</md:parameter>
+<md:PI id="col7.ds14216636.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Depth comm</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.0" id="col8.ds14216637" source="data" type="numeric">
+<md:parameter id="col8.ds14216637.param49087">
+<md:name>Copper, dissolved</md:name>
+<md:shortName>Cu diss</md:shortName>
+<md:unit>nmol/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col8.ds14216637.param49087.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col8.ds14216637.param49087.term1073493" semanticURI="urn:obo:pato:term:0001986" startOffset="8" terminologyId="14" terminologyLabel="PATO">
+<md:name>dissolved</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001986</md:URI>
+</md:term>
+<md:term id="col8.ds14216637.param49087.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14216637.method9662">
+<md:name>ICP-MS, Perkin-Elmer, Nexion 350x, KED mode</md:name>
+<md:term id="col8.ds14216637.method9662.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds14216637.method9662.term2299496" semanticURI="SDN:L05::LAB15" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>inductively-coupled plasma mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB15/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds14216637.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Cu diss [nmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="###0.0" id="col9.ds14216638" source="data" type="numeric">
+<md:parameter id="col9.ds14216638.param192012">
+<md:name>Copper-binding ligand</md:name>
+<md:shortName>Cu ligand</md:shortName>
+<md:unit>nmol/l</md:unit>
+<md:term id="col9.ds14216638.param192012.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds14216638.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Cu ligand [nmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="###0.0" id="col10.ds14216639" source="data" type="numeric">
+<md:parameter id="col10.ds14216639.param192013">
+<md:name>Copper-binding ligand, error</md:name>
+<md:shortName>Cu ligand e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:PI id="col10.ds14216639.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Cu ligand e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.00" id="col11.ds14216640" source="data" type="numeric">
+<md:parameter id="col11.ds14216640.param502042">
+<md:name>Copper-binding ligand, conditional stability constant</md:name>
+<md:shortName>log KcondCu2+L</md:shortName>
+</md:parameter>
+<md:PI id="col11.ds14216640.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>log KcondCu2+L</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.0" id="col12.ds14216641" source="data" type="numeric">
+<md:parameter id="col12.ds14216641.param192014">
+<md:name>Copper-binding ligand, conditional stability constant, error</md:name>
+<md:shortName>log KcondCu2+L e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="53" fragment="1" id="col12.ds14216641.param192014.term42100" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>conditional stability constant</md:name>
+<md:optionalName>K'M'L'</md:optionalName>
+<md:URI>https://doi.org/10.3184/095422901782775390</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds14216641.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>log KcondCu2+L e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="###0.00" id="col13.ds14216642" source="data" type="numeric">
+<md:parameter id="col13.ds14216642.param192010">
+<md:name>Copper, free</md:name>
+<md:shortName>Cu2+</md:shortName>
+<md:unit>pmol/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col13.ds14216642.param192010.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+<md:term id="col13.ds14216642.param192010.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14216642.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col13.ds14216642.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Cu2+ [pmol/l]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="####0.0" id="col14.ds14216643" source="data" type="numeric">
+<md:parameter id="col14.ds14216643.param192011">
+<md:name>Copper, bioavailable</md:name>
+<md:shortName>Cu bioav</md:shortName>
+<md:unit>pmol/l</md:unit>
+<md:term endOffset="6" fragment="1" id="col14.ds14216643.param192011.term40561" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>copper</md:name>
+</md:term>
+<md:term id="col14.ds14216643.param192011.term44030" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Molar Concentration</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14216643.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col14.ds14216643.pi62990">
+<md:lastName>Paul</md:lastName>
+<md:firstName>Sophie Anna Luise</md:firstName>
+<md:eMail>spaul@geomar.de</md:eMail>
+<md:orcid>0000-0002-1575-3406</md:orcid>
+</md:PI>
+<md:caption>Cu bioav [pmol/l]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term49539" type="fromDatabase">copper</md:keyword>
+<md:keyword id="keywords.term38853" type="fromDatabase">Deep-sea</md:keyword>
+<md:keyword id="keywords.term67958" type="fromDatabase">organic ligands</md:keyword>
+<md:keyword id="keywords.term48770" type="fromDatabase">Pacific Ocean</md:keyword>
+<md:keyword id="keywords.term49542" type="fromDatabase">pore water</md:keyword>
+<md:techKeyword type="autoGenerated">author32100</md:techKeyword>
+<md:techKeyword type="autoGenerated">author59030</md:techKeyword>
+<md:techKeyword type="autoGenerated">author61338</md:techKeyword>
+<md:techKeyword type="autoGenerated">author62990</md:techKeyword>
+<md:techKeyword type="autoGenerated">author661</md:techKeyword>
+<md:techKeyword type="autoGenerated">author80285</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5064</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390155</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390190</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3392325</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3392330</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign40126</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign45552</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46191</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign46192</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2784802</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2784821</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2785136</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2785402</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913132</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913200</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913209</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913214</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2913321</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2965449</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2965486</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2965572</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst20147</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10668</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10809</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11340</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11494</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9662</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16090</md:techKeyword>
+<md:techKeyword type="autoGenerated">param192010</md:techKeyword>
+<md:techKeyword type="autoGenerated">param192011</md:techKeyword>
+<md:techKeyword type="autoGenerated">param192012</md:techKeyword>
+<md:techKeyword type="autoGenerated">param192013</md:techKeyword>
+<md:techKeyword type="autoGenerated">param192014</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param49087</md:techKeyword>
+<md:techKeyword type="autoGenerated">param502042</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi62990</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4206</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073493</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299462</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299496</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2300203</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term28162</md:techKeyword>
+<md:techKeyword type="autoGenerated">term33469</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38853</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42100</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44030</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49539</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49542</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67958</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77529</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77594</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77901</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-09-24T13:21:48Z"/>
+<md:entry key="lastModified" value="2022-04-05T08:30:29"/>
+<md:entry key="filename" value="SO242_SO262_SO268_copper-ligands"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-05-04T01:09:53"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

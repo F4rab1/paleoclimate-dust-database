@@ -1,0 +1,564 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset949838">
+<md:author id="dataset.author92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:author>
+<md:author id="dataset.author21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:author>
+<md:author id="dataset.author21511">
+<md:lastName>de Vernal</md:lastName>
+<md:firstName>Anne</md:firstName>
+<md:eMail>devernal.anne@uqam.ca</md:eMail>
+<md:orcid>0000-0001-5656-724X</md:orcid>
+</md:author>
+<md:author id="dataset.author68343">
+<md:lastName>Liu</md:lastName>
+<md:firstName>Yanguang</md:firstName>
+<md:eMail>yanguangliu@fio.org.cn</md:eMail>
+<md:orcid>0000-0002-4524-2930</md:orcid>
+</md:author>
+<md:year>2022</md:year>
+<md:title>Bulk mineralogy measurements of sediment core Arc7-E25</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.949838</md:URI>
+<md:dateTime>2022-10-21T11:28:10</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.949846</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref115923" relationType="Related to" relationTypeId="12">
+<md:author id="ref115923.author92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:author>
+<md:author id="ref115923.author21870">
+<md:lastName>Hillaire-Marcel</md:lastName>
+<md:firstName>Claude</md:firstName>
+<md:eMail>hillaire-marcel.claude@uqam.ca</md:eMail>
+<md:orcid>0000-0002-3733-4632</md:orcid>
+</md:author>
+<md:author id="ref115923.author21511">
+<md:lastName>de Vernal</md:lastName>
+<md:firstName>Anne</md:firstName>
+<md:eMail>devernal.anne@uqam.ca</md:eMail>
+<md:orcid>0000-0001-5656-724X</md:orcid>
+</md:author>
+<md:author id="ref115923.author68343">
+<md:lastName>Liu</md:lastName>
+<md:firstName>Yanguang</md:firstName>
+<md:eMail>yanguangliu@fio.org.cn</md:eMail>
+<md:orcid>0000-0002-4524-2930</md:orcid>
+</md:author>
+<md:year>2024</md:year>
+<md:title>A resilient ice cover over the southernmost Mendeleev Ridge during the late Quaternary</md:title>
+<md:type id="ref115923.reftype1">journal article</md:type>
+<md:source id="ref115923.journal2493" relatedTermIds="33972,33974" type="journal">Boreas</md:source>
+<md:volume>53(1)</md:volume>
+<md:URI>https://doi.org/10.1111/bor.12632</md:URI>
+<md:pages>106-123</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>179.4</md:westBoundLongitude>
+<md:eastBoundLongitude>179.4</md:eastBoundLongitude>
+<md:southBoundLatitude>79.0</md:southBoundLatitude>
+<md:northBoundLatitude>79.0</md:northBoundLatitude>
+<md:meanLongitude>179.4</md:meanLongitude>
+<md:meanLatitude>79.0</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2016-07-15T00:00:00</md:minDateTime>
+<md:maxDateTime>2016-07-15T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.005</md:min>
+<md:max>1.625</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event3028252" typeName="Generic Event">
+<md:label>Arc7-E25</md:label>
+<md:optionalLabel>E25</md:optionalLabel>
+<md:latitude>79.0</md:latitude>
+<md:longitude>179.4</md:longitude>
+<md:location id="event3028252.loc1.term21072">
+<md:name>Mendeleev Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Mendeleev_Ridge</md:URI>
+</md:location>
+<md:elevation>-1200.0</md:elevation>
+<md:dateTime>2016-07-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3028252.campaign3373078" legacyId="event3028252.campaign48822" typeName="Generic Campaign">
+<md:label>Arc7</md:label>
+<md:basis id="event3028252.campaign3373078.basis5014">
+<md:name>Xue Long</md:name>
+</md:basis>
+</md:campaign>
+<md:basis id="event3028252.basis5014">
+<md:name>Xue Long</md:name>
+</md:basis>
+<md:method id="event3028252.method11107">
+<md:name>Gravity corer</md:name>
+<md:optionalName>GC</md:optionalName>
+<md:term id="event3028252.method11107.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">3.2 m</md:attribute>
+</md:event>
+<md:size unit="data points">250</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="#0.000" id="col0.ds14754039" source="geocode" type="numeric">
+<md:parameter id="col0.ds14754039.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds14754039.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds14754039.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds14754039.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds14754039.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col0.ds14754039.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.0" id="col1.ds14754040" source="data" type="numeric">
+<md:parameter id="col1.ds14754040.param295">
+<md:name>Smectite</md:name>
+<md:shortName>Sme</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-11116.html</md:URI>
+<md:term id="col1.ds14754040.param295.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds14754040.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col1.ds14754040.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Sme [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.0" id="col2.ds14754041" source="data" type="numeric">
+<md:parameter id="col2.ds14754041.param296">
+<md:name>Illite</md:name>
+<md:shortName>Ill</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-2011.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col2.ds14754041.param296.term40831" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>illite</md:name>
+<md:URI>https://www.mindat.org/min-2011.html</md:URI>
+</md:term>
+<md:term id="col2.ds14754041.param296.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds14754041.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col2.ds14754041.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Ill [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.0" id="col3.ds14754042" source="data" type="numeric">
+<md:parameter id="col3.ds14754042.param33135">
+<md:name>Clinochlore</md:name>
+<md:shortName>Clc</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1070.html</md:URI>
+<md:term id="col3.ds14754042.param33135.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds14754042.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col3.ds14754042.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Clc [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds14754043" source="data" type="numeric">
+<md:parameter id="col4.ds14754043.param298">
+<md:name>Kaolinite</md:name>
+<md:shortName>Kln</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-2156.html</md:URI>
+<md:term endOffset="9" fragment="1" id="col4.ds14754043.param298.term2614601" semanticURI="http://purl.obolibrary.org/obo/CHEBI_140499" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>kaolinite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_140499</md:URI>
+</md:term>
+<md:term id="col4.ds14754043.param298.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14754043.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col4.ds14754043.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Kln [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds14754044" source="data" type="numeric">
+<md:parameter id="col5.ds14754044.param26592">
+<md:name>Hornblende</md:name>
+<md:shortName>Hbl</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1930.html</md:URI>
+<md:term id="col5.ds14754044.param26592.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds14754044.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col5.ds14754044.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Hbl [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.0" id="col6.ds14754045" source="data" type="numeric">
+<md:parameter id="col6.ds14754045.param276">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-3337.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col6.ds14754045.param276.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col6.ds14754045.param276.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14754045.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col6.ds14754045.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Qz [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.0" id="col7.ds14754046" source="data" type="numeric">
+<md:parameter id="col7.ds14754046.param20911">
+<md:name>Albite</md:name>
+<md:shortName>Ab</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-96.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col7.ds14754046.param20911.term41467" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>albite</md:name>
+<md:URI>https://www.mindat.org/min-96.html</md:URI>
+</md:term>
+<md:term id="col7.ds14754046.param20911.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14754046.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col7.ds14754046.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Ab [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.0" id="col8.ds14754047" source="data" type="numeric">
+<md:parameter id="col8.ds14754047.param20977">
+<md:name>Microcline</md:name>
+<md:shortName>Mc</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-2704.html</md:URI>
+<md:term endOffset="10" fragment="1" id="col8.ds14754047.param20977.term40920" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>microcline</md:name>
+<md:URI>https://www.mindat.org/min-2704.html</md:URI>
+</md:term>
+<md:term id="col8.ds14754047.param20977.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14754047.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col8.ds14754047.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Mc [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.0" id="col9.ds14754048" source="data" type="numeric">
+<md:parameter id="col9.ds14754048.param2063">
+<md:name>Calcite</md:name>
+<md:shortName>Cal</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-859.html</md:URI>
+<md:term endOffset="7" fragment="1" id="col9.ds14754048.param2063.term1073320" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46719" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46719</md:URI>
+</md:term>
+<md:term id="col9.ds14754048.param2063.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14754048.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col9.ds14754048.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Cal [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.0" id="col10.ds14754049" source="data" type="numeric">
+<md:parameter id="col10.ds14754049.param2194">
+<md:name>Dolomite</md:name>
+<md:shortName>Dol</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1304.html</md:URI>
+<md:term endOffset="8" fragment="1" id="col10.ds14754049.param2194.term41317" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>dolomite</md:name>
+<md:URI>https://www.mindat.org/min-1304.html</md:URI>
+</md:term>
+<md:term id="col10.ds14754049.param2194.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14754049.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col10.ds14754049.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Dol [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.0" id="col11.ds14754050" source="data" type="numeric">
+<md:parameter id="col11.ds14754050.param290">
+<md:name>Pyrite, FeS2</md:name>
+<md:shortName>Py</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-3314.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col11.ds14754050.param290.term2630673" semanticURI="http://purl.obolibrary.org/obo/CHEBI_86471" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>pyrite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_86471</md:URI>
+</md:term>
+<md:term id="col11.ds14754050.param290.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds14754050.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col11.ds14754050.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Py [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.0" id="col12.ds14754051" source="data" type="numeric">
+<md:parameter id="col12.ds14754051.param365">
+<md:name>Pyroxene</md:name>
+<md:shortName>Pyrox</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col12.ds14754051.param365.term40766" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>pyroxene</md:name>
+<md:URI>https://www.mindat.org/min-9767.html</md:URI>
+</md:term>
+<md:term id="col12.ds14754051.param365.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14754051.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col12.ds14754051.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Pyrox [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.0" id="col13.ds14754052" source="data" type="numeric">
+<md:parameter id="col13.ds14754052.param2232">
+<md:name>Halite</md:name>
+<md:shortName>Hl</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-1804.html</md:URI>
+<md:term endOffset="6" fragment="1" id="col13.ds14754052.param2232.term1073612" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46715" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>halite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46715</md:URI>
+</md:term>
+<md:term id="col13.ds14754052.param2232.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14754052.method14999">
+<md:name>Siemens D-5000™ diffractometer (CoKα 1, 2 radiation and a silicon detector)</md:name>
+</md:method>
+<md:PI id="col13.ds14754052.pi92214">
+<md:lastName>Song</md:lastName>
+<md:firstName>Tengfei</md:firstName>
+<md:eMail>song.tengfei@courrier.uqam.ca</md:eMail>
+<md:orcid>0000-0002-2269-9532</md:orcid>
+</md:PI>
+<md:caption>Hl [%]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term53869" type="fromDatabase">14C age</md:keyword>
+<md:keyword id="keywords.term53187" type="fromDatabase">230Th excess</md:keyword>
+<md:keyword id="keywords.term48346" type="fromDatabase">Arctic Ocean</md:keyword>
+<md:keyword id="keywords.term54469" type="fromDatabase">grain size distribution</md:keyword>
+<md:keyword id="keywords.term266" type="fromDatabase">mineralogy</md:keyword>
+<md:keyword id="keywords.term68429" type="fromDatabase">Total organic carbon (TOC)</md:keyword>
+<md:techKeyword type="autoGenerated">author21511</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21870</md:techKeyword>
+<md:techKeyword type="autoGenerated">author68343</md:techKeyword>
+<md:techKeyword type="autoGenerated">author92214</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5014</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3373078</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign48822</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3028252</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal2493</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11107</md:techKeyword>
+<md:techKeyword type="autoGenerated">method14999</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2063</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20911</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20977</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2194</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2232</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26592</md:techKeyword>
+<md:techKeyword type="autoGenerated">param276</md:techKeyword>
+<md:techKeyword type="autoGenerated">param290</md:techKeyword>
+<md:techKeyword type="autoGenerated">param295</md:techKeyword>
+<md:techKeyword type="autoGenerated">param296</md:techKeyword>
+<md:techKeyword type="autoGenerated">param298</md:techKeyword>
+<md:techKeyword type="autoGenerated">param33135</md:techKeyword>
+<md:techKeyword type="autoGenerated">param365</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi92214</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref115923</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073320</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21072</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2614601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2630673</md:techKeyword>
+<md:techKeyword type="autoGenerated">term266</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40766</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40831</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40920</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41317</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41467</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48346</md:techKeyword>
+<md:techKeyword type="autoGenerated">term53187</md:techKeyword>
+<md:techKeyword type="autoGenerated">term53869</md:techKeyword>
+<md:techKeyword type="autoGenerated">term54469</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68429</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-06T14:16:08Z"/>
+<md:entry key="lastModified" value="2022-11-03T07:36:31"/>
+<md:entry key="filename" value="Arc7-E25_bulk_mineralogy"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-12-02T05:09:33"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

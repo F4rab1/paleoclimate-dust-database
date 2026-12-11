@@ -1,0 +1,567 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset704733">
+<md:author id="dataset.author26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:author>
+<md:author id="dataset.author33010">
+<md:lastName>Roland</md:lastName>
+<md:firstName>Norbert W</md:firstName>
+<md:eMail>nw.roland@bgr.de</md:eMail>
+</md:author>
+<md:author id="dataset.author33011">
+<md:lastName>Dunphy</md:lastName>
+<md:firstName>J M</md:firstName>
+</md:author>
+<md:author id="dataset.author33012">
+<md:lastName>Fletcher</md:lastName>
+<md:firstName>I R</md:firstName>
+</md:author>
+<md:year>2004</md:year>
+<md:title>(Table 4) U-Pb monazite results of metatexite G8-58.1 from Mt. Dalton, northern Oates Land</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.704733</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.704738</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29156" relationType="Related to" relationTypeId="12">
+<md:author id="ref29156.author26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:author>
+<md:author id="ref29156.author33010">
+<md:lastName>Roland</md:lastName>
+<md:firstName>Norbert W</md:firstName>
+<md:eMail>nw.roland@bgr.de</md:eMail>
+</md:author>
+<md:author id="ref29156.author33011">
+<md:lastName>Dunphy</md:lastName>
+<md:firstName>J M</md:firstName>
+</md:author>
+<md:author id="ref29156.author33012">
+<md:lastName>Fletcher</md:lastName>
+<md:firstName>I R</md:firstName>
+</md:author>
+<md:year>2004</md:year>
+<md:title>SHRIMP U-Pb Dating of High-Grade Migmatites and Related Magmatites from Northwestern Oates Land (East Antarctica): Evidence for a Single High-Grade Event of Ross-Orogenic Age</md:title>
+<md:type id="ref29156.reftype3">other</md:type>
+<md:source>Terra Antartica</md:source>
+<md:volume>11(1)</md:volume>
+<md:pages>67-84</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>157.8833</md:westBoundLongitude>
+<md:eastBoundLongitude>157.8833</md:eastBoundLongitude>
+<md:southBoundLatitude>-69.4667</md:southBoundLatitude>
+<md:northBoundLatitude>-69.4667</md:northBoundLatitude>
+<md:meanLongitude>157.8833</md:meanLongitude>
+<md:meanLatitude>-69.4667</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode6262" name="ORDINAL NUMBER">
+<md:min>1.0</md:min>
+<md:max>19.0</md:max>
+</md:elevation>
+</md:extent>
+<md:event displayTypeName="Event" id="event2570765" typeName="Generic Event">
+<md:label>G8-58</md:label>
+<md:latitude>-69.4667</md:latitude>
+<md:longitude>157.8833</md:longitude>
+<md:location id="event2570765.term22499">
+<md:name>North Victoria Land, Marie Byrd Land, Oates Coast</md:name>
+</md:location>
+<md:campaign displayTypeName="Campaign" id="event2570765.campaign3374715" legacyId="event2570765.campaign25571" typeName="Generic Campaign">
+<md:label>GANOVEX_VIII</md:label>
+<md:name warning="deprecated">GANOVEX_VIII</md:name>
+<md:URI>https://www.bgr.bund.de/DE/Themen/Polarforschung/Projekte/Antarktis_abgeschlossen/ganovex_8.html</md:URI>
+<md:dateTime>1999-11-27T00:00:00</md:dateTime>
+<md:start warning="deprecated">1999-11-27</md:start>
+<md:dateTime2>2000-03-05T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-03-05</md:end>
+<md:comment>Geophysik, Aerogeophysik, Geologie</md:comment>
+</md:campaign>
+<md:method id="event2570765.method11566">
+<md:name>Sampling by hand</md:name>
+<md:optionalName>HAND</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">399</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>No 1-12: Session 1, calibration error of reference monazite: Pb/U 1.03%; Pb/Th 1.27% (n=9). No 13-19: Session 2, calibration error of reference monazite: Pb/U 0.78%; Pb/Th 1.37% (n=8)</md:comment>
+<md:matrixColumn behaviour="1" col="0" format="###0" id="col0.ds1359455" source="geocode" type="numeric">
+<md:parameter id="col0.ds1359455.geocode6262">
+<md:name>ORDINAL NUMBER</md:name>
+<md:shortName>Ord No</md:shortName>
+</md:parameter>
+<md:caption>Ord No</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds10615823" source="data" type="string">
+<md:parameter id="col1.ds10615823.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds10615823.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:comment>grainspot</md:comment>
+<md:caption>Sample label (grainspot)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="####0" id="col2.ds10615824" source="data" type="numeric">
+<md:parameter id="col2.ds10615824.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds10615824.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds10615824.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.0" id="col3.ds10615825" source="data" type="numeric">
+<md:parameter id="col3.ds10615825.param1546">
+<md:name>Thorium</md:name>
+<md:shortName>Th</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col3.ds10615825.param1546.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds10615825.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>Th [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="####0" id="col4.ds10615826" source="data" type="numeric">
+<md:parameter id="col4.ds10615826.param78614">
+<md:name>Thorium/Uranium ratio</md:name>
+<md:shortName>Th/U</md:shortName>
+<md:term endOffset="7" fragment="1" id="col4.ds10615826.param78614.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds10615826.param78614.term40550" startOffset="8" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col4.ds10615826.param78614.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds10615826.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>Th/U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="####0.00000" id="col5.ds10615827" source="data" type="numeric">
+<md:parameter id="col5.ds10615827.param25719">
+<md:name>Lead-204/Lead-206 ratio</md:name>
+<md:shortName>204Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col5.ds10615827.param25719.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds10615827.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>204Pb/206Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0.0000" id="col6.ds10615828" source="data" type="numeric">
+<md:parameter id="col6.ds10615828.param18988">
+<md:name>Lead-207/Lead-206 ratio</md:name>
+<md:shortName>207Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col6.ds10615828.param18988.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds10615828.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>207Pb/206Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0.0000" id="col7.ds10615829" source="data" type="numeric">
+<md:parameter id="col7.ds10615829.param24194">
+<md:name>Lead-207/Lead-206 ratio, standard error</md:name>
+<md:shortName>207Pb/206Pb std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="33" fragment="2" id="col7.ds10615829.param24194.term38527" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds10615829.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>207Pb/206Pb std e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0.000" id="col8.ds10615830" source="data" type="numeric">
+<md:parameter id="col8.ds10615830.param5130">
+<md:name>Lead-208/Lead-206 ratio</md:name>
+<md:shortName>208Pb/206Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col8.ds10615830.param5130.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds10615830.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>208Pb/206Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="####0.000" id="col9.ds10615831" source="data" type="numeric">
+<md:parameter id="col9.ds10615831.param24195">
+<md:name>Lead-208/Lead-206 ratio, error</md:name>
+<md:shortName>208Pb/206Pb e</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:PI id="col9.ds10615831.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>208Pb/206Pb e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="####0.0000" id="col10.ds10615832" source="data" type="numeric">
+<md:parameter id="col10.ds10615832.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col10.ds10615832.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col10.ds10615832.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col10.ds10615832.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds10615832.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>206Pb/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="####0.0000" id="col11.ds10615833" source="data" type="numeric">
+<md:parameter id="col11.ds10615833.param78615">
+<md:name>Lead-206/Uranium-238 ratio, error</md:name>
+<md:shortName>206Pb/238U e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col11.ds10615833.param78615.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col11.ds10615833.param78615.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds10615833.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>206Pb/238U e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="####0.0000" id="col12.ds10615834" source="data" type="numeric">
+<md:parameter id="col12.ds10615834.param53357">
+<md:name>Lead-207/Uranium-235 ratio</md:name>
+<md:shortName>207Pb/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col12.ds10615834.param53357.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col12.ds10615834.param53357.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col12.ds10615834.param53357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds10615834.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>207Pb/235U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="####0.0000" id="col13.ds10615835" source="data" type="numeric">
+<md:parameter id="col13.ds10615835.param78616">
+<md:name>Lead-207/Uranium-235 ratio, error</md:name>
+<md:shortName>207Pb/235U e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col13.ds10615835.param78616.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col13.ds10615835.param78616.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds10615835.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>207Pb/235U e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="####0.0000" id="col14.ds10615836" source="data" type="numeric">
+<md:parameter id="col14.ds10615836.param78617">
+<md:name>Lead-208/Uranium-232 ratio</md:name>
+<md:shortName>208Pb/U232</md:shortName>
+<md:term endOffset="8" fragment="1" id="col14.ds10615836.param78617.term47765" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-208</md:name>
+<md:optionalName>208Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col14.ds10615836.param78617.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds10615836.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>208Pb/U232</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="####0.0000" id="col15.ds10615837" source="data" type="numeric">
+<md:parameter id="col15.ds10615837.param78618">
+<md:name>Lead-208/Uranium-232 ratio, error</md:name>
+<md:shortName>208Pb/U232 e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col15.ds10615837.param78618.term47765" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-208</md:name>
+<md:optionalName>208Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds10615837.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:caption>208Pb/U232 e [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="##0.0" id="col16.ds10615838" source="data" type="numeric">
+<md:parameter id="col16.ds10615838.param34162">
+<md:name>Lead</md:name>
+<md:shortName>Pb</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-2358.html</md:URI>
+<md:term endOffset="4" fragment="1" id="col16.ds10615838.param34162.term44323" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead</md:name>
+</md:term>
+<md:term id="col16.ds10615838.param34162.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds10615838.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:comment>% of measured 206Pb calculated to be common Pb, based on measured 207Pb/206Pb</md:comment>
+<md:caption>Pb [%] (% of measured 206Pb calculate...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="##0.0" id="col17.ds10615841" source="data" type="numeric">
+<md:parameter id="col17.ds10615841.param34162">
+<md:name>Lead</md:name>
+<md:shortName>Pb</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.mindat.org/min-2358.html</md:URI>
+<md:term endOffset="4" fragment="1" id="col17.ds10615841.param34162.term44323" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead</md:name>
+</md:term>
+<md:term id="col17.ds10615841.param34162.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds10615841.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:comment>% of measured 208Pb calculated to be common Pb, based on measured 204Pb</md:comment>
+<md:caption>Pb [%] (% of measured 208Pb calculate...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#####0" id="col18.ds10615839" source="data" type="numeric">
+<md:parameter id="col18.ds10615839.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col18.ds10615839.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col18.ds10615839.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds10615839.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:comment>207Pb-corrected Age, 206Pb/238U</md:comment>
+<md:caption>Age dated [ka] (207Pb-corrected Age, 206Pb/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#####0" id="col19.ds10615842" source="data" type="numeric">
+<md:parameter id="col19.ds10615842.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col19.ds10615842.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col19.ds10615842.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds10615842.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:comment>204Pb-corrected Age, 208Pb/232Th</md:comment>
+<md:caption>Age dated [ka] (204Pb-corrected Age, 208Pb/232Th)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="###0" id="col20.ds10615840" source="data" type="numeric">
+<md:parameter id="col20.ds10615840.param8097">
+<md:name>Age, error</md:name>
+<md:shortName>Age e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col20.ds10615840.param8097.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds10615840.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:comment>207Pb-corrected Age, 206Pb/238U</md:comment>
+<md:caption>Age e [±] (207Pb-corrected Age, 206Pb/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="###0" id="col21.ds10615843" source="data" type="numeric">
+<md:parameter id="col21.ds10615843.param8097">
+<md:name>Age, error</md:name>
+<md:shortName>Age e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col21.ds10615843.param8097.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds10615843.pi26509">
+<md:lastName>Henjes-Kunst</md:lastName>
+<md:firstName>Friedhelm</md:firstName>
+<md:eMail>henjes-kunst@bgr.de</md:eMail>
+</md:PI>
+<md:comment>204Pb-corrected Age, 208Pb/232Th</md:comment>
+<md:caption>Age e [±] (204Pb-corrected Age, 208Pb/232Th)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author26509</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33010</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33011</md:techKeyword>
+<md:techKeyword type="autoGenerated">author33012</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign25571</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374715</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2570765</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode6262</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11566</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1546</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18988</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24194</md:techKeyword>
+<md:techKeyword type="autoGenerated">param24195</md:techKeyword>
+<md:techKeyword type="autoGenerated">param25719</md:techKeyword>
+<md:techKeyword type="autoGenerated">param34162</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5130</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78614</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78616</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78617</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78618</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8097</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi26509</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29156</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22499</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38527</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40733</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44323</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47765</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T04:30:19Z"/>
+<md:entry key="lastModified" value="2017-04-19T15:44:34"/>
+<md:entry key="filename" value="G8-58-1_monazite"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2008-10-28T02:08:09"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

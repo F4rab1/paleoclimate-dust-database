@@ -1,0 +1,200 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset729972">
+<md:author id="dataset.author35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:author>
+<md:year>1982</md:year>
+<md:title>(Table 17) Parameter b of smectites from sediments of the Galapagos hydrothermal Mound Field, DSDP Hole 70-506C</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst2977" semanticURI="https://ror.org/009g8f974" type="institution">Far East Geological Institute, Far East Division, Russian Academy of Sciences</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.729972</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.730147</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref30655" relationType="Related to" relationTypeId="12">
+<md:author id="ref30655.author35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:author>
+<md:year>1982</md:year>
+<md:title>Glinistyye osadki glavnykh strukturnykh elementov okrain Tikhogo okeana (Clayey sediments from major structural elements of Pacific margins)</md:title>
+<md:type id="ref30655.reftype3">other</md:type>
+<md:source>Moscow, Nauka Publ.</md:source>
+<md:pages>224 pp.</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.0913</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.0913</md:eastBoundLongitude>
+<md:southBoundLatitude>0.6077</md:southBoundLatitude>
+<md:northBoundLatitude>0.6077</md:northBoundLatitude>
+<md:meanLongitude>-86.0913</md:meanLongitude>
+<md:meanLatitude>0.6077</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1979-11-15T00:00:00</md:minDateTime>
+<md:maxDateTime>1979-11-15T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>6.67</md:min>
+<md:max>26.15</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12770" typeName="Generic Event">
+<md:label>70-506C</md:label>
+<md:latitude>0.6077</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12770.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2710.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12770.campaign3374938" legacyId="event12770.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12770.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12770.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12770.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12770.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">31.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">29.7 m</md:attribute>
+<md:comment>8 cores; 31.3 m cored; 0 m drilled; 95 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">8</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds10915684" source="data" type="string">
+<md:parameter id="col0.ds10915684.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds10915684.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds10915684.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="#0.00" id="col1.ds1380635" source="geocode" type="numeric">
+<md:parameter id="col1.ds1380635.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1380635.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1380635.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1380635.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1380635.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.00" id="col2.ds10915686" source="data" type="numeric">
+<md:parameter id="col2.ds10915686.param85785">
+<md:name>b - lattice parameter</md:name>
+<md:shortName>b</md:shortName>
+<md:unit>10**-8 cm</md:unit>
+<md:term id="col2.ds10915686.param85785.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds10915686.method6675">
+<md:name>Electronography</md:name>
+</md:method>
+<md:PI id="col2.ds10915686.pi35315">
+<md:lastName>Kurnosov</md:lastName>
+<md:firstName>Victor B</md:firstName>
+</md:PI>
+<md:caption>b [10**-8 cm]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35315</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign192</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374938</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12770</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6675</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85785</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi35315</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref30655</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst2977</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:02:15Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:28"/>
+<md:entry key="filename" value="Kurnosov-1982_Table-17"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-01-13T02:09:24"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

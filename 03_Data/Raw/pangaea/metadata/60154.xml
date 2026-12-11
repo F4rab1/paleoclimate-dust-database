@@ -1,0 +1,336 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset60154">
+<md:author id="dataset.author8">
+<md:lastName>Gersonde</md:lastName>
+<md:firstName>Rainer</md:firstName>
+<md:eMail>rainer.gersonde@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/rainer-gersonde.html</md:URI>
+<md:orcid>0000-0002-7340-6269</md:orcid>
+</md:author>
+<md:author id="dataset.author20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:author>
+<md:year>2001</md:year>
+<md:title>X-ray diffraction data for Site 177-1094</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.60154</md:URI>
+<md:dateTime>2001-09-17T11:53:00</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref21519" relationType="Related to" relationTypeId="12">
+<md:author id="ref21519.author8">
+<md:lastName>Gersonde</md:lastName>
+<md:firstName>Rainer</md:firstName>
+<md:eMail>rainer.gersonde@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/rainer-gersonde.html</md:URI>
+<md:orcid>0000-0002-7340-6269</md:orcid>
+</md:author>
+<md:author id="ref21519.author641">
+<md:lastName>Hodell</md:lastName>
+<md:firstName>David A</md:firstName>
+<md:eMail>dah73@cam.ac.uk</md:eMail>
+<md:orcid>0000-0001-8537-1588</md:orcid>
+</md:author>
+<md:author id="ref21519.author20358">
+<md:lastName>Blum</md:lastName>
+<md:firstName>Peter</md:firstName>
+<md:orcid>0000-0001-5282-0690</md:orcid>
+</md:author>
+<md:author id="ref21519.author27272">
+<md:lastName>et al.</md:lastName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>Proceedings of the Ocean Drilling Program, 177 Initial Reports</md:title>
+<md:type id="ref21519.reftype2">report</md:type>
+<md:source>Proceedings of the Ocean Drilling Program, Ocean Drilling Program</md:source>
+<md:volume>177</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.ir.177.1999</md:URI>
+<md:pages>online</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>5.1304</md:westBoundLongitude>
+<md:eastBoundLongitude>5.1304</md:eastBoundLongitude>
+<md:southBoundLatitude>-53.1802</md:southBoundLatitude>
+<md:northBoundLatitude>-53.1802</md:northBoundLatitude>
+<md:meanLongitude>5.1304</md:meanLongitude>
+<md:meanLatitude>-53.1802</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1998-01-20T20:00:00</md:minDateTime>
+<md:maxDateTime>1998-01-21T23:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>24.24</md:min>
+<md:max>157.15</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event89586" typeName="Generic Event">
+<md:label>177-1094A</md:label>
+<md:latitude>-53.1802</md:latitude>
+<md:longitude>5.1304</md:longitude>
+<md:location id="event89586.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2807.6</md:elevation>
+<md:dateTime>1998-01-20T20:00:00</md:dateTime>
+<md:dateTime2>1998-01-21T23:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event89586.campaign3383443" legacyId="event89586.campaign10578" typeName="Generic Campaign">
+<md:label>Leg177</md:label>
+<md:dateTime>1997-12-09T00:00:00</md:dateTime>
+<md:dateTime2>1998-02-07T00:00:00</md:dateTime2>
+<md:basis id="event89586.campaign3383443.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:responsible>Hodell, David A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.177.1999</md:attribute>
+</md:campaign>
+<md:basis id="event89586.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event89586.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event89586.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">159.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">135.08 m</md:attribute>
+<md:comment>18 cores; 158.6 m cored; 1 m drilled; 85.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">176</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="####0.000" id="col1.ds1008340" source="geocode" type="numeric">
+<md:parameter id="col1.ds1008340.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1008340.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1008340.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1008340.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1008340.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="####0.000" id="col2.ds2164597" source="data" type="numeric">
+<md:parameter id="col2.ds2164597.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds2164597.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col2.ds2164597.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds2164597.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds2164598" source="data" type="string">
+<md:parameter id="col3.ds2164598.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col3.ds2164598.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col3.ds2164598.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.00" id="col4.ds2164599" source="data" type="numeric">
+<md:parameter id="col4.ds2164599.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col4.ds2164599.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col4.ds2164599.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds2164599.method1">
+<md:name>Element analysis coulometric</md:name>
+<md:term id="col4.ds2164599.method1.term67625" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chemical property sensors</md:name>
+</md:term>
+<md:term id="col4.ds2164599.method1.term2299468" semanticURI="SDN:L05::LAB01" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>elemental analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB01/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds2164599.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>CaCO3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.00" id="col5.ds2164600" source="data" type="numeric">
+<md:parameter id="col5.ds2164600.param71">
+<md:name>Opal, biogenic silica</md:name>
+<md:shortName>bSiO2</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="4" fragment="1" id="col5.ds2164600.param71.term41260" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>opal</md:name>
+<md:URI>https://www.mindat.org/min-3004.html</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="2" id="col5.ds2164600.param71.term1073209" semanticURI="http://purl.obolibrary.org/obo/CHEBI_64389" startOffset="6" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>biogenic silica</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_64389</md:URI>
+</md:term>
+<md:term id="col5.ds2164600.param71.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds2164600.method721">
+<md:name>X-ray diffraction, calcaluted from intensity</md:name>
+<md:term id="col5.ds2164600.method721.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col5.ds2164600.method721.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds2164600.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>bSiO2 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.0" id="col6.ds2164601" source="data" type="numeric">
+<md:parameter id="col6.ds2164601.param5189">
+<md:name>Siliciclastics</md:name>
+<md:shortName>Siliciclast</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col6.ds2164601.param5189.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds2164601.method12">
+<md:name>X-ray diffraction (XRD)</md:name>
+<md:term id="col6.ds2164601.method12.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col6.ds2164601.method12.term2299415" semanticURI="SDN:L05::LAB26" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>X-ray diffractometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB26/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds2164601.pi20111">
+<md:lastName>Shipboard Scientific Party</md:lastName>
+</md:PI>
+<md:caption>Siliciclast [%]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term3" type="fromDatabase">ORFOIS</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20358</md:techKeyword>
+<md:techKeyword type="autoGenerated">author27272</md:techKeyword>
+<md:techKeyword type="autoGenerated">author641</md:techKeyword>
+<md:techKeyword type="autoGenerated">author8</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10578</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383443</md:techKeyword>
+<md:techKeyword type="autoGenerated">event89586</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method1</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method12</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method721</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5189</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param71</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20111</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref21519</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073209</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299415</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term3</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41260</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67625</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67649</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:07:50Z"/>
+<md:entry key="lastModified" value="2009-02-26T16:28:57"/>
+<md:entry key="filename" value="177-1094_XRD"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-04-06T03:33:01"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,721 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset743307">
+<md:author id="dataset.author21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:author>
+<md:author id="dataset.author584">
+<md:lastName>Mudie</md:lastName>
+<md:firstName>Peta J</md:firstName>
+</md:author>
+<md:author id="dataset.author21511">
+<md:lastName>de Vernal</md:lastName>
+<md:firstName>Anne</md:firstName>
+<md:eMail>devernal.anne@uqam.ca</md:eMail>
+<md:orcid>0000-0001-5656-724X</md:orcid>
+</md:author>
+<md:year>1991</md:year>
+<md:title>(Table 2) Abundances of dinoflagellates in ODP Hole 105-646B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.743307</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.743320</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref32353" relationType="Related to" relationTypeId="12">
+<md:author id="ref32353.author21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:author>
+<md:author id="ref32353.author584">
+<md:lastName>Mudie</md:lastName>
+<md:firstName>Peta J</md:firstName>
+</md:author>
+<md:author id="ref32353.author21511">
+<md:lastName>de Vernal</md:lastName>
+<md:firstName>Anne</md:firstName>
+<md:eMail>devernal.anne@uqam.ca</md:eMail>
+<md:orcid>0000-0001-5656-724X</md:orcid>
+</md:author>
+<md:year>1991</md:year>
+<md:title>Pliocene paleoclimatic reconstruction using dinoflagellate cysrs: comparison of methods</md:title>
+<md:type id="ref32353.reftype1">journal article</md:type>
+<md:source id="ref32353.journal13626" relatedTermIds="33972,33974" type="journal">Quaternary Science Reviews</md:source>
+<md:volume>10(2-3)</md:volume>
+<md:URI>https://doi.org/10.1016/0277-3791(91)90024-O</md:URI>
+<md:pages>259-274</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-48.3691</md:westBoundLongitude>
+<md:eastBoundLongitude>-48.3691</md:eastBoundLongitude>
+<md:southBoundLatitude>58.2093</md:southBoundLatitude>
+<md:northBoundLatitude>58.2093</md:northBoundLatitude>
+<md:meanLongitude>-48.3691</md:meanLongitude>
+<md:meanLatitude>58.2093</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1985-10-04T08:45:00</md:minDateTime>
+<md:maxDateTime>1985-10-13T21:01:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>191.4</md:min>
+<md:max>293.3</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event13300" typeName="Generic Event">
+<md:label>105-646B</md:label>
+<md:latitude>58.2093</md:latitude>
+<md:longitude>-48.3691</md:longitude>
+<md:location id="event13300.loc1.term21123">
+<md:name>Labrador Sea</md:name>
+</md:location>
+<md:elevation>-3459.0</md:elevation>
+<md:dateTime>1985-10-04T08:45:00</md:dateTime>
+<md:dateTime2>1985-10-13T21:01:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13300.campaign3375416" legacyId="event13300.campaign77" typeName="Generic Campaign">
+<md:label>Leg105</md:label>
+<md:dateTime>1985-08-23T00:00:00</md:dateTime>
+<md:dateTime2>1985-10-27T00:00:00</md:dateTime2>
+<md:basis id="event13300.campaign3375416.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Srivastava, Surat P</md:responsible>
+<md:responsible>Arthur, Michael A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.105.1987</md:attribute>
+</md:campaign>
+<md:basis id="event13300.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13300.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13300.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">766.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">404.25 m</md:attribute>
+<md:comment>80 cores; 766.2 m cored; 0 m drilled; 52.8 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">525</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds11152310" source="data" type="string">
+<md:parameter id="col0.ds11152310.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds11152310.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds11152310.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="##0.00" id="col1.ds1389600" source="geocode" type="numeric">
+<md:parameter id="col1.ds1389600.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds1389600.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds1389600.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds1389600.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds1389600.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0" id="col2.ds11152312" source="data" type="numeric">
+<md:parameter id="col2.ds11152312.param6396">
+<md:name>Dinoflagellates, total</md:name>
+<md:shortName>Dinofl tot</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="15" fragment="1" id="col2.ds11152312.param6396.term1746440" semanticURI="urn:pangaea:itis.gov:itis_tsn:9873:vern_id:1009" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>dinoflagellates</md:name>
+</md:term>
+<md:term endOffset="22" fragment="2" id="col2.ds11152312.param6396.term38253" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>total</md:name>
+<md:URI>https://www.oxforddictionaries.com/definition/american_english/total</md:URI>
+</md:term>
+<md:term id="col2.ds11152312.param6396.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds11152312.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>Dinofl tot [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.0" id="col3.ds11152313" source="data" type="numeric">
+<md:parameter id="col3.ds11152313.param7072">
+<md:name>Operculodinium centrocarpum</md:name>
+<md:shortName>O. centrocarpum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="27" fragment="1" id="col3.ds11152313.param7072.term1062239" semanticURI="urn:lsid:marinespecies.org:taxname:835694" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Operculodinium centrocarpum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=835694</md:URI>
+</md:term>
+<md:term id="col3.ds11152313.param7072.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds11152313.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>O. centrocarpum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds11152314" source="data" type="numeric">
+<md:parameter id="col4.ds11152314.param86793">
+<md:name>Operculodinium longispinigerum</md:name>
+<md:shortName>O. longispinigerum</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col4.ds11152314.param86793.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11152314.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>O. longispinigerum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.0" id="col5.ds11152315" source="data" type="numeric">
+<md:parameter id="col5.ds11152315.param21068">
+<md:name>Operculodinium israelianum</md:name>
+<md:shortName>O. israelianum</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col5.ds11152315.param21068.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11152315.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>O. israelianum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.0" id="col6.ds11152316" source="data" type="numeric">
+<md:parameter id="col6.ds11152316.param21907">
+<md:name>Nematosphaeropsis labyrinthus</md:name>
+<md:shortName>N. labyrinthus</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col6.ds11152316.param21907.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11152316.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>N. labyrinthus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0" id="col7.ds11152317" source="data" type="numeric">
+<md:parameter id="col7.ds11152317.param7090">
+<md:name>Spiniferites elongatus</md:name>
+<md:shortName>S. elongatus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col7.ds11152317.param7090.term1062248" semanticURI="urn:lsid:marinespecies.org:taxname:667427" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Spiniferites elongatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=667427</md:URI>
+</md:term>
+<md:term id="col7.ds11152317.param7090.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11152317.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>S. elongatus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.0" id="col8.ds11152318" source="data" type="numeric">
+<md:parameter id="col8.ds11152318.param7094">
+<md:name>Spiniferites mirabilis</md:name>
+<md:shortName>S. mirabilis</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col8.ds11152318.param7094.term1062252" semanticURI="urn:lsid:marinespecies.org:taxname:670195" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Spiniferites mirabilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=670195</md:URI>
+</md:term>
+<md:term id="col8.ds11152318.param7094.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11152318.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>S. mirabilis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.0" id="col9.ds11152319" source="data" type="numeric">
+<md:parameter id="col9.ds11152319.param20550">
+<md:name>Spiniferites spp.</md:name>
+<md:shortName>Spiniferites spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col9.ds11152319.param20550.term1062165" semanticURI="urn:lsid:marinespecies.org:taxname:602101" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Spiniferites</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=602101</md:URI>
+</md:term>
+<md:term id="col9.ds11152319.param20550.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11152319.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>Spiniferites spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.0" id="col10.ds11152320" source="data" type="numeric">
+<md:parameter id="col10.ds11152320.param7078">
+<md:name>Impagidinium aculeatum</md:name>
+<md:shortName>I. aculeatum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col10.ds11152320.param7078.term1062228" semanticURI="urn:lsid:marinespecies.org:taxname:623770" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Impagidinium aculeatum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=623770</md:URI>
+</md:term>
+<md:term id="col10.ds11152320.param7078.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds11152320.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>I. aculeatum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.0" id="col11.ds11152321" source="data" type="numeric">
+<md:parameter id="col11.ds11152321.param632">
+<md:name>Impagidinium pallidum</md:name>
+<md:shortName>I. pallidum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="21" fragment="1" id="col11.ds11152321.param632.term1061614" semanticURI="urn:lsid:marinespecies.org:taxname:657391" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Impagidinium pallidum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=657391</md:URI>
+</md:term>
+<md:term id="col11.ds11152321.param632.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds11152321.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:comment>genus questionable</md:comment>
+<md:caption>I. pallidum [%] (genus questionable)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.0" id="col12.ds11152322" source="data" type="numeric">
+<md:parameter id="col12.ds11152322.param7080">
+<md:name>Impagidinium paradoxum</md:name>
+<md:shortName>I. paradoxum</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>https://store.pangaea.de/Projects/Dino-Atlas/DinoflagellateSpecies/Impagidinium_paradoxum.html</md:URI>
+<md:term id="col12.ds11152322.param7080.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds11152322.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>I. paradoxum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.0" id="col13.ds11152323" source="data" type="numeric">
+<md:parameter id="col13.ds11152323.param7081">
+<md:name>Impagidinium patulum</md:name>
+<md:shortName>I. patulum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="20" fragment="1" id="col13.ds11152323.param7081.term1062230" semanticURI="urn:lsid:marinespecies.org:taxname:623772" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Impagidinium patulum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=623772</md:URI>
+</md:term>
+<md:term id="col13.ds11152323.param7081.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds11152323.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>I. patulum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.0" id="col14.ds11152324" source="data" type="numeric">
+<md:parameter id="col14.ds11152324.param21073">
+<md:name>Impagidinium japonicum</md:name>
+<md:shortName>I. japonicum</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col14.ds11152324.param21073.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds11152324.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>I. japonicum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.0" id="col15.ds11152325" source="data" type="numeric">
+<md:parameter id="col15.ds11152325.param21076">
+<md:name>Impagidinium velorum</md:name>
+<md:shortName>I. velorum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="20" fragment="1" id="col15.ds11152325.param21076.term1062288" semanticURI="urn:lsid:marinespecies.org:taxname:657392" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Impagidinium velorum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=657392</md:URI>
+</md:term>
+<md:term id="col15.ds11152325.param21076.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds11152325.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>I. velorum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.0" id="col16.ds11152326" source="data" type="numeric">
+<md:parameter id="col16.ds11152326.param26656">
+<md:name>Tectatodinium pellitum</md:name>
+<md:shortName>T. pellitum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col16.ds11152326.param26656.term1062293" semanticURI="urn:lsid:marinespecies.org:taxname:663645" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Tectatodinium pellitum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=663645</md:URI>
+</md:term>
+<md:term id="col16.ds11152326.param26656.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds11152326.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>T. pellitum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.0" id="col17.ds11152327" source="data" type="numeric">
+<md:parameter id="col17.ds11152327.param21641">
+<md:name>Filisphaera filifera</md:name>
+<md:shortName>F. filifera</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="20" fragment="1" id="col17.ds11152327.param21641.term1063383" semanticURI="urn:lsid:marinespecies.org:taxname:657178" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Filisphaera filifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=657178</md:URI>
+</md:term>
+<md:term id="col17.ds11152327.param21641.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds11152327.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>F. filifera [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.0" id="col18.ds11152328" source="data" type="numeric">
+<md:parameter id="col18.ds11152328.param21686">
+<md:name>Invertocysta lacrymosa</md:name>
+<md:shortName>I. lacrymosa</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="22" fragment="1" id="col18.ds11152328.param21686.term1063070" semanticURI="urn:lsid:marinespecies.org:taxname:612933" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Invertocysta lacrymosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=612933</md:URI>
+</md:term>
+<md:term id="col18.ds11152328.param21686.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds11152328.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>I. lacrymosa [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.0" id="col19.ds11152329" source="data" type="numeric">
+<md:parameter id="col19.ds11152329.param7071">
+<md:name>Lingulodinium machaerophorum</md:name>
+<md:shortName>L. machaerophorum</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="28" fragment="1" id="col19.ds11152329.param7071.term1062236" semanticURI="urn:lsid:marinespecies.org:taxname:573702" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Lingulodinium machaerophorum</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=573702</md:URI>
+</md:term>
+<md:term id="col19.ds11152329.param7071.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds11152329.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>L. machaerophorum [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.0" id="col20.ds11152330" source="data" type="numeric">
+<md:parameter id="col20.ds11152330.param90744">
+<md:name>Polyspaeridium zoharyi</md:name>
+<md:shortName>P. zoharyi</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col20.ds11152330.param90744.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds11152330.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>P. zoharyi [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0.0" id="col21.ds11152331" source="data" type="numeric">
+<md:parameter id="col21.ds11152331.param21592">
+<md:name>Batiacasphaera sphaerica</md:name>
+<md:shortName>B. sphaerica</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col21.ds11152331.param21592.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds11152331.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>B. sphaerica [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0.0" id="col22.ds11152332" source="data" type="numeric">
+<md:parameter id="col22.ds11152332.param21616">
+<md:name>Corrudinium spp.</md:name>
+<md:shortName>Corrudinium spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col22.ds11152332.param21616.term1063374" semanticURI="urn:lsid:marinespecies.org:taxname:603484" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Corrudinium</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=603484</md:URI>
+</md:term>
+<md:term id="col22.ds11152332.param21616.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds11152332.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:caption>Corrudinium spp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.0" id="col23.ds11152333" source="data" type="numeric">
+<md:parameter id="col23.ds11152333.param7099">
+<md:name>Brigantedinium spp.</md:name>
+<md:shortName>Brigantedinium spp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="14" fragment="1" id="col23.ds11152333.param7099.term1062154" semanticURI="urn:lsid:marinespecies.org:taxname:603684" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Brigantedinium</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=603684</md:URI>
+</md:term>
+<md:term id="col23.ds11152333.param7099.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds11152333.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:comment>including Brigantedinium simplex</md:comment>
+<md:caption>Brigantedinium spp. [%] (including Brigantedinium simplex)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0.0" id="col24.ds11152334" source="data" type="numeric">
+<md:parameter id="col24.ds11152334.param21090">
+<md:name>Dinoflagellate cyst indeterminata</md:name>
+<md:shortName>Dinofl cyst indet</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col24.ds11152334.param21090.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds11152334.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:comment>miscellaneous peridiniacean forms including Selenopemphix nephroides and Lejeunecysta spp.</md:comment>
+<md:caption>Dinofl cyst indet [%] (miscellaneous peridiniacean f...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="##0.0" id="col25.ds11152335" source="data" type="numeric">
+<md:parameter id="col25.ds11152335.param21090">
+<md:name>Dinoflagellate cyst indeterminata</md:name>
+<md:shortName>Dinofl cyst indet</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col25.ds11152335.param21090.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds11152335.pi21921">
+<md:lastName>Edwards</md:lastName>
+<md:firstName>Lucy</md:firstName>
+<md:eMail>leedward@usgs.gov</md:eMail>
+</md:PI>
+<md:comment>any other forms</md:comment>
+<md:caption>Dinofl cyst indet [%] (any other forms)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21511</md:techKeyword>
+<md:techKeyword type="autoGenerated">author21921</md:techKeyword>
+<md:techKeyword type="autoGenerated">author584</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375416</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign77</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13300</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal13626</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20550</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21068</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21073</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21076</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21090</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21592</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21616</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21641</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21686</md:techKeyword>
+<md:techKeyword type="autoGenerated">param21907</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26656</md:techKeyword>
+<md:techKeyword type="autoGenerated">param632</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6396</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7071</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7072</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7078</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7080</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7081</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7090</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7094</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7099</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param86793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param90744</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi21921</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref32353</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061614</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062154</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062165</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062228</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062230</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062236</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062239</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062248</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062252</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062288</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062293</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063070</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063374</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063383</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1746440</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21123</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38253</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:56:08Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:25:25"/>
+<md:entry key="filename" value="105-646B_dinoflagellate"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2010-08-19T01:11:43"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,36 @@
+/* DATA DESCRIPTION:
+Citation:	Higgins, Sean M; Anderson, Robert F; Marcantonio, Franco; Schlosser, Peter; Stute, Martin (2002): (Table 2) Th and He ratios of bulk sediment from ODP Hole 130-806B [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.710907, 
+	In supplement to: Higgins, SM et al. (2002): Sediment focusing creates 100-ka cycles in interplanetary dust accumulation on the Ontong Java Platea. Earth and Planetary Science Letters, 203(1), 383-397, https://doi.org/10.1016/S0012-821X(02)00864-6
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	LATITUDE: 0.318500 * LONGITUDE: 159.361000
+	DATE/TIME START: 1990-02-18T21:00:00 * DATE/TIME END: 1990-02-23T01:30:00
+	MINIMUM DEPTH, sediment/rock: 0.30 m * MAXIMUM DEPTH, sediment/rock: 4.95 m
+Event(s):	130-806B * LATITUDE: 0.318500 * LONGITUDE: 159.361000 * DATE/TIME START: 1990-02-18T21:00:00 * DATE/TIME END: 1990-02-23T01:30:00 * ELEVATION: -2519.9 m * PENETRATION: 743.1 m * RECOVERY: 666.36 m * LOCATION: North Pacific Ocean * CAMPAIGN: Leg130 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 78 cores; 743.1 m cored; 0 m drilled; 89.7 % recovery
+Comment:	Average ages, and depths from Patterson and Farley (1998, doi:10.1016/S0016-7037(98)00263-4), for He data see Patterson and Farley (1998) datasets: doi:10.1594/PANGAEA.708174
+Parameter(s):	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	AGE [ka BP] (Age) * GEOCODE
+	Depth, top/min [m] (Depth top) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * COMMENT: Cycle, top
+	Depth, bottom/max [m] (Depth bot) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * COMMENT: Cycle bottom
+	Sample comment (Sample comment) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031)
+	Uranium-238 [dpm/g] (238U) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2
+	Uranium-238, standard deviation [±] (238U std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2 * COMMENT: 1-sigma error
+	Thorium-232 [dpm/g] (232Th) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2
+	Thorium-232, standard deviation [±] (232Th std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2 * COMMENT: 1-sigma error
+	Thorium-230 [dpm/g] (230Th) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2
+	Thorium-230, standard deviation [±] (230Th std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: ICP-MS, VG-Plasma-Quad 2 * COMMENT: 1-sigma error
+	Thorium-230 excess [dpm/g] (230Th xs) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: Calculated
+	Thorium-230 excess, standard deviation [±] (230Th xs std dev) * PI: Higgins, Sean M (https://orcid.org/0000-0003-4422-7031) * METHOD/DEVICE: Calculated * COMMENT: 1-sigma error
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	110 data points
+*/
+Depth sed [m]	Age [ka BP]	Depth top [m]	Depth bot [m]	Sample comment	238U [dpm/g]	238U std dev [±]	232Th [dpm/g]	232Th std dev [±]	230Th [dpm/g]	230Th std dev [±]	230Th xs [dpm/g]	230Th xs std dev [±]
+0.30	14	0.09	0.51	Cycle 1	0.16	0.003	0.12	0.002	4.70	0.141	5.24	0.14
+0.75	36	0.51	1.01	Cycle 2	0.15	0.003	0.15	0.003	3.88	0.128	5.14	0.21
+1.30	63	1.01	1.61	Cycle 3	0.36	0.007	0.15	0.007	3.08	0.092	5.08	0.18
+1.85	89	1.61	2.11	Cycle 4	0.32	0.006	0.13	0.003	2.51	0.075	5.19	0.23
+2.35	114	2.11	2.60	Cycle 5	0.20	0.004	0.12	0.002	2.10	0.042	5.50	0.19
+2.85	139	2.60	3.11	Cycle 6	0.38	0.008	0.14	0.004	1.70	0.102	4.94	0.17
+3.35	164	3.11	3.61	Cycle 7	0.96	0.023	0.15	0.003	2.23	0.067	3.75	0.13
+3.87	189	3.61	4.16	Cycle 8	0.66	0.013	0.16	0.003	1.44	0.043	4.75	0.11
+4.43	214	4.16	4.71	Cycle 9	0.29	0.011	0.12	0.006	0.89	0.035	4.41	0.15
+4.95	238	4.71	5.20	Cycle 10	0.31	0.006	0.12	0.007	0.76	0.038	4.12	0.22

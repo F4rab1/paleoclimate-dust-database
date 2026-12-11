@@ -1,0 +1,3090 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset963872">
+<md:author id="dataset.author10857">
+<md:lastName>Kröncke</md:lastName>
+<md:firstName>Ingrid</md:firstName>
+<md:eMail>ingrid.kroencke@senckenberg.de</md:eMail>
+<md:orcid>0000-0002-9839-0056</md:orcid>
+<md:affiliation id="dataset.author10857.inst680">
+<md:name>Senckenberg am Meer, Wilhelmshaven</md:name>
+<md:optionalName>SAM</md:optionalName>
+<md:URI>http://www.senckenberg.de</md:URI>
+<md:ROR>https://ror.org/03sd3yf61</md:ROR>
+</md:affiliation>
+</md:author>
+<md:author id="dataset.author47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+<md:affiliation id="dataset.author47518.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:affiliation>
+</md:author>
+<md:author id="dataset.author10769">
+<md:lastName>Piepenburg</md:lastName>
+<md:firstName>Dieter</md:firstName>
+<md:eMail>dieter.piepenburg@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/dieter-piepenburg.html</md:URI>
+<md:orcid>0000-0003-3977-2860</md:orcid>
+<md:affiliation id="dataset.author10769.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:affiliation>
+</md:author>
+<md:year>2024</md:year>
+<md:title>Occurrence and biomass of macrobenthic organisms collected from box corer samples taken in the deep central Arctic Ocean in 1991</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.963872</md:URI>
+<md:dateTime>2024-11-05T10:40:33</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.963640</md:parentURI>
+</md:citation>
+<md:abstract>This dataset is a component of the PAN-Arctic data collection of benthic BIOtas (PANABIO) and has been collated during the Census of Marine Life project Arctic Ocean Diversity (ArcOD; http://www.arcodiv.org/). It contains a total of 2,132 presence and/or wet biomass records of 97 macrobenthic taxa (species to genus level) identified in 47 box corer samples taken at 47 stations located in the deep central Arctic Ocean at water depths of 552–4,478 m during a cruise in 1991. The dataset is also available in a PostgreSQL-based data warehouse that can be accessed and queried through an open-access frontend web service at https://critterbase.awi.de/panabio.</md:abstract>
+<md:reference dataciteRelType="References" group="210" id="ref30898" relationType="Related to" relationTypeId="12">
+<md:author id="ref30898.author10857">
+<md:lastName>Kröncke</md:lastName>
+<md:firstName>Ingrid</md:firstName>
+<md:eMail>ingrid.kroencke@senckenberg.de</md:eMail>
+<md:orcid>0000-0002-9839-0056</md:orcid>
+</md:author>
+<md:year>1998</md:year>
+<md:title>Macrofauna communities in the Amundsen Basin, at the Morris Jesup Rise and at the Yermak Plateau (Eurasian Arctic Ocean)</md:title>
+<md:source id="ref30898.journal13028" relatedTermIds="33915,33943" type="journal">Polar Biology</md:source>
+<md:volume>19(6)</md:volume>
+<md:URI>https://doi.org/10.1007/s003000050263</md:URI>
+<md:pages>383-392</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-14.3687</md:westBoundLongitude>
+<md:eastBoundLongitude>159.1671667</md:eastBoundLongitude>
+<md:southBoundLatitude>80.2687</md:southBoundLatitude>
+<md:northBoundLatitude>90.0</md:northBoundLatitude>
+<md:meanLongitude>59.90286241170214</md:meanLongitude>
+<md:meanLatitude>86.2706126948936</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1991-08-06T00:00:00</md:minDateTime>
+<md:maxDateTime>1991-10-01T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-4478.0</md:min>
+<md:max>-552.0</md:max>
+</md:elevation>
+<md:topoType id="topotype6">irregular surface</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event2023596" typeName="Generic Event">
+<md:label>PS2157-7</md:label>
+<md:optionalLabel>PS19/150</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2157-stationcard.pdf</md:URI>
+<md:latitude>81.7532</md:latitude>
+<md:longitude>29.99303333</md:longitude>
+<md:location id="event2023596.loc1.term20386">
+<md:name>Nansen Basin</md:name>
+</md:location>
+<md:elevation>-2950.0</md:elevation>
+<md:dateTime>1991-08-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023596.campaign3383081" legacyId="event2023596.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023596.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023596.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023596.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023596.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023596.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023596.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2944" typeName="Generic Event">
+<md:label>PS2158-1</md:label>
+<md:optionalLabel>PS19/151</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2158-stationcard.pdf</md:URI>
+<md:latitude>82.776</md:latitude>
+<md:longitude>29.9252</md:longitude>
+<md:location id="event2944.loc1.term20386">
+<md:name>Nansen Basin</md:name>
+</md:location>
+<md:elevation>-3800.0</md:elevation>
+<md:dateTime>1991-08-07T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2944.campaign3383081" legacyId="event2944.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2944.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2944.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2944.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2944.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2944.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2944.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.34 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.39 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2023597" typeName="Generic Event">
+<md:label>PS2159-7</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2159-stationcard.pdf</md:URI>
+<md:latitude>83.9538</md:latitude>
+<md:longitude>30.34033333</md:longitude>
+<md:location id="event2023597.loc1.term20386">
+<md:name>Nansen Basin</md:name>
+</md:location>
+<md:elevation>-3950.0</md:elevation>
+<md:dateTime>1991-08-09T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023597.campaign3383081" legacyId="event2023597.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023597.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023597.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023597.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023597.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023597.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023597.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023598" typeName="Generic Event">
+<md:label>PS2161-5</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2161-stationcard.pdf</md:URI>
+<md:latitude>85.43713</md:latitude>
+<md:longitude>44.3032</md:longitude>
+<md:location id="event2023598.loc1.term20386">
+<md:name>Nansen Basin</md:name>
+</md:location>
+<md:elevation>-4005.0</md:elevation>
+<md:dateTime>1991-08-11T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023598.campaign3383081" legacyId="event2023598.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023598.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023598.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023598.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023598.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023598.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023598.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2958" typeName="Generic Event">
+<md:label>PS2162-1</md:label>
+<md:optionalLabel>PS19/155</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2162-stationcard.pdf</md:URI>
+<md:latitude>85.7948</md:latitude>
+<md:longitude>50.8267</md:longitude>
+<md:location id="event2958.loc1.term20386">
+<md:name>Nansen Basin</md:name>
+</md:location>
+<md:elevation>-3981.0</md:elevation>
+<md:dateTime>1991-08-12T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2958.campaign3383081" legacyId="event2958.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2958.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2958.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2958.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2958.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2958.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2958.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.44 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.5 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2023599" typeName="Generic Event">
+<md:label>PS2163-5</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2163-stationcard.pdf</md:URI>
+<md:latitude>86.23873333</md:latitude>
+<md:longitude>59.23363333</md:longitude>
+<md:location id="event2023599.loc1.term20370">
+<md:name>Gakkel Ridge, Arctic Ocean</md:name>
+</md:location>
+<md:elevation>-3047.0</md:elevation>
+<md:dateTime>1991-08-13T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023599.campaign3383081" legacyId="event2023599.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023599.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023599.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023599.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023599.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023599.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023599.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023600" typeName="Generic Event">
+<md:label>PS2164-7</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2164-stationcard.pdf</md:URI>
+<md:latitude>86.32616667</md:latitude>
+<md:longitude>59.29093333</md:longitude>
+<md:location id="event2023600.loc1.term20370">
+<md:name>Gakkel Ridge, Arctic Ocean</md:name>
+</md:location>
+<md:elevation>-2035.0</md:elevation>
+<md:dateTime>1991-08-14T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023600.campaign3383081" legacyId="event2023600.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023600.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023600.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023600.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023600.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023600.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023600.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023601" typeName="Generic Event">
+<md:label>PS2165-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2165-stationcard.pdf</md:URI>
+<md:latitude>86.43753333</md:latitude>
+<md:longitude>60.06956667</md:longitude>
+<md:location id="event2023601.loc1.term20370">
+<md:name>Gakkel Ridge, Arctic Ocean</md:name>
+</md:location>
+<md:elevation>-1794.0</md:elevation>
+<md:dateTime>1991-08-14T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023601.campaign3383081" legacyId="event2023601.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023601.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023601.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023601.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023601.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023601.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023601.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023602" typeName="Generic Event">
+<md:label>PS2166-4</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2166-stationcard.pdf</md:URI>
+<md:latitude>86.8556</md:latitude>
+<md:longitude>59.7587</md:longitude>
+<md:location id="event2023602.loc1.term20370">
+<md:name>Gakkel Ridge, Arctic Ocean</md:name>
+</md:location>
+<md:elevation>-3636.0</md:elevation>
+<md:dateTime>1991-08-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023602.campaign3383081" legacyId="event2023602.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023602.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023602.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023602.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023602.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023602.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023602.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023603" typeName="Generic Event">
+<md:label>PS2167-4</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2167-stationcard.pdf</md:URI>
+<md:latitude>86.93443333</md:latitude>
+<md:longitude>59.07116667</md:longitude>
+<md:location id="event2023603.loc1.term20370">
+<md:name>Gakkel Ridge, Arctic Ocean</md:name>
+</md:location>
+<md:elevation>-4425.0</md:elevation>
+<md:dateTime>1991-08-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023603.campaign3383081" legacyId="event2023603.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023603.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023603.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023603.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023603.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023603.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023603.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023604" typeName="Generic Event">
+<md:label>PS2168-4</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2168-stationcard.pdf</md:URI>
+<md:latitude>87.5062</md:latitude>
+<md:longitude>55.93343333</md:longitude>
+<md:location id="event2023604.loc1.term20370">
+<md:name>Gakkel Ridge, Arctic Ocean</md:name>
+</md:location>
+<md:elevation>-3845.0</md:elevation>
+<md:dateTime>1991-08-17T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023604.campaign3383081" legacyId="event2023604.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023604.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023604.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023604.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023604.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023604.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023604.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2984" typeName="Generic Event">
+<md:label>PS2170-1</md:label>
+<md:optionalLabel>PS19/165</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2170-stationcard.pdf</md:URI>
+<md:latitude>87.5898</md:latitude>
+<md:longitude>60.7658</md:longitude>
+<md:location id="event2984.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4226.0</md:elevation>
+<md:dateTime>1991-08-18T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2984.campaign3383081" legacyId="event2984.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2984.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2984.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2984.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2984.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2984.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2984.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.38 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.38 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2988" typeName="Generic Event">
+<md:label>PS2171-1</md:label>
+<md:optionalLabel>PS19/166</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2171-stationcard.pdf</md:URI>
+<md:latitude>87.5857</md:latitude>
+<md:longitude>68.9772</md:longitude>
+<md:location id="event2988.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4384.0</md:elevation>
+<md:dateTime>1991-08-19T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2988.campaign3383081" legacyId="event2988.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2988.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2988.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2988.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2988.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2988.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2988.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.58 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2023605" typeName="Generic Event">
+<md:label>PS2172-5</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2172-stationcard.pdf</md:URI>
+<md:latitude>87.2566</md:latitude>
+<md:longitude>68.53613333</md:longitude>
+<md:location id="event2023605.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4478.0</md:elevation>
+<md:dateTime>1991-08-20T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023605.campaign3383081" legacyId="event2023605.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023605.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023605.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023605.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023605.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023605.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023605.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023606" typeName="Generic Event">
+<md:label>PS2174-7</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2174-stationcard.pdf</md:URI>
+<md:latitude>87.48413333</md:latitude>
+<md:longitude>91.68523333</md:longitude>
+<md:location id="event2023606.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4427.0</md:elevation>
+<md:dateTime>1991-08-22T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023606.campaign3383081" legacyId="event2023606.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023606.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023606.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023606.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023606.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023606.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023606.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023607" typeName="Generic Event">
+<md:label>PS2175-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2175-stationcard.pdf</md:URI>
+<md:latitude>87.57586667</md:latitude>
+<md:longitude>103.6755667</md:longitude>
+<md:location id="event2023607.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4413.0</md:elevation>
+<md:dateTime>1991-08-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023607.campaign3383081" legacyId="event2023607.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023607.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023607.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023607.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023607.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023607.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023607.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023608" typeName="Generic Event">
+<md:label>PS2176-7</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2176-stationcard.pdf</md:URI>
+<md:latitude>87.77436667</md:latitude>
+<md:longitude>108.1425333</md:longitude>
+<md:location id="event2023608.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4364.0</md:elevation>
+<md:dateTime>1991-08-25T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023608.campaign3383081" legacyId="event2023608.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023608.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023608.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023608.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023608.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023608.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023608.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023609" typeName="Generic Event">
+<md:label>PS2177-7</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2177-stationcard.pdf</md:URI>
+<md:latitude>88.03493333</md:latitude>
+<md:longitude>134.8904333</md:longitude>
+<md:location id="event2023609.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-1388.0</md:elevation>
+<md:dateTime>1991-08-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023609.campaign3383081" legacyId="event2023609.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023609.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023609.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023609.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023609.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023609.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023609.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023610" typeName="Generic Event">
+<md:label>PS2178-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2178-stationcard.pdf</md:URI>
+<md:latitude>88.0033</md:latitude>
+<md:longitude>159.1671667</md:longitude>
+<md:location id="event2023610.loc1.term20382">
+<md:name>Makarov Basin</md:name>
+</md:location>
+<md:elevation>-4009.0</md:elevation>
+<md:dateTime>1991-08-29T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023610.campaign3383081" legacyId="event2023610.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023610.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023610.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023610.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023610.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023610.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023610.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023611" typeName="Generic Event">
+<md:label>PS2179-4</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2179-stationcard.pdf</md:URI>
+<md:latitude>87.74013333</md:latitude>
+<md:longitude>138.0910333</md:longitude>
+<md:location id="event2023611.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-1230.0</md:elevation>
+<md:dateTime>1991-08-30T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023611.campaign3383081" legacyId="event2023611.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023611.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023611.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023611.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023611.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023611.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023611.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3029" typeName="Generic Event">
+<md:label>PS2180-1</md:label>
+<md:optionalLabel>PS19/181</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2180-stationcard.pdf</md:URI>
+<md:latitude>87.626</md:latitude>
+<md:longitude>156.6757</md:longitude>
+<md:location id="event3029.loc1.term20382">
+<md:name>Makarov Basin</md:name>
+</md:location>
+<md:elevation>-4005.0</md:elevation>
+<md:dateTime>1991-08-31T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3029.campaign3383081" legacyId="event3029.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3029.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3029.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3029.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3029.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3029.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3029.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.48 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.51 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3031" typeName="Generic Event">
+<md:label>PS2181-1</md:label>
+<md:optionalLabel>PS19/182</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2181-stationcard.pdf</md:URI>
+<md:latitude>87.5958</md:latitude>
+<md:longitude>153.0593</md:longitude>
+<md:location id="event3031.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-3112.0</md:elevation>
+<md:dateTime>1991-08-31T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3031.campaign3383081" legacyId="event3031.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3031.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3031.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3031.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3031.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3031.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3031.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.25 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.25 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2023612" typeName="Generic Event">
+<md:label>PS2182-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2182-stationcard.pdf</md:URI>
+<md:latitude>87.57256667</md:latitude>
+<md:longitude>151.3522</md:longitude>
+<md:location id="event2023612.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-2609.0</md:elevation>
+<md:dateTime>1991-09-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023612.campaign3383081" legacyId="event2023612.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023612.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023612.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023612.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023612.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023612.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023612.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023613" typeName="Generic Event">
+<md:label>PS2183-5</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2183-stationcard.pdf</md:URI>
+<md:latitude>87.6019</md:latitude>
+<md:longitude>148.9197667</md:longitude>
+<md:location id="event2023613.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-2031.0</md:elevation>
+<md:dateTime>1991-09-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023613.campaign3383081" legacyId="event2023613.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023613.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023613.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023613.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023613.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023613.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023613.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023614" typeName="Generic Event">
+<md:label>PS2184-4</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2184-stationcard.pdf</md:URI>
+<md:latitude>87.6067</md:latitude>
+<md:longitude>148.2012</md:longitude>
+<md:location id="event2023614.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-1654.0</md:elevation>
+<md:dateTime>1991-09-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023614.campaign3383081" legacyId="event2023614.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023614.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023614.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023614.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023614.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023614.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023614.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3049" typeName="Generic Event">
+<md:label>PS2185-3</md:label>
+<md:optionalLabel>PS19/186</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2185-stationcard.pdf</md:URI>
+<md:latitude>87.5293</md:latitude>
+<md:longitude>144.1662</md:longitude>
+<md:location id="event3049.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-1073.0</md:elevation>
+<md:dateTime>1991-09-02T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3049.campaign3383081" legacyId="event3049.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3049.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3049.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3049.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3049.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3049.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3049.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.33 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.37 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2023616" typeName="Generic Event">
+<md:label>PS2186-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2186-stationcard.pdf</md:URI>
+<md:latitude>88.5078</md:latitude>
+<md:longitude>140.1764667</md:longitude>
+<md:location id="event2023616.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-1867.0</md:elevation>
+<md:dateTime>1991-09-04T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023616.campaign3383081" legacyId="event2023616.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023616.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023616.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023616.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023616.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023616.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023616.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023617" typeName="Generic Event">
+<md:label>PS2187-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2187-stationcard.pdf</md:URI>
+<md:latitude>88.73483333</md:latitude>
+<md:longitude>126.9889333</md:longitude>
+<md:location id="event2023617.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-3844.0</md:elevation>
+<md:dateTime>1991-09-05T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023617.campaign3383081" legacyId="event2023617.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023617.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023617.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023617.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023617.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023617.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023617.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023618" typeName="Generic Event">
+<md:label>PS2189-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2189-stationcard.pdf</md:URI>
+<md:latitude>88.77496667</md:latitude>
+<md:longitude>144.6731667</md:longitude>
+<md:location id="event2023618.loc1.term20380">
+<md:name>Lomonosov Ridge, Arctic Ocean</md:name>
+<md:URI>http://en.wikipedia.org/wiki/Lomonosov_Ridge</md:URI>
+</md:location>
+<md:elevation>-1018.0</md:elevation>
+<md:dateTime>1991-09-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023618.campaign3383081" legacyId="event2023618.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023618.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023618.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023618.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023618.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023618.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023618.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2023619" typeName="Generic Event">
+<md:label>PS2190-6</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2190-stationcard.pdf</md:URI>
+<md:latitude>90.0</md:latitude>
+<md:longitude>0.0</md:longitude>
+<md:location id="event2023619.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4273.0</md:elevation>
+<md:dateTime>1991-09-07T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2023619.campaign3383081" legacyId="event2023619.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event2023619.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event2023619.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event2023619.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event2023619.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2023619.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event2023619.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3078" typeName="Generic Event">
+<md:label>PS2191-4</md:label>
+<md:optionalLabel>PS19/196</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2191-stationcard.pdf</md:URI>
+<md:latitude>88.9938</md:latitude>
+<md:longitude>9.0122</md:longitude>
+<md:location id="event3078.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4348.0</md:elevation>
+<md:dateTime>1991-09-09T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3078.campaign3383081" legacyId="event3078.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3078.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3078.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3078.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3078.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3078.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3078.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.4 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3079" typeName="Generic Event">
+<md:label>PS2192-1</md:label>
+<md:optionalLabel>PS19/198</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2192-stationcard.pdf</md:URI>
+<md:latitude>88.2603</md:latitude>
+<md:longitude>9.8565</md:longitude>
+<md:location id="event3079.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4375.0</md:elevation>
+<md:dateTime>1991-09-10T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3079.campaign3383081" legacyId="event3079.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3079.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3079.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3079.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3079.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3079.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3079.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.45 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.52 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3083" typeName="Generic Event">
+<md:label>PS2193-2</md:label>
+<md:optionalLabel>PS19/200</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2193-stationcard.pdf</md:URI>
+<md:latitude>87.5118</md:latitude>
+<md:longitude>11.4753</md:longitude>
+<md:location id="event3083.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4399.0</md:elevation>
+<md:dateTime>1991-09-10T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3083.campaign3383081" legacyId="event3083.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3083.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3083.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3083.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3083.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3083.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3083.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.4 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3085" typeName="Generic Event">
+<md:label>PS2194-1</md:label>
+<md:optionalLabel>PS19/204</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2194-stationcard.pdf</md:URI>
+<md:latitude>86.5932</md:latitude>
+<md:longitude>7.4877</md:longitude>
+<md:location id="event3085.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4326.0</md:elevation>
+<md:dateTime>1991-09-12T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3085.campaign3383081" legacyId="event3085.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3085.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3085.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3085.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3085.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3085.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3085.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.2 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.3 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3089" typeName="Generic Event">
+<md:label>PS2195-4</md:label>
+<md:optionalLabel>PS19/206</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2195-stationcard.pdf</md:URI>
+<md:latitude>86.253</md:latitude>
+<md:longitude>9.6168</md:longitude>
+<md:location id="event3089.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-3793.0</md:elevation>
+<md:dateTime>1991-09-12T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3089.campaign3383081" legacyId="event3089.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3089.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3089.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3089.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3089.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3089.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3089.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.39 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.39 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3091" typeName="Generic Event">
+<md:label>PS2196-2</md:label>
+<md:optionalLabel>PS19/210</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2196-stationcard.pdf</md:URI>
+<md:latitude>85.9618</md:latitude>
+<md:longitude>0.165</md:longitude>
+<md:location id="event3091.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-3958.0</md:elevation>
+<md:dateTime>1991-09-13T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3091.campaign3383081" legacyId="event3091.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3091.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3091.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3091.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3091.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3091.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3091.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.28 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.33 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3097" typeName="Generic Event">
+<md:label>PS2198-1</md:label>
+<md:optionalLabel>PS19/214</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2198-stationcard.pdf</md:URI>
+<md:latitude>85.5647</md:latitude>
+<md:longitude>-9.0575</md:longitude>
+<md:location id="event3097.loc1.term20385">
+<md:name>Morris Jesup Rise</md:name>
+</md:location>
+<md:elevation>-3820.0</md:elevation>
+<md:dateTime>1991-09-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3097.campaign3383081" legacyId="event3097.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3097.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3097.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3097.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3097.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3097.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3097.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.28 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.34 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3105" typeName="Generic Event">
+<md:label>PS2199-5</md:label>
+<md:optionalLabel>PS19/216</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2199-stationcard.pdf</md:URI>
+<md:latitude>85.4345</md:latitude>
+<md:longitude>-11.9133</md:longitude>
+<md:location id="event3105.loc1.term20385">
+<md:name>Morris Jesup Rise</md:name>
+</md:location>
+<md:elevation>-1789.0</md:elevation>
+<md:dateTime>1991-09-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3105.campaign3383081" legacyId="event3105.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3105.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3105.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3105.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3105.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3105.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3105.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3108" typeName="Generic Event">
+<md:label>PS2200-3</md:label>
+<md:optionalLabel>PS19/218</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2200-stationcard.pdf</md:URI>
+<md:latitude>85.3277</md:latitude>
+<md:longitude>-14.022</md:longitude>
+<md:location id="event3108.loc1.term20385">
+<md:name>Morris Jesup Rise</md:name>
+</md:location>
+<md:elevation>-1073.0</md:elevation>
+<md:dateTime>1991-09-16T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3108.campaign3383081" legacyId="event3108.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3108.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3108.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3108.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3108.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3108.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3108.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.3 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3113" typeName="Generic Event">
+<md:label>PS2201-2</md:label>
+<md:optionalLabel>PS19/220</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2201-stationcard.pdf</md:URI>
+<md:latitude>85.4215</md:latitude>
+<md:longitude>-12.1428</md:longitude>
+<md:location id="event3113.loc1.term20385">
+<md:name>Morris Jesup Rise</md:name>
+</md:location>
+<md:elevation>-1353.0</md:elevation>
+<md:dateTime>1991-09-17T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3113.campaign3383081" legacyId="event3113.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3113.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3113.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3113.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3113.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3113.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3113.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.4 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3126" typeName="Generic Event">
+<md:label>PS2202-11</md:label>
+<md:optionalLabel>PS19/222</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2202-stationcard.pdf</md:URI>
+<md:latitude>85.1085</md:latitude>
+<md:longitude>-14.3687</md:longitude>
+<md:location id="event3126.loc1.term20385">
+<md:name>Morris Jesup Rise</md:name>
+</md:location>
+<md:elevation>-1081.0</md:elevation>
+<md:dateTime>1991-09-18T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3126.campaign3383081" legacyId="event3126.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3126.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3126.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3126.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3126.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3126.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3126.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3140" typeName="Generic Event">
+<md:label>PS2205-7</md:label>
+<md:optionalLabel>PS19/226</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2205-stationcard.pdf</md:URI>
+<md:latitude>84.6437</md:latitude>
+<md:longitude>-6.7668</md:longitude>
+<md:location id="event3140.loc1.term20343">
+<md:name>Amundsen Basin</md:name>
+</md:location>
+<md:elevation>-4283.0</md:elevation>
+<md:dateTime>1991-09-21T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3140.campaign3383081" legacyId="event3140.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3140.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3140.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3140.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3140.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3140.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3140.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event3155" typeName="Generic Event">
+<md:label>PS2209-3</md:label>
+<md:optionalLabel>PS19/239</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2209-stationcard.pdf</md:URI>
+<md:latitude>83.2253</md:latitude>
+<md:longitude>8.5732</md:longitude>
+<md:location id="event3155.loc1.term20386">
+<md:name>Nansen Basin</md:name>
+</md:location>
+<md:elevation>-4046.0</md:elevation>
+<md:dateTime>1991-09-26T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3155.campaign3383081" legacyId="event3155.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3155.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3155.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3155.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3155.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3155.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3155.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.3 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3157" typeName="Generic Event">
+<md:label>PS2210-1</md:label>
+<md:optionalLabel>PS19/241</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2210-stationcard.pdf</md:URI>
+<md:latitude>83.0453</md:latitude>
+<md:longitude>10.1247</md:longitude>
+<md:location id="event3157.loc1.term20386">
+<md:name>Nansen Basin</md:name>
+</md:location>
+<md:elevation>-3949.0</md:elevation>
+<md:dateTime>1991-09-27T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3157.campaign3383081" legacyId="event3157.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3157.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3157.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3157.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3157.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3157.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3157.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.34 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.34 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3165" typeName="Generic Event">
+<md:label>PS2212-1</md:label>
+<md:optionalLabel>PS19/245</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2212-stationcard.pdf</md:URI>
+<md:latitude>82.0237</md:latitude>
+<md:longitude>15.6723</md:longitude>
+<md:location id="event3165.loc1.term20403">
+<md:name>Yermak Plateau</md:name>
+</md:location>
+<md:elevation>-2531.0</md:elevation>
+<md:dateTime>1991-09-29T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3165.campaign3383081" legacyId="event3165.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3165.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3165.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3165.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3165.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3165.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3165.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.4 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3171" typeName="Generic Event">
+<md:label>PS2213-1</md:label>
+<md:optionalLabel>PS19/246</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2213-stationcard.pdf</md:URI>
+<md:latitude>80.473</md:latitude>
+<md:longitude>8.2052</md:longitude>
+<md:location id="event3171.loc1.term20403">
+<md:name>Yermak Plateau</md:name>
+</md:location>
+<md:elevation>-897.0</md:elevation>
+<md:dateTime>1991-09-30T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3171.campaign3383081" legacyId="event3171.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3171.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3171.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3171.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3171.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3171.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3171.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.36 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.36 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event3177" typeName="Generic Event">
+<md:label>PS2214-1</md:label>
+<md:optionalLabel>PS19/249</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS2214-stationcard.pdf</md:URI>
+<md:latitude>80.2687</md:latitude>
+<md:longitude>6.6268</md:longitude>
+<md:location id="event3177.loc1.term20403">
+<md:name>Yermak Plateau</md:name>
+</md:location>
+<md:elevation>-552.0</md:elevation>
+<md:dateTime>1991-10-01T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event3177.campaign3383081" legacyId="event3177.campaign29" typeName="Generic Campaign">
+<md:label>ARK-VIII/3</md:label>
+<md:optionalLabel>PS19 ARCTIC91</md:optionalLabel>
+<md:location id="event3177.campaign3383081.loc1.term37889">
+<md:name>Tromsø, Norway</md:name>
+</md:location>
+<md:dateTime>1991-08-02T00:00:00</md:dateTime>
+<md:location2 id="event3177.campaign3383081.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>1991-10-08T00:00:00</md:dateTime2>
+<md:basis id="event3177.campaign3383081.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0107_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910195</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37205.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ARK-VIII-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.751eb05a-25a0-44c2-a913-f7dc98963f51</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855929</md:attribute>
+</md:campaign>
+<md:basis id="event3177.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event3177.method11077">
+<md:name>Giant box corer</md:name>
+<md:optionalName>GKG</md:optionalName>
+<md:URI>http://en.wikipedia.org/wiki/Box_corer</md:URI>
+<md:term id="event3177.method11077.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">0.34 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">0.34 m</md:attribute>
+</md:event>
+<md:size unit="data points">27913</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds15364244" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds15364245" source="data" type="string">
+<md:parameter id="col1.ds15364245.param134113">
+<md:name>Campaign</md:name>
+<md:shortName>Campaign</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds15364245.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>CRITTERBASE Cruise Identifier</md:comment>
+<md:caption>Campaign (CRITTERBASE Cruise Identifier)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds15364246" source="data" type="string">
+<md:parameter id="col2.ds15364246.param102048">
+<md:name>Vessel</md:name>
+<md:shortName>Vessel</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds15364246.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>PANGAEA Basis</md:comment>
+<md:caption>Vessel (PANGAEA Basis)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds15364247" source="data" type="string">
+<md:parameter id="col3.ds15364247.param55539">
+<md:name>Gear</md:name>
+<md:shortName>Gear</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds15364247.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Gear name, e.g. Van Veen grab sampler</md:comment>
+<md:caption>Gear (Gear name, e.g. Van Veen grab...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds15364248" source="data" type="string">
+<md:parameter id="col4.ds15364248.param92420">
+<md:name>Category</md:name>
+<md:shortName>Cat</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds15364248.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Gear category, e.g. grab, trawl, video</md:comment>
+<md:caption>Cat (Gear category, e.g. grab, tra...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="5" format="0.00" id="col5.ds15364249" source="geocode" type="numeric">
+<md:parameter id="col5.ds15364249.geocode1600">
+<md:name>LATITUDE</md:name>
+<md:shortName>Latitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col5.ds15364249.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Start; Provided by CRITTERBASE</md:comment>
+<md:caption>Latitude (Start; Provided by CRITTERBASE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="6" format="0.00" id="col6.ds15364250" source="geocode" type="numeric">
+<md:parameter id="col6.ds15364250.geocode1600">
+<md:name>LATITUDE</md:name>
+<md:shortName>Latitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col6.ds15364250.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>End; Provided by CRITTERBASE</md:comment>
+<md:caption>Latitude (End; Provided by CRITTERBASE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="7" format="0.00" id="col7.ds15364251" source="geocode" type="numeric">
+<md:parameter id="col7.ds15364251.geocode1601">
+<md:name>LONGITUDE</md:name>
+<md:shortName>Longitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col7.ds15364251.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Start; Provided by CRITTERBASE</md:comment>
+<md:caption>Longitude (Start; Provided by CRITTERBASE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="8" format="0.00" id="col8.ds15364252" source="geocode" type="numeric">
+<md:parameter id="col8.ds15364252.geocode1601">
+<md:name>LONGITUDE</md:name>
+<md:shortName>Longitude</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_6709</md:URI>
+</md:parameter>
+<md:PI id="col8.ds15364252.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>End; Provided by CRITTERBASE</md:comment>
+<md:caption>Longitude (End; Provided by CRITTERBASE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds15364253" source="data" type="string">
+<md:parameter id="col9.ds15364253.param50889">
+<md:name>Precision</md:name>
+<md:shortName>Precis</md:shortName>
+</md:parameter>
+<md:PI id="col9.ds15364253.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Spatial precision as number of decimal digits for geographic position: lat, lon - range: 1-5 - default when field is left empty is 5</md:comment>
+<md:caption>Precis (Spatial precision as number o...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="4" col="10" format="yyyy-MM-dd'T'HH:mm:ss" id="col10.ds15364254" source="geocode" type="datetime">
+<md:parameter id="col10.ds15364254.geocode1599">
+<md:name>DATE/TIME</md:name>
+<md:shortName>Date/Time</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+<md:term endOffset="9" fragment="2" id="col10.ds15364254.geocode1599.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds15364254.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Start; Provided by CRITTERBASE</md:comment>
+<md:caption>Date/Time (Start; Provided by CRITTERBASE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="4" col="11" format="yyyy-MM-dd'T'HH:mm:ss" id="col11.ds15364255" source="geocode" type="datetime">
+<md:parameter id="col11.ds15364255.geocode1599">
+<md:name>DATE/TIME</md:name>
+<md:shortName>Date/Time</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+<md:term endOffset="9" fragment="2" id="col11.ds15364255.geocode1599.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds15364255.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>End; Provided by CRITTERBASE</md:comment>
+<md:caption>Date/Time (End; Provided by CRITTERBASE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="0.00" id="col12.ds15364256" source="data" type="numeric">
+<md:parameter id="col12.ds15364256.param55219">
+<md:name>Area</md:name>
+<md:shortName>Area</md:shortName>
+<md:unit>m**2</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Area</md:URI>
+<md:term endOffset="4" fragment="1" id="col12.ds15364256.param55219.term43770" semanticURI="http://qudt.org/1.1/vocab/quantity#Area" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Area</md:name>
+<md:URI>http://dbpedia.org/resource/Area</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds15364256.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Actually sampled area</md:comment>
+<md:caption>Area [m**2] (Actually sampled area)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds15364257" source="data" type="string">
+<md:parameter id="col13.ds15364257.param55133">
+<md:name>Sample code/label 2</md:name>
+<md:shortName>Sample label 2</md:shortName>
+</md:parameter>
+<md:PI id="col13.ds15364257.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Label of taxon in subset, used for optional individual measurements</md:comment>
+<md:caption>Sample label 2 (Label of taxon in subset, use...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds15364258" source="data" type="string">
+<md:parameter id="col14.ds15364258.param522818">
+<md:name>Taxonomic coverage</md:name>
+<md:shortName>Taxo cov</md:shortName>
+</md:parameter>
+<md:PI id="col14.ds15364258.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Defines the taxonomic coverage or scope, e.g. Benthos complete</md:comment>
+<md:caption>Taxo cov (Defines the taxonomic coverag...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds15364259" source="data" type="string">
+<md:parameter id="col15.ds15364259.param510679">
+<md:name>Species, unique identification</md:name>
+<md:shortName>Species UID</md:shortName>
+<md:term endOffset="7" fragment="1" id="col15.ds15364259.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds15364259.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:caption>Species UID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds15364259" source="data" type="uri">
+<md:parameter id="col16.ds15364259.param510679">
+<md:name>Species, unique identification (Semantic URI)</md:name>
+<md:shortName>Species UID (Semantic URI)</md:shortName>
+<md:term endOffset="7" fragment="1" id="col16.ds15364259.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds15364259.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:caption>Species UID (Semantic URI)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds15364259" source="data" type="uri">
+<md:parameter id="col17.ds15364259.param510679">
+<md:name>Species, unique identification (URI)</md:name>
+<md:shortName>Species UID (URI)</md:shortName>
+<md:term endOffset="7" fragment="1" id="col17.ds15364259.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds15364259.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:caption>Species UID (URI)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds15364260" source="data" type="string">
+<md:parameter id="col18.ds15364260.param52591">
+<md:name>Taxonomic hierarchy</md:name>
+<md:shortName>Taxon hierarchy</md:shortName>
+</md:parameter>
+<md:PI id="col18.ds15364260.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Taxonomic resolution of biota: domain, kingdom, phylum, class, order, family, genus, species</md:comment>
+<md:caption>Taxon hierarchy (Taxonomic resolution of biota...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="0" id="col19.ds15364261" source="data" type="numeric">
+<md:parameter id="col19.ds15364261.param103261">
+<md:name>Presence/absence</md:name>
+<md:shortName>Presence/absence</md:shortName>
+<md:term endOffset="8" fragment="1" id="col19.ds15364261.param103261.term2664101" semanticURI="urn:pangaea:obo:pato:syn:4_0000070" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>presence</md:name>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col19.ds15364261.param103261.term2662960" semanticURI="urn:pangaea:obo:pato:syn:0_0000462" startOffset="9" terminologyId="14" terminologyLabel="PATO">
+<md:name>absence</md:name>
+</md:term>
+<md:term id="col19.ds15364261.param103261.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds15364261.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Presence/Absence in CRITTERBASE</md:comment>
+<md:caption>Presence/absence (Presence/Absence in CRITTERBASE)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="0.0000" id="col20.ds15364262" source="data" type="numeric">
+<md:parameter id="col20.ds15364262.param45620">
+<md:name>Biomass, wet mass</md:name>
+<md:shortName>Biom wm</md:shortName>
+<md:unit>g</md:unit>
+<md:term endOffset="7" fragment="1" id="col20.ds15364262.param45620.term40594" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>biomass</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col20.ds15364262.param45620.term38563" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>wet mass</md:name>
+</md:term>
+<md:term id="col20.ds15364262.param45620.term43892" semanticURI="http://qudt.org/1.1/vocab/quantity#Mass" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass</md:name>
+<md:optionalName>M</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Mass</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds15364262.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Total wet mass of individuals per taxon in the sample per sampled area</md:comment>
+<md:caption>Biom wm [g] (Total wet mass of individuals...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds15364263" source="data" type="string">
+<md:parameter id="col21.ds15364263.param15652">
+<md:name>Principal investigator</md:name>
+<md:shortName>PI</md:shortName>
+</md:parameter>
+<md:PI id="col21.ds15364263.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Dataset reference person</md:comment>
+<md:caption>PI (Dataset reference person)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds15364264" source="data" type="string">
+<md:parameter id="col22.ds15364264.param15652">
+<md:name>Principal investigator</md:name>
+<md:shortName>PI</md:shortName>
+</md:parameter>
+<md:PI id="col22.ds15364264.pi47518">
+<md:lastName>Dannheim</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+<md:eMail>jennifer.dannheim@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/jennifer-dannheim.html</md:URI>
+<md:orcid>0000-0002-3737-5872</md:orcid>
+</md:PI>
+<md:comment>Contact at Alfred-Wegener-Institut (AWI)</md:comment>
+<md:caption>PI (Contact at Alfred-Wegener-Ins...)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+<md:processingLevel id="proclevel50">
+<md:label>ProcLevel4</md:label>
+<md:name>PANGAEA data processing level 4</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Processing_levels#PANGAEA_data_processing_level_4</md:URI>
+</md:processingLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term44002" type="fromDatabase">Arctic</md:keyword>
+<md:keyword id="keywords.term48346" type="fromDatabase">Arctic Ocean</md:keyword>
+<md:keyword id="keywords.term49737" type="fromDatabase">Macrobenthos</md:keyword>
+<md:keyword id="keywords.term69549" type="fromDatabase">Occurrence</md:keyword>
+<md:keyword id="keywords.term73302" type="fromDatabase">Wet biomass</md:keyword>
+<md:techKeyword id="keywords.term233" type="fromDatabase">GFBio</md:techKeyword>
+<md:techKeyword id="keywords.term54505" type="fromDatabase">NFDI4BioDiversity</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10769</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10857</md:techKeyword>
+<md:techKeyword type="autoGenerated">author47518</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign29</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383081</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023596</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023597</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023598</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023599</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023600</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023601</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023602</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023603</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023604</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023605</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023606</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023607</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023608</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023609</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023610</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023611</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023612</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023613</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023614</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023616</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023617</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023618</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2023619</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2944</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2958</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2984</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2988</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3029</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3031</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3049</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3078</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3079</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3083</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3085</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3089</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3091</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3097</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3105</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3108</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3113</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3126</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3140</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3155</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3157</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3165</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3171</md:techKeyword>
+<md:techKeyword type="autoGenerated">event3177</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst680</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal13028</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11077</md:techKeyword>
+<md:techKeyword type="autoGenerated">param102048</md:techKeyword>
+<md:techKeyword type="autoGenerated">param103261</md:techKeyword>
+<md:techKeyword type="autoGenerated">param134113</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15652</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45620</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50889</md:techKeyword>
+<md:techKeyword type="autoGenerated">param510679</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522818</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52591</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55133</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55219</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55539</md:techKeyword>
+<md:techKeyword type="autoGenerated">param92420</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi47518</md:techKeyword>
+<md:techKeyword type="autoGenerated">proclevel50</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref30898</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20343</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20370</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20380</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20382</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20385</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20386</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20403</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22636</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term233</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2662960</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2664101</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37889</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38563</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40594</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44002</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48346</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49384</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49737</md:techKeyword>
+<md:techKeyword type="autoGenerated">term54505</md:techKeyword>
+<md:techKeyword type="autoGenerated">term69549</md:techKeyword>
+<md:techKeyword type="autoGenerated">term73302</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype6</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T15:02:52Z"/>
+<md:entry key="lastModified" value="2024-12-11T11:15:14"/>
+<md:entry key="filename" value="PANABIO_Benthos_European_Arctic_ArcOD_Kroencke"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2024-12-11T11:18:12"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

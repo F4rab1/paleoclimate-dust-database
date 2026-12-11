@@ -1,0 +1,805 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset810229">
+<md:author id="dataset.author28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:author>
+<md:author id="dataset.author25507">
+<md:lastName>Churchill</md:lastName>
+<md:firstName>J H</md:firstName>
+<md:orcid>0000-0002-6497-810X</md:orcid>
+</md:author>
+<md:author id="dataset.author47064">
+<md:lastName>Woestendiek</md:lastName>
+<md:firstName>Linda</md:firstName>
+</md:author>
+<md:year>1995</md:year>
+<md:title>(Table 5) Abundance of silicoflagellates and ebridians in selected samples from ODP Hole 138-848B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.810229</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.810235</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref54553" relationType="Related to" relationTypeId="12">
+<md:author id="ref54553.author28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:author>
+<md:author id="ref54553.author25507">
+<md:lastName>Churchill</md:lastName>
+<md:firstName>J H</md:firstName>
+<md:orcid>0000-0002-6497-810X</md:orcid>
+</md:author>
+<md:author id="ref54553.author47064">
+<md:lastName>Woestendiek</md:lastName>
+<md:firstName>Linda</md:firstName>
+</md:author>
+<md:year>1995</md:year>
+<md:title>Silicoflagellates and ebridians from Leg 138, eastern equatorial Pacific</md:title>
+<md:type id="ref54553.reftype15">book chapter</md:type>
+<md:source>In: Pisias, NG; Mayer, LA; Janecek, TR; Palmer-Julson, A; van Andel, TH (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>138</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.138.108.1995</md:URI>
+<md:pages>129-162</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-110.47985</md:westBoundLongitude>
+<md:eastBoundLongitude>-110.47985</md:eastBoundLongitude>
+<md:southBoundLatitude>-2.9939</md:southBoundLatitude>
+<md:northBoundLatitude>-2.9939</md:northBoundLatitude>
+<md:meanLongitude>-110.47985</md:meanLongitude>
+<md:meanLatitude>-2.9939</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1991-06-04T15:35:00</md:minDateTime>
+<md:maxDateTime>1991-06-05T11:41:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>1.2</md:min>
+<md:max>79.4</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31259" typeName="Generic Event">
+<md:label>138-848B</md:label>
+<md:latitude>-2.9939</md:latitude>
+<md:longitude>-110.47985</md:longitude>
+<md:location id="event31259.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3855.6</md:elevation>
+<md:dateTime>1991-06-04T15:35:00</md:dateTime>
+<md:dateTime2>1991-06-05T11:41:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31259.campaign3383403" legacyId="event31259.campaign110" typeName="Generic Campaign">
+<md:label>Leg138</md:label>
+<md:dateTime>1991-05-06T00:00:00</md:dateTime>
+<md:dateTime2>1991-07-05T00:00:00</md:dateTime2>
+<md:basis id="event31259.campaign3383403.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Mayer, Larry A</md:responsible>
+<md:responsible>Pisias, Nicklas G</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.138.1992</md:attribute>
+</md:campaign>
+<md:basis id="event31259.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31259.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31259.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">93.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">97.75 m</md:attribute>
+<md:comment>12 cores; 93.8 m cored; 0 m drilled; 104.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">629</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds12034249" source="data" type="string">
+<md:parameter id="col0.ds12034249.param20544">
+<md:name>Epoch</md:name>
+<md:shortName>Epoch</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds12034249.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>Epoch</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds12034250" source="data" type="string">
+<md:parameter id="col1.ds12034250.param85701">
+<md:name>Silicoflagellate zone</md:name>
+<md:shortName>Silicoflagellate zone</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds12034250.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>Silicoflagellate zone</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds12034251" source="data" type="string">
+<md:parameter id="col2.ds12034251.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col2.ds12034251.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col2.ds12034251.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="#0.00" id="col3.ds1462150" source="geocode" type="numeric">
+<md:parameter id="col3.ds1462150.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds1462150.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col3.ds1462150.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col3.ds1462150.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col3.ds1462150.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:comment>mbsf</md:comment>
+<md:caption>Depth sed [m] (mbsf)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0" id="col4.ds12034253" source="data" type="numeric">
+<md:parameter id="col4.ds12034253.param82447">
+<md:name>Slides counted</md:name>
+<md:shortName>Slide count</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col4.ds12034253.param82447.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds12034253.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>Slide count [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0" id="col5.ds12034254" source="data" type="numeric">
+<md:parameter id="col5.ds12034254.param85703">
+<md:name>Bachmannocena circulus</md:name>
+<md:shortName>B. circulus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col5.ds12034254.param85703.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds12034254.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>B. circulus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0" id="col6.ds12034255" source="data" type="numeric">
+<md:parameter id="col6.ds12034255.param89567">
+<md:name>Bachmannocena diodon nodosa</md:name>
+<md:shortName>B. diodon nodosa</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col6.ds12034255.param89567.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds12034255.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>B. diodon nodosa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0" id="col7.ds12034256" source="data" type="numeric">
+<md:parameter id="col7.ds12034256.param124334">
+<md:name>Bachmannocena diodon nodosa transenna</md:name>
+<md:shortName>B. diodon nodosa transenna</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col7.ds12034256.param124334.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds12034256.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>B. diodon nodosa transenna [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0" id="col8.ds12034257" source="data" type="numeric">
+<md:parameter id="col8.ds12034257.param124344">
+<md:name>Bachmannocena diodon nodosa navicula</md:name>
+<md:shortName>B. diodon nodosa navicula</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col8.ds12034257.param124344.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds12034257.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>B. diodon nodosa navicula [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0" id="col9.ds12034258" source="data" type="numeric">
+<md:parameter id="col9.ds12034258.param89569">
+<md:name>Bachmannocena elliptica</md:name>
+<md:shortName>B. elliptica</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col9.ds12034258.param89569.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds12034258.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>B. elliptica [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0" id="col10.ds12034259" source="data" type="numeric">
+<md:parameter id="col10.ds12034259.param89571">
+<md:name>Bachmannocena quadrangula</md:name>
+<md:shortName>B. quadrangula</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col10.ds12034259.param89571.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds12034259.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>B. quadrangula [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0" id="col11.ds12034260" source="data" type="numeric">
+<md:parameter id="col11.ds12034260.param89571">
+<md:name>Bachmannocena quadrangula</md:name>
+<md:shortName>B. quadrangula</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col11.ds12034260.param89571.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds12034260.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:comment>5-sided</md:comment>
+<md:caption>B. quadrangula [#] (5-sided)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0" id="col12.ds12034261" source="data" type="numeric">
+<md:parameter id="col12.ds12034261.param124327">
+<md:name>Dictyocha aculeata aculeata</md:name>
+<md:shortName>D. aculeata aculeata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col12.ds12034261.param124327.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds12034261.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. aculeata aculeata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0" id="col13.ds12034262" source="data" type="numeric">
+<md:parameter id="col13.ds12034262.param124328">
+<md:name>Dictyocha aculeata subaculeata</md:name>
+<md:shortName>D. aculeata subaculeata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col13.ds12034262.param124328.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds12034262.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. aculeata subaculeata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0" id="col14.ds12034263" source="data" type="numeric">
+<md:parameter id="col14.ds12034263.param124336">
+<md:name>Dictyocha calida calida</md:name>
+<md:shortName>D. calida calida</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col14.ds12034263.param124336.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds12034263.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. calida calida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0" id="col15.ds12034264" source="data" type="numeric">
+<md:parameter id="col15.ds12034264.param124345">
+<md:name>Dictyocha clinata</md:name>
+<md:shortName>D. clinata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col15.ds12034264.param124345.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds12034264.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. clinata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0" id="col16.ds12034265" source="data" type="numeric">
+<md:parameter id="col16.ds12034265.param124329">
+<md:name>Dictyocha extensa extensa</md:name>
+<md:shortName>D. extensa extensa</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col16.ds12034265.param124329.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds12034265.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. extensa extensa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0" id="col17.ds12034266" source="data" type="numeric">
+<md:parameter id="col17.ds12034266.param124330">
+<md:name>Dictyocha extensa longa</md:name>
+<md:shortName>D. extensa longa</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col17.ds12034266.param124330.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds12034266.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. extensa longa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0" id="col18.ds12034267" source="data" type="numeric">
+<md:parameter id="col18.ds12034267.param107402">
+<md:name>Dictyocha fibula ausonia</md:name>
+<md:shortName>D. fibula ausonia</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col18.ds12034267.param107402.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds12034267.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. fibula ausonia [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0" id="col19.ds12034268" source="data" type="numeric">
+<md:parameter id="col19.ds12034268.param107403">
+<md:name>Dictyocha fibula fibula</md:name>
+<md:shortName>D. fibula fibula</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col19.ds12034268.param107403.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds12034268.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. fibula fibula [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0" id="col20.ds12034269" source="data" type="numeric">
+<md:parameter id="col20.ds12034269.param107404">
+<md:name>Dictyocha fibula mutabilis</md:name>
+<md:shortName>D. fibula mutabilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col20.ds12034269.param107404.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds12034269.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. fibula mutabilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0" id="col21.ds12034270" source="data" type="numeric">
+<md:parameter id="col21.ds12034270.param124346">
+<md:name>Dictyocha lingii</md:name>
+<md:shortName>D. lingii</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col21.ds12034270.param124346.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds12034270.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. lingii [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="##0" id="col22.ds12034271" source="data" type="numeric">
+<md:parameter id="col22.ds12034271.param116472">
+<md:name>Dictyocha messanensis</md:name>
+<md:shortName>D. messanensis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col22.ds12034271.param116472.term1063541" semanticURI="urn:lsid:marinespecies.org:taxname:553074" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Dictyocha messanensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=553074</md:URI>
+</md:term>
+<md:term id="col22.ds12034271.param116472.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds12034271.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. messanensis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0" id="col23.ds12034272" source="data" type="numeric">
+<md:parameter id="col23.ds12034272.param124337">
+<md:name>Dictyocha delicata bisecta</md:name>
+<md:shortName>D. delicata bisecta</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col23.ds12034272.param124337.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds12034272.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. delicata bisecta [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0" id="col24.ds12034273" source="data" type="numeric">
+<md:parameter id="col24.ds12034273.param124338">
+<md:name>Dictyocha perlaevis flexatella</md:name>
+<md:shortName>D. perlaevis flexatella</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col24.ds12034273.param124338.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds12034273.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. perlaevis flexatella [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="##0" id="col25.ds12034274" source="data" type="numeric">
+<md:parameter id="col25.ds12034274.param124331">
+<md:name>Dictyocha perlaevis perlaevis</md:name>
+<md:shortName>D. perlaevis perlaevis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col25.ds12034274.param124331.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds12034274.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. perlaevis perlaevis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0" id="col26.ds12034275" source="data" type="numeric">
+<md:parameter id="col26.ds12034275.param107405">
+<md:name>Dictyocha varia</md:name>
+<md:shortName>D. varia</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=553076</md:URI>
+<md:term endOffset="15" fragment="1" id="col26.ds12034275.param107405.term1064471" semanticURI="urn:lsid:marinespecies.org:taxname:553076" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Dictyocha varia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=553076</md:URI>
+</md:term>
+<md:term id="col26.ds12034275.param107405.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col26.ds12034275.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. varia [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="##0" id="col27.ds12034276" source="data" type="numeric">
+<md:parameter id="col27.ds12034276.param89584">
+<md:name>Dictyocha sp.</md:name>
+<md:shortName>Dictyocha sp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col27.ds12034276.param89584.term1051192" semanticURI="urn:lsid:marinespecies.org:taxname:157258" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Dictyocha</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=157258</md:URI>
+</md:term>
+<md:term id="col27.ds12034276.param89584.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col27.ds12034276.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>Dictyocha sp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0" id="col28.ds12034277" source="data" type="numeric">
+<md:parameter id="col28.ds12034277.param85708">
+<md:name>Distephanus boliviensis</md:name>
+<md:shortName>D. boliviensis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col28.ds12034277.param85708.term1063126" semanticURI="urn:lsid:marinespecies.org:taxname:553079" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Distephanus boliviensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=553079</md:URI>
+</md:term>
+<md:term id="col28.ds12034277.param85708.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds12034277.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. boliviensis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0" id="col29.ds12034278" source="data" type="numeric">
+<md:parameter id="col29.ds12034278.param85709">
+<md:name>Distephanus crux</md:name>
+<md:shortName>D. crux</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="16" fragment="1" id="col29.ds12034278.param85709.term1063795" semanticURI="urn:lsid:marinespecies.org:taxname:495838" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Distephanus crux</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=495838</md:URI>
+</md:term>
+<md:term id="col29.ds12034278.param85709.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col29.ds12034278.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. crux [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0" id="col30.ds12034279" source="data" type="numeric">
+<md:parameter id="col30.ds12034279.param116475">
+<md:name>Distephanus pulchra</md:name>
+<md:shortName>D. pulchra</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col30.ds12034279.param116475.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col30.ds12034279.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. pulchra [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0" id="col31.ds12034280" source="data" type="numeric">
+<md:parameter id="col31.ds12034280.param89596">
+<md:name>Distephanus quinquangellus</md:name>
+<md:shortName>D. quinquangellus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col31.ds12034280.param89596.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col31.ds12034280.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. quinquangellus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="##0" id="col32.ds12034281" source="data" type="numeric">
+<md:parameter id="col32.ds12034281.param82392">
+<md:name>Distephanus speculum speculum</md:name>
+<md:shortName>D. speculum speculum</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col32.ds12034281.param82392.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col32.ds12034281.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>D. speculum speculum [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="#0" id="col33.ds12034282" source="data" type="numeric">
+<md:parameter id="col33.ds12034282.param82392">
+<md:name>Distephanus speculum speculum</md:name>
+<md:shortName>D. speculum speculum</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col33.ds12034282.param82392.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col33.ds12034282.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:comment>7 sides</md:comment>
+<md:caption>D. speculum speculum [#] (7 sides)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="#0" id="col34.ds12034283" source="data" type="numeric">
+<md:parameter id="col34.ds12034283.param82392">
+<md:name>Distephanus speculum speculum</md:name>
+<md:shortName>D. speculum speculum</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col34.ds12034283.param82392.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col34.ds12034283.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:comment>8-sided</md:comment>
+<md:caption>D. speculum speculum [#] (8-sided)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="#0" id="col35.ds12034284" source="data" type="numeric">
+<md:parameter id="col35.ds12034284.param82392">
+<md:name>Distephanus speculum speculum</md:name>
+<md:shortName>D. speculum speculum</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col35.ds12034284.param82392.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col35.ds12034284.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:comment>5-sided</md:comment>
+<md:caption>D. speculum speculum [#] (5-sided)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="#0" id="col36.ds12034285" source="data" type="numeric">
+<md:parameter id="col36.ds12034285.param85716">
+<md:name>Silicoflagellates, aberrant</md:name>
+<md:shortName>Silicoflagellates aberrant</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="27" fragment="2" id="col36.ds12034285.param85716.term2662956" semanticURI="urn:pangaea:obo:pato:syn:0_0000460" startOffset="19" terminologyId="14" terminologyLabel="PATO">
+<md:name>aberrant</md:name>
+</md:term>
+<md:term id="col36.ds12034285.param85716.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col36.ds12034285.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>Silicoflagellates aberrant [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="##0" id="col37.ds12034286" source="data" type="numeric">
+<md:parameter id="col37.ds12034286.param427">
+<md:name>Silicoflagellates</md:name>
+<md:shortName>Silicoflag</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col37.ds12034286.param427.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col37.ds12034286.pi28405">
+<md:lastName>McCartney</md:lastName>
+<md:firstName>Kevin</md:firstName>
+</md:PI>
+<md:caption>Silicoflag [#]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term246" type="fromDatabase">Janus</md:techKeyword>
+<md:techKeyword type="autoGenerated">author25507</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28405</md:techKeyword>
+<md:techKeyword type="autoGenerated">author47064</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign110</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383403</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31259</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107402</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107403</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107404</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107405</md:techKeyword>
+<md:techKeyword type="autoGenerated">param116472</md:techKeyword>
+<md:techKeyword type="autoGenerated">param116475</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124327</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124328</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124329</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124330</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124331</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124334</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124336</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124337</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124338</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124344</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124345</md:techKeyword>
+<md:techKeyword type="autoGenerated">param124346</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param427</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82392</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82447</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85703</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85708</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85709</md:techKeyword>
+<md:techKeyword type="autoGenerated">param85716</md:techKeyword>
+<md:techKeyword type="autoGenerated">param89567</md:techKeyword>
+<md:techKeyword type="autoGenerated">param89569</md:techKeyword>
+<md:techKeyword type="autoGenerated">param89571</md:techKeyword>
+<md:techKeyword type="autoGenerated">param89584</md:techKeyword>
+<md:techKeyword type="autoGenerated">param89596</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi28405</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref54553</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1051192</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063126</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063541</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063795</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1064471</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term246</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2662956</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:33:29Z"/>
+<md:entry key="lastModified" value="2017-04-21T10:47:16"/>
+<md:entry key="filename" value="138-848B_silicoflagellate"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-05-13T03:05:16"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

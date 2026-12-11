@@ -1,0 +1,1049 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset962195">
+<md:author id="dataset.author60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:author>
+<md:author id="dataset.author67896">
+<md:lastName>Bialik</md:lastName>
+<md:firstName>Or M</md:firstName>
+<md:eMail>obialik@uni-muenster.de</md:eMail>
+<md:orcid>0000-0003-1915-7297</md:orcid>
+</md:author>
+<md:author id="dataset.author100996">
+<md:lastName>Antoulas</md:lastName>
+<md:firstName>Mary-Elizabeth</md:firstName>
+<md:eMail>maryliz.antoulas@gmail.com</md:eMail>
+</md:author>
+<md:author id="dataset.author100997">
+<md:lastName>Vogt-Vincent</md:lastName>
+<md:firstName>Noam</md:firstName>
+<md:orcid>0000-0002-6669-0791</md:orcid>
+</md:author>
+<md:author id="dataset.author62397">
+<md:lastName>Piller</md:lastName>
+<md:firstName>Werner E</md:firstName>
+<md:eMail>werner.piller@uni-graz.at</md:eMail>
+<md:orcid>0000-0003-2808-4720</md:orcid>
+</md:author>
+<md:year>2023</md:year>
+<md:title>Planktonic foraminifera assemblage of ODP Hole 117-722B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.962195</md:URI>
+<md:dateTime>2023-09-15T05:38:24</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.962198</md:parentURI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>59.7953</md:westBoundLongitude>
+<md:eastBoundLongitude>59.7953</md:eastBoundLongitude>
+<md:southBoundLatitude>16.6218</md:southBoundLatitude>
+<md:northBoundLatitude>16.6218</md:northBoundLatitude>
+<md:meanLongitude>59.7953</md:meanLongitude>
+<md:meanLatitude>16.6218</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1987-09-08T12:00:00</md:minDateTime>
+<md:maxDateTime>1987-09-13T10:15:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>276.62</md:min>
+<md:max>404.54</md:max>
+</md:elevation>
+<md:topoType id="topotype2">point</md:topoType>
+</md:extent>
+<md:award id="award2401">
+<md:funder id="award2401.funder20711" semanticURI="doi:10.13039/501100002428">
+<md:name>Austrian Science Fund</md:name>
+<md:optionalName>FWF</md:optionalName>
+<md:URI>https://www.fwf.ac.at/</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002428</md:crossrefFunderId>
+</md:funder>
+<md:number>P 36046-N</md:number>
+<md:title>MIO:TRANS - Nährstoffkreisläufe im miozänen Indischen Ozean</md:title>
+<md:URI>doi:10.55776/P36046</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event13468" typeName="Generic Event">
+<md:label>117-722B</md:label>
+<md:latitude>16.6218</md:latitude>
+<md:longitude>59.7953</md:longitude>
+<md:location id="event13468.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2033.0</md:elevation>
+<md:dateTime>1987-09-08T12:00:00</md:dateTime>
+<md:dateTime2>1987-09-13T10:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13468.campaign3397806" legacyId="event13468.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13468.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13468.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13468.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13468.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">565.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">385.8 m</md:attribute>
+<md:comment>59 cores; 565.1 m cored; 0 m drilled; 68.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">812</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14993517" source="data" type="string">
+<md:parameter id="col0.ds14993517.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds14993517.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds14993517.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="0.00" id="col1.ds14993518" source="geocode" type="numeric">
+<md:parameter id="col1.ds14993518.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds14993518.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds14993518.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds14993518.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds14993518.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds14993518.method9338">
+<md:name>IODP Depth Scale Terminology</md:name>
+<md:URI>hdl:10013/epic.50267.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds14993518.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>CSF-A</md:comment>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="2" format="0" id="col2.ds14993519" source="geocode" type="numeric">
+<md:parameter id="col2.ds14993519.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col2.ds14993519.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col2.ds14993519.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds14993519.method15894">
+<md:name>Calculated according to Bialik et al. (2020)</md:name>
+<md:URI>https://doi.org/10.1029/2019pa003762</md:URI>
+</md:method>
+<md:PI id="col2.ds14993519.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="0.00" id="col3.ds14993520" source="data" type="numeric">
+<md:parameter id="col3.ds14993520.param502940">
+<md:name>Age</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col3.ds14993520.param502940.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds14993520.method15894">
+<md:name>Calculated according to Bialik et al. (2020)</md:name>
+<md:URI>https://doi.org/10.1029/2019pa003762</md:URI>
+</md:method>
+<md:PI id="col3.ds14993520.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Age [Ma]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="0.00" id="col4.ds14993521" source="data" type="numeric">
+<md:parameter id="col4.ds14993521.param56678">
+<md:name>Dentoglobigerina altispira</md:name>
+<md:shortName>D. altispira</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col4.ds14993521.param56678.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14993521.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col4.ds14993521.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>D. altispira [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="0.00" id="col5.ds14993522" source="data" type="numeric">
+<md:parameter id="col5.ds14993522.param56681">
+<md:name>Fohsella fohsi</md:name>
+<md:shortName>F. fohsi</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="14" fragment="1" id="col5.ds14993522.param56681.term2001070" semanticURI="urn:lsid:marinespecies.org:taxname:1047805" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fohsella fohsi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1047805</md:URI>
+</md:term>
+<md:term id="col5.ds14993522.param56681.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds14993522.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col5.ds14993522.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>F. fohsi [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0.00" id="col6.ds14993523" source="data" type="numeric">
+<md:parameter id="col6.ds14993523.param523246">
+<md:name>Fohsella peripheroacuta</md:name>
+<md:shortName>F. peripheroacuta</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col6.ds14993523.param523246.term1047915" semanticURI="urn:lsid:marinespecies.org:taxname:735176" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fohsella peripheroacuta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735176</md:URI>
+</md:term>
+<md:term id="col6.ds14993523.param523246.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14993523.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col6.ds14993523.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>F. peripheroacuta [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="0.00" id="col7.ds14993524" source="data" type="numeric">
+<md:parameter id="col7.ds14993524.param116582">
+<md:name>Fohsella peripheroronda</md:name>
+<md:shortName>F. peripheroronda</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col7.ds14993524.param116582.term1047752" semanticURI="urn:lsid:marinespecies.org:taxname:735177" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Fohsella peripheroronda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735177</md:URI>
+</md:term>
+<md:term id="col7.ds14993524.param116582.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14993524.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col7.ds14993524.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>F. peripheroronda [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="0.00" id="col8.ds14993525" source="data" type="numeric">
+<md:parameter id="col8.ds14993525.param611">
+<md:name>Globigerina bulloides</md:name>
+<md:shortName>G. bulloides</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+<md:term endOffset="21" fragment="1" id="col8.ds14993525.param611.term1047579" semanticURI="urn:lsid:marinespecies.org:taxname:113434" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+</md:term>
+<md:term id="col8.ds14993525.param611.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14993525.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col8.ds14993525.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): upwelling</md:comment>
+<md:caption>G. bulloides [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="0.00" id="col9.ds14993526" source="data" type="numeric">
+<md:parameter id="col9.ds14993526.param2131">
+<md:name>Globigerina sp.</md:name>
+<md:shortName>Globigerina sp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds14993526.param2131.term1045840" semanticURI="urn:lsid:marinespecies.org:taxname:112197" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112197</md:URI>
+</md:term>
+<md:term id="col9.ds14993526.param2131.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14993526.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col9.ds14993526.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>Globigerina sp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="0.00" id="col10.ds14993527" source="data" type="numeric">
+<md:parameter id="col10.ds14993527.param615">
+<md:name>Globigerinita glutinata</md:name>
+<md:shortName>G. glutinata</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+<md:term endOffset="23" fragment="1" id="col10.ds14993527.param615.term1047615" semanticURI="urn:lsid:marinespecies.org:taxname:113464" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita glutinata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+</md:term>
+<md:term id="col10.ds14993527.param615.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14993527.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col10.ds14993527.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>G. glutinata [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="0.00" id="col11.ds14993528" source="data" type="numeric">
+<md:parameter id="col11.ds14993528.param57629">
+<md:name>Globigerinoides obliquus</md:name>
+<md:shortName>G. obliquus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="24" fragment="1" id="col11.ds14993528.param57629.term1047689" semanticURI="urn:lsid:marinespecies.org:taxname:735144" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides obliqua</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735144</md:URI>
+</md:term>
+<md:term id="col11.ds14993528.param57629.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds14993528.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col11.ds14993528.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>G. obliquus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="0.00" id="col12.ds14993529" source="data" type="numeric">
+<md:parameter id="col12.ds14993529.param1887">
+<md:name>Globigerinoides ruber</md:name>
+<md:shortName>G. ruber</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+<md:term endOffset="21" fragment="1" id="col12.ds14993529.param1887.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term id="col12.ds14993529.param1887.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds14993529.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col12.ds14993529.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>G. ruber [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="0.00" id="col13.ds14993530" source="data" type="numeric">
+<md:parameter id="col13.ds14993530.param7037">
+<md:name>Globigerinoides sp.</md:name>
+<md:shortName>Globigerinoides sp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col13.ds14993530.param7037.term1047519" semanticURI="urn:lsid:marinespecies.org:taxname:112199" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112199</md:URI>
+</md:term>
+<md:term id="col13.ds14993530.param7037.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds14993530.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col13.ds14993530.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>Globigerinoides sp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="0.00" id="col14.ds14993531" source="data" type="numeric">
+<md:parameter id="col14.ds14993531.param56677">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:shortName>G. dehiscens</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col14.ds14993531.param56677.term1047776" semanticURI="urn:lsid:marinespecies.org:taxname:735166" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735166</md:URI>
+</md:term>
+<md:term id="col14.ds14993531.param56677.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds14993531.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col14.ds14993531.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>G. dehiscens [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="0.00" id="col15.ds14993532" source="data" type="numeric">
+<md:parameter id="col15.ds14993532.param119858">
+<md:name>Globorotalia archeomenardii</md:name>
+<md:shortName>G. archeomenardii</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col15.ds14993532.param119858.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds14993532.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col15.ds14993532.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>G. archeomenardii [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="0.00" id="col16.ds14993533" source="data" type="numeric">
+<md:parameter id="col16.ds14993533.param626">
+<md:name>Globorotalia menardii</md:name>
+<md:shortName>G. menardii</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113450</md:URI>
+<md:term endOffset="21" fragment="1" id="col16.ds14993533.param626.term1047613" semanticURI="urn:lsid:marinespecies.org:taxname:113450" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia menardii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113450</md:URI>
+</md:term>
+<md:term id="col16.ds14993533.param626.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds14993533.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col16.ds14993533.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>G. menardii [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="0.00" id="col17.ds14993534" source="data" type="numeric">
+<md:parameter id="col17.ds14993534.param97233">
+<md:name>Globorotalia plesiotumida</md:name>
+<md:shortName>G. plesiotumida</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col17.ds14993534.param97233.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds14993534.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col17.ds14993534.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>G. plesiotumida [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="0.00" id="col18.ds14993535" source="data" type="numeric">
+<md:parameter id="col18.ds14993535.param625">
+<md:name>Globorotalia scitula</md:name>
+<md:shortName>G. scitula</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+<md:term endOffset="20" fragment="1" id="col18.ds14993535.param625.term1047612" semanticURI="urn:lsid:marinespecies.org:taxname:113452" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia scitula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+</md:term>
+<md:term id="col18.ds14993535.param625.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds14993535.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col18.ds14993535.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean sub-thermocline</md:comment>
+<md:caption>G. scitula [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="0.00" id="col19.ds14993536" source="data" type="numeric">
+<md:parameter id="col19.ds14993536.param1686">
+<md:name>Globorotalia sp.</md:name>
+<md:shortName>Globor. sp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="12" fragment="1" id="col19.ds14993536.param1686.term1047523" semanticURI="urn:lsid:marinespecies.org:taxname:112200" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112200</md:URI>
+</md:term>
+<md:term id="col19.ds14993536.param1686.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds14993536.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col19.ds14993536.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>Globor. sp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="0.00" id="col20.ds14993537" source="data" type="numeric">
+<md:parameter id="col20.ds14993537.param1118">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:shortName>G. hexagonus</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+<md:term endOffset="25" fragment="1" id="col20.ds14993537.param1118.term1902075" semanticURI="urn:lsid:marinespecies.org:taxname:1026605" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+</md:term>
+<md:term id="col20.ds14993537.param1118.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds14993537.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col20.ds14993537.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): upwelling</md:comment>
+<md:caption>G. hexagonus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="0.00" id="col21.ds14993538" source="data" type="numeric">
+<md:parameter id="col21.ds14993538.param523248">
+<md:name>Globoturborotalita druryi</md:name>
+<md:shortName>G. druryi</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="25" fragment="1" id="col21.ds14993538.param523248.term3123813" semanticURI="urn:lsid:marinespecies.org:taxname:1026265" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globoturborotalita druryi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026265</md:URI>
+</md:term>
+<md:term id="col21.ds14993538.param523248.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds14993538.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col21.ds14993538.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>G. druryi [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="0.00" id="col22.ds14993539" source="data" type="numeric">
+<md:parameter id="col22.ds14993539.param106629">
+<md:name>Globoturborotalita nepenthes</md:name>
+<md:shortName>G. nepenthes</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col22.ds14993539.param106629.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds14993539.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col22.ds14993539.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>G. nepenthes [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="0.00" id="col23.ds14993540" source="data" type="numeric">
+<md:parameter id="col23.ds14993540.param97234">
+<md:name>Neogloboquadrina acostaensis</md:name>
+<md:shortName>N. acostaensis</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="28" fragment="1" id="col23.ds14993540.param97234.term1047648" semanticURI="urn:lsid:marinespecies.org:taxname:735211" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina acostaensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735211</md:URI>
+</md:term>
+<md:term id="col23.ds14993540.param97234.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds14993540.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col23.ds14993540.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>N. acostaensis [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="0.00" id="col24.ds14993541" source="data" type="numeric">
+<md:parameter id="col24.ds14993541.param600">
+<md:name>Orbulina universa</md:name>
+<md:shortName>O. universa</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113460</md:URI>
+<md:term endOffset="17" fragment="1" id="col24.ds14993541.param600.term1047597" semanticURI="urn:lsid:marinespecies.org:taxname:113460" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orbulina universa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113460</md:URI>
+</md:term>
+<md:term id="col24.ds14993541.param600.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds14993541.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col24.ds14993541.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>O. universa [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="0.00" id="col25.ds14993542" source="data" type="numeric">
+<md:parameter id="col25.ds14993542.param106632">
+<md:name>Paragloborotalia mayeri</md:name>
+<md:shortName>P. mayeri</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="23" fragment="1" id="col25.ds14993542.param106632.term1047762" semanticURI="urn:lsid:marinespecies.org:taxname:735216" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Paragloborotalia mayeri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735216</md:URI>
+</md:term>
+<md:term id="col25.ds14993542.param106632.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds14993542.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col25.ds14993542.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>P. mayeri [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="0.00" id="col26.ds14993543" source="data" type="numeric">
+<md:parameter id="col26.ds14993543.param97236">
+<md:name>Sphaeroidinellopsis seminulina</md:name>
+<md:shortName>S. seminulina</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col26.ds14993543.param97236.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds14993543.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col26.ds14993543.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>S. seminulina [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="0.00" id="col27.ds14993544" source="data" type="numeric">
+<md:parameter id="col27.ds14993544.param523249">
+<md:name>Sphaeroidinellopsis sp.</md:name>
+<md:shortName>Sphaeroidinellopsis sp.</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="19" fragment="1" id="col27.ds14993544.param523249.term1047534" semanticURI="urn:lsid:marinespecies.org:taxname:722189" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphaeroidinellopsis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=722189</md:URI>
+</md:term>
+<md:term id="col27.ds14993544.param523249.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds14993544.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col27.ds14993544.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean thermocline</md:comment>
+<md:caption>Sphaeroidinellopsis sp. [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="0.00" id="col28.ds14993545" source="data" type="numeric">
+<md:parameter id="col28.ds14993545.param523250">
+<md:name>Trilobatus quadrilobatus</md:name>
+<md:shortName>T. quadrilobatus</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="24" fragment="1" id="col28.ds14993545.param523250.term3124664" semanticURI="urn:lsid:marinespecies.org:taxname:1027265" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Trilobatus quadrilobatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1027265</md:URI>
+</md:term>
+<md:term id="col28.ds14993545.param523250.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds14993545.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col28.ds14993545.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>T. quadrilobatus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="0.00" id="col29.ds14993546" source="data" type="numeric">
+<md:parameter id="col29.ds14993546.param159866">
+<md:name>Trilobatus sacculifer</md:name>
+<md:shortName>T. sacculifer</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026286</md:URI>
+<md:term endOffset="21" fragment="1" id="col29.ds14993546.param159866.term1757494" semanticURI="urn:lsid:marinespecies.org:taxname:1026286" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Trilobatus sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026286</md:URI>
+</md:term>
+<md:term id="col29.ds14993546.param159866.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds14993546.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col29.ds14993546.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>T. sacculifer [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="0.00" id="col30.ds14993547" source="data" type="numeric">
+<md:parameter id="col30.ds14993547.param189055">
+<md:name>Trilobatus trilobus</md:name>
+<md:shortName>T. trilobus</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1027267</md:URI>
+<md:term endOffset="19" fragment="1" id="col30.ds14993547.param189055.term1977156" semanticURI="urn:lsid:marinespecies.org:taxname:1027267" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Trilobatus trilobus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1027267</md:URI>
+</md:term>
+<md:term id="col30.ds14993547.param189055.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds14993547.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col30.ds14993547.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Habitate (see Table 2 in the associated publication for details): open ocean mixed-layer</md:comment>
+<md:caption>T. trilobus [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="0.00" id="col31.ds14993548" source="data" type="numeric">
+<md:parameter id="col31.ds14993548.param79898">
+<md:name>Plankton</md:name>
+<md:shortName>Plank</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="8" fragment="1" id="col31.ds14993548.param79898.term44375" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>plankton</md:name>
+</md:term>
+<md:term id="col31.ds14993548.param79898.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds14993548.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col31.ds14993548.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Plank [%]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term51409" type="fromDatabase">Arabian Sea</md:keyword>
+<md:keyword id="keywords.term485" type="fromDatabase">Miocene</md:keyword>
+<md:keyword id="keywords.term47679" type="fromDatabase">Monsoon</md:keyword>
+<md:keyword id="keywords.term38847" type="fromDatabase">Upwelling</md:keyword>
+<md:techKeyword type="autoGenerated">author100996</md:techKeyword>
+<md:techKeyword type="autoGenerated">author100997</md:techKeyword>
+<md:techKeyword type="autoGenerated">author60785</md:techKeyword>
+<md:techKeyword type="autoGenerated">author62397</md:techKeyword>
+<md:techKeyword type="autoGenerated">author67896</md:techKeyword>
+<md:techKeyword type="autoGenerated">award2401</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397806</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign89</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13468</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20711</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method15894</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9338</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106629</md:techKeyword>
+<md:techKeyword type="autoGenerated">param106632</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1118</md:techKeyword>
+<md:techKeyword type="autoGenerated">param116582</md:techKeyword>
+<md:techKeyword type="autoGenerated">param119858</md:techKeyword>
+<md:techKeyword type="autoGenerated">param159866</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1686</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1887</md:techKeyword>
+<md:techKeyword type="autoGenerated">param189055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2131</md:techKeyword>
+<md:techKeyword type="autoGenerated">param502940</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523246</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523248</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523249</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523250</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56677</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56678</md:techKeyword>
+<md:techKeyword type="autoGenerated">param56681</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57629</md:techKeyword>
+<md:techKeyword type="autoGenerated">param600</md:techKeyword>
+<md:techKeyword type="autoGenerated">param611</md:techKeyword>
+<md:techKeyword type="autoGenerated">param615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param625</md:techKeyword>
+<md:techKeyword type="autoGenerated">param626</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7037</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79898</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97233</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97234</md:techKeyword>
+<md:techKeyword type="autoGenerated">param97236</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi60785</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045840</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047519</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047523</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047534</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047579</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047597</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047599</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047613</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047615</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047648</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047689</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047752</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047762</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047915</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1757494</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1902075</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1977156</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2001070</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term3123813</md:techKeyword>
+<md:techKeyword type="autoGenerated">term3124664</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38847</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44375</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47679</md:techKeyword>
+<md:techKeyword type="autoGenerated">term485</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51409</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype2</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:55:56Z"/>
+<md:entry key="lastModified" value="2023-09-15T05:38:24"/>
+<md:entry key="filename" value="117-722B_forams"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2023-10-14T06:12:17"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

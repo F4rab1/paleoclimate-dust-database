@@ -1,0 +1,357 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset816126">
+<md:author id="dataset.author35523">
+<md:lastName>Migdisov</md:lastName>
+<md:firstName>Areg A</md:firstName>
+</md:author>
+<md:author id="dataset.author47948">
+<md:lastName>Belyi</md:lastName>
+<md:firstName>V M</md:firstName>
+</md:author>
+<md:author id="dataset.author47949">
+<md:lastName>Barskaja</md:lastName>
+<md:firstName>N V</md:firstName>
+</md:author>
+<md:author id="dataset.author47950">
+<md:lastName>Grinenko</md:lastName>
+<md:firstName>V A</md:firstName>
+</md:author>
+<md:year>1983</md:year>
+<md:title>(Table 1) Concentration and isotope composition of sulphur in sediments at DSDP Site 70-506</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.816126</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.816130</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref59546" relationType="Related to" relationTypeId="12">
+<md:author id="ref59546.author35523">
+<md:lastName>Migdisov</md:lastName>
+<md:firstName>Areg A</md:firstName>
+</md:author>
+<md:author id="ref59546.author47948">
+<md:lastName>Belyi</md:lastName>
+<md:firstName>V M</md:firstName>
+</md:author>
+<md:author id="ref59546.author47949">
+<md:lastName>Barskaja</md:lastName>
+<md:firstName>N V</md:firstName>
+</md:author>
+<md:author id="ref59546.author47950">
+<md:lastName>Grinenko</md:lastName>
+<md:firstName>V A</md:firstName>
+</md:author>
+<md:year>1983</md:year>
+<md:title>The concentration and isotope composition of sulfur from the Galapagos Mounds area sediments, Leg 70, Deep Sea Drilling Project</md:title>
+<md:type id="ref59546.reftype15">book chapter</md:type>
+<md:source>In: Honnorez, J; Von Herzen, RP; et al. (eds.), Initial Reports of the Deep Sea Drilling Project (U.S. Govt. Printing Office)</md:source>
+<md:volume>70</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.70.118.1983</md:URI>
+<md:pages>333-341</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-86.0998</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.0913</md:eastBoundLongitude>
+<md:southBoundLatitude>0.607</md:southBoundLatitude>
+<md:northBoundLatitude>0.6098</md:northBoundLatitude>
+<md:meanLongitude>-86.09413333333333</md:meanLongitude>
+<md:meanLatitude>0.6081666666666666</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1979-11-15T00:00:00</md:minDateTime>
+<md:maxDateTime>1979-11-15T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2710.0</md:min>
+<md:max>-2707.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12767" typeName="Generic Event">
+<md:label>70-506</md:label>
+<md:latitude>0.6098</md:latitude>
+<md:longitude>-86.0998</md:longitude>
+<md:location id="event12767.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2710.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12767.campaign3374938" legacyId="event12767.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12767.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12767.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12767.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12767.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">36.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">22.7 m</md:attribute>
+<md:comment>7 cores; 27.9 m cored; 8.8 m drilled; 81.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12770" typeName="Generic Event">
+<md:label>70-506C</md:label>
+<md:latitude>0.6077</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12770.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2710.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12770.campaign3374938" legacyId="event12770.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12770.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12770.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12770.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12770.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">31.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">29.7 m</md:attribute>
+<md:comment>8 cores; 31.3 m cored; 0 m drilled; 95 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12771" typeName="Generic Event">
+<md:label>70-506D</md:label>
+<md:latitude>0.607</md:latitude>
+<md:longitude>-86.0913</md:longitude>
+<md:location id="event12771.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2707.0</md:elevation>
+<md:dateTime>1979-11-15T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12771.campaign3374938" legacyId="event12771.campaign192" typeName="Generic Campaign">
+<md:label>Leg70</md:label>
+<md:dateTime>1979-11-11T00:00:00</md:dateTime>
+<md:dateTime2>1979-12-14T00:00:00</md:dateTime2>
+<md:basis id="event12771.campaign3374938.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Honnorez, Jose J</md:responsible>
+<md:responsible>von Herzen, Richard P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.70.1983</md:attribute>
+</md:campaign>
+<md:basis id="event12771.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12771.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12771.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">31.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">29.2 m</md:attribute>
+<md:comment>9 cores; 31.9 m cored; 0 m drilled; 91.6 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">63</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1475596" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1475596" source="event" type="numeric">
+<md:parameter id="col1.ds1475596.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1475596" source="event" type="numeric">
+<md:parameter id="col2.ds1475596.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1475596" source="event" type="numeric">
+<md:parameter id="col3.ds1475596.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds12131578" source="data" type="string">
+<md:parameter id="col4.ds12131578.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds12131578.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds12131578.pi35523">
+<md:lastName>Migdisov</md:lastName>
+<md:firstName>Areg A</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds12131579" source="data" type="string">
+<md:parameter id="col5.ds12131579.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col5.ds12131579.pi35523">
+<md:lastName>Migdisov</md:lastName>
+<md:firstName>Areg A</md:firstName>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds12131580" source="data" type="numeric">
+<md:parameter id="col6.ds12131580.param53121">
+<md:name>Sulfur of pyrite</md:name>
+<md:shortName>S Py</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="6" fragment="1" id="col6.ds12131580.param53121.term40685" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sulfur</md:name>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col6.ds12131580.param53121.term2630673" semanticURI="http://purl.obolibrary.org/obo/CHEBI_86471" startOffset="10" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>pyrite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_86471</md:URI>
+</md:term>
+<md:term id="col6.ds12131580.param53121.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds12131580.method174">
+<md:name>see reference(s)</md:name>
+</md:method>
+<md:PI id="col6.ds12131580.pi35523">
+<md:lastName>Migdisov</md:lastName>
+<md:firstName>Areg A</md:firstName>
+</md:PI>
+<md:caption>S Py [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.0" id="col7.ds12131581" source="data" type="numeric">
+<md:parameter id="col7.ds12131581.param29860">
+<md:name>δ34S, pyrite</md:name>
+<md:shortName>δ34S Py</md:shortName>
+<md:unit>‰ CDT</md:unit>
+<md:term endOffset="4" fragment="1" id="col7.ds12131581.param29860.term1073094" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ34S</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col7.ds12131581.param29860.term2630673" semanticURI="http://purl.obolibrary.org/obo/CHEBI_86471" startOffset="6" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>pyrite</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_86471</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds12131581.method6943">
+<md:name>Mass spectrometry (MS)</md:name>
+<md:term id="col7.ds12131581.method6943.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds12131581.method6943.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds12131581.pi35523">
+<md:lastName>Migdisov</md:lastName>
+<md:firstName>Areg A</md:firstName>
+</md:PI>
+<md:caption>δ34S Py [‰ CDT]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35523</md:techKeyword>
+<md:techKeyword type="autoGenerated">author47948</md:techKeyword>
+<md:techKeyword type="autoGenerated">author47949</md:techKeyword>
+<md:techKeyword type="autoGenerated">author47950</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign192</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374938</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12767</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12770</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12771</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method174</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6943</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param29860</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53121</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi35523</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref59546</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073094</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299515</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2630673</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40685</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:08:39Z"/>
+<md:entry key="lastModified" value="2015-04-10T10:52:26"/>
+<md:entry key="filename" value="70-506_Site_sulphur"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-07-26T03:04:53"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,488 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset788747">
+<md:author id="dataset.author42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:author>
+<md:year>2000</md:year>
+<md:title>(Table T3) Compressional and shear wave velocities of minicores from ODP Leg 169 sites</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.788747</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.788748</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref37203" relationType="Related to" relationTypeId="12">
+<md:author id="ref37203.author42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:author>
+<md:year>2000</md:year>
+<md:title>Data report: Physical properties of sediment, basalt, and massive sulfide samples from Holes 856H, 1035D, 1035E, 1035F, and 1035H, Middle Valley, northern Juan de Fuca Ridge, and Holes 1037B and 1038I, Escanaba Trough, Gorda Ridge</md:title>
+<md:type id="ref37203.reftype15">book chapter</md:type>
+<md:source>In: Zierenberg, RA; Fouquet, Y; Miller, DJ; Normark, WR (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>169</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.169.109.2000</md:URI>
+<md:pages>1-19</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-128.68183</md:westBoundLongitude>
+<md:eastBoundLongitude>-127.515</md:eastBoundLongitude>
+<md:southBoundLatitude>40.95497</md:southBoundLatitude>
+<md:northBoundLatitude>48.43366</md:northBoundLatitude>
+<md:meanLongitude>-128.3894425</md:meanLongitude>
+<md:meanLatitude>46.5632025</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1996-08-24T00:00:00</md:minDateTime>
+<md:maxDateTime>1996-09-25T08:20:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-3300.2</md:min>
+<md:max>-2423.2</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2071732" typeName="Generic Event">
+<md:label>169-856H</md:label>
+<md:latitude>48.43366</md:latitude>
+<md:longitude>-128.68097</md:longitude>
+<md:location id="event2071732.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2423.2</md:elevation>
+<md:dateTime>1996-08-24T00:00:00</md:dateTime>
+<md:dateTime2>1996-08-31T13:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2071732.campaign3375498" legacyId="event2071732.campaign10091" typeName="Generic Campaign">
+<md:label>Leg169</md:label>
+<md:dateTime>1996-09-25T00:00:00</md:dateTime>
+<md:dateTime2>1996-10-16T00:00:00</md:dateTime2>
+<md:basis id="event2071732.campaign3375498.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Fouquet, Yves</md:responsible>
+<md:responsible>Zierenberg, Robert A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.169.1998</md:attribute>
+</md:campaign>
+<md:basis id="event2071732.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2071732.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2071732.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">500 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">49.11 m</md:attribute>
+<md:comment>47 cores; 406.2 m cored; 0 m drilled; 12.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82415" typeName="Generic Event">
+<md:label>169-1035D</md:label>
+<md:latitude>48.43366</md:latitude>
+<md:longitude>-128.67997</md:longitude>
+<md:location id="event82415.loc1.term21100">
+<md:name>Dead Dog vent field, North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2448.3</md:elevation>
+<md:dateTime>1996-09-13T00:00:00</md:dateTime>
+<md:dateTime2>1996-09-15T01:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event82415.campaign3375498" legacyId="event82415.campaign10091" typeName="Generic Campaign">
+<md:label>Leg169</md:label>
+<md:dateTime>1996-09-25T00:00:00</md:dateTime>
+<md:dateTime2>1996-10-16T00:00:00</md:dateTime2>
+<md:basis id="event82415.campaign3375498.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Fouquet, Yves</md:responsible>
+<md:responsible>Zierenberg, Robert A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.169.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82415.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82415.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82415.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">178.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">51.37 m</md:attribute>
+<md:comment>24 cores; 176.9 m cored; 0 m drilled; 29 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2042172" typeName="Generic Event">
+<md:label>169-1035H</md:label>
+<md:latitude>48.43052</md:latitude>
+<md:longitude>-128.68183</md:longitude>
+<md:location id="event2042172.loc1.term21100">
+<md:name>Dead Dog vent field, North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2443.3</md:elevation>
+<md:dateTime>1996-09-20T20:15:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2042172.campaign3375498" legacyId="event2042172.campaign10091" typeName="Generic Campaign">
+<md:label>Leg169</md:label>
+<md:dateTime>1996-09-25T00:00:00</md:dateTime>
+<md:dateTime2>1996-10-16T00:00:00</md:dateTime2>
+<md:basis id="event2042172.campaign3375498.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Fouquet, Yves</md:responsible>
+<md:responsible>Zierenberg, Robert A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.169.1998</md:attribute>
+</md:campaign>
+<md:basis id="event2042172.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2042172.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2042172.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">247.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">33.25 m</md:attribute>
+<md:comment>27 cores; 247.9 m cored; 0 m drilled; 13.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event82423" typeName="Generic Event">
+<md:label>169-1037B</md:label>
+<md:latitude>40.95497</md:latitude>
+<md:longitude>-127.515</md:longitude>
+<md:location id="event82423.loc1.term21094">
+<md:name>Escanaba Trough, North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3300.2</md:elevation>
+<md:dateTime>1996-09-25T08:20:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event82423.campaign3375498" legacyId="event82423.campaign10091" typeName="Generic Campaign">
+<md:label>Leg169</md:label>
+<md:dateTime>1996-09-25T00:00:00</md:dateTime>
+<md:dateTime2>1996-10-16T00:00:00</md:dateTime2>
+<md:basis id="event82423.campaign3375498.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Fouquet, Yves</md:responsible>
+<md:responsible>Zierenberg, Robert A</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.169.1998</md:attribute>
+</md:campaign>
+<md:basis id="event82423.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event82423.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event82423.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">546 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">426.95 m</md:attribute>
+<md:comment>62 cores; 546 m cored; 0 m drilled; 78.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">2448</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="###0" id="col0.ds1439849" source="event" type="numeric">
+<md:parameter id="col0.ds1439849.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1439849" source="event" type="numeric">
+<md:parameter id="col1.ds1439849.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1439849" source="event" type="numeric">
+<md:parameter id="col2.ds1439849.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="7" col="3" id="col3.ds1439849" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11847328" source="data" type="string">
+<md:parameter id="col4.ds11847328.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col4.ds11847328.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col4.ds11847328.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds11847329" source="data" type="string">
+<md:parameter id="col5.ds11847329.param5440">
+<md:name>Lithologic unit/sequence</md:name>
+<md:shortName>Unit</md:shortName>
+<md:term endOffset="24" fragment="1" id="col5.ds11847329.param5440.term37737" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sequence</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11847329.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:caption>Unit</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11847330" source="data" type="numeric">
+<md:parameter id="col6.ds11847330.param23">
+<md:name>Density, wet bulk</md:name>
+<md:shortName>WBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col6.ds11847330.param23.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11847330.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:caption>WBD [g/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0" id="col7.ds11847331" source="data" type="numeric">
+<md:parameter id="col7.ds11847331.param26">
+<md:name>Porosity</md:name>
+<md:shortName>Poros</md:shortName>
+<md:unit>% vol</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Porosity</md:URI>
+<md:term endOffset="8" fragment="1" id="col7.ds11847331.param26.term1073159" semanticURI="urn:obo:pato:term:0000973" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>porosity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000973</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11847331.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:caption>Poros [% vol]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds11847332" source="data" type="string">
+<md:parameter id="col8.ds11847332.param7055">
+<md:name>Description</md:name>
+<md:shortName>Description</md:shortName>
+<md:term endOffset="11" fragment="1" id="col8.ds11847332.param7055.term40710" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>description</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11847332.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:comment>orientation: horizontal minicore oriented perpendicular to core axis</md:comment>
+<md:caption>Description (orientation: horizontal minic...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0" id="col9.ds11847333" source="data" type="numeric">
+<md:parameter id="col9.ds11847333.param45237">
+<md:name>Pressure, stress</md:name>
+<md:shortName>P</md:shortName>
+<md:unit>MPa</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Pressure</md:URI>
+<md:term endOffset="8" fragment="1" id="col9.ds11847333.param45237.term43927" semanticURI="http://qudt.org/1.1/vocab/quantity#Pressure" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Pressure</md:name>
+<md:URI>http://dbpedia.org/resource/Pressure</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col9.ds11847333.param45237.term43958" semanticURI="http://qudt.org/1.1/vocab/quantity#Stress" startOffset="10" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Stress</md:name>
+</md:term>
+<md:term id="col9.ds11847333.param45237.term43821" semanticURI="http://qudt.org/1.1/vocab/quantity#EnergyDensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Energy Density</md:name>
+<md:URI>http://dbpedia.org/resource/Energy_density</md:URI>
+</md:term>
+<md:term id="col9.ds11847333.param45237.term43834" semanticURI="http://qudt.org/1.1/vocab/quantity#ForcePerArea" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Force Per Area</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11847333.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:caption>P [MPa]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="###0" id="col10.ds11847334" source="data" type="numeric">
+<md:parameter id="col10.ds11847334.param31">
+<md:name>Velocity, compressional wave</md:name>
+<md:shortName>Vp</md:shortName>
+<md:unit>m/s</md:unit>
+<md:term endOffset="8" fragment="1" id="col10.ds11847334.param31.term43981" semanticURI="http://qudt.org/1.1/vocab/quantity#Velocity" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+<md:term id="col10.ds11847334.param31.term43876" semanticURI="http://qudt.org/1.1/vocab/quantity#LinearVelocity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Linear Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds11847334.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:caption>Vp [m/s]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="###0" id="col11.ds11847335" source="data" type="numeric">
+<md:parameter id="col11.ds11847335.param33">
+<md:name>Velocity, shear wave</md:name>
+<md:shortName>Vs</md:shortName>
+<md:unit>m/s</md:unit>
+<md:term endOffset="8" fragment="1" id="col11.ds11847335.param33.term43981" semanticURI="http://qudt.org/1.1/vocab/quantity#Velocity" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+<md:term id="col11.ds11847335.param33.term43876" semanticURI="http://qudt.org/1.1/vocab/quantity#LinearVelocity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Linear Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds11847335.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:comment>Vs1 = shear wave propagating perpendicular to minicore alignment direction</md:comment>
+<md:caption>Vs [m/s] (Vs1 = shear wave propagating ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="###0" id="col12.ds11847336" source="data" type="numeric">
+<md:parameter id="col12.ds11847336.param33">
+<md:name>Velocity, shear wave</md:name>
+<md:shortName>Vs</md:shortName>
+<md:unit>m/s</md:unit>
+<md:term endOffset="8" fragment="1" id="col12.ds11847336.param33.term43981" semanticURI="http://qudt.org/1.1/vocab/quantity#Velocity" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+<md:term id="col12.ds11847336.param33.term43876" semanticURI="http://qudt.org/1.1/vocab/quantity#LinearVelocity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Linear Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds11847336.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:comment>Vs2 = shear wave propagating parallel to minicore alignment direction</md:comment>
+<md:caption>Vs [m/s] (Vs2 = shear wave propagating ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds11847337" source="data" type="string">
+<md:parameter id="col13.ds11847337.param7059">
+<md:name>Sample type</md:name>
+<md:shortName>Samp type</md:shortName>
+</md:parameter>
+<md:PI id="col13.ds11847337.pi42672">
+<md:lastName>Gröschel-Becker</md:lastName>
+<md:firstName>Henrike M</md:firstName>
+<md:eMail>hgroschel@rsmas.miami.edu</md:eMail>
+</md:PI>
+<md:caption>Samp type</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author42672</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10091</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375498</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2042172</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2071732</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82415</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82423</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31</md:techKeyword>
+<md:techKeyword type="autoGenerated">param33</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45237</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5440</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi42672</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref37203</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073159</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21094</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21100</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37737</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40710</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43821</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43834</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43876</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43927</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43958</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43981</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:03:20Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:39"/>
+<md:entry key="filename" value="Leg169_p-wave_s-wave"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-10-16T03:15:56"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

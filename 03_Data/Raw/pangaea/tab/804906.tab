@@ -1,0 +1,46 @@
+/* DATA DESCRIPTION:
+Citation:	Flower, Benjamin P (1999): (Table 12) Planktonic foraminifera stratigraphy and ages of ODP Hole 162-981A [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.804906
+Related to:	Flower, Benjamin P (1999): Data Report: Planktonic foraminifers from the subpolar North Atlantic and Nordic Seas: Sites 980-987 and 907. In: Raymo, ME; Jansen, E; Blum, P; Herbert, TD (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program), 162, 1-16, https://doi.org/10.2973/odp.proc.sr.162.038.1999
+Project(s):	Ocean Drilling Program (ODP) (URI: https://www-odp.tamu.edu:443/)
+Coverage:	MEDIAN LATITUDE: 58.705625 * MEDIAN LONGITUDE: -19.555975 * SOUTH-BOUND LATITUDE: 55.477200 * WEST-BOUND LONGITUDE: -24.082500 * NORTH-BOUND LATITUDE: 61.425300 * EAST-BOUND LONGITUDE: -14.650800
+	DATE/TIME START: 1995-07-12T01:20:00 * DATE/TIME END: 1995-07-28T08:20:00
+	MINIMUM DEPTH, sediment/rock: 37.180 m * MAXIMUM DEPTH, sediment/rock: 540.950 m
+Event(s):	162-981A * LATITUDE: 55.477200 * LONGITUDE: -14.650800 * DATE/TIME START: 1995-07-12T01:20:00 * DATE/TIME END: 1995-07-13T07:00:00 * ELEVATION: -2184.0 m * PENETRATION: 320 m * RECOVERY: 327.51 m * LOCATION: North Atlantic Ocean * CAMPAIGN: Leg162 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 34 cores; 320 m cored; 0 m drilled; 102.3 % recovery
+	162-982B * LATITUDE: 57.516700 * LONGITUDE: -15.850000 * DATE/TIME START: 1995-07-16T12:00:00 * DATE/TIME END: 1995-07-19T02:25:00 * ELEVATION: -1134.0 m * PENETRATION: 614.9 m * RECOVERY: 488.5 m * LOCATION: North Atlantic Ocean * CAMPAIGN: Leg162 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 65 cores; 614.9 m cored; 0 m drilled; 79.4 % recovery
+	162-983A * LATITUDE: 60.403300 * LONGITUDE: -23.640600 * DATE/TIME START: 1995-07-21T11:58:00 * DATE/TIME END: 1995-07-22T09:29:00 * ELEVATION: -1983.0 m * PENETRATION: 254.4 m * RECOVERY: 264.42 m * LOCATION: North Atlantic Ocean * CAMPAIGN: Leg162 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 27 cores; 254.4 m cored; 0 m drilled; 103.9 % recovery
+	162-984B * LATITUDE: 61.425300 * LONGITUDE: -24.082500 * DATE/TIME START: 1995-07-25T02:46:00 * DATE/TIME END: 1995-07-28T08:20:00 * ELEVATION: -1648.0 m * PENETRATION: 503.7 m * RECOVERY: 458.26 m * LOCATION: North Atlantic Ocean * CAMPAIGN: Leg162 * BASIS: Joides Resolution (URI: https://www-odp.tamu.edu:443/resolutn.html) * METHOD/DEVICE: Drilling/drill rig (DRILL) * COMMENT: 53 cores; 503.7 m cored; 0 m drilled; 91 % recovery
+Comment:	DEPTH, sediment is given in mbsf.
+Parameter(s):	Event label (Event)
+	Ageprofile Datum Description (Ageprof dat des) * PI: Flower, Benjamin P (bflower@marine.usf.edu) * COMMENT: S = start, d. = dextral, s. = sinistral, FO = first occurrence, LO = last occurrence
+	Age model, optional [ka] (Age model opt) * PI: Flower, Benjamin P (bflower@marine.usf.edu) * METHOD/DEVICE: Age model, Berggren et al (1995) BKSA95
+	Depth, top/min [m] (Depth top) * PI: Flower, Benjamin P (bflower@marine.usf.edu)
+	Depth, bottom/max [m] (Depth bot) * PI: Flower, Benjamin P (bflower@marine.usf.edu)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE
+	Age, minimum/young [ka] (Age min) * PI: Flower, Benjamin P (bflower@marine.usf.edu)
+	Age, maximum/old [ka] (Age max) * PI: Flower, Benjamin P (bflower@marine.usf.edu)
+	Age model [ka] (Age model) * PI: Flower, Benjamin P (bflower@marine.usf.edu) * COMMENT: # = calculated on extrapolation of sedimentation rate bw base of Olduvai Chron and top of Reunion Event
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	145 data points
+*/
+Event	Ageprof dat des	Age model opt [ka]	Depth top [m]	Depth bot [m]	Depth sed [m]	Age min [ka]	Age max [ka]	Age model [ka]
+162-981A	S, acme Neogloboquadrina pachyderma (s.)	1800	98.09	100.80	99.445	1790	1830	1810
+162-981A	FO Gr. inflata	2090	120.82	120.99	120.905	2130	2130	2130
+162-981A	LO Neogloboquadrina atlantica	2410	144.19	145.69	144.940	2210	2220	2220
+162-981A	LO Gr. puncticulata	2410	147.19	148.69	147.940	2220	2230	2230
+162-981A	LO Gr. cf. crassula	3300	206.30	207.80	207.050	3120	3140	3130
+162-981A	FO Gr. puncticulata	4500	277.70	279.20	278.450	4330	4360	4340
+162-982B	S, acme Neogloboquadrina pachyderma (s.)	1800	36.60	37.76	37.180	1790	1860	1830
+162-982B	FO Gr. inflata	2090	41.10	42.54	41.820	2060	2130	2090
+162-982B	LO Neogloboquadrina atlantica	2410	45.54	47.15	46.345	2260	2340	2300
+162-982B	LO Gr. puncticulata	2410	56.18	57.68	56.930	2780	2850	2810
+162-982B	LO Gr. cf. crassula	3300	68.42	68.42	68.420	3150	3200	3170
+162-982B	FO Gr. puncticulata	4500	109.70	110.30	110.000	4290	4330	4310
+162-982B	LO N. acostaensis	5290	160.74	162.24	161.490	5440	5470	5450
+162-982B	d. to s. N. atlantica	6400	236.69	238.19	237.440	7100	7130	7120
+162-982B	FO N. acostaensis	10030	323.05	326.49	324.770	9420	9510	9460
+162-982B	LO P. mayeri	10300	323.05	326.49	324.770	9420	9510	9460
+162-982B	FO O. suturalis	15100	498.60	499.70	499.150	14930	14980	14950
+162-982B	LO C. dissimilis	17300			540.950	16990	0	17010
+162-983A	S, acme Neogloboquadrina pachyderma (s.)	1800	227.60	230.60	229.100	1780	1800	1790
+162-984B	S, acme Neogloboquadrina pachyderma (s.)	1800	192.35	198.35	195.350	1740	1790	1770
+162-984B	LO Neogloboquadrina atlantica	2410	302.15	303.65	302.900	2570	2580	#2570

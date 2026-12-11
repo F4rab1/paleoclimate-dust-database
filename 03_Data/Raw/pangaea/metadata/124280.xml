@@ -1,0 +1,242 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset124280">
+<md:author id="dataset.author982">
+<md:lastName>Michel</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+<md:eMail>Elisabeth.Michel@lsce.ipsl.fr</md:eMail>
+<md:orcid>0000-0001-7810-8888</md:orcid>
+</md:author>
+<md:year>2003</md:year>
+<md:title>Physical properties of sediment core MD97-2138</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.124280</md:URI>
+<md:dateTime>2003-10-18T00:16:00</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref20274" relationType="Related to" relationTypeId="12">
+<md:author id="ref20274.author982">
+<md:lastName>Michel</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+<md:eMail>Elisabeth.Michel@lsce.ipsl.fr</md:eMail>
+<md:orcid>0000-0001-7810-8888</md:orcid>
+</md:author>
+<md:author id="ref20274.author635">
+<md:lastName>Turon</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>turon@epoc.u-bordeaux.fr</md:eMail>
+</md:author>
+<md:author id="ref20274.author23758">
+<md:lastName>Beaufort</md:lastName>
+<md:firstName>B</md:firstName>
+</md:author>
+<md:year>1997</md:year>
+<md:title>Les rapport de campagne à la mer à bord du Marion Dufresne - MD106 (1997), IPHIS I &amp; II</md:title>
+<md:source>Institut Francais pour la Recherche et la technologie Polaires</md:source>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>146.236</md:westBoundLongitude>
+<md:eastBoundLongitude>146.236</md:eastBoundLongitude>
+<md:southBoundLatitude>1.42</md:southBoundLatitude>
+<md:northBoundLatitude>1.42</md:northBoundLatitude>
+<md:meanLongitude>146.236</md:meanLongitude>
+<md:meanLatitude>1.42</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.02</md:min>
+<md:max>32.554</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project3001" type="International">
+<md:label>IMAGES</md:label>
+<md:name>International Marine Global Change Study</md:name>
+<md:institution id="project3001.inst277">
+<md:name>MARUM - Center for Marine Environmental Sciences, University Bremen</md:name>
+<md:optionalName>MARUM</md:optionalName>
+<md:URI>http://www.marum.de/</md:URI>
+<md:ROR>https://ror.org/04ers2y35</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event82635" typeName="Generic Event">
+<md:label>MD97-2138</md:label>
+<md:optionalLabel>MD972138</md:optionalLabel>
+<md:latitude>1.42</md:latitude>
+<md:longitude>146.236</md:longitude>
+<md:campaign displayTypeName="Campaign" id="event82635.campaign3374613" legacyId="event82635.campaign10334" typeName="Generic Campaign">
+<md:label>MD106</md:label>
+<md:name warning="deprecated">MD106</md:name>
+<md:optionalLabel>IMAGES III - IPHIS</md:optionalLabel>
+<md:optionalName warning="deprecated">IMAGES III - IPHIS</md:optionalName>
+<md:URI>http://www.ifremer.fr/sismer/UK/catal/campagne/campagnea.htql?crno=97200010</md:URI>
+<md:dateTime>1997-05-06T00:00:00</md:dateTime>
+<md:start warning="deprecated">1997-05-06</md:start>
+<md:dateTime2>1997-05-21T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1997-05-21</md:end>
+<md:basis id="event82635.campaign3374613.basis94">
+<md:name>Marion Dufresne (1995)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)</md:URI>
+<md:callSign>FNIN</md:callSign>
+<md:IMOnumber>9050814</md:IMOnumber>
+</md:basis>
+<md:responsible>Michel, Elisabeth</md:responsible>
+<md:chiefScientist warning="deprecated">Michel, Elisabeth</md:chiefScientist>
+<md:responsible>Turon, Jean-Louis</md:responsible>
+<md:chiefScientist warning="deprecated">Turon, Jean-Louis</md:chiefScientist>
+</md:campaign>
+<md:basis id="event82635.basis94">
+<md:name>Marion Dufresne (1995)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)</md:URI>
+<md:callSign>FNIN</md:callSign>
+<md:IMOnumber>9050814</md:IMOnumber>
+</md:basis>
+<md:method id="event82635.method10861">
+<md:name>Calypso Corer</md:name>
+<md:optionalName>CALYPSO</md:optionalName>
+</md:method>
+<md:attribute attid="19163" name="Recovery">32.55 m</md:attribute>
+</md:event>
+<md:size unit="data points">4836</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.00" id="col0.ds1036149" source="geocode" type="numeric">
+<md:parameter id="col0.ds1036149.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1036149.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1036149.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1036149.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1036149.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.0000" id="col1.ds6390068" source="data" type="numeric">
+<md:parameter id="col1.ds6390068.param23">
+<md:name>Density, wet bulk</md:name>
+<md:shortName>WBD</md:shortName>
+<md:unit>g/cm**3</md:unit>
+<md:term endOffset="7" fragment="1" id="col1.ds6390068.param23.term43792" semanticURI="http://qudt.org/1.1/vocab/quantity#Density" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Density</md:name>
+<md:URI>http://dbpedia.org/resource/Density</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds6390068.method74">
+<md:name>Multi-Sensor Core Logger 17, GEOTEK</md:name>
+</md:method>
+<md:PI id="col1.ds6390068.pi982">
+<md:lastName>Michel</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+<md:eMail>Elisabeth.Michel@lsce.ipsl.fr</md:eMail>
+<md:orcid>0000-0001-7810-8888</md:orcid>
+</md:PI>
+<md:caption>WBD [g/cm**3]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#####0" id="col2.ds6390069" source="data" type="numeric">
+<md:parameter id="col2.ds6390069.param37">
+<md:name>Susceptibility</md:name>
+<md:shortName>Suscept</md:shortName>
+<md:unit>sensor values</md:unit>
+<md:term endOffset="14" fragment="1" id="col2.ds6390069.param37.term2663714" semanticURI="urn:pangaea:obo:pato:syn:0_0001043" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>susceptibility</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds6390069.method74">
+<md:name>Multi-Sensor Core Logger 17, GEOTEK</md:name>
+</md:method>
+<md:PI id="col2.ds6390069.pi982">
+<md:lastName>Michel</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+<md:eMail>Elisabeth.Michel@lsce.ipsl.fr</md:eMail>
+<md:orcid>0000-0001-7810-8888</md:orcid>
+</md:PI>
+<md:caption>Suscept [sensor values]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0.0" id="col3.ds6390070" source="data" type="numeric">
+<md:parameter id="col3.ds6390070.param31">
+<md:name>Velocity, compressional wave</md:name>
+<md:shortName>Vp</md:shortName>
+<md:unit>m/s</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds6390070.param31.term43981" semanticURI="http://qudt.org/1.1/vocab/quantity#Velocity" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+<md:term id="col3.ds6390070.param31.term43876" semanticURI="http://qudt.org/1.1/vocab/quantity#LinearVelocity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Linear Velocity</md:name>
+<md:URI>http://dbpedia.org/resource/Velocity</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds6390070.method74">
+<md:name>Multi-Sensor Core Logger 17, GEOTEK</md:name>
+</md:method>
+<md:PI id="col3.ds6390070.pi982">
+<md:lastName>Michel</md:lastName>
+<md:firstName>Elisabeth</md:firstName>
+<md:eMail>Elisabeth.Michel@lsce.ipsl.fr</md:eMail>
+<md:orcid>0000-0001-7810-8888</md:orcid>
+</md:PI>
+<md:caption>Vp [m/s]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term1" type="fromDatabase">IMAGES</md:techKeyword>
+<md:techKeyword type="autoGenerated">author23758</md:techKeyword>
+<md:techKeyword type="autoGenerated">author635</md:techKeyword>
+<md:techKeyword type="autoGenerated">author982</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis94</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10334</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374613</md:techKeyword>
+<md:techKeyword type="autoGenerated">event82635</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst277</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10861</md:techKeyword>
+<md:techKeyword type="autoGenerated">method74</md:techKeyword>
+<md:techKeyword type="autoGenerated">param23</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi982</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3001</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref20274</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663714</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43792</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43876</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43981</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T08:44:26Z"/>
+<md:entry key="lastModified" value="2004-03-23T10:35:00"/>
+<md:entry key="filename" value="MD97-2138_physical_properties"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-02-13T05:31:50"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

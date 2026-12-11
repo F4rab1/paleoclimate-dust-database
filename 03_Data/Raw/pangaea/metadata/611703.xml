@@ -1,0 +1,548 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset611703">
+<md:author id="dataset.author30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:author>
+<md:author id="dataset.author30893">
+<md:lastName>Gootee</md:lastName>
+<md:firstName>Brian</md:firstName>
+</md:author>
+<md:author id="dataset.author10115">
+<md:lastName>Lauria</md:lastName>
+<md:firstName>Mary-Lou</md:firstName>
+</md:author>
+<md:year>2007</md:year>
+<md:title>U-Pb (zircon) geochronologic analyses for rocks of the Transantarctic Mountains (Table 4.3-1)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.611703</md:URI>
+<md:dateTime>2007-05-21T14:53:59</md:dateTime>
+<md:supplementTo id="ref27608">
+<md:author id="ref27608.author30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:author>
+<md:author id="ref27608.author30893">
+<md:lastName>Gootee</md:lastName>
+<md:firstName>Brian</md:firstName>
+</md:author>
+<md:author id="ref27608.author10015">
+<md:lastName>Talarico</md:lastName>
+<md:firstName>Franco M</md:firstName>
+<md:orcid>0000-0002-7254-4301</md:orcid>
+</md:author>
+<md:year>2006</md:year>
+<md:title>Tectonic model for development of the Byrd Glacier discontinuity and surrounding regions of the Transantarctic Mountains during Neoproterozoic-Early Paleozoic</md:title>
+<md:type id="ref27608.reftype15">book chapter</md:type>
+<md:source>In: Fütterer, D K, Damaske, D, Kleinschmidt, G, Miller, H &amp; Tessensohn, F (eds.), Antarctica: contributions to global earth sciences, Springer, Berlin, Heidelberg, New York</md:source>
+<md:URI>hdl:10013/epic.26882.d001</md:URI>
+<md:pages>181-190</md:pages>
+</md:supplementTo>
+</md:citation>
+<md:abstract>The Byrd Glacier discontinuity us a major boundary crossing the Ross Orogen, with crystalline rocks to the north and primarily sedimentary rocks to the south. Most models for the tectonic development of the Ross Orogen in the central Transantarctic Mountains consits of two-dimensional transects across the belt, but do not adress the major longitudinal contrast at Byrd Glacier. This paper presents a tectonic model centering on the Byrd Glacier discontinuity. Rifting in the Neoproterozoic producede a crustal promontory in the craton margin to the north of Byrd Glacier. Oblique convergence of the terrane (Beardmore microcontinent) during the latest Neroproterozoic and Early Cambrian was accompanied by subduction along the craton margin of East Antarctica. New data presented herein in the support of this hypothesis are U-Pb dates of 545.7 ± 6.8 Ma and 531.0 ± 7.5 Ma on plutonic rocks from the Britannia Range, subduction stepped out, and Byrd Glacier. After docking of the terrane, subduction stepped out, and Byrd Group was deposited during the Atdabanian-Botomian across the inner margin of the terrane. Beginning in the upper Botomian, reactivation of the sutured boundaries of the terrane resulted in an outpouring of clastic sediment and folding and faulting of the Byrd Group.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-179.0</md:westBoundLongitude>
+<md:eastBoundLongitude>-179.0</md:eastBoundLongitude>
+<md:southBoundLatitude>-85.0</md:southBoundLatitude>
+<md:northBoundLatitude>-85.0</md:northBoundLatitude>
+<md:meanLongitude>-179.0</md:meanLongitude>
+<md:meanLatitude>-85.0</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode6262" name="ORDINAL NUMBER">
+<md:min>1.0</md:min>
+<md:max>33.0</md:max>
+</md:elevation>
+</md:extent>
+<md:event displayTypeName="Event" id="event2492244" typeName="Generic Event">
+<md:label>Ramsey_Glacier</md:label>
+<md:latitude>-85.0</md:latitude>
+<md:longitude>-179.0</md:longitude>
+<md:location id="event2492244.term26096">
+<md:name>Transantarctic Mountains</md:name>
+</md:location>
+<md:method id="event2492244.method11405">
+<md:name>Outcrop sample</md:name>
+<md:optionalName>OUTCROP</md:optionalName>
+</md:method>
+<md:comment>position uncertain</md:comment>
+</md:event>
+<md:size unit="data points">561</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>All errors are reported at the 1-sigma level and incorporate only uncertainties from measurement of isotopic ratios. U concentration and U/Th have uncertainty of ~25 %. Decay constants: 235U=9.8485 x 10**-10, 238U=1.55125 x 10**-10, 238U/235U=137.88. Isotope ratios are corrected for Pb/U fractionation by comparison with standard zircon with an age of 564±4 Ma. Initial Pb composition interpreted from Stacey and Kramers (1975), with uncertainties of 1.0 for 206Pb/204Pb and 0.3 for 207Pb/204Pb.</md:comment>
+<md:matrixColumn behaviour="1" col="0" format="###0" id="col0.ds1326416" source="geocode" type="numeric">
+<md:parameter id="col0.ds1326416.geocode6262">
+<md:name>ORDINAL NUMBER</md:name>
+<md:shortName>Ord No</md:shortName>
+</md:parameter>
+<md:caption>Ord No</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds9571789" source="data" type="string">
+<md:parameter id="col1.ds9571789.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds9571789.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="###0" id="col2.ds9571790" source="data" type="numeric">
+<md:parameter id="col2.ds9571790.param701">
+<md:name>Uranium</md:name>
+<md:shortName>U</md:shortName>
+<md:unit>mg/kg</md:unit>
+<md:term endOffset="7" fragment="1" id="col2.ds9571790.param701.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds9571790.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col2.ds9571790.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col2.ds9571790.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col2.ds9571790.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>U [mg/kg]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0" id="col3.ds9571791" source="data" type="numeric">
+<md:parameter id="col3.ds9571791.param5126">
+<md:name>Lead-206/Lead-204 ratio</md:name>
+<md:shortName>206Pb/204Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col3.ds9571791.param5126.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds9571791.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col3.ds9571791.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col3.ds9571791.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col3.ds9571791.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>206Pb/204Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="####0.0" id="col4.ds9571792" source="data" type="numeric">
+<md:parameter id="col4.ds9571792.param53356">
+<md:name>Uranium/Thorium ratio</md:name>
+<md:shortName>U/Th</md:shortName>
+<md:term endOffset="7" fragment="1" id="col4.ds9571792.param53356.term40550" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium</md:name>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col4.ds9571792.param53356.term1073193" semanticURI="http://purl.obolibrary.org/obo/CHEBI_33385" startOffset="8" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>thorium</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_33385</md:URI>
+</md:term>
+<md:term endOffset="21" fragment="3" id="col4.ds9571792.param53356.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="16" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds9571792.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col4.ds9571792.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col4.ds9571792.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col4.ds9571792.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>U/Th</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="####0.00000" id="col5.ds9571793" source="data" type="numeric">
+<md:parameter id="col5.ds9571793.param53357">
+<md:name>Lead-207/Uranium-235 ratio</md:name>
+<md:shortName>207Pb/235U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col5.ds9571793.param53357.term1074468" semanticURI="http://purl.obolibrary.org/obo/CHEBI_52455" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>lead-207</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_52455</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col5.ds9571793.param53357.term44362" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-235</md:name>
+<md:optionalName>235U</md:optionalName>
+</md:term>
+<md:term endOffset="26" fragment="3" id="col5.ds9571793.param53357.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds9571793.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col5.ds9571793.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col5.ds9571793.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col5.ds9571793.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>207Pb/235U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="####0.00000" id="col6.ds9571795" source="data" type="numeric">
+<md:parameter id="col6.ds9571795.param53359">
+<md:name>Lead-206/Uranium-238 ratio</md:name>
+<md:shortName>206Pb/238U</md:shortName>
+<md:term endOffset="8" fragment="1" id="col6.ds9571795.param53359.term40733" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-206</md:name>
+<md:optionalName>206Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col6.ds9571795.param53359.term40744" startOffset="9" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="26" fragment="4" id="col6.ds9571795.param53359.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="21" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds9571795.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col6.ds9571795.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col6.ds9571795.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds9571795.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>206Pb/238U</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="####0.00" id="col7.ds9571797" source="data" type="numeric">
+<md:parameter id="col7.ds9571797.param53358">
+<md:name>Error correction</md:name>
+<md:shortName>E cor</md:shortName>
+</md:parameter>
+<md:method id="col7.ds9571797.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col7.ds9571797.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col7.ds9571797.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds9571797.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>E cor</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="###0.000" id="col8.ds9571798" source="data" type="numeric">
+<md:parameter id="col8.ds9571798.param5129">
+<md:name>Lead-206/Lead-207 ratio</md:name>
+<md:shortName>206Pb/207Pb</md:shortName>
+<md:term endOffset="23" fragment="2" id="col8.ds9571798.param5129.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="18" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds9571798.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col8.ds9571798.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col8.ds9571798.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col8.ds9571798.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:caption>206Pb/207Pb</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="####0.0" id="col9.ds9571794" source="data" type="numeric">
+<md:parameter id="col9.ds9571794.param16160">
+<md:name>Error, relative</md:name>
+<md:shortName>Error r</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col9.ds9571794.param16160.term42421" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col9.ds9571794.param16160.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds9571794.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col9.ds9571794.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col9.ds9571794.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col9.ds9571794.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>207Pb/235U</md:comment>
+<md:caption>Error r [%] (207Pb/235U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="####0.0" id="col10.ds9571796" source="data" type="numeric">
+<md:parameter id="col10.ds9571796.param16160">
+<md:name>Error, relative</md:name>
+<md:shortName>Error r</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col10.ds9571796.param16160.term42421" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col10.ds9571796.param16160.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds9571796.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col10.ds9571796.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col10.ds9571796.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col10.ds9571796.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>206PB/238U</md:comment>
+<md:caption>Error r [%] (206PB/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="####0.0" id="col11.ds9571799" source="data" type="numeric">
+<md:parameter id="col11.ds9571799.param16160">
+<md:name>Error, relative</md:name>
+<md:shortName>Error r</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="15" fragment="1" id="col11.ds9571799.param16160.term42421" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>relative</md:name>
+</md:term>
+<md:term id="col11.ds9571799.param16160.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds9571799.method304">
+<md:name>Laser-ablation mass-spectrometry</md:name>
+<md:term id="col11.ds9571799.method304.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col11.ds9571799.method304.term2299515" semanticURI="SDN:L05::LAB16" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>mass spectrometers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB16/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col11.ds9571799.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>206PB/207PB</md:comment>
+<md:caption>Error r [%] (206PB/207PB)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#####0" id="col12.ds9571800" source="data" type="numeric">
+<md:parameter id="col12.ds9571800.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col12.ds9571800.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col12.ds9571800.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds9571800.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>206PB/238U</md:comment>
+<md:caption>Age dated [ka] (206PB/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#####0" id="col13.ds9571802" source="data" type="numeric">
+<md:parameter id="col13.ds9571802.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col13.ds9571802.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col13.ds9571802.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds9571802.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>207Pb/235U</md:comment>
+<md:caption>Age dated [ka] (207Pb/235U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#####0" id="col14.ds9571804" source="data" type="numeric">
+<md:parameter id="col14.ds9571804.param5506">
+<md:name>Age, dated</md:name>
+<md:shortName>Age dated</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col14.ds9571804.param5506.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col14.ds9571804.param5506.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds9571804.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>206PB/207PB</md:comment>
+<md:caption>Age dated [ka] (206PB/207PB)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="####0" id="col15.ds9571801" source="data" type="numeric">
+<md:parameter id="col15.ds9571801.param8097">
+<md:name>Age, error</md:name>
+<md:shortName>Age e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col15.ds9571801.param8097.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds9571801.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>206PB/238U</md:comment>
+<md:caption>Age e [±] (206PB/238U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="####0" id="col16.ds9571803" source="data" type="numeric">
+<md:parameter id="col16.ds9571803.param8097">
+<md:name>Age, error</md:name>
+<md:shortName>Age e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col16.ds9571803.param8097.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds9571803.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>207Pb/235U</md:comment>
+<md:caption>Age e [±] (207Pb/235U)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="####0" id="col17.ds9571805" source="data" type="numeric">
+<md:parameter id="col17.ds9571805.param8097">
+<md:name>Age, error</md:name>
+<md:shortName>Age e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="3" fragment="1" id="col17.ds9571805.param8097.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds9571805.pi30892">
+<md:lastName>Stump</md:lastName>
+<md:firstName>Edmund</md:firstName>
+</md:PI>
+<md:comment>206PB/207PB</md:comment>
+<md:caption>Age e [±] (206PB/207PB)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">supplement</md:techKeyword>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10015</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10115</md:techKeyword>
+<md:techKeyword type="autoGenerated">author30892</md:techKeyword>
+<md:techKeyword type="autoGenerated">author30893</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2492244</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode6262</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11405</md:techKeyword>
+<md:techKeyword type="autoGenerated">method304</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16160</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5126</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5129</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53356</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53358</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5506</md:techKeyword>
+<md:techKeyword type="autoGenerated">param701</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8097</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi30892</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref27608</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073193</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074468</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299515</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26096</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40550</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40733</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term42421</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44362</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T05:09:07Z"/>
+<md:entry key="lastModified" value="2015-04-12T19:44:23"/>
+<md:entry key="filename" value="Transantarctic_U-Pb"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2007-07-02T01:17:58"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

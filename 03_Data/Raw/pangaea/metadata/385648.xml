@@ -1,0 +1,576 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset385648">
+<md:author id="dataset.author10858">
+<md:lastName>Walter</md:lastName>
+<md:firstName>Hans-Jürgen</md:firstName>
+</md:author>
+<md:author id="dataset.author22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:author>
+<md:year>2006</md:year>
+<md:title>Radionuclides from sediment trap Bouvet_1</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.385648</md:URI>
+<md:dateTime>2006-02-15T12:50:43</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref22089" relationType="Related to" relationTypeId="12">
+<md:author id="ref22089.author20075">
+<md:lastName>Croker</md:lastName>
+<md:firstName>Peter</md:firstName>
+<md:eMail>Peter_Croker@marine.irlgov.ie</md:eMail>
+<md:orcid>0000-0002-3831-7236</md:orcid>
+</md:author>
+<md:author id="ref22089.author24867">
+<md:lastName>OLoughlin</md:lastName>
+</md:author>
+<md:year>1998</md:year>
+<md:title>A Catalogue of Irish Offshore Carbonate Mud Mounds</md:title>
+<md:source>Training Through Research (TTR) 7 Post Cruise Conference on Carbonate Mud Mounds and Cold Water Reefs</md:source>
+<md:pages>13 pp</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-3.37666666666666</md:westBoundLongitude>
+<md:eastBoundLongitude>-3.37666666666666</md:eastBoundLongitude>
+<md:southBoundLatitude>-54.3433333333333</md:southBoundLatitude>
+<md:northBoundLatitude>-54.3433333333333</md:northBoundLatitude>
+<md:meanLongitude>-3.37666666666666</md:meanLongitude>
+<md:meanLatitude>-54.3433333333333</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1990-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1991-04-22T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>450.0</md:min>
+<md:max>2194.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4275" type="National institution">
+<md:label>AWI_MarGeoChem</md:label>
+<md:name>Marine Geochemistry @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geochemistry.html</md:URI>
+<md:institution id="project4275.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:project id="project1" type="National institution">
+<md:label>AWI_Paleo</md:label>
+<md:name>Paleoenvironmental Reconstructions from Marine Sediments @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geology.html</md:URI>
+<md:institution id="project1.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2038130" typeName="Generic Event">
+<md:label>Bouvet_1</md:label>
+<md:optionalLabel>BO1_trap</md:optionalLabel>
+<md:latitude>-54.343333333333</md:latitude>
+<md:longitude>-3.3766666666667</md:longitude>
+<md:location id="event2038130.loc1.term22422">
+<md:name>Bouvet Island, Southern Ocean (Atlantic sector)</md:name>
+</md:location>
+<md:elevation>-2734.0</md:elevation>
+<md:dateTime>1990-12-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2038130.campaign3390949" legacyId="event2038130.campaign8" typeName="Generic Campaign">
+<md:label>ANT-IX/2</md:label>
+<md:name warning="deprecated">ANT-IX/2</md:name>
+<md:optionalLabel>PS18 06AQANTIX_2</md:optionalLabel>
+<md:optionalName warning="deprecated">PS18 06AQANTIX_2</md:optionalName>
+<md:location id="event2038130.campaign3390949.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>1990-11-16T00:00:00</md:dateTime>
+<md:start warning="deprecated">1990-11-16</md:start>
+<md:location2 id="event2038130.campaign3390949.loc2.term30188">
+<md:name>Cape Town, South Africa</md:name>
+</md:location2>
+<md:dateTime2>1990-12-30T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1990-12-30</md:end>
+<md:basis id="event2038130.campaign3390949.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fahrbach, Eberhard</md:responsible>
+<md:chiefScientist warning="deprecated">Fahrbach, Eberhard</md:chiefScientist>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0100_1992</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19910011</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37203.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-IX-2.png</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855925</md:attribute>
+</md:campaign>
+<md:basis id="event2038130.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2038130.method11727">
+<md:name>Trap, sediment</md:name>
+<md:optionalName>TRAPS</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">132</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0" id="col0.ds1180235" source="geocode" type="numeric">
+<md:parameter id="col0.ds1180235.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1180235.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col0.ds1180235.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col0.ds1180235.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="4" col="1" format="yyyy-MM-dd'T'HH:mm" id="col1.ds1180236" source="geocode" type="datetime">
+<md:parameter id="col1.ds1180236.geocode1599">
+<md:name>DATE/TIME</md:name>
+<md:shortName>Date/Time</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+<md:term endOffset="9" fragment="2" id="col1.ds1180236.geocode1599.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Date/Time</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="yyyy-MM-dd" id="col2.ds8251359" source="data" type="datetime">
+<md:parameter id="col2.ds8251359.param150986">
+<md:name>Date/time end</md:name>
+<md:shortName>Date/time end</md:shortName>
+<md:URI>http://en.wikipedia.org/wiki/ISO_8601</md:URI>
+</md:parameter>
+<md:PI id="col2.ds8251359.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Date/time end</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#####0" id="col3.ds8251360" source="data" type="numeric">
+<md:parameter id="col3.ds8251360.param6754">
+<md:name>Duration, number of days</md:name>
+<md:shortName>Duration</md:shortName>
+<md:unit>days</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds8251360.param6754.term1080072" semanticURI="urn:obo:pato:term:0001309" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>duration</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001309</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="2" id="col3.ds8251360.param6754.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="10" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term id="col3.ds8251360.param6754.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds8251360.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Duration [days]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds8251361" source="data" type="string">
+<md:parameter id="col4.ds8251361.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds8251361.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0.0" id="col5.ds8251362" source="data" type="numeric">
+<md:parameter id="col5.ds8251362.param6851">
+<md:name>Total mass, flux</md:name>
+<md:shortName>Tot mass flux</md:shortName>
+<md:unit>mg/m**2/day</md:unit>
+<md:term endOffset="23" fragment="1" id="col5.ds8251362.param6851.term48982" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>day</md:name>
+</md:term>
+<md:term id="col5.ds8251362.param6851.term44027" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Mass Accumulation Rate/Flux</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds8251362.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>Tot mass flux [mg/m**2/day]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.000" id="col6.ds8251363" source="data" type="numeric">
+<md:parameter id="col6.ds8251363.param4949">
+<md:name>Thorium-232</md:name>
+<md:shortName>232Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds8251363.param4949.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds8251363.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col6.ds8251363.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>232Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.000" id="col7.ds8251364" source="data" type="numeric">
+<md:parameter id="col7.ds8251364.param98">
+<md:name>Thorium-232, standard deviation</md:name>
+<md:shortName>232Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds8251364.param98.term40741" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-232</md:name>
+<md:optionalName>232Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col7.ds8251364.param98.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds8251364.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col7.ds8251364.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>232Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.000" id="col8.ds8251365" source="data" type="numeric">
+<md:parameter id="col8.ds8251365.param1553">
+<md:name>Thorium-230</md:name>
+<md:shortName>230Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds8251365.param1553.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds8251365.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col8.ds8251365.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>230Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.000" id="col9.ds8251366" source="data" type="numeric">
+<md:parameter id="col9.ds8251366.param1554">
+<md:name>Thorium-230, standard deviation</md:name>
+<md:shortName>230Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds8251366.param1554.term40009" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-230</md:name>
+<md:optionalName>230Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-230</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col9.ds8251366.param1554.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds8251366.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col9.ds8251366.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>230Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.000" id="col10.ds8251367" source="data" type="numeric">
+<md:parameter id="col10.ds8251367.param791">
+<md:name>Thorium-230 excess</md:name>
+<md:shortName>230Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col10.ds8251367.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col10.ds8251367.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>230Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.000" id="col11.ds8251368" source="data" type="numeric">
+<md:parameter id="col11.ds8251368.param792">
+<md:name>Thorium-230 excess, standard deviation</md:name>
+<md:shortName>230Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="1" id="col11.ds8251368.param792.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds8251368.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col11.ds8251368.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>230Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.000" id="col12.ds8251369" source="data" type="numeric">
+<md:parameter id="col12.ds8251369.param99">
+<md:name>Protactinium-231</md:name>
+<md:shortName>231Pa</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="16" fragment="1" id="col12.ds8251369.param99.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds8251369.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col12.ds8251369.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>231Pa [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.000" id="col13.ds8251370" source="data" type="numeric">
+<md:parameter id="col13.ds8251370.param100">
+<md:name>Protactinium-231, standard deviation</md:name>
+<md:shortName>231Pa std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="16" fragment="1" id="col13.ds8251370.param100.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+<md:term endOffset="36" fragment="2" id="col13.ds8251370.param100.term37764" startOffset="18" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds8251370.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col13.ds8251370.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>231Pa std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.000" id="col14.ds8251371" source="data" type="numeric">
+<md:parameter id="col14.ds8251371.param4951">
+<md:name>Protactinium-231 excess</md:name>
+<md:shortName>231Pa xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col14.ds8251371.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col14.ds8251371.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>231Pa xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.000" id="col15.ds8251372" source="data" type="numeric">
+<md:parameter id="col15.ds8251372.param4952">
+<md:name>Protactinium-231 excess, standard deviation</md:name>
+<md:shortName>231Pa xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="43" fragment="1" id="col15.ds8251372.param4952.term37764" startOffset="25" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds8251372.method57">
+<md:name>Alpha spectrometry</md:name>
+</md:method>
+<md:PI id="col15.ds8251372.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>231Pa xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="##0.000" id="col16.ds8251373" source="data" type="numeric">
+<md:parameter id="col16.ds8251373.param7347">
+<md:name>Protactinium-231/Thorium-230 excess</md:name>
+<md:shortName>231Pa/230Th xs</md:shortName>
+<md:term endOffset="16" fragment="1" id="col16.ds8251373.param7347.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds8251373.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>231Pa/230Th xs</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="##0.000" id="col17.ds8251374" source="data" type="numeric">
+<md:parameter id="col17.ds8251374.param7348">
+<md:name>Protactinium-231/Thorium-230 excess ratio, standard deviation</md:name>
+<md:shortName>231Pa/230Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="16" fragment="1" id="col17.ds8251374.param7348.term40992" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>protactinium-231</md:name>
+<md:optionalName>231Pa</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_protactinium</md:URI>
+</md:term>
+<md:term endOffset="55" fragment="2" id="col17.ds8251374.param7348.term37764" startOffset="37" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds8251374.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col17.ds8251374.pi22">
+<md:lastName>Rutgers van der Loeff</md:lastName>
+<md:firstName>Michiel M</md:firstName>
+<md:eMail>mloeff@awi.de</md:eMail>
+<md:orcid>0000-0003-1393-3742</md:orcid>
+</md:PI>
+<md:caption>231Pa/230Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10858</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20075</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22</md:techKeyword>
+<md:techKeyword type="autoGenerated">author24867</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390949</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign8</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2038130</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11727</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method57</md:techKeyword>
+<md:techKeyword type="autoGenerated">param100</md:techKeyword>
+<md:techKeyword type="autoGenerated">param150986</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1553</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1554</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4951</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4952</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6754</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6851</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7347</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7348</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param792</md:techKeyword>
+<md:techKeyword type="autoGenerated">param98</md:techKeyword>
+<md:techKeyword type="autoGenerated">param99</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi22</md:techKeyword>
+<md:techKeyword type="autoGenerated">project1</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4275</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref22089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1080072</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22422</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663481</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term30188</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40009</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40741</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40992</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48982</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T17:15:02Z"/>
+<md:entry key="lastModified" value="2017-01-12T17:31:04"/>
+<md:entry key="filename" value="Bouvet_1_traps_radionuclides"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2006-03-20T03:26:41"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

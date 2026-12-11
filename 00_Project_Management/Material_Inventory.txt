@@ -1,0 +1,49 @@
+MATERIAL INVENTORY
+
+Material: Stage + thesis proposal (Stage_thesis_paleodatab.pdf)
+Location: 01_Project_Proposal/
+Purpose: defines the stage (data retrieval/organisation) and the thesis (database infrastructure)
+Current status: Completed (read)
+--------------------------------------------------
+Material: Data Science project - marine sediments (brief)
+Location: 05_Project_Instructions/Marine_Sediments/
+Purpose: task description: D/A/X samples, PANGAEA search keywords, deliverables (data, notebooks, yml)
+Current status: Completed — implemented as D3 v2 (02_Notebooks/D3v2)
+--------------------------------------------------
+Material: D3v1_01.ipynb + data_tables (GeoB3722, ML1208-17PC)
+Location: 02_Notebooks/D3v1_01/ ; zip in 03_Data/Raw/data_tables/ (working copy in extracted/)
+Purpose: original DMAR calculation and summary slide
+Input files: <site>_info/DS/AS/age_model_table.txt
+Output files: data_syntheses/<site>_calc_table.csv, _summary.pdf
+Important variables: ATh230, ATh232, AU238 (dpm/g), Lith. Corr., Elevation, Age model
+Current status: Completed — ported to src/paleodust/dmar.py (legacy_d3v1 reproduces it exactly)
+Problems or questions: chained assignment bug -> stored output has empty ages/SBMAR/DMAR
+--------------------------------------------------
+Material: Costa et al. 2020; Kienast et al. 2016
+Location: 04_Papers/
+Purpose: 230Th normalisation equations, constants (beta230, lithogenic ratios, eq. 5b), QC levels
+Current status: Completed (constants in src/paleodust/config.py)
+--------------------------------------------------
+Material: marine_sediments-main (previous student pipeline)
+Location: 06_Previous_Projects/marine_sediments-main/
+Purpose: earlier PANGAEA search (470 "D" datasets) and remapping
+Current status: Reviewed. Main issues: accepted any dataset with one Th/U variable (brief needs the
+  230Th+232Th+238U triplet or 230Th_xs+232Th); rejected ppm/ppb units instead of converting them;
+  did not link age models published as separate datasets (same event label). All addressed in D3 v2.
+--------------------------------------------------
+Material: Data Science project - IRD v3 + Copia_IRD_test_01_bis.ipynb
+Location: 05_Project_Instructions/IRD/ ; 02_Notebooks/IRD/
+Purpose: separate project on ice-rafted debris (sea-ice proxy)
+Current status: Not started — to confirm with supervisor whether it is part of the stage
+--------------------------------------------------
+Material: Lippold et al. 2024 (Scheen-etal_2024.tab) exploration
+Location: 02_Notebooks/Atlantic sediment cores/ ; 03_Data/Processed/lippold_2024_*.csv
+Purpose: first exploration of one PANGAEA dataset (11 Atlantic cores)
+Current status: Completed; dataset 971789 is now included in D3 v2 automatically
+--------------------------------------------------
+Material: D3 v2 database (this work)
+Location: 03_Data/Processed/D3v2/ ; 07_Outputs/
+Output files: datasets, sites, d_samples, a_samples, age_models, x_samples, dmar (.csv),
+  paleodust_D3v2.sqlite, D3_tables/<site>/ (D3v1 format), site summary PDFs, figures
+Current status: Completed (version 2, 2026-12-06)
+--------------------------------------------------

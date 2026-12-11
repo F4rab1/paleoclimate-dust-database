@@ -1,0 +1,250 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset712598">
+<md:author id="dataset.author24979">
+<md:lastName>Hess</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+</md:author>
+<md:author id="dataset.author10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:author>
+<md:author id="dataset.author28722">
+<md:lastName>Schilling</md:lastName>
+<md:firstName>Jean-Guy</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>(Table 3) Sr isotope ratios of pore water from DSDP Hole 90-593</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.712598</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.712599</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref29762" relationType="Related to" relationTypeId="12">
+<md:author id="ref29762.author24979">
+<md:lastName>Hess</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+</md:author>
+<md:author id="ref29762.author10466">
+<md:lastName>Bender</md:lastName>
+<md:firstName>Michael L</md:firstName>
+<md:eMail>bender@princeton.edu</md:eMail>
+<md:URI>http://geoweb.princeton.edu/people/faculty/bender/</md:URI>
+</md:author>
+<md:author id="ref29762.author28722">
+<md:lastName>Schilling</md:lastName>
+<md:firstName>Jean-Guy</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>Evolution of the ratio of strontium-87 to strontium-86 in seawater from Cretaceous to present</md:title>
+<md:type id="ref29762.reftype1">journal article</md:type>
+<md:source id="ref29762.journal14481" relatedTermIds="34013" type="journal">Science</md:source>
+<md:volume>231(4741)</md:volume>
+<md:URI>https://doi.org/10.1126/science.231.4741.979</md:URI>
+<md:pages>979-984</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6745</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6745</md:eastBoundLongitude>
+<md:southBoundLatitude>-40.5078</md:southBoundLatitude>
+<md:northBoundLatitude>-40.5078</md:northBoundLatitude>
+<md:meanLongitude>167.6745</md:meanLongitude>
+<md:meanLatitude>-40.5078</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1982-12-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>4.8</md:min>
+<md:max>565.7</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">87</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="##0.0" id="col0.ds1364320" source="geocode" type="numeric">
+<md:parameter id="col0.ds1364320.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1364320.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1364320.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1364320.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1364320.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds10739183" source="data" type="string">
+<md:parameter id="col1.ds10739183.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds10739183.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds10739183.pi24979">
+<md:lastName>Hess</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="###0.000000" id="col2.ds10739184" source="data" type="numeric">
+<md:parameter id="col2.ds10739184.param1666">
+<md:name>Strontium-87/Strontium-86 ratio</md:name>
+<md:shortName>87Sr/86Sr</md:shortName>
+<md:term endOffset="12" fragment="1" id="col2.ds10739184.param1666.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col2.ds10739184.param1666.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="3" id="col2.ds10739184.param1666.term2663825" semanticURI="urn:pangaea:obo:pato:syn:3_0001470" startOffset="26" terminologyId="14" terminologyLabel="PATO">
+<md:name>ratio</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds10739184.pi24979">
+<md:lastName>Hess</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+</md:PI>
+<md:comment>normalized to 86Sr/88Sr = 0.1194</md:comment>
+<md:caption>87Sr/86Sr</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="###0.000000" id="col3.ds10739185" source="data" type="numeric">
+<md:parameter id="col3.ds10739185.param6099">
+<md:name>Strontium-87/Strontium-86 ratio, error</md:name>
+<md:shortName>87Sr/86Sr e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="12" fragment="1" id="col3.ds10739185.param6099.term44325" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-87</md:name>
+<md:optionalName>87Sr</md:optionalName>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col3.ds10739185.param6099.term40739" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>strontium-86</md:name>
+<md:optionalName>86Sr</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_strontium</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds10739185.pi24979">
+<md:lastName>Hess</md:lastName>
+<md:firstName>Jennifer</md:firstName>
+</md:PI>
+<md:comment>represents 2 standrad errors of the mean of 500 to 700 individual measurements</md:comment>
+<md:caption>87Sr/86Sr e [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10466</md:techKeyword>
+<md:techKeyword type="autoGenerated">author24979</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28722</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal14481</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1666</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6099</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi24979</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref29762</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40739</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44325</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:37:51Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:25"/>
+<md:entry key="filename" value="90-593_Sr_isotope_pore_water"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2009-03-12T12:17:47"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

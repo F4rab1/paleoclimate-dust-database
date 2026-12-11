@@ -1,0 +1,1389 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset803285">
+<md:author id="dataset.author28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:author>
+<md:author id="dataset.author32178">
+<md:lastName>Srinivasan</md:lastName>
+<md:firstName>M S</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>(Table 15B) Occurrences of planktonic foraminifers in DSDP Hole 90-593, samples 593-31-CC through 593-60-CC</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.803285</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.803290</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref813" relationType="Related to" relationTypeId="12">
+<md:author id="ref813.author801">
+<md:lastName>DSDP</md:lastName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>Data from the Deep Sea Drilling Project. Sediment, hard rock and reference files</md:title>
+<md:type id="ref813.reftype2">report</md:type>
+<md:source>National Geophysical Data Center, National Environmental Satellite, Data and Information Service, National Oceanic and Atmospheric Administration, U.S. Department of Commerce</md:source>
+<md:volume>1</md:volume>
+<md:pages>CD-ROM</md:pages>
+</md:reference>
+<md:reference dataciteRelType="References" group="210" id="ref38227" relationType="Related to" relationTypeId="12">
+<md:author id="ref38227.author28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:author>
+<md:author id="ref38227.author32178">
+<md:lastName>Srinivasan</md:lastName>
+<md:firstName>M S</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>Cenozoic planktonic foraminifers from the Equator to the Sub-Antarctic of the Southwest Pacific</md:title>
+<md:type id="ref38227.reftype15">book chapter</md:type>
+<md:source>In: Kennett, JP; von der Borch, CC; et al. (eds.), Initial Reports of the Deep Sea Drilling Project, Washington (U.S. Govt. Printing Office)</md:source>
+<md:volume>90</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.90.113.1986</md:URI>
+<md:pages>795-834</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6745</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6745</md:eastBoundLongitude>
+<md:southBoundLatitude>-40.5078</md:southBoundLatitude>
+<md:northBoundLatitude>-40.5078</md:northBoundLatitude>
+<md:meanLongitude>167.6745</md:meanLongitude>
+<md:meanLatitude>-40.5078</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1982-12-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>290.84</md:min>
+<md:max>570.36</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">3354</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>X = present, - = absent, cf. = confer, R = reworked.</md:comment>
+<md:matrixColumn col="0" id="col0.ds11947169" source="data" type="string">
+<md:parameter id="col0.ds11947169.param20544">
+<md:name>Epoch</md:name>
+<md:shortName>Epoch</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds11947169.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>Epoch</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds11947170" source="data" type="string">
+<md:parameter id="col1.ds11947170.param57648">
+<md:name>Planktic foraminifera zone</md:name>
+<md:shortName>Plank foram zone</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds11947170.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>Plank foram zone</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="##0.00" id="col2.ds1453119" source="geocode" type="numeric">
+<md:parameter id="col2.ds1453119.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds1453119.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col2.ds1453119.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col2.ds1453119.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col2.ds1453119.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds11947172" source="data" type="string">
+<md:parameter id="col3.ds11947172.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col3.ds11947172.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col3.ds11947172.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds11947173" source="data" type="numeric">
+<md:parameter id="col4.ds11947173.param810">
+<md:name>Number of species</md:name>
+<md:shortName>Spec No</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col4.ds11947173.param810.term2663481" semanticURI="urn:pangaea:obo:pato:syn:5_0001555" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>number</md:name>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col4.ds11947173.param810.term49384" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+<md:term id="col4.ds11947173.param810.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11947173.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>Spec No [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds11947174" source="data" type="string">
+<md:parameter id="col5.ds11947174.param12492">
+<md:name>Cassigerinella chipolensis</md:name>
+<md:shortName>C. chipolensis</md:shortName>
+<md:term endOffset="26" fragment="1" id="col5.ds11947174.param12492.term1047750" semanticURI="urn:lsid:marinespecies.org:taxname:735270" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cassigerinella chipolensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735270</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11947174.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>C. chipolensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds11947175" source="data" type="string">
+<md:parameter id="col6.ds11947175.param13065">
+<md:name>Streptochilus pristinum</md:name>
+<md:shortName>S. pristinum</md:shortName>
+</md:parameter>
+<md:PI id="col6.ds11947175.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>S. pristinum</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds11947176" source="data" type="string">
+<md:parameter id="col7.ds11947176.param12508">
+<md:name>Chiloguembelina cubensis</md:name>
+<md:shortName>C. cubensis</md:shortName>
+<md:term endOffset="24" fragment="1" id="col7.ds11947176.param12508.term1047527" semanticURI="urn:lsid:marinespecies.org:taxname:735277" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Chiloguembelina cubensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735277</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds11947176.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>C. cubensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds11947177" source="data" type="string">
+<md:parameter id="col8.ds11947177.param12498">
+<md:name>Catapsydrax dissimilis</md:name>
+<md:shortName>C. dissimilis</md:shortName>
+<md:term endOffset="22" fragment="1" id="col8.ds11947177.param12498.term1047734" semanticURI="urn:lsid:marinespecies.org:taxname:735159" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Catapsydrax dissimilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735159</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11947177.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>C. dissimilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds11947178" source="data" type="string">
+<md:parameter id="col9.ds11947178.param13906">
+<md:name>Catapsydrax unicavus</md:name>
+<md:shortName>C. unicavus</md:shortName>
+<md:term endOffset="20" fragment="1" id="col9.ds11947178.param13906.term1047751" semanticURI="urn:lsid:marinespecies.org:taxname:735164" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Catapsydrax unicavus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735164</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11947178.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>C. unicavus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds11947179" source="data" type="string">
+<md:parameter id="col10.ds11947179.param37914">
+<md:name>Catapsydrax echinatus</md:name>
+<md:shortName>C. echinatus</md:shortName>
+<md:term endOffset="21" fragment="1" id="col10.ds11947179.param37914.term1047799" semanticURI="urn:lsid:marinespecies.org:taxname:735160" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Catapsydrax echinatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735160</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds11947179.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>C. echinatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds11947180" source="data" type="string">
+<md:parameter id="col11.ds11947180.param12595">
+<md:name>Globigerina euapertura</md:name>
+<md:shortName>G. euapertura</md:shortName>
+<md:term endOffset="22" fragment="1" id="col11.ds11947180.param12595.term1047754" semanticURI="urn:lsid:marinespecies.org:taxname:735118" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina euapertura</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735118</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds11947180.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. euapertura</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds11947181" source="data" type="string">
+<md:parameter id="col12.ds11947181.param12585">
+<md:name>Globigerina angustiumbilicata</md:name>
+<md:shortName>G. angustiumbilicata</md:shortName>
+<md:term endOffset="29" fragment="1" id="col12.ds11947181.param12585.term1047728" semanticURI="urn:lsid:marinespecies.org:taxname:763805" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina angustiumbilicata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=763805</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds11947181.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. angustiumbilicata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds11947182" source="data" type="string">
+<md:parameter id="col13.ds11947182.param37975">
+<md:name>Globigerina brevis</md:name>
+<md:shortName>G. brevis</md:shortName>
+<md:term endOffset="18" fragment="1" id="col13.ds11947182.param37975.term1047813" semanticURI="urn:lsid:marinespecies.org:taxname:735115" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina brevis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735115</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds11947182.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. brevis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds11947183" source="data" type="string">
+<md:parameter id="col14.ds11947183.param37960">
+<md:name>Globigerina ampliapertura</md:name>
+<md:shortName>G. ampliapertura</md:shortName>
+<md:term endOffset="25" fragment="1" id="col14.ds11947183.param37960.term1047677" semanticURI="urn:lsid:marinespecies.org:taxname:735110" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina ampliapertura</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735110</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds11947183.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. ampliapertura</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds11947184" source="data" type="string">
+<md:parameter id="col15.ds11947184.param38055">
+<md:name>Globigerina linaperta</md:name>
+<md:shortName>G. linaperta</md:shortName>
+<md:term endOffset="21" fragment="1" id="col15.ds11947184.param38055.term1047825" semanticURI="urn:lsid:marinespecies.org:taxname:735125" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina linaperta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735125</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds11947184.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. linaperta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds11947185" source="data" type="string">
+<md:parameter id="col16.ds11947185.param12587">
+<md:name>Globigerina bulloides</md:name>
+<md:shortName>G. bulloides</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+<md:term endOffset="21" fragment="1" id="col16.ds11947185.param12587.term1047579" semanticURI="urn:lsid:marinespecies.org:taxname:113434" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds11947185.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. bulloides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds11947186" source="data" type="string">
+<md:parameter id="col17.ds11947186.param12597">
+<md:name>Globigerina falconensis</md:name>
+<md:shortName>G. falconensis</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221249</md:URI>
+<md:term endOffset="23" fragment="1" id="col17.ds11947186.param12597.term1047607" semanticURI="urn:lsid:marinespecies.org:taxname:221249" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina falconensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221249</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds11947186.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. falconensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds11947187" source="data" type="string">
+<md:parameter id="col18.ds11947187.param91719">
+<md:name>Globigerina juvenilis</md:name>
+<md:shortName>G. juvenilis</md:shortName>
+<md:term endOffset="21" fragment="1" id="col18.ds11947187.param91719.term1047820" semanticURI="urn:lsid:marinespecies.org:taxname:735123" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina juvenilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735123</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds11947187.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. juvenilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds11947188" source="data" type="string">
+<md:parameter id="col19.ds11947188.param37974">
+<md:name>Globigerina brazieri</md:name>
+<md:shortName>G. brazieri</md:shortName>
+<md:term endOffset="20" fragment="1" id="col19.ds11947188.param37974.term1047735" semanticURI="urn:lsid:marinespecies.org:taxname:735114" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina brazieri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735114</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds11947188.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. brazieri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" id="col20.ds11947189" source="data" type="string">
+<md:parameter id="col20.ds11947189.param17991">
+<md:name>Globigerina woodi</md:name>
+<md:shortName>G. woodi</md:shortName>
+<md:term endOffset="17" fragment="1" id="col20.ds11947189.param17991.term1047536" semanticURI="urn:lsid:marinespecies.org:taxname:735137" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina woodi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735137</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds11947189.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. woodi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds11947190" source="data" type="string">
+<md:parameter id="col21.ds11947190.param38003">
+<md:name>Globigerina connecta</md:name>
+<md:shortName>G. connecta</md:shortName>
+</md:parameter>
+<md:PI id="col21.ds11947190.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. connecta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds11947191" source="data" type="string">
+<md:parameter id="col22.ds11947191.param12592">
+<md:name>Globigerina decoraperta</md:name>
+<md:shortName>G. decoraperta</md:shortName>
+</md:parameter>
+<md:PI id="col22.ds11947191.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. decoraperta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" id="col23.ds11947192" source="data" type="string">
+<md:parameter id="col23.ds11947192.param38071">
+<md:name>Globigerina nepenthes</md:name>
+<md:shortName>G. nepenthes</md:shortName>
+<md:term endOffset="21" fragment="1" id="col23.ds11947192.param38071.term1047731" semanticURI="urn:lsid:marinespecies.org:taxname:735126" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina nepenthes</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735126</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds11947192.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. nepenthes</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds11947193" source="data" type="string">
+<md:parameter id="col24.ds11947193.param12602">
+<md:name>Globigerina ouachitaensis</md:name>
+<md:shortName>G. ouachitaensis</md:shortName>
+<md:term endOffset="25" fragment="1" id="col24.ds11947193.param12602.term1047755" semanticURI="urn:lsid:marinespecies.org:taxname:735127" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina ouachitaensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735127</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds11947193.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. ouachitaensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds11947194" source="data" type="string">
+<md:parameter id="col25.ds11947194.param12607">
+<md:name>Globigerina quinqueloba</md:name>
+<md:shortName>G. quinqueloba</md:shortName>
+<md:term endOffset="23" fragment="1" id="col25.ds11947194.param12607.term1047697" semanticURI="urn:lsid:marinespecies.org:taxname:221248" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina quinqueloba</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221248</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds11947194.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. quinqueloba</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" id="col26.ds11947195" source="data" type="string">
+<md:parameter id="col26.ds11947195.param38098">
+<md:name>Globigerina prenepenthes</md:name>
+<md:shortName>G. prenepenthes</md:shortName>
+</md:parameter>
+<md:PI id="col26.ds11947195.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. prenepenthes</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" id="col27.ds11947196" source="data" type="string">
+<md:parameter id="col27.ds11947196.param37961">
+<md:name>Globigerina angiporoides</md:name>
+<md:shortName>G. angiporoides</md:shortName>
+<md:term endOffset="24" fragment="1" id="col27.ds11947196.param37961.term1047810" semanticURI="urn:lsid:marinespecies.org:taxname:735111" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina angiporoides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735111</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col27.ds11947196.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. angiporoides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" id="col28.ds11947197" source="data" type="string">
+<md:parameter id="col28.ds11947197.param38053">
+<md:name>Globigerina labiacrassata</md:name>
+<md:shortName>G. labiacrassata</md:shortName>
+<md:term endOffset="25" fragment="1" id="col28.ds11947197.param38053.term1047824" semanticURI="urn:lsid:marinespecies.org:taxname:735124" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina labiacrassata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735124</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds11947197.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. labiacrassata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" id="col29.ds11947198" source="data" type="string">
+<md:parameter id="col29.ds11947198.param37959">
+<md:name>Globigerina altiapertura</md:name>
+<md:shortName>G. altiapertura</md:shortName>
+</md:parameter>
+<md:PI id="col29.ds11947198.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. altiapertura</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" id="col30.ds11947199" source="data" type="string">
+<md:parameter id="col30.ds11947199.param12675">
+<md:name>Globigerinoides subquadratus</md:name>
+<md:shortName>G. subquadratus</md:shortName>
+<md:term endOffset="28" fragment="1" id="col30.ds11947199.param12675.term2651641" semanticURI="urn:lsid:marinespecies.org:taxname:926915" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides subquadratus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=926915</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col30.ds11947199.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. subquadratus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" id="col31.ds11947200" source="data" type="string">
+<md:parameter id="col31.ds11947200.param12672">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:shortName>G. sacculifer</md:shortName>
+<md:term endOffset="26" fragment="1" id="col31.ds11947200.param12672.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col31.ds11947200.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. sacculifer</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" id="col32.ds11947201" source="data" type="string">
+<md:parameter id="col32.ds11947201.param12677">
+<md:name>Globigerinoides trilobus</md:name>
+<md:shortName>G. trilobus</md:shortName>
+</md:parameter>
+<md:PI id="col32.ds11947201.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. trilobus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" id="col33.ds11947202" source="data" type="string">
+<md:parameter id="col33.ds11947202.param12620">
+<md:name>Globigerinatheka semiinvoluta</md:name>
+<md:shortName>G. semiinvoluta</md:shortName>
+<md:term endOffset="29" fragment="1" id="col33.ds11947202.param12620.term1975278" semanticURI="urn:lsid:marinespecies.org:taxname:993519" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinatheka semiinvoluta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=993519</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col33.ds11947202.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. semiinvoluta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" id="col34.ds11947203" source="data" type="string">
+<md:parameter id="col34.ds11947203.param12615">
+<md:name>Globigerinatheka index</md:name>
+<md:shortName>G. index</md:shortName>
+</md:parameter>
+<md:PI id="col34.ds11947203.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. index</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" id="col35.ds11947204" source="data" type="string">
+<md:parameter id="col35.ds11947204.param37945">
+<md:name>Globanomalina micra</md:name>
+<md:shortName>G. micra</md:shortName>
+<md:term endOffset="19" fragment="1" id="col35.ds11947204.param37945.term1047748" semanticURI="urn:lsid:marinespecies.org:taxname:735846" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globanomalina micra</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735846</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col35.ds11947204.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. micra</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" id="col36.ds11947205" source="data" type="string">
+<md:parameter id="col36.ds11947205.param12626">
+<md:name>Globigerinella obesa</md:name>
+<md:shortName>G. obesa</md:shortName>
+<md:term endOffset="20" fragment="1" id="col36.ds11947205.param12626.term1047725" semanticURI="urn:lsid:marinespecies.org:taxname:735139" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinella obesa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735139</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col36.ds11947205.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. obesa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" id="col37.ds11947206" source="data" type="string">
+<md:parameter id="col37.ds11947206.param12628">
+<md:name>Globigerinella pseudobesa</md:name>
+<md:shortName>G. pseudobesa</md:shortName>
+</md:parameter>
+<md:PI id="col37.ds11947206.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. pseudobesa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" id="col38.ds11947207" source="data" type="string">
+<md:parameter id="col38.ds11947207.param12650">
+<md:name>Globigerinita glutinata</md:name>
+<md:shortName>G. glutinata</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+<md:term endOffset="23" fragment="1" id="col38.ds11947207.param12650.term1047615" semanticURI="urn:lsid:marinespecies.org:taxname:113464" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita glutinata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col38.ds11947207.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. glutinata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" id="col39.ds11947208" source="data" type="string">
+<md:parameter id="col39.ds11947208.param12654">
+<md:name>Globigerinita uvula</md:name>
+<md:shortName>G. uvula</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113465</md:URI>
+<md:term endOffset="19" fragment="1" id="col39.ds11947208.param12654.term1047494" semanticURI="urn:lsid:marinespecies.org:taxname:113465" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita uvula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113465</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col39.ds11947208.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. uvula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" id="col40.ds11947209" source="data" type="string">
+<md:parameter id="col40.ds11947209.param12695">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:shortName>G. dehiscens</md:shortName>
+<md:term endOffset="23" fragment="1" id="col40.ds11947209.param12695.term1047776" semanticURI="urn:lsid:marinespecies.org:taxname:735166" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735166</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col40.ds11947209.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. dehiscens</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" id="col41.ds11947210" source="data" type="string">
+<md:parameter id="col41.ds11947210.param38365">
+<md:name>Globoquadrina venezuelana</md:name>
+<md:shortName>G. venezuelana</md:shortName>
+</md:parameter>
+<md:PI id="col41.ds11947210.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. venezuelana</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" id="col42.ds11947211" source="data" type="string">
+<md:parameter id="col42.ds11947211.param16351">
+<md:name>Globorotalia kugleri</md:name>
+<md:shortName>G. kugleri</md:shortName>
+</md:parameter>
+<md:PI id="col42.ds11947211.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. kugleri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" id="col43.ds11947212" source="data" type="string">
+<md:parameter id="col43.ds11947212.param12754">
+<md:name>Globorotalia peripheroronda</md:name>
+<md:shortName>G. peripheroronda</md:shortName>
+</md:parameter>
+<md:PI id="col43.ds11947212.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. peripheroronda</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" id="col44.ds11947213" source="data" type="string">
+<md:parameter id="col44.ds11947213.param121521">
+<md:name>Globorotalia cf. peripheroacuta</md:name>
+<md:shortName>G. cf. peripheroacuta</md:shortName>
+</md:parameter>
+<md:PI id="col44.ds11947213.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. cf. peripheroacuta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" id="col45.ds11947214" source="data" type="string">
+<md:parameter id="col45.ds11947214.param12729">
+<md:name>Globorotalia incognita</md:name>
+<md:shortName>G. incognita</md:shortName>
+<md:term endOffset="22" fragment="1" id="col45.ds11947214.param12729.term1047913" semanticURI="urn:lsid:marinespecies.org:taxname:735187" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia incognita</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735187</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col45.ds11947214.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. incognita</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" id="col46.ds11947215" source="data" type="string">
+<md:parameter id="col46.ds11947215.param121522">
+<md:name>Globorotalia cf. opima</md:name>
+<md:shortName>G. cf. opima</md:shortName>
+<md:term endOffset="22" fragment="1" id="col46.ds11947215.param121522.term1047849" semanticURI="urn:lsid:marinespecies.org:taxname:735197" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia opima</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735197</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col46.ds11947215.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. cf. opima</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" id="col47.ds11947216" source="data" type="string">
+<md:parameter id="col47.ds11947216.param12712">
+<md:name>Globorotalia conica</md:name>
+<md:shortName>G. conica</md:shortName>
+<md:term endOffset="19" fragment="1" id="col47.ds11947216.param12712.term1047911" semanticURI="urn:lsid:marinespecies.org:taxname:735182" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia conica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735182</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col47.ds11947216.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. conica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" id="col48.ds11947217" source="data" type="string">
+<md:parameter id="col48.ds11947217.param38561">
+<md:name>Globorotalia nana</md:name>
+<md:shortName>G. nana</md:shortName>
+<md:term endOffset="17" fragment="1" id="col48.ds11947217.param38561.term1210867" semanticURI="urn:lsid:itis.gov:itis_tsn:45786" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Globorotalia nana</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=45786</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col48.ds11947217.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. nana</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" id="col49.ds11947218" source="data" type="string">
+<md:parameter id="col49.ds11947218.param38615">
+<md:name>Globorotalia pseudocontinuosa</md:name>
+<md:shortName>G. pseudocontinuosa</md:shortName>
+</md:parameter>
+<md:PI id="col49.ds11947218.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. pseudocontinuosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" id="col50.ds11947219" source="data" type="string">
+<md:parameter id="col50.ds11947219.param12779">
+<md:name>Globorotalia zealandica</md:name>
+<md:shortName>G. zealandica</md:shortName>
+<md:term endOffset="23" fragment="1" id="col50.ds11947219.param12779.term1047538" semanticURI="urn:lsid:marinespecies.org:taxname:735210" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia zealandica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735210</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col50.ds11947219.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. zealandica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" id="col51.ds11947220" source="data" type="string">
+<md:parameter id="col51.ds11947220.param12760">
+<md:name>Globorotalia praescitula</md:name>
+<md:shortName>G. praescitula</md:shortName>
+<md:term endOffset="24" fragment="1" id="col51.ds11947220.param12760.term1047537" semanticURI="urn:lsid:marinespecies.org:taxname:735203" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia praescitula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735203</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col51.ds11947220.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. praescitula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" id="col52.ds11947221" source="data" type="string">
+<md:parameter id="col52.ds11947221.param12746">
+<md:name>Globorotalia miozea</md:name>
+<md:shortName>G. miozea</md:shortName>
+<md:term endOffset="19" fragment="1" id="col52.ds11947221.param12746.term1047691" semanticURI="urn:lsid:marinespecies.org:taxname:735194" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia miozea</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735194</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col52.ds11947221.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. miozea</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" id="col53.ds11947222" source="data" type="string">
+<md:parameter id="col53.ds11947222.param12743">
+<md:name>Globorotalia miotumida</md:name>
+<md:shortName>G. miotumida</md:shortName>
+<md:term endOffset="22" fragment="1" id="col53.ds11947222.param12743.term1047847" semanticURI="urn:lsid:marinespecies.org:taxname:735193" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia miotumida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735193</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col53.ds11947222.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. miotumida</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" id="col54.ds11947223" source="data" type="string">
+<md:parameter id="col54.ds11947223.param12750">
+<md:name>Globorotalia panda</md:name>
+<md:shortName>G. panda</md:shortName>
+<md:term endOffset="18" fragment="1" id="col54.ds11947223.param12750.term1047726" semanticURI="urn:lsid:marinespecies.org:taxname:735198" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia panda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735198</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col54.ds11947223.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. panda</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" id="col55.ds11947224" source="data" type="string">
+<md:parameter id="col55.ds11947224.param12759">
+<md:name>Globorotalia praemenardii</md:name>
+<md:shortName>G. praemenardii</md:shortName>
+<md:term endOffset="25" fragment="1" id="col55.ds11947224.param12759.term1047727" semanticURI="urn:lsid:marinespecies.org:taxname:735202" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia praemenardii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735202</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col55.ds11947224.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. praemenardii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" id="col56.ds11947225" source="data" type="string">
+<md:parameter id="col56.ds11947225.param12767">
+<md:name>Globorotalia scitula</md:name>
+<md:shortName>G. scitula</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+<md:term endOffset="20" fragment="1" id="col56.ds11947225.param12767.term1047612" semanticURI="urn:lsid:marinespecies.org:taxname:113452" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia scitula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col56.ds11947225.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. scitula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" id="col57.ds11947226" source="data" type="string">
+<md:parameter id="col57.ds11947226.param38515">
+<md:name>Globorotalia insolita</md:name>
+<md:shortName>G. insolita</md:shortName>
+</md:parameter>
+<md:PI id="col57.ds11947226.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. insolita</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" id="col58.ds11947227" source="data" type="string">
+<md:parameter id="col58.ds11947227.param38487">
+<md:name>Globorotalia gemma</md:name>
+<md:shortName>G. gemma</md:shortName>
+<md:term endOffset="18" fragment="1" id="col58.ds11947227.param38487.term1047844" semanticURI="urn:lsid:marinespecies.org:taxname:760722" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia gemma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=760722</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col58.ds11947227.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. gemma</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" id="col59.ds11947228" source="data" type="string">
+<md:parameter id="col59.ds11947228.param38560">
+<md:name>Globorotalia munda</md:name>
+<md:shortName>G. munda</md:shortName>
+<md:term endOffset="18" fragment="1" id="col59.ds11947228.param38560.term1047848" semanticURI="urn:lsid:marinespecies.org:taxname:735196" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia munda</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735196</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col59.ds11947228.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. munda</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" id="col60.ds11947229" source="data" type="string">
+<md:parameter id="col60.ds11947229.param38548">
+<md:name>Globorotalia minutissima</md:name>
+<md:shortName>G. minutissima</md:shortName>
+<md:term endOffset="24" fragment="1" id="col60.ds11947229.param38548.term1047846" semanticURI="urn:lsid:marinespecies.org:taxname:735192" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia minutissima</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735192</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col60.ds11947229.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. minutissima</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" id="col61.ds11947230" source="data" type="string">
+<md:parameter id="col61.ds11947230.param38655">
+<md:name>Globorotalia siakensis</md:name>
+<md:shortName>G. siakensis</md:shortName>
+</md:parameter>
+<md:PI id="col61.ds11947230.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. siakensis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" id="col62.ds11947231" source="data" type="string">
+<md:parameter id="col62.ds11947231.param12768">
+<md:name>Globorotalia semivera</md:name>
+<md:shortName>G. semivera</md:shortName>
+</md:parameter>
+<md:PI id="col62.ds11947231.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. semivera</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" id="col63.ds11947232" source="data" type="string">
+<md:parameter id="col63.ds11947232.param120163">
+<md:name>Globorotalia cf. bella</md:name>
+<md:shortName>G. cf. bella</md:shortName>
+</md:parameter>
+<md:PI id="col63.ds11947232.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. cf. bella</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" id="col64.ds11947233" source="data" type="string">
+<md:parameter id="col64.ds11947233.param17992">
+<md:name>Globorotalia mayeri</md:name>
+<md:shortName>G. mayeri</md:shortName>
+</md:parameter>
+<md:PI id="col64.ds11947233.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. mayeri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" id="col65.ds11947234" source="data" type="string">
+<md:parameter id="col65.ds11947234.param38379">
+<md:name>Globorotalia aculeata</md:name>
+<md:shortName>G. aculeata</md:shortName>
+<md:term endOffset="21" fragment="1" id="col65.ds11947234.param38379.term1047841" semanticURI="urn:lsid:marinespecies.org:taxname:735178" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia aculeata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735178</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col65.ds11947234.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. aculeata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" id="col66.ds11947235" source="data" type="string">
+<md:parameter id="col66.ds11947235.param12784">
+<md:name>Globorotaloides suteri</md:name>
+<md:shortName>G. suteri</md:shortName>
+<md:term endOffset="22" fragment="1" id="col66.ds11947235.param12784.term1047738" semanticURI="urn:lsid:marinespecies.org:taxname:735171" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotaloides suteri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735171</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col66.ds11947235.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. suteri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" id="col67.ds11947236" source="data" type="string">
+<md:parameter id="col67.ds11947236.param12782">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:shortName>G. hexagonus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+<md:term endOffset="25" fragment="1" id="col67.ds11947236.param12782.term1902075" semanticURI="urn:lsid:marinespecies.org:taxname:1026605" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col67.ds11947236.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. hexagonus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" id="col68.ds11947237" source="data" type="string">
+<md:parameter id="col68.ds11947237.param12786">
+<md:name>Globorotaloides testarugosa</md:name>
+<md:shortName>G. testarugosa</md:shortName>
+</md:parameter>
+<md:PI id="col68.ds11947237.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. testarugosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" id="col69.ds11947238" source="data" type="string">
+<md:parameter id="col69.ds11947238.param38714">
+<md:name>Globorotaloides turgidus</md:name>
+<md:shortName>G. turgidus</md:shortName>
+</md:parameter>
+<md:PI id="col69.ds11947238.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>G. turgidus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" id="col70.ds11947239" source="data" type="string">
+<md:parameter id="col70.ds11947239.param12946">
+<md:name>Orbulina universa</md:name>
+<md:shortName>O. universa</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113460</md:URI>
+<md:term endOffset="17" fragment="1" id="col70.ds11947239.param12946.term1047597" semanticURI="urn:lsid:marinespecies.org:taxname:113460" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orbulina universa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113460</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col70.ds11947239.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>O. universa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" id="col71.ds11947240" source="data" type="string">
+<md:parameter id="col71.ds11947240.param12945">
+<md:name>Orbulina suturalis</md:name>
+<md:shortName>O. suturalis</md:shortName>
+<md:term endOffset="18" fragment="1" id="col71.ds11947240.param12945.term1047686" semanticURI="urn:lsid:marinespecies.org:taxname:735147" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orbulina suturalis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735147</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col71.ds11947240.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>O. suturalis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" id="col72.ds11947241" source="data" type="string">
+<md:parameter id="col72.ds11947241.param38967">
+<md:name>Praeorbulina glomerosa curva</md:name>
+<md:shortName>P. glomerosa curva</md:shortName>
+</md:parameter>
+<md:PI id="col72.ds11947241.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>P. glomerosa curva</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="73" id="col73.ds11947242" source="data" type="string">
+<md:parameter id="col73.ds11947242.param12936">
+<md:name>Neogloboquadrina continuosa</md:name>
+<md:shortName>N. continuosa</md:shortName>
+</md:parameter>
+<md:PI id="col73.ds11947242.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>N. continuosa</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="74" id="col74.ds11947243" source="data" type="string">
+<md:parameter id="col74.ds11947243.param12940">
+<md:name>Neogloboquadrina nympha</md:name>
+<md:shortName>N. nympha</md:shortName>
+</md:parameter>
+<md:PI id="col74.ds11947243.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>N. nympha</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="75" id="col75.ds11947244" source="data" type="string">
+<md:parameter id="col75.ds11947244.param12941">
+<md:name>Neogloboquadrina pachyderma</md:name>
+<md:shortName>N. pachyderma</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113458</md:URI>
+<md:term endOffset="27" fragment="1" id="col75.ds11947244.param12941.term1045155" semanticURI="urn:lsid:marinespecies.org:taxname:113458" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina pachyderma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113458</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col75.ds11947244.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>N. pachyderma</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="76" id="col76.ds11947245" source="data" type="string">
+<md:parameter id="col76.ds11947245.param39008">
+<md:name>Sphaeroidinella disjuncta</md:name>
+<md:shortName>S. disjuncta</md:shortName>
+</md:parameter>
+<md:PI id="col76.ds11947245.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>S. disjuncta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="77" id="col77.ds11947246" source="data" type="string">
+<md:parameter id="col77.ds11947246.param39014">
+<md:name>Sphaeroidinella seminulina</md:name>
+<md:shortName>S. seminulina</md:shortName>
+<md:term endOffset="26" fragment="1" id="col77.ds11947246.param39014.term1047784" semanticURI="urn:lsid:marinespecies.org:taxname:735151" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphaeroidinella seminulina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735151</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col77.ds11947246.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>S. seminulina</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="78" id="col78.ds11947247" source="data" type="string">
+<md:parameter id="col78.ds11947247.param39072">
+<md:name>Truncorotaloides collacteus</md:name>
+<md:shortName>T. collacteus</md:shortName>
+</md:parameter>
+<md:PI id="col78.ds11947247.pi28499">
+<md:lastName>Jenkins</md:lastName>
+<md:firstName>D Graham</md:firstName>
+</md:PI>
+<md:caption>T. collacteus</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28499</md:techKeyword>
+<md:techKeyword type="autoGenerated">author32178</md:techKeyword>
+<md:techKeyword type="autoGenerated">author801</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param120163</md:techKeyword>
+<md:techKeyword type="autoGenerated">param121521</md:techKeyword>
+<md:techKeyword type="autoGenerated">param121522</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12492</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12498</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12508</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12585</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12587</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12592</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12595</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12597</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12602</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12607</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12620</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12626</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12628</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12650</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12654</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12672</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12675</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12677</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12695</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12712</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12729</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12743</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12746</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12750</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12754</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12759</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12760</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12767</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12768</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12779</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12782</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12784</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12786</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12936</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12940</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12941</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12945</md:techKeyword>
+<md:techKeyword type="autoGenerated">param12946</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param13906</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16351</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17991</md:techKeyword>
+<md:techKeyword type="autoGenerated">param17992</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37914</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37945</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37959</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37960</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37961</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37974</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37975</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38003</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38053</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38071</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38098</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38365</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38487</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38515</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38548</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38560</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38655</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38714</md:techKeyword>
+<md:techKeyword type="autoGenerated">param38967</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39008</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39014</md:techKeyword>
+<md:techKeyword type="autoGenerated">param39072</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57648</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param810</md:techKeyword>
+<md:techKeyword type="autoGenerated">param91719</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi28499</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref38227</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref813</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045155</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047494</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047527</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047536</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047537</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047538</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047579</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047597</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047607</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047615</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047677</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047686</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047691</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047697</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047725</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047726</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047727</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047728</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047731</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047734</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047735</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047738</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047748</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047750</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047751</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047754</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047755</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047784</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047799</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047810</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047813</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047820</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047824</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047825</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047844</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047846</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047847</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047848</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047849</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047911</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047913</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1210867</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1902075</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1975278</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2651641</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663481</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49384</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:47:47Z"/>
+<md:entry key="lastModified" value="2017-04-21T08:51:48"/>
+<md:entry key="filename" value="90-593_plank_foram_B"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-12-28T03:08:25"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

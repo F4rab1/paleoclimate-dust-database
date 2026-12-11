@@ -1,0 +1,885 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset805060">
+<md:author id="dataset.author23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:author>
+<md:author id="dataset.author22686">
+<md:lastName>Lehman</md:lastName>
+<md:firstName>Benoît</md:firstName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>(Table 2) Interval mean sedimentation rates for ODP Leg 162 holes</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.805060</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.805061</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref38630" relationType="Related to" relationTypeId="12">
+<md:author id="ref38630.author23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:author>
+<md:author id="ref38630.author22686">
+<md:lastName>Lehman</md:lastName>
+<md:firstName>Benoît</md:firstName>
+</md:author>
+<md:year>1999</md:year>
+<md:title>Magnetic stratigraphy of North Atlantic Sites 980-984</md:title>
+<md:type id="ref38630.reftype15">book chapter</md:type>
+<md:source>In: Raymo, ME; Jansen, E; Blum, P; Herbert, TD (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>162</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.162.002.1999</md:URI>
+<md:pages>1-18</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-24.082499999999982</md:westBoundLongitude>
+<md:eastBoundLongitude>-14.650800000000004</md:eastBoundLongitude>
+<md:southBoundLatitude>55.4772</md:southBoundLatitude>
+<md:northBoundLatitude>61.4256</md:northBoundLatitude>
+<md:meanLongitude>-19.215120000000013</md:meanLongitude>
+<md:meanLatitude>58.457</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1995-07-10T08:46:00</md:minDateTime>
+<md:maxDateTime>1995-07-29T17:42:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2184.0</md:min>
+<md:max>-1134.0</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event49479" typeName="Generic Event">
+<md:label>162-980A</md:label>
+<md:latitude>55.4848</md:latitude>
+<md:longitude>-14.7022</md:longitude>
+<md:location id="event49479.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2182.0</md:elevation>
+<md:dateTime>1995-07-10T08:46:00</md:dateTime>
+<md:dateTime2>1995-07-11T01:40:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49479.campaign3375434" legacyId="event49479.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49479.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49479.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49479.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49479.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">113.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">117.62 m</md:attribute>
+<md:comment>12 cores; 113.9 m cored; 0 m drilled; 103.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49480" typeName="Generic Event">
+<md:label>162-980B</md:label>
+<md:latitude>55.485</md:latitude>
+<md:longitude>-14.7023</md:longitude>
+<md:location id="event49480.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2179.0</md:elevation>
+<md:dateTime>1995-07-11T01:40:00</md:dateTime>
+<md:dateTime2>1995-07-11T13:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49480.campaign3375434" legacyId="event49480.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49480.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49480.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49480.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49480.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">118.2 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">122.48 m</md:attribute>
+<md:comment>13 cores; 118.2 m cored; 0 m drilled; 103.6 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49481" typeName="Generic Event">
+<md:label>162-980C</md:label>
+<md:latitude>55.485</md:latitude>
+<md:longitude>-14.7023</md:longitude>
+<md:location id="event49481.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2179.0</md:elevation>
+<md:dateTime>1995-07-11T13:00:00</md:dateTime>
+<md:dateTime2>1995-07-11T22:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49481.campaign3375434" legacyId="event49481.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49481.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49481.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49481.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49481.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">121.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">126.61 m</md:attribute>
+<md:comment>14 cores; 121.6 m cored; 0 m drilled; 104.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49482" typeName="Generic Event">
+<md:label>162-981A</md:label>
+<md:latitude>55.4772</md:latitude>
+<md:longitude>-14.6508</md:longitude>
+<md:location id="event49482.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2184.0</md:elevation>
+<md:dateTime>1995-07-12T01:20:00</md:dateTime>
+<md:dateTime2>1995-07-13T07:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49482.campaign3375434" legacyId="event49482.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49482.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49482.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49482.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49482.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">320 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">327.51 m</md:attribute>
+<md:comment>34 cores; 320 m cored; 0 m drilled; 102.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49483" typeName="Generic Event">
+<md:label>162-981B</md:label>
+<md:latitude>55.4775</md:latitude>
+<md:longitude>-14.6508</md:longitude>
+<md:location id="event49483.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2184.0</md:elevation>
+<md:dateTime>1995-07-13T07:00:00</md:dateTime>
+<md:dateTime2>1995-07-13T22:55:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49483.campaign3375434" legacyId="event49483.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49483.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49483.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49483.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49483.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">220.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">227.29 m</md:attribute>
+<md:comment>24 cores; 220.9 m cored; 0 m drilled; 102.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49485" typeName="Generic Event">
+<md:label>162-982A</md:label>
+<md:latitude>57.5</md:latitude>
+<md:longitude>-15.8667</md:longitude>
+<md:location id="event49485.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1135.0</md:elevation>
+<md:dateTime>1995-07-15T18:15:00</md:dateTime>
+<md:dateTime2>1995-07-16T12:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49485.campaign3375434" legacyId="event49485.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49485.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49485.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49485.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49485.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">248.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">253.23 m</md:attribute>
+<md:comment>27 cores; 248.7 m cored; 0 m drilled; 101.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49486" typeName="Generic Event">
+<md:label>162-982B</md:label>
+<md:latitude>57.5167</md:latitude>
+<md:longitude>-15.85</md:longitude>
+<md:location id="event49486.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1134.0</md:elevation>
+<md:dateTime>1995-07-16T12:00:00</md:dateTime>
+<md:dateTime2>1995-07-19T02:25:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49486.campaign3375434" legacyId="event49486.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49486.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49486.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49486.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49486.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">614.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">488.5 m</md:attribute>
+<md:comment>65 cores; 614.9 m cored; 0 m drilled; 79.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49487" typeName="Generic Event">
+<md:label>162-982C</md:label>
+<md:latitude>57.517</md:latitude>
+<md:longitude>-15.85</md:longitude>
+<md:location id="event49487.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1134.0</md:elevation>
+<md:dateTime>1995-07-19T02:25:00</md:dateTime>
+<md:dateTime2>1995-07-19T16:10:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49487.campaign3375434" legacyId="event49487.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49487.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49487.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49487.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49487.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">250.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">256.49 m</md:attribute>
+<md:comment>27 cores; 250.8 m cored; 0 m drilled; 102.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49489" typeName="Generic Event">
+<md:label>162-983A</md:label>
+<md:latitude>60.4033</md:latitude>
+<md:longitude>-23.6406</md:longitude>
+<md:location id="event49489.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1983.0</md:elevation>
+<md:dateTime>1995-07-21T11:58:00</md:dateTime>
+<md:dateTime2>1995-07-22T09:29:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49489.campaign3375434" legacyId="event49489.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49489.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49489.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49489.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49489.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">254.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">264.42 m</md:attribute>
+<md:comment>27 cores; 254.4 m cored; 0 m drilled; 103.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49490" typeName="Generic Event">
+<md:label>162-983B</md:label>
+<md:latitude>60.4036</md:latitude>
+<md:longitude>-23.6406</md:longitude>
+<md:location id="event49490.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1983.0</md:elevation>
+<md:dateTime>1995-07-22T09:29:00</md:dateTime>
+<md:dateTime2>1995-07-23T03:09:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49490.campaign3375434" legacyId="event49490.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49490.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49490.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49490.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49490.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">251.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">261.83 m</md:attribute>
+<md:comment>27 cores; 251.7 m cored; 0 m drilled; 104 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49491" typeName="Generic Event">
+<md:label>162-983C</md:label>
+<md:latitude>60.4036</md:latitude>
+<md:longitude>-23.6408</md:longitude>
+<md:location id="event49491.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1985.0</md:elevation>
+<md:dateTime>1995-07-23T03:09:00</md:dateTime>
+<md:dateTime2>1995-07-24T02:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49491.campaign3375434" legacyId="event49491.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49491.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49491.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49491.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49491.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">260.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">271.75 m</md:attribute>
+<md:comment>28 cores; 260.4 m cored; 0 m drilled; 104.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49492" typeName="Generic Event">
+<md:label>162-984A</md:label>
+<md:latitude>61.4251</md:latitude>
+<md:longitude>-24.0822</md:longitude>
+<md:location id="event49492.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1649.0</md:elevation>
+<md:dateTime>1995-07-24T10:20:00</md:dateTime>
+<md:dateTime2>1995-07-25T02:46:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49492.campaign3375434" legacyId="event49492.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49492.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49492.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49492.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49492.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">176.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">180.16 m</md:attribute>
+<md:comment>19 cores; 176.1 m cored; 0 m drilled; 102.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49493" typeName="Generic Event">
+<md:label>162-984B</md:label>
+<md:latitude>61.4253</md:latitude>
+<md:longitude>-24.0825</md:longitude>
+<md:location id="event49493.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1648.0</md:elevation>
+<md:dateTime>1995-07-25T02:46:00</md:dateTime>
+<md:dateTime2>1995-07-28T08:20:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49493.campaign3375434" legacyId="event49493.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49493.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49493.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49493.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49493.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">503.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">458.26 m</md:attribute>
+<md:comment>53 cores; 503.7 m cored; 0 m drilled; 91 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49494" typeName="Generic Event">
+<md:label>162-984C</md:label>
+<md:latitude>61.4253</md:latitude>
+<md:longitude>-24.0825</md:longitude>
+<md:location id="event49494.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1649.0</md:elevation>
+<md:dateTime>1995-07-28T08:20:00</md:dateTime>
+<md:dateTime2>1995-07-29T01:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49494.campaign3375434" legacyId="event49494.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49494.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49494.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49494.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49494.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">290.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">296 m</md:attribute>
+<md:comment>31 core; 290.4 m cored; 0 m drilled; 101.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49495" typeName="Generic Event">
+<md:label>162-984D</md:label>
+<md:latitude>61.4256</md:latitude>
+<md:longitude>-24.0825</md:longitude>
+<md:location id="event49495.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1648.0</md:elevation>
+<md:dateTime>1995-07-29T01:45:00</md:dateTime>
+<md:dateTime2>1995-07-29T17:42:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49495.campaign3375434" legacyId="event49495.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49495.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49495.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49495.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49495.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">270.7 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">115.22 m</md:attribute>
+<md:comment>12 cores; 112.9 m cored; 0 m drilled; 102.1 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">492</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>DEPTH, sediment is given in mbsf. Polarity chron boundary ages from Cande and Kent (1995, doi:10.1029/94JB03098).</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1455861" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds1455861" source="event" type="numeric">
+<md:parameter id="col1.ds1455861.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds1455861" source="event" type="numeric">
+<md:parameter id="col2.ds1455861.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0" id="col3.ds1455861" source="event" type="numeric">
+<md:parameter id="col3.ds1455861.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds11971551" source="data" type="string">
+<md:parameter id="col4.ds11971551.param15372">
+<md:name>Chronozone</md:name>
+<md:shortName>Chronozone</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds11971551.pi23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:PI>
+<md:comment>interval</md:comment>
+<md:caption>Chronozone (interval)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="###0" id="col5.ds11971552" source="data" type="numeric">
+<md:parameter id="col5.ds11971552.param6167">
+<md:name>Age, minimum/young</md:name>
+<md:shortName>Age min</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col5.ds11971552.param6167.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col5.ds11971552.param6167.term41019" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>minimum</md:name>
+</md:term>
+<md:term endOffset="18" fragment="3" id="col5.ds11971552.param6167.term1081569" semanticURI="urn:obo:pato:term:0000309" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>young</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000309</md:URI>
+</md:term>
+<md:term id="col5.ds11971552.param6167.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11971552.pi23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:PI>
+<md:caption>Age min [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0" id="col6.ds11971553" source="data" type="numeric">
+<md:parameter id="col6.ds11971553.param6168">
+<md:name>Age, maximum/old</md:name>
+<md:shortName>Age max</md:shortName>
+<md:unit>ka</md:unit>
+<md:term endOffset="3" fragment="1" id="col6.ds11971553.param6168.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col6.ds11971553.param6168.term38492" startOffset="5" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximum</md:name>
+</md:term>
+<md:term endOffset="16" fragment="3" id="col6.ds11971553.param6168.term1073892" semanticURI="urn:obo:pato:term:0000308" startOffset="13" terminologyId="14" terminologyLabel="PATO">
+<md:name>old</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000308</md:URI>
+</md:term>
+<md:term id="col6.ds11971553.param6168.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds11971553.pi23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:PI>
+<md:caption>Age max [ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="7" format="###0.0" id="col7.ds1455860" source="geocode" type="numeric">
+<md:parameter id="col7.ds1455860.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col7.ds1455860.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col7.ds1455860.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.000" id="col8.ds11971555" source="data" type="numeric">
+<md:parameter id="col8.ds11971555.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col8.ds11971555.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds11971555.pi23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:PI>
+<md:comment>calculated with mbsf</md:comment>
+<md:caption>SR [cm/ka] (calculated with mbsf)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.000" id="col9.ds11971556" source="data" type="numeric">
+<md:parameter id="col9.ds11971556.param7">
+<md:name>Sedimentation rate</md:name>
+<md:shortName>SR</md:shortName>
+<md:unit>cm/ka</md:unit>
+<md:term endOffset="18" fragment="1" id="col9.ds11971556.param7.term43398" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sedimentation rate</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds11971556.pi23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:PI>
+<md:comment>calculated with mcd</md:comment>
+<md:caption>SR [cm/ka] (calculated with mcd)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds11971557" source="data" type="string">
+<md:parameter id="col10.ds11971557.param18011">
+<md:name>Sample comment</md:name>
+<md:shortName>Sample comment</md:shortName>
+</md:parameter>
+<md:PI id="col10.ds11971557.pi23671">
+<md:lastName>Channell</md:lastName>
+<md:firstName>James E T</md:firstName>
+<md:eMail>jetc@ufl.edu</md:eMail>
+<md:URI>http://www.geology.ufl.edu/Channell/index.html</md:URI>
+<md:orcid>0000-0003-2382-3985</md:orcid>
+</md:PI>
+<md:comment>Cande and Kent (1992, doi:10.1029/92JB01202)</md:comment>
+<md:caption>Sample comment (Cande and Kent (1992, doi:10....)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author22686</md:techKeyword>
+<md:techKeyword type="autoGenerated">author23671</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10084</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375434</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49479</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49480</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49481</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49482</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49483</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49485</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49486</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49487</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49489</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49490</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49491</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49492</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49493</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49494</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49495</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15372</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18011</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6167</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6168</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi23671</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref38630</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073892</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1081569</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38492</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41019</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43398</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:53:44Z"/>
+<md:entry key="lastModified" value="2017-04-21T13:31:45"/>
+<md:entry key="filename" value="Leg162_sediment-rate"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-02-07T03:08:46"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

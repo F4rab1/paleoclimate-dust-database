@@ -1,0 +1,49 @@
+/* DATA DESCRIPTION:
+Citation:	Paterne, Martine; Kallel, Nejib; Labeyrie, Laurent D; Vautravers, Maryline J; Duplessy, Jean-Claude; Rossignol-Strick, Martine; Cortijo, Elsa; Arnold, Maurice; Fontugne, Michel R (1999): (Table 1) Age determination of sediment cores SU90-08 and KET80-03 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.856676, 
+	In supplement to: Paterne, M et al. (1999): Hydrological relationship between the North Atlantic Ocean and the Mediterranean Sea during the past 15-75 kyr. Paleoceanography, 14(5), 626-638, https://doi.org/10.1029/1998PA900022
+Coverage:	MEDIAN LATITUDE: 40.921667 * MEDIAN LONGITUDE: -8.054167 * SOUTH-BOUND LATITUDE: 38.490000 * WEST-BOUND LONGITUDE: -30.408333 * NORTH-BOUND LATITUDE: 43.353333 * EAST-BOUND LONGITUDE: 14.300000
+	DATE/TIME START: 1980-01-01T00:00:00 * DATE/TIME END: 1990-01-01T00:00:00
+	MINIMUM DEPTH, sediment/rock: 0.50 m * MAXIMUM DEPTH, sediment/rock: 6.94 m
+Event(s):	KET80-03 * LATITUDE: 38.490000 * LONGITUDE: 14.300000 * DATE/TIME: 1980-01-01T00:00:00 * ELEVATION: -1900.0 m * RECOVERY: 10.3 m * LOCATION: Mediterranean Sea * CAMPAIGN: ETNA80 * METHOD/DEVICE: Piston corer (PC) * COMMENT: No: KET8003
+	SU90-08 * LATITUDE: 43.353333 * LONGITUDE: -30.408333 * DATE/TIME: 1990-01-01T00:00:00 * ELEVATION: -3080.0 m * RECOVERY: 12.27 m * LOCATION: North Atlantic Ocean * CAMPAIGN: PALEOCINAT * BASIS: Le Suroît * METHOD/DEVICE: Piston corer (PC)
+Parameter(s):	Event label (Event) * PI: Paterne, Martine
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Paterne, Martine
+	Age, dated [ka] (Age dated) * PI: Paterne, Martine * METHOD/DEVICE: Age, 14C AMS (URI: https://doi.org/10.1146/annurev.ns.30.120180.002253)
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Paterne, Martine * METHOD/DEVICE: Age, 14C AMS (URI: https://doi.org/10.1146/annurev.ns.30.120180.002253) * COMMENT: 1 sigma
+	Calendar age [ka BP] (Cal age) * PI: Paterne, Martine * METHOD/DEVICE: Age, 14C calibrated, CALIB (Stuiver & Reimer, 1993) (URI: http://digitalcommons.library.arizona.edu/objectviewer?o=http://radiocarbon.library.arizona.edu/Volume35/Number1/azu_radiocarbon_v35_n1_215_230_v.pdf)
+	Calendar age, standard deviation [±] (Cal age std dev) * PI: Paterne, Martine * METHOD/DEVICE: Age, 14C calibrated, CALIB (Stuiver & Reimer, 1993) (URI: http://digitalcommons.library.arizona.edu/objectviewer?o=http://radiocarbon.library.arizona.edu/Volume35/Number1/azu_radiocarbon_v35_n1_215_230_v.pdf) * COMMENT: 1 sigma
+	Age, dated, error to older [ka +] (Age e +) * PI: Paterne, Martine * METHOD/DEVICE: Age, 14C calibrated, CALIB (Stuiver & Reimer, 1993) (URI: http://digitalcommons.library.arizona.edu/objectviewer?o=http://radiocarbon.library.arizona.edu/Volume35/Number1/azu_radiocarbon_v35_n1_215_230_v.pdf) * COMMENT: calendar ages
+	Age, dated, error to younger [ka -] (Age e -) * PI: Paterne, Martine * METHOD/DEVICE: Age, 14C calibrated, CALIB (Stuiver & Reimer, 1993) (URI: http://digitalcommons.library.arizona.edu/objectviewer?o=http://radiocarbon.library.arizona.edu/Volume35/Number1/azu_radiocarbon_v35_n1_215_230_v.pdf) * COMMENT: calendar ages
+	Age, comment (Comm) * PI: Paterne, Martine
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	95 data points
+*/
+Event	Depth sed [m]	Age dated [ka]	Age dated std dev [±]	Cal age [ka BP]	Cal age std dev [±]	Age e + [ka +]	Age e - [ka -]	Comm
+SU90-08	0.50	11.20	0.15	13.20	0.16			ages referred to tephra layer
+SU90-08	0.60	13.04	0.11	15.50	0.22			
+SU90-08	0.72	14.83	0.11	17.73	0.15			
+SU90-08	0.80	14.88	0.10	17.79	0.14			
+SU90-08	1.00	18.33	0.15	21.89	0.25			
+SU90-08	1.20	20.70	0.21	23.33				
+SU90-08	1.34	22.05	0.20	24.60				
+SU90-08	1.62	27.08	0.33	30.10				
+SU90-08	1.70	29.69	0.51	32.95				
+SU90-08	1.92	33.45	0.66	37.33				
+SU90-08	2.10	35.73	0.88	39.20				
+SU90-08	2.97			57.50				ages referred to tephra layer
+SU90-08	3.50			65.00				ages correspond to Milankovitch ages of oxygen isotope subevent 4.2 (Imbrie et al., 2982)
+KET80-03	1.00	10.27	0.16	11.99		0.25	-0.43	
+KET80-03	1.30	12.14	0.18	14.17		0.27	0.27	
+KET80-03	1.50	13.10	0.20	15.58		0.35	0.35	
+KET80-03	1.90	15.59	0.19	18.49		0.20	0.20	
+KET80-03	2.40	21.89	0.39	24.39				
+KET80-03	2.67	24.84	0.42	27.46				
+KET80-03	2.98	29.30	0.59	32.20				
+KET80-03	3.00	29.30	0.70	32.20				
+KET80-03	3.00		1.50	33.50				ages referred to tephra layer
+KET80-03	3.20	32.87	0.97	36.49				
+KET80-03	3.60		2.00	40.00				ages referred to tephra layer
+KET80-03	3.70	37.80	1.50	40.68				
+KET80-03	4.80		2.20	51.00				ages referred to tephra layer
+KET80-03	5.62		2.20	55.40				ages referred to tephra layer
+KET80-03	6.94			65.00				ages correspond to Milankovitch ages of oxygen isotope subevent 4.2 (Imbrie et al., 2982)

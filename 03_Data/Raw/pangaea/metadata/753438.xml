@@ -1,0 +1,143 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset753438">
+<md:author id="dataset.author8">
+<md:lastName>Gersonde</md:lastName>
+<md:firstName>Rainer</md:firstName>
+<md:eMail>rainer.gersonde@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/rainer-gersonde.html</md:URI>
+<md:orcid>0000-0002-7340-6269</md:orcid>
+</md:author>
+<md:year>2010</md:year>
+<md:title>X-ray fluorescence on sediment core SO202-07-6 (raw data from XRF-core scanner)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst32" semanticURI="https://ror.org/032e6b942" type="institution">Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.753438</md:URI>
+<md:dateTime>2010-11-12T10:29:20</md:dateTime>
+</md:citation>
+<md:reference dataciteRelType="IsDocumentedBy" group="640" id="ref67830" relationType="Further details" relationTypeId="17">
+<md:title>Documentation of the Avaatech XRF Core Scanner at the Alfred Wegener Institute</md:title>
+<md:URI>hdl:10013/epic.45026.d004</md:URI>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6997</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6997</md:eastBoundLongitude>
+<md:southBoundLatitude>51.2715</md:southBoundLatitude>
+<md:northBoundLatitude>51.2715</md:northBoundLatitude>
+<md:meanLongitude>167.6997</md:meanLongitude>
+<md:meanLatitude>51.2715</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2009-07-17T04:01:00</md:minDateTime>
+<md:maxDateTime>2009-07-17T04:01:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2345.0</md:min>
+<md:max>-2345.0</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project1" type="National institution">
+<md:label>AWI_Paleo</md:label>
+<md:name>Paleoenvironmental Reconstructions from Marine Sediments @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geology.html</md:URI>
+<md:institution id="project1.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2581434" typeName="Generic Event">
+<md:label>SO202/1_07-6</md:label>
+<md:latitude>51.2715</md:latitude>
+<md:longitude>167.6997</md:longitude>
+<md:location id="event2581434.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2345.0</md:elevation>
+<md:dateTime>2009-07-17T04:01:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2581434.campaign3380316" legacyId="event2581434.campaign34188" typeName="Generic Campaign">
+<md:label>SO202/1</md:label>
+<md:optionalLabel>INOPEX</md:optionalLabel>
+<md:location id="event2581434.campaign3380316.loc1.term77807">
+<md:name>Tomakomai, Japan</md:name>
+</md:location>
+<md:dateTime>2009-07-07T00:00:00</md:dateTime>
+<md:location2 id="event2581434.campaign3380316.loc2.term77680">
+<md:name>Pusan, Korea, Republic of</md:name>
+</md:location2>
+<md:dateTime2>2009-08-29T00:00:00</md:dateTime2>
+<md:basis id="event2581434.campaign3380316.basis4">
+<md:name>Sonne</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Sonne</md:URI>
+<md:callSign>DFCG</md:callSign>
+<md:IMOnumber>6909777</md:IMOnumber>
+</md:basis>
+<md:responsible>Gersonde, Rainer</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzPM_0643_2012</md:attribute>
+<md:attribute attid="2055" name="BSH ID">20100003</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44820.d011</md:attribute>
+</md:campaign>
+<md:basis id="event2581434.basis4">
+<md:name>Sonne</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RV_Sonne</md:URI>
+<md:callSign>DFCG</md:callSign>
+<md:IMOnumber>6909777</md:IMOnumber>
+</md:basis>
+<md:method id="event2581434.method11208">
+<md:name>Kasten corer</md:name>
+<md:optionalName>KAL</md:optionalName>
+<md:term id="event2581434.method11208.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">4.77 m</md:attribute>
+<md:comment>core top slanted, resulting in core length between 4.69-4.77 m</md:comment>
+</md:event>
+<md:size unit="MBytes">24.8</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term822" type="fromDatabase">awixrfraw2010</md:keyword>
+<md:techKeyword type="autoGenerated">author8</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis4</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3380316</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign34188</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2581434</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11208</md:techKeyword>
+<md:techKeyword type="autoGenerated">project1</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref67830</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77680</md:techKeyword>
+<md:techKeyword type="autoGenerated">term77807</md:techKeyword>
+<md:techKeyword type="autoGenerated">term822</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-12-03T17:39:31Z"/>
+<md:entry key="lastModified" value="2021-05-18T14:10:41"/>
+<md:entry key="mimeType" value="application/zip"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2021-06-16T01:16:00"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+<md:entry key="staticURL" value="https://hs.pangaea.de/Raw/SO/SO202/SO202-07-6_xrf-raw.zip"/>
+</md:technicalInfo>
+</md:MetaData>

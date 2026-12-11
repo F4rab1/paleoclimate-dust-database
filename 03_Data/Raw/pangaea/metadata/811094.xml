@@ -1,0 +1,1212 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset811094">
+<md:author id="dataset.author31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:author>
+<md:year>1996</md:year>
+<md:title>(Table 9) Nannoplankton occurrences in DSDP Hole 90-593</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.811094</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.811096</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref28254" relationType="Related to" relationTypeId="12">
+<md:author id="ref28254.author31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:author>
+<md:year>1986</md:year>
+<md:title>Calcareous nannoplankton biostratygraphy of the southern Coral Sea, Tasman Sea, and southwestern Pacific Ocean, Deep Sea Drilling Project Leg 90: Neogene and Quaternary</md:title>
+<md:type id="ref28254.reftype15">book chapter</md:type>
+<md:source>In: Kennett, JP; von der Borch, CC; et al. (eds.), Initial Reports of the Deep Sea Drilling Project, Washington (U.S. Govt. Printing Office)</md:source>
+<md:volume>90</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.90.112.1986</md:URI>
+<md:pages>763-793</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6745</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6745</md:eastBoundLongitude>
+<md:southBoundLatitude>-40.5078</md:southBoundLatitude>
+<md:northBoundLatitude>-40.5078</md:northBoundLatitude>
+<md:meanLongitude>167.6745</md:meanLongitude>
+<md:meanLatitude>-40.5078</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1982-12-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.04</md:min>
+<md:max>474.81</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">6300</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Sediment depth is given in mbsf. Species abundance: A = abundant (&gt;50 specimens), C = common (25-49 specimens), and R = rare (&lt;25 specimens) - = absent, obtained by scanning an area measuring approximately 45 mm**2.</md:comment>
+<md:matrixColumn col="0" id="col0.ds12052236" source="data" type="string">
+<md:parameter id="col0.ds12052236.param20544">
+<md:name>Epoch</md:name>
+<md:shortName>Epoch</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds12052236.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>Epoch</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds12052237" source="data" type="string">
+<md:parameter id="col1.ds12052237.param15398">
+<md:name>Nannofossil zone</md:name>
+<md:shortName>Nannos zone</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds12052237.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>Nannos zone</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="##0.00" id="col2.ds1462912" source="geocode" type="numeric">
+<md:parameter id="col2.ds1462912.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds1462912.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col2.ds1462912.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col2.ds1462912.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col2.ds1462912.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds12052239" source="data" type="string">
+<md:parameter id="col3.ds12052239.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col3.ds12052239.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col3.ds12052239.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds12052240" source="data" type="string">
+<md:parameter id="col4.ds12052240.param16102">
+<md:name>Preservation</md:name>
+<md:shortName>Preserv</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds12052240.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:comment>G=good, F=fair, P=poor</md:comment>
+<md:caption>Preserv</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds12052241" source="data" type="string">
+<md:parameter id="col5.ds12052241.param9936">
+<md:name>Emiliania huxleyi</md:name>
+<md:shortName>E. huxleyi</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115104</md:URI>
+<md:term endOffset="17" fragment="1" id="col5.ds12052241.param9936.term1061677" semanticURI="urn:lsid:marinespecies.org:taxname:115104" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Emiliania huxleyi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115104</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds12052241.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>E. huxleyi</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds12052242" source="data" type="string">
+<md:parameter id="col6.ds12052242.param37442">
+<md:name>Emiliania ovata</md:name>
+<md:shortName>E. ovata</md:shortName>
+</md:parameter>
+<md:PI id="col6.ds12052242.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>E. ovata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds12052243" source="data" type="string">
+<md:parameter id="col7.ds12052243.param9572">
+<md:name>Calcidiscus macintyrei</md:name>
+<md:shortName>C. macintyrei</md:shortName>
+</md:parameter>
+<md:PI id="col7.ds12052243.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. macintyrei</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds12052244" source="data" type="string">
+<md:parameter id="col8.ds12052244.param9826">
+<md:name>Discoaster brouweri</md:name>
+<md:shortName>D. brouweri</md:shortName>
+<md:term endOffset="19" fragment="1" id="col8.ds12052244.param9826.term1181662" semanticURI="urn:lsid:itis.gov:itis_tsn:2274" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Discoaster brouweri</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=2274</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds12052244.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. brouweri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds12052245" source="data" type="string">
+<md:parameter id="col9.ds12052245.param9878">
+<md:name>Discoaster pentaradiatus</md:name>
+<md:shortName>D. pentaradiatus</md:shortName>
+</md:parameter>
+<md:PI id="col9.ds12052245.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. pentaradiatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds12052246" source="data" type="string">
+<md:parameter id="col10.ds12052246.param9811">
+<md:name>Discoaster asymmetricus</md:name>
+<md:shortName>D. asymmetricus</md:shortName>
+</md:parameter>
+<md:PI id="col10.ds12052246.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. asymmetricus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds12052247" source="data" type="string">
+<md:parameter id="col11.ds12052247.param9897">
+<md:name>Discoaster surculus</md:name>
+<md:shortName>D. surculus</md:shortName>
+</md:parameter>
+<md:PI id="col11.ds12052247.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. surculus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds12052248" source="data" type="string">
+<md:parameter id="col12.ds12052248.param10615">
+<md:name>Reticulofenestra pseudoumbilicus</md:name>
+<md:shortName>R. pseudoumbilicus</md:shortName>
+<md:URI>http://nannotax.org/content/reticulofenestra-pseudoumbilicus</md:URI>
+</md:parameter>
+<md:PI id="col12.ds12052248.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>R. pseudoumbilicus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds12052249" source="data" type="string">
+<md:parameter id="col13.ds12052249.param9450">
+<md:name>Amaurolithus tricorniculatus</md:name>
+<md:shortName>A. tricorniculatus</md:shortName>
+</md:parameter>
+<md:PI id="col13.ds12052249.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>A. tricorniculatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds12052250" source="data" type="string">
+<md:parameter id="col14.ds12052250.param9449">
+<md:name>Amaurolithus primus</md:name>
+<md:shortName>A. primus</md:shortName>
+</md:parameter>
+<md:PI id="col14.ds12052250.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>A. primus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" id="col15.ds12052251" source="data" type="string">
+<md:parameter id="col15.ds12052251.param9886">
+<md:name>Discoaster quinqueramus</md:name>
+<md:shortName>D. quinqueramus</md:shortName>
+</md:parameter>
+<md:PI id="col15.ds12052251.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. quinqueramus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds12052252" source="data" type="string">
+<md:parameter id="col16.ds12052252.param9845">
+<md:name>Discoaster hamatus</md:name>
+<md:shortName>D. hamatus</md:shortName>
+</md:parameter>
+<md:PI id="col16.ds12052252.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. hamatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" id="col17.ds12052253" source="data" type="string">
+<md:parameter id="col17.ds12052253.param9839">
+<md:name>Discoaster exilis</md:name>
+<md:shortName>D. exilis</md:shortName>
+</md:parameter>
+<md:PI id="col17.ds12052253.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. exilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" id="col18.ds12052254" source="data" type="string">
+<md:parameter id="col18.ds12052254.param9849">
+<md:name>Discoaster kugleri</md:name>
+<md:shortName>D. kugleri</md:shortName>
+</md:parameter>
+<md:PI id="col18.ds12052254.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. kugleri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds12052255" source="data" type="string">
+<md:parameter id="col19.ds12052255.param10791">
+<md:name>Sphenolithus heteromorphus</md:name>
+<md:shortName>S. heteromorphus</md:shortName>
+<md:term endOffset="26" fragment="1" id="col19.ds12052255.param10791.term1062841" semanticURI="urn:lsid:marinespecies.org:taxname:627854" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphenolithus heteromorphus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627854</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds12052255.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. heteromorphus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" id="col20.ds12052256" source="data" type="string">
+<md:parameter id="col20.ds12052256.param10775">
+<md:name>Sphenolithus belemnos</md:name>
+<md:shortName>S. belemnos</md:shortName>
+<md:term endOffset="21" fragment="1" id="col20.ds12052256.param10775.term1062839" semanticURI="urn:lsid:marinespecies.org:taxname:627853" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphenolithus belemnos</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627853</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds12052256.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. belemnos</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" id="col21.ds12052257" source="data" type="string">
+<md:parameter id="col21.ds12052257.param9837">
+<md:name>Discoaster druggii</md:name>
+<md:shortName>D. druggii</md:shortName>
+</md:parameter>
+<md:PI id="col21.ds12052257.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. druggii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" id="col22.ds12052258" source="data" type="string">
+<md:parameter id="col22.ds12052258.param10940">
+<md:name>Triquetrorhabdulus carinatus</md:name>
+<md:shortName>T. carinatus</md:shortName>
+<md:term endOffset="28" fragment="1" id="col22.ds12052258.param10940.term1062873" semanticURI="urn:lsid:marinespecies.org:taxname:616624" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Triquetrorhabdulus carinatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=616624</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds12052258.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>T. carinatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" id="col23.ds12052259" source="data" type="string">
+<md:parameter id="col23.ds12052259.param10088">
+<md:name>Helicosphaera recta</md:name>
+<md:shortName>H. recta</md:shortName>
+</md:parameter>
+<md:PI id="col23.ds12052259.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>H. recta</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" id="col24.ds12052260" source="data" type="string">
+<md:parameter id="col24.ds12052260.param9447">
+<md:name>Amaurolithus delicatus</md:name>
+<md:shortName>A. delicatus</md:shortName>
+</md:parameter>
+<md:PI id="col24.ds12052260.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>A. delicatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" id="col25.ds12052261" source="data" type="string">
+<md:parameter id="col25.ds12052261.param9570">
+<md:name>Calcidiscus leptoporus</md:name>
+<md:shortName>C. leptoporus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235923</md:URI>
+<md:term endOffset="22" fragment="1" id="col25.ds12052261.param9570.term1062263" semanticURI="urn:lsid:marinespecies.org:taxname:235923" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calcidiscus leptoporus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235923</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds12052261.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. leptoporus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" id="col26.ds12052262" source="data" type="string">
+<md:parameter id="col26.ds12052262.param9615">
+<md:name>Ceratolithus acutus</md:name>
+<md:shortName>C. acutus</md:shortName>
+</md:parameter>
+<md:PI id="col26.ds12052262.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. acutus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" id="col27.ds12052263" source="data" type="string">
+<md:parameter id="col27.ds12052263.param9624">
+<md:name>Chiasmolithus altus</md:name>
+<md:shortName>C. altus</md:shortName>
+</md:parameter>
+<md:PI id="col27.ds12052263.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. altus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" id="col28.ds12052264" source="data" type="string">
+<md:parameter id="col28.ds12052264.param37142">
+<md:name>Coccolithus carteri</md:name>
+<md:shortName>C. carteri</md:shortName>
+<md:term endOffset="19" fragment="1" id="col28.ds12052264.param37142.term1063964" semanticURI="urn:lsid:marinespecies.org:taxname:236062" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus carteri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=236062</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds12052264.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. carteri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" id="col29.ds12052265" source="data" type="string">
+<md:parameter id="col29.ds12052265.param9674">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:shortName>C. miopelagicus</md:shortName>
+<md:term endOffset="24" fragment="1" id="col29.ds12052265.param9674.term1062543" semanticURI="urn:lsid:marinespecies.org:taxname:577852" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=577852</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col29.ds12052265.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. miopelagicus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" id="col30.ds12052266" source="data" type="string">
+<md:parameter id="col30.ds12052266.param9676">
+<md:name>Coccolithus pelagicus</md:name>
+<md:shortName>C. pelagicus</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=178600</md:URI>
+<md:term endOffset="21" fragment="1" id="col30.ds12052266.param9676.term1061613" semanticURI="urn:lsid:marinespecies.org:taxname:178600" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus pelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=178600</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col30.ds12052266.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. pelagicus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" id="col31.ds12052267" source="data" type="string">
+<md:parameter id="col31.ds12052267.param9697">
+<md:name>Coronocyclus nitescens</md:name>
+<md:shortName>C. nitescens</md:shortName>
+</md:parameter>
+<md:PI id="col31.ds12052267.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. nitescens</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" id="col32.ds12052268" source="data" type="string">
+<md:parameter id="col32.ds12052268.param37202">
+<md:name>Crenalithus doronicoides</md:name>
+<md:shortName>C. doronicoides</md:shortName>
+<md:term endOffset="24" fragment="1" id="col32.ds12052268.param37202.term1063982" semanticURI="urn:lsid:marinespecies.org:taxname:666389" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Crenalithus doronicoides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=666389</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col32.ds12052268.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. doronicoides</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" id="col33.ds12052269" source="data" type="string">
+<md:parameter id="col33.ds12052269.param9772">
+<md:name>Cyclicargolithus abisectus</md:name>
+<md:shortName>C. abisectus</md:shortName>
+<md:term endOffset="26" fragment="1" id="col33.ds12052269.param9772.term1062580" semanticURI="urn:lsid:marinespecies.org:taxname:626908" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyclicargolithus abisectus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=626908</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col33.ds12052269.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. abisectus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" id="col34.ds12052270" source="data" type="string">
+<md:parameter id="col34.ds12052270.param9773">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:shortName>C. floridanus</md:shortName>
+<md:term endOffset="27" fragment="1" id="col34.ds12052270.param9773.term1061854" semanticURI="urn:lsid:marinespecies.org:taxname:627855" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627855</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col34.ds12052270.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>C. floridanus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" id="col35.ds12052271" source="data" type="string">
+<md:parameter id="col35.ds12052271.param9793">
+<md:name>Dictyococcites bisectus</md:name>
+<md:shortName>D. bisectus</md:shortName>
+</md:parameter>
+<md:PI id="col35.ds12052271.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. bisectus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" id="col36.ds12052272" source="data" type="string">
+<md:parameter id="col36.ds12052272.param9800">
+<md:name>Dictyococcites scrippsae</md:name>
+<md:shortName>D. scrippsae</md:shortName>
+</md:parameter>
+<md:PI id="col36.ds12052272.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. scrippsae</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" id="col37.ds12052273" source="data" type="string">
+<md:parameter id="col37.ds12052273.param9814">
+<md:name>Discoaster bellus</md:name>
+<md:shortName>D. bellus</md:shortName>
+</md:parameter>
+<md:PI id="col37.ds12052273.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. bellus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" id="col38.ds12052274" source="data" type="string">
+<md:parameter id="col38.ds12052274.param9816">
+<md:name>Discoaster berggrenii</md:name>
+<md:shortName>D. berggrenii</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=618700</md:URI>
+<md:term endOffset="21" fragment="1" id="col38.ds12052274.param9816.term1062605" semanticURI="urn:lsid:marinespecies.org:taxname:618700" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discoaster berggrenii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=618700</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col38.ds12052274.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. berggrenii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" id="col39.ds12052275" source="data" type="string">
+<md:parameter id="col39.ds12052275.param9831">
+<md:name>Discoaster decorus</md:name>
+<md:shortName>D. decorus</md:shortName>
+</md:parameter>
+<md:PI id="col39.ds12052275.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. decorus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" id="col40.ds12052276" source="data" type="string">
+<md:parameter id="col40.ds12052276.param9832">
+<md:name>Discoaster deflandrei</md:name>
+<md:shortName>D. deflandrei</md:shortName>
+</md:parameter>
+<md:PI id="col40.ds12052276.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. deflandrei</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" id="col41.ds12052277" source="data" type="string">
+<md:parameter id="col41.ds12052277.param9866">
+<md:name>Discoaster moorei</md:name>
+<md:shortName>D. moorei</md:shortName>
+</md:parameter>
+<md:PI id="col41.ds12052277.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. moorei</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" id="col42.ds12052278" source="data" type="string">
+<md:parameter id="col42.ds12052278.param9870">
+<md:name>Discoaster neohamatus</md:name>
+<md:shortName>D. neohamatus</md:shortName>
+</md:parameter>
+<md:PI id="col42.ds12052278.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. neohamatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" id="col43.ds12052279" source="data" type="string">
+<md:parameter id="col43.ds12052279.param9898">
+<md:name>Discoaster tamalis</md:name>
+<md:shortName>D. tamalis</md:shortName>
+</md:parameter>
+<md:PI id="col43.ds12052279.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. tamalis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" id="col44.ds12052280" source="data" type="string">
+<md:parameter id="col44.ds12052280.param37369">
+<md:name>Discoaster tridenus</md:name>
+<md:shortName>D. tridenus</md:shortName>
+</md:parameter>
+<md:PI id="col44.ds12052280.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. tridenus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" id="col45.ds12052281" source="data" type="string">
+<md:parameter id="col45.ds12052281.param9901">
+<md:name>Discoaster triradiatus</md:name>
+<md:shortName>D. triradiatus</md:shortName>
+</md:parameter>
+<md:PI id="col45.ds12052281.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. triradiatus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" id="col46.ds12052282" source="data" type="string">
+<md:parameter id="col46.ds12052282.param9904">
+<md:name>Discoaster variabilis</md:name>
+<md:shortName>D. variabilis</md:shortName>
+</md:parameter>
+<md:PI id="col46.ds12052282.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. variabilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" id="col47.ds12052283" source="data" type="string">
+<md:parameter id="col47.ds12052283.param37391">
+<md:name>Discolithina japonica</md:name>
+<md:shortName>D. japonica</md:shortName>
+<md:term endOffset="21" fragment="1" id="col47.ds12052283.param37391.term1062351" semanticURI="urn:lsid:marinespecies.org:taxname:235950" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discolithina japonica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235950</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col47.ds12052283.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. japonica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" id="col48.ds12052284" source="data" type="string">
+<md:parameter id="col48.ds12052284.param9920">
+<md:name>Discosphaera tubifer</md:name>
+<md:shortName>D. tubifer</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615464</md:URI>
+<md:term endOffset="20" fragment="1" id="col48.ds12052284.param9920.term1065617" semanticURI="urn:lsid:marinespecies.org:taxname:615464" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discosphaera tubifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615464</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col48.ds12052284.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>D. tubifer</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" id="col49.ds12052285" source="data" type="string">
+<md:parameter id="col49.ds12052285.param37441">
+<md:name>Emiliania annula</md:name>
+<md:shortName>E. annula</md:shortName>
+</md:parameter>
+<md:PI id="col49.ds12052285.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>E. annula</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" id="col50.ds12052286" source="data" type="string">
+<md:parameter id="col50.ds12052286.param10001">
+<md:name>Gephyrocapsa caribbeanica</md:name>
+<md:shortName>G. caribbeanica</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235953</md:URI>
+<md:term endOffset="25" fragment="1" id="col50.ds12052286.param10001.term1061683" semanticURI="urn:lsid:marinespecies.org:taxname:235953" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa caribbeanica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235953</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col50.ds12052286.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>G. caribbeanica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" id="col51.ds12052287" source="data" type="string">
+<md:parameter id="col51.ds12052287.param10009">
+<md:name>Gephyrocapsa oceanica</md:name>
+<md:shortName>G. oceanica</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235955</md:URI>
+<md:term endOffset="21" fragment="1" id="col51.ds12052287.param10009.term1061685" semanticURI="urn:lsid:marinespecies.org:taxname:235955" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Gephyrocapsa oceanica</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235955</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col51.ds12052287.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>G. oceanica</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" id="col52.ds12052288" source="data" type="string">
+<md:parameter id="col52.ds12052288.param10052">
+<md:name>Helicosphaera carteri</md:name>
+<md:shortName>H. carteri</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+<md:term endOffset="21" fragment="1" id="col52.ds12052288.param10052.term1061692" semanticURI="urn:lsid:marinespecies.org:taxname:615435" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera carteri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col52.ds12052288.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>H. carteri</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" id="col53.ds12052289" source="data" type="string">
+<md:parameter id="col53.ds12052289.param10060">
+<md:name>Helicosphaera euphratis</md:name>
+<md:shortName>H. euphratis</md:shortName>
+</md:parameter>
+<md:PI id="col53.ds12052289.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>H. euphratis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" id="col54.ds12052290" source="data" type="string">
+<md:parameter id="col54.ds12052290.param10065">
+<md:name>Helicosphaera hyalina</md:name>
+<md:shortName>H. hyalina</md:shortName>
+<md:term endOffset="21" fragment="1" id="col54.ds12052290.param10065.term1061693" semanticURI="urn:lsid:marinespecies.org:taxname:235960" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera hyalina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235960</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col54.ds12052290.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>H. hyalina</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" id="col55.ds12052291" source="data" type="string">
+<md:parameter id="col55.ds12052291.param10066">
+<md:name>Helicosphaera intermedia</md:name>
+<md:shortName>H. intermedia</md:shortName>
+</md:parameter>
+<md:PI id="col55.ds12052291.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>H. intermedia</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" id="col56.ds12052292" source="data" type="string">
+<md:parameter id="col56.ds12052292.param10093">
+<md:name>Helicosphaera sellii</md:name>
+<md:shortName>H. sellii</md:shortName>
+</md:parameter>
+<md:PI id="col56.ds12052292.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>H. sellii</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" id="col57.ds12052293" source="data" type="string">
+<md:parameter id="col57.ds12052293.param10371">
+<md:name>Oolithotus fragilis</md:name>
+<md:shortName>O. fragilis</md:shortName>
+<md:term endOffset="19" fragment="1" id="col57.ds12052293.param10371.term1061647" semanticURI="urn:lsid:marinespecies.org:taxname:235962" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Oolithotus fragilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235962</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col57.ds12052293.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>O. fragilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" id="col58.ds12052294" source="data" type="string">
+<md:parameter id="col58.ds12052294.param10447">
+<md:name>Pontosphaera discopora</md:name>
+<md:shortName>P. discopora</md:shortName>
+<md:term endOffset="22" fragment="1" id="col58.ds12052294.param10447.term1061718" semanticURI="urn:lsid:marinespecies.org:taxname:235970" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pontosphaera discopora</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235970</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col58.ds12052294.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>P. discopora</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" id="col59.ds12052295" source="data" type="string">
+<md:parameter id="col59.ds12052295.param10621">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:shortName>R. clavigera</md:shortName>
+<md:term endOffset="23" fragment="1" id="col59.ds12052295.param10621.term1061728" semanticURI="urn:lsid:marinespecies.org:taxname:235972" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera clavigera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235972</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col59.ds12052295.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>R. clavigera</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="60" id="col60.ds12052296" source="data" type="string">
+<md:parameter id="col60.ds12052296.param10630">
+<md:name>Rhabdosphaera procera</md:name>
+<md:shortName>R. procera</md:shortName>
+</md:parameter>
+<md:PI id="col60.ds12052296.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>R. procera</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="61" id="col61.ds12052297" source="data" type="string">
+<md:parameter id="col61.ds12052297.param10686">
+<md:name>Scapholithus fossilis</md:name>
+<md:shortName>S. fossilis</md:shortName>
+</md:parameter>
+<md:PI id="col61.ds12052297.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. fossilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="62" id="col62.ds12052298" source="data" type="string">
+<md:parameter id="col62.ds12052298.param10719">
+<md:name>Scyphosphaera intermedia</md:name>
+<md:shortName>S. intermedia</md:shortName>
+</md:parameter>
+<md:PI id="col62.ds12052298.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. intermedia</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="63" id="col63.ds12052299" source="data" type="string">
+<md:parameter id="col63.ds12052299.param10733">
+<md:name>Scyphosphaera pulcherrima</md:name>
+<md:shortName>S. pulcherrima</md:shortName>
+</md:parameter>
+<md:PI id="col63.ds12052299.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. pulcherrima</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="64" id="col64.ds12052300" source="data" type="string">
+<md:parameter id="col64.ds12052300.param10737">
+<md:name>Scyphosphaera recurvata</md:name>
+<md:shortName>S. recurvata</md:shortName>
+</md:parameter>
+<md:PI id="col64.ds12052300.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. recurvata</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="65" id="col65.ds12052301" source="data" type="string">
+<md:parameter id="col65.ds12052301.param10773">
+<md:name>Sphenolithus abies</md:name>
+<md:shortName>S. abies</md:shortName>
+</md:parameter>
+<md:PI id="col65.ds12052301.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. abies</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="66" id="col66.ds12052302" source="data" type="string">
+<md:parameter id="col66.ds12052302.param10784">
+<md:name>Sphenolithus dissimilis</md:name>
+<md:shortName>S. dissimilis</md:shortName>
+</md:parameter>
+<md:PI id="col66.ds12052302.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. dissimilis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="67" id="col67.ds12052303" source="data" type="string">
+<md:parameter id="col67.ds12052303.param10793">
+<md:name>Sphenolithus moriformis</md:name>
+<md:shortName>S. moriformis</md:shortName>
+</md:parameter>
+<md:PI id="col67.ds12052303.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. moriformis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="68" id="col68.ds12052304" source="data" type="string">
+<md:parameter id="col68.ds12052304.param10795">
+<md:name>Sphenolithus neoabies</md:name>
+<md:shortName>S. neoabies</md:shortName>
+<md:term endOffset="21" fragment="1" id="col68.ds12052304.param10795.term1062842" semanticURI="urn:lsid:marinespecies.org:taxname:627850" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphenolithus neoabies</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627850</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col68.ds12052304.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. neoabies</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="69" id="col69.ds12052305" source="data" type="string">
+<md:parameter id="col69.ds12052305.param10867">
+<md:name>Syracosphaera pulchra</md:name>
+<md:shortName>S. pulchra</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+<md:term endOffset="21" fragment="1" id="col69.ds12052305.param10867.term1061755" semanticURI="urn:lsid:marinespecies.org:taxname:235979" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Syracosphaera pulchra</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235979</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col69.ds12052305.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>S. pulchra</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="70" id="col70.ds12052306" source="data" type="string">
+<md:parameter id="col70.ds12052306.param10891">
+<md:name>Thoracosphaera saxea</md:name>
+<md:shortName>T. saxea</md:shortName>
+</md:parameter>
+<md:PI id="col70.ds12052306.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>T. saxea</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="71" id="col71.ds12052307" source="data" type="string">
+<md:parameter id="col71.ds12052307.param10947">
+<md:name>Triquetrorhabdulus rugosus</md:name>
+<md:shortName>T. rugosus</md:shortName>
+<md:term endOffset="26" fragment="1" id="col71.ds12052307.param10947.term1062877" semanticURI="urn:lsid:marinespecies.org:taxname:627851" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Triquetrorhabdulus rugosus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627851</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col71.ds12052307.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>T. rugosus</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="72" id="col72.ds12052308" source="data" type="string">
+<md:parameter id="col72.ds12052308.param10974">
+<md:name>Umbellosphaera irregularis</md:name>
+<md:shortName>U. irregularis</md:shortName>
+<md:term endOffset="26" fragment="1" id="col72.ds12052308.param10974.term1061764" semanticURI="urn:lsid:marinespecies.org:taxname:235982" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbellosphaera irregularis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235982</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col72.ds12052308.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>U. irregularis</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="73" id="col73.ds12052309" source="data" type="string">
+<md:parameter id="col73.ds12052309.param37798">
+<md:name>Umbilicosphaera cricota</md:name>
+<md:shortName>U. cricota</md:shortName>
+</md:parameter>
+<md:PI id="col73.ds12052309.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>U. cricota</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="74" id="col74.ds12052310" source="data" type="string">
+<md:parameter id="col74.ds12052310.param10982">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:shortName>U. sibogae</md:shortName>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+<md:term endOffset="23" fragment="1" id="col74.ds12052310.param10982.term1061770" semanticURI="urn:lsid:marinespecies.org:taxname:235985" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbilicosphaera sibogae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235985</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col74.ds12052310.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>U. sibogae</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="75" id="col75.ds12052311" source="data" type="string">
+<md:parameter id="col75.ds12052311.param11036">
+<md:name>Zygrhablithus bijugatus</md:name>
+<md:shortName>Z. bijugatus</md:shortName>
+</md:parameter>
+<md:PI id="col75.ds12052311.pi31855">
+<md:lastName>Lohman</md:lastName>
+<md:firstName>William H</md:firstName>
+</md:PI>
+<md:caption>Z. bijugatus</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author31855</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10001</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10009</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10052</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10060</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10065</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10066</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10088</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10093</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10371</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10447</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10621</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10630</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10686</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10719</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10733</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10737</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10773</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10775</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10784</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10791</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10795</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10867</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10891</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10940</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10947</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">param10982</md:techKeyword>
+<md:techKeyword type="autoGenerated">param11036</md:techKeyword>
+<md:techKeyword type="autoGenerated">param15398</md:techKeyword>
+<md:techKeyword type="autoGenerated">param16102</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37142</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37202</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37369</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37391</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37441</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37442</md:techKeyword>
+<md:techKeyword type="autoGenerated">param37798</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9447</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9449</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9450</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9572</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9615</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9624</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9674</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9676</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9697</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9772</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9773</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9793</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9800</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9811</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9814</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9816</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9826</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9831</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9832</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9837</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9839</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9845</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9849</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9866</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9870</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9878</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9886</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9897</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9898</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9901</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9904</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9920</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9936</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi31855</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref28254</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061613</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061647</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061677</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061683</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061685</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061692</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061693</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061718</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061728</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061755</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061770</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061854</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062351</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062543</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062580</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062605</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062839</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062842</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062873</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062877</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063964</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1065617</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1181662</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:15:12Z"/>
+<md:entry key="lastModified" value="2016-07-21T13:36:17"/>
+<md:entry key="filename" value="90-593_nannoplank"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-05-30T03:09:40"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

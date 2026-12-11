@@ -1,0 +1,1265 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset952902">
+<md:author id="dataset.author50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:author>
+<md:author id="dataset.author78585">
+<md:lastName>Guitián</md:lastName>
+<md:firstName>José</md:firstName>
+<md:eMail>jose.guitian@uvigo.es</md:eMail>
+<md:orcid>0000-0002-3346-4472</md:orcid>
+</md:author>
+<md:author id="dataset.author78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:author>
+<md:author id="dataset.author67010">
+<md:lastName>Zhang</md:lastName>
+<md:firstName>Hongrui</md:firstName>
+<md:eMail>zhh@ethz.ch</md:eMail>
+<md:orcid>0000-0003-1782-5976</md:orcid>
+</md:author>
+<md:author id="dataset.author31237">
+<md:lastName>Stoll</md:lastName>
+<md:firstName>Heather M</md:firstName>
+<md:eMail>heather.stoll@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0002-2953-7835</md:orcid>
+</md:author>
+<md:year>2023</md:year>
+<md:title>Hydrographic control on carbon isotope fractionation in coccolithophores in the North Atlantic during the Mid-Pleistocene</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.952902</md:URI>
+<md:dateTime>2023-04-18T15:34:50</md:dateTime>
+</md:citation>
+<md:abstract>This dataset includes new records of carbon isotope fractionation during photosynthesis (Ɛp) analysed in sediment samples from five IODP/ODP cores (982, 984, U1314, U1313 and U1385) located in the the North Atlantic (66°-37°N), between marine isotope stage (MIS) 20 and 11 (~800 to 400 ka). In addition we generated new benthic and planktic stable isotopes, alkenone-SST, coccolithophore size and planktonic foraminiera faunal census counts records for the same samples. Using this dataset, we therefore aim to 1) assess the sensitivity of Ɛp in high and mid-latitude environments and 2) document the relationship between changes in Ɛp and hydrographic conditions (SST, nutrients, CO2[aq]) in the North Atlantic.</md:abstract>
+<md:reference dataciteRelType="IsSupplementTo" group="200" id="ref116482" relationType="Supplement to" relationTypeId="5">
+<md:author id="ref116482.author50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:author>
+<md:author id="ref116482.author78585">
+<md:lastName>Guitián</md:lastName>
+<md:firstName>José</md:firstName>
+<md:eMail>jose.guitian@uvigo.es</md:eMail>
+<md:orcid>0000-0002-3346-4472</md:orcid>
+</md:author>
+<md:author id="ref116482.author78584">
+<md:lastName>Tanner</md:lastName>
+<md:firstName>Thomas</md:firstName>
+<md:eMail>thomas.tanner@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0003-1233-3294</md:orcid>
+</md:author>
+<md:author id="ref116482.author67010">
+<md:lastName>Zhang</md:lastName>
+<md:firstName>Hongrui</md:firstName>
+<md:eMail>zhh@ethz.ch</md:eMail>
+<md:orcid>0000-0003-1782-5976</md:orcid>
+</md:author>
+<md:author id="ref116482.author31237">
+<md:lastName>Stoll</md:lastName>
+<md:firstName>Heather M</md:firstName>
+<md:eMail>heather.stoll@erdw.ethz.ch</md:eMail>
+<md:orcid>0000-0002-2953-7835</md:orcid>
+</md:author>
+<md:year>2023</md:year>
+<md:title>Hydrographic control on carbon isotope fractionation in coccolithophores in the North Atlantic during the Mid-Pleistocene</md:title>
+<md:source id="ref116482.journal13626" relatedTermIds="33972,33974" type="journal">Quaternary Science Reviews</md:source>
+<md:volume>309</md:volume>
+<md:URI>https://doi.org/10.1016/j.quascirev.2023.108081</md:URI>
+<md:pages>108081</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-32.9573</md:westBoundLongitude>
+<md:eastBoundLongitude>-10.125932</md:eastBoundLongitude>
+<md:southBoundLatitude>37.571307</md:southBoundLatitude>
+<md:northBoundLatitude>61.4253</md:northBoundLatitude>
+<md:meanLongitude>-22.180771833333402</md:meanLongitude>
+<md:meanLatitude>50.7756628416666</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1995-07-16T12:00:00</md:minDateTime>
+<md:maxDateTime>2011-11-28T15:20:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>8.52</md:min>
+<md:max>110.19</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event49486" typeName="Generic Event">
+<md:label>162-982B</md:label>
+<md:latitude>57.5167</md:latitude>
+<md:longitude>-15.85</md:longitude>
+<md:location id="event49486.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1134.0</md:elevation>
+<md:dateTime>1995-07-16T12:00:00</md:dateTime>
+<md:dateTime2>1995-07-19T02:25:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49486.campaign3375434" legacyId="event49486.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49486.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49486.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49486.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49486.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">614.9 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">488.5 m</md:attribute>
+<md:comment>65 cores; 614.9 m cored; 0 m drilled; 79.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49487" typeName="Generic Event">
+<md:label>162-982C</md:label>
+<md:latitude>57.517</md:latitude>
+<md:longitude>-15.85</md:longitude>
+<md:location id="event49487.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1134.0</md:elevation>
+<md:dateTime>1995-07-19T02:25:00</md:dateTime>
+<md:dateTime2>1995-07-19T16:10:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49487.campaign3375434" legacyId="event49487.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49487.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49487.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49487.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49487.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">250.8 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">256.49 m</md:attribute>
+<md:comment>27 cores; 250.8 m cored; 0 m drilled; 102.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49492" typeName="Generic Event">
+<md:label>162-984A</md:label>
+<md:latitude>61.4251</md:latitude>
+<md:longitude>-24.0822</md:longitude>
+<md:location id="event49492.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1649.0</md:elevation>
+<md:dateTime>1995-07-24T10:20:00</md:dateTime>
+<md:dateTime2>1995-07-25T02:46:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49492.campaign3375434" legacyId="event49492.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49492.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49492.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49492.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49492.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">176.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">180.16 m</md:attribute>
+<md:comment>19 cores; 176.1 m cored; 0 m drilled; 102.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event49494" typeName="Generic Event">
+<md:label>162-984C</md:label>
+<md:latitude>61.4253</md:latitude>
+<md:longitude>-24.0825</md:longitude>
+<md:location id="event49494.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1649.0</md:elevation>
+<md:dateTime>1995-07-28T08:20:00</md:dateTime>
+<md:dateTime2>1995-07-29T01:45:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event49494.campaign3375434" legacyId="event49494.campaign10084" typeName="Generic Campaign">
+<md:label>Leg162</md:label>
+<md:dateTime>1995-07-10T00:00:00</md:dateTime>
+<md:dateTime2>1995-08-26T00:00:00</md:dateTime2>
+<md:basis id="event49494.campaign3375434.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Jansen, Eystein</md:responsible>
+<md:responsible>Raymo, Maureen E</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.162.1996</md:attribute>
+</md:campaign>
+<md:basis id="event49494.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event49494.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event49494.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">290.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">296 m</md:attribute>
+<md:comment>31 core; 290.4 m cored; 0 m drilled; 101.9 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2535554" typeName="Generic Event">
+<md:label>306-U1313B</md:label>
+<md:latitude>41.000022722222</md:latitude>
+<md:longitude>-32.9573</md:longitude>
+<md:elevation>-3413.5</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2535554.campaign3397319" legacyId="event2535554.campaign32842" typeName="Generic Campaign">
+<md:label>Exp306</md:label>
+<md:optionalLabel>North Atlantic Climate 2</md:optionalLabel>
+<md:dateTime>2005-03-02T00:00:00</md:dateTime>
+<md:dateTime2>2005-04-25T00:00:00</md:dateTime2>
+<md:basis id="event2535554.campaign3397319.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Kanamatsu, Toshiya</md:responsible>
+<md:responsible>Stein, Ruediger</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2204/iodp.proc.303306.2006</md:attribute>
+</md:campaign>
+<md:basis id="event2535554.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2535554.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2535554.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">306.54 m</md:attribute>
+<md:comment>32 cores; 300.4 m cored; 102 % recovered; 2 m drilled; 302.4 m penetrated</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2535555" typeName="Generic Event">
+<md:label>306-U1313C</md:label>
+<md:latitude>41.000022361111</md:latitude>
+<md:longitude>-32.95701</md:longitude>
+<md:elevation>-3412.7</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2535555.campaign3397319" legacyId="event2535555.campaign32842" typeName="Generic Campaign">
+<md:label>Exp306</md:label>
+<md:optionalLabel>North Atlantic Climate 2</md:optionalLabel>
+<md:dateTime>2005-03-02T00:00:00</md:dateTime>
+<md:dateTime2>2005-04-25T00:00:00</md:dateTime2>
+<md:basis id="event2535555.campaign3397319.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Kanamatsu, Toshiya</md:responsible>
+<md:responsible>Stein, Ruediger</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2204/iodp.proc.303306.2006</md:attribute>
+</md:campaign>
+<md:basis id="event2535555.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2535555.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2535555.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">305.79 m</md:attribute>
+<md:comment>32 cores; 293.4 m cored; 104.2 % recovered; 0 m drilled; 293.4 m penetrated</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2535558" typeName="Generic Event">
+<md:label>306-U1314B</md:label>
+<md:latitude>56.36494</md:latitude>
+<md:longitude>-27.888511666667</md:longitude>
+<md:elevation>-2800.3</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2535558.campaign3397319" legacyId="event2535558.campaign32842" typeName="Generic Campaign">
+<md:label>Exp306</md:label>
+<md:optionalLabel>North Atlantic Climate 2</md:optionalLabel>
+<md:dateTime>2005-03-02T00:00:00</md:dateTime>
+<md:dateTime2>2005-04-25T00:00:00</md:dateTime2>
+<md:basis id="event2535558.campaign3397319.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Kanamatsu, Toshiya</md:responsible>
+<md:responsible>Stein, Ruediger</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2204/iodp.proc.303306.2006</md:attribute>
+</md:campaign>
+<md:basis id="event2535558.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2535558.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2535558.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">285.36 m</md:attribute>
+<md:comment>30 cores; 279.5 m cored; 102.1 % recovered; 0 m drilled; 279.5 m penetrated</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2535559" typeName="Generic Event">
+<md:label>306-U1314C</md:label>
+<md:latitude>56.364928333333</md:latitude>
+<md:longitude>-27.888111666667</md:longitude>
+<md:elevation>-2799.1</md:elevation>
+<md:campaign displayTypeName="Campaign" id="event2535559.campaign3397319" legacyId="event2535559.campaign32842" typeName="Generic Campaign">
+<md:label>Exp306</md:label>
+<md:optionalLabel>North Atlantic Climate 2</md:optionalLabel>
+<md:dateTime>2005-03-02T00:00:00</md:dateTime>
+<md:dateTime2>2005-04-25T00:00:00</md:dateTime2>
+<md:basis id="event2535559.campaign3397319.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Kanamatsu, Toshiya</md:responsible>
+<md:responsible>Stein, Ruediger</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2204/iodp.proc.303306.2006</md:attribute>
+</md:campaign>
+<md:basis id="event2535559.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2535559.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2535559.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">212.93 m</md:attribute>
+<md:comment>22 cores; 207.7 m cored; 102.5 % recovered; 0 m drilled; 207.7 m penetrated</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2667343" typeName="Generic Event">
+<md:label>339-U1385D</md:label>
+<md:latitude>37.571307</md:latitude>
+<md:longitude>-10.125932</md:longitude>
+<md:elevation>-2584.0</md:elevation>
+<md:dateTime>2011-11-27T20:45:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2667343.campaign3397526" legacyId="event2667343.campaign34841" typeName="Generic Campaign">
+<md:label>Exp339</md:label>
+<md:optionalLabel>Mediterranean Outflow</md:optionalLabel>
+<md:dateTime>2011-11-17T00:00:00</md:dateTime>
+<md:dateTime2>2012-01-17T00:00:00</md:dateTime2>
+<md:basis id="event2667343.campaign3397526.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Hernandéz-Molina, Francisco Javier</md:responsible>
+<md:responsible>Stow, Dorrik A V</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2204/iodp.proc.339.2013</md:attribute>
+</md:campaign>
+<md:basis id="event2667343.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2667343.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2667343.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">153.95 m</md:attribute>
+<md:comment>16 cores; 146.4 m cored; 105 % recovered; 146.4 m penetrated</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2667344" typeName="Generic Event">
+<md:label>339-U1385E</md:label>
+<md:latitude>37.571308</md:latitude>
+<md:longitude>-10.126153</md:longitude>
+<md:elevation>-2589.0</md:elevation>
+<md:dateTime>2011-11-28T15:20:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2667344.campaign3397526" legacyId="event2667344.campaign34841" typeName="Generic Campaign">
+<md:label>Exp339</md:label>
+<md:optionalLabel>Mediterranean Outflow</md:optionalLabel>
+<md:dateTime>2011-11-17T00:00:00</md:dateTime>
+<md:dateTime2>2012-01-17T00:00:00</md:dateTime2>
+<md:basis id="event2667344.campaign3397526.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Hernandéz-Molina, Francisco Javier</md:responsible>
+<md:responsible>Stow, Dorrik A V</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2204/iodp.proc.339.2013</md:attribute>
+</md:campaign>
+<md:basis id="event2667344.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2667344.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2667344.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">151.32 m</md:attribute>
+<md:comment>17 cores; 148.7 m cored; 102 % recovered; 148.7 m penetrated</md:comment>
+</md:event>
+<md:size unit="data points">1795</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds14797365" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds14797365.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="###0.0000" id="col1.ds14797365" source="event" type="numeric">
+<md:parameter id="col1.ds14797365.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds14797365.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.0000" id="col2.ds14797365" source="event" type="numeric">
+<md:parameter id="col2.ds14797365.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds14797365.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds14797366" source="data" type="string">
+<md:parameter id="col3.ds14797366.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col3.ds14797366.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col3.ds14797366.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Sample label (DSDP/ODP/IODP sample designation)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds14797367" source="data" type="string">
+<md:parameter id="col4.ds14797367.param7170">
+<md:name>Core section, comment</md:name>
+<md:shortName>Sec comm</md:shortName>
+</md:parameter>
+<md:PI id="col4.ds14797367.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:comment>Section Half</md:comment>
+<md:caption>Sec comm (Section Half)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="##0.00" id="col5.ds14797368" source="geocode" type="numeric">
+<md:parameter id="col5.ds14797368.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds14797368.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col5.ds14797368.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col5.ds14797368.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col5.ds14797368.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds14797368.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="6" format="###0.00" id="col6.ds14797369" source="geocode" type="numeric">
+<md:parameter id="col6.ds14797369.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col6.ds14797369.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col6.ds14797369.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds14797369.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.00" id="col7.ds14797370" source="data" type="numeric">
+<md:parameter id="col7.ds14797370.param1668">
+<md:name>Foraminifera, planktic δ13C</md:name>
+<md:shortName>Foram plankt δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="12" fragment="1" id="col7.ds14797370.param1668.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col7.ds14797370.param1668.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14797370.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col7.ds14797370.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Foram plankt δ13C [‰ PDB] (Isotope ratio mass spectrometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds14797371" source="data" type="numeric">
+<md:parameter id="col8.ds14797371.param516556">
+<md:name>Foraminifera, planktic δ13C, standard deviation</md:name>
+<md:shortName>Foram plankt δ13C std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="12" fragment="1" id="col8.ds14797371.param516556.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+<md:term endOffset="47" fragment="2" id="col8.ds14797371.param516556.term37764" startOffset="29" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14797371.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col8.ds14797371.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Foram plankt δ13C std dev [±] (Isotope ratio mass spectrometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds14797372" source="data" type="numeric">
+<md:parameter id="col9.ds14797372.param1667">
+<md:name>Foraminifera, planktic δ18O</md:name>
+<md:shortName>Foram plankt δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="12" fragment="1" id="col9.ds14797372.param1667.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col9.ds14797372.param1667.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14797372.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col9.ds14797372.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Foram plankt δ18O [‰ PDB] (Isotope ratio mass spectrometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds14797373" source="data" type="numeric">
+<md:parameter id="col10.ds14797373.param505259">
+<md:name>Foraminifera, planktic δ18O, standard deviation</md:name>
+<md:shortName>Foram plankt δ18O std dev</md:shortName>
+<md:unit>±</md:unit>
+</md:parameter>
+<md:method id="col10.ds14797373.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col10.ds14797373.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Foram plankt δ18O std dev [±] (Isotope ratio mass spectrometry)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds14797375" source="data" type="string">
+<md:parameter id="col11.ds14797375.param510679">
+<md:name>Species, unique identification</md:name>
+<md:shortName>Species UID</md:shortName>
+<md:term endOffset="7" fragment="1" id="col11.ds14797375.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds14797375.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Species UID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="NULL" id="col12.ds14797375" source="data" type="uri">
+<md:parameter id="col12.ds14797375.param510679">
+<md:name>Species, unique identification (URI)</md:name>
+<md:shortName>Species UID (URI)</md:shortName>
+<md:term endOffset="7" fragment="1" id="col12.ds14797375.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds14797375.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Species UID (URI)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="NULL" id="col13.ds14797375" source="data" type="uri">
+<md:parameter id="col13.ds14797375.param510679">
+<md:name>Species, unique identification (Semantic URI)</md:name>
+<md:shortName>Species UID (Semantic URI)</md:shortName>
+<md:term endOffset="7" fragment="1" id="col13.ds14797375.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds14797375.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Species UID (Semantic URI)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" id="col14.ds14797376" source="data" type="string">
+<md:parameter id="col14.ds14797376.param30323">
+<md:name>Size fraction</md:name>
+<md:shortName>Size fraction</md:shortName>
+<md:term endOffset="4" fragment="1" id="col14.ds14797376.param30323.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col14.ds14797376.param30323.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds14797376.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Size fraction</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds14797377" source="data" type="numeric">
+<md:parameter id="col15.ds14797377.param718">
+<md:name>Foraminifera, benthic δ18O</md:name>
+<md:shortName>Foram benth δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="12" fragment="1" id="col15.ds14797377.param718.term1045523" semanticURI="urn:lsid:marinespecies.org:taxname:22528" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminiferida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=22528</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col15.ds14797377.param718.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds14797377.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Foram benth δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" id="col16.ds14797379" source="data" type="string">
+<md:parameter id="col16.ds14797379.param510679">
+<md:name>Species, unique identification</md:name>
+<md:shortName>Species UID</md:shortName>
+<md:term endOffset="7" fragment="1" id="col16.ds14797379.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds14797379.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Species UID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="NULL" id="col17.ds14797379" source="data" type="uri">
+<md:parameter id="col17.ds14797379.param510679">
+<md:name>Species, unique identification (URI)</md:name>
+<md:shortName>Species UID (URI)</md:shortName>
+<md:term endOffset="7" fragment="1" id="col17.ds14797379.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds14797379.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Species UID (URI)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="NULL" id="col18.ds14797379" source="data" type="uri">
+<md:parameter id="col18.ds14797379.param510679">
+<md:name>Species, unique identification (Semantic URI)</md:name>
+<md:shortName>Species UID (Semantic URI)</md:shortName>
+<md:term endOffset="7" fragment="1" id="col18.ds14797379.param510679.term49384" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>species</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds14797379.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Species UID (Semantic URI)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" id="col19.ds14797380" source="data" type="string">
+<md:parameter id="col19.ds14797380.param30323">
+<md:name>Size fraction</md:name>
+<md:shortName>Size fraction</md:shortName>
+<md:term endOffset="4" fragment="1" id="col19.ds14797380.param30323.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+<md:term endOffset="13" fragment="2" id="col19.ds14797380.param30323.term44034" startOffset="5" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Fraction</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds14797380.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Size fraction</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="##0.00" id="col20.ds14797381" source="data" type="numeric">
+<md:parameter id="col20.ds14797381.param608">
+<md:name>Neogloboquadrina pachyderma sinistral</md:name>
+<md:shortName>N. pachyderma s</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113458</md:URI>
+<md:term id="col20.ds14797381.param608.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds14797381.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>N. pachyderma s [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="##0.00" id="col21.ds14797382" source="data" type="numeric">
+<md:parameter id="col21.ds14797382.param655">
+<md:name>Turborotalita quinqueloba</md:name>
+<md:shortName>T. quinqueloba</md:shortName>
+<md:unit>%</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113462</md:URI>
+<md:term endOffset="25" fragment="1" id="col21.ds14797382.param655.term1047588" semanticURI="urn:lsid:marinespecies.org:taxname:113462" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Turborotalita quinqueloba</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113462</md:URI>
+</md:term>
+<md:term id="col21.ds14797382.param655.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds14797382.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>T. quinqueloba [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="##0.00" id="col22.ds14797383" source="data" type="numeric">
+<md:parameter id="col22.ds14797383.param70">
+<md:name>Calcium carbonate</md:name>
+<md:shortName>CaCO3</md:shortName>
+<md:unit>%</md:unit>
+<md:term endOffset="17" fragment="1" id="col22.ds14797383.param70.term1074204" semanticURI="http://purl.obolibrary.org/obo/CHEBI_3311" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>calcium carbonate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_3311</md:URI>
+</md:term>
+<md:term id="col22.ds14797383.param70.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds14797383.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>CaCO3 [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0.00" id="col23.ds14797384" source="data" type="numeric">
+<md:parameter id="col23.ds14797384.param4906">
+<md:name>Alkenone, unsaturation index UK'37</md:name>
+<md:shortName>UK'37</md:shortName>
+<md:term endOffset="8" fragment="1" id="col23.ds14797384.param4906.term39079" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>alkenone</md:name>
+</md:term>
+<md:term endOffset="34" fragment="2" id="col23.ds14797384.param4906.term39087" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>unsaturation index UK'37</md:name>
+<md:optionalName>UK'37</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds14797384.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>UK'37</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="###0.00" id="col24.ds14797385" source="data" type="numeric">
+<md:parameter id="col24.ds14797385.param516557">
+<md:name>Alkenone, unsaturation index UK'37, standard error</md:name>
+<md:shortName>UK37 std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col24.ds14797385.param516557.term39079" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>alkenone</md:name>
+</md:term>
+<md:term endOffset="34" fragment="2" id="col24.ds14797385.param516557.term39087" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>unsaturation index UK'37</md:name>
+<md:optionalName>UK'37</md:optionalName>
+</md:term>
+<md:term endOffset="50" fragment="3" id="col24.ds14797385.param516557.term38527" startOffset="36" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds14797385.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:comment>Standard error of the mean</md:comment>
+<md:caption>UK37 std e [±] (Standard error of the mean)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="##0.00" id="col25.ds14797386" source="data" type="numeric">
+<md:parameter id="col25.ds14797386.param88542">
+<md:name>Sea surface temperature</md:name>
+<md:shortName>SST</md:shortName>
+<md:unit>°C</md:unit>
+<md:term id="col25.ds14797386.param88542.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds14797386.method9645">
+<md:name>Calculated from UK37 (Müller et al, 1998)</md:name>
+<md:URI>https://doi.org/10.1016/S0016-7037(98)00097-0</md:URI>
+</md:method>
+<md:PI id="col25.ds14797386.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>SST [°C] (Calculated from UK37 (Müller ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="###0.00" id="col26.ds14797387" source="data" type="numeric">
+<md:parameter id="col26.ds14797387.param7631">
+<md:name>Alkenone, δ13C</md:name>
+<md:shortName>δ13C alkenone</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="8" fragment="1" id="col26.ds14797387.param7631.term39079" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>alkenone</md:name>
+</md:term>
+<md:term endOffset="14" fragment="2" id="col26.ds14797387.param7631.term1073089" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds14797387.method6378">
+<md:name>Gas chromatography - Isotope ratio mass spectrometer (GC-IRMS)</md:name>
+<md:term id="col26.ds14797387.method6378.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col26.ds14797387.method6378.term2299481" semanticURI="SDN:L05::LAB02" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gas chromatographs</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB02/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col26.ds14797387.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>δ13C alkenone [‰ PDB] (Gas chromatography - Isotope ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="###0.00" id="col27.ds14797388" source="data" type="numeric">
+<md:parameter id="col27.ds14797388.param516558">
+<md:name>Alkenone, δ13C, standard error</md:name>
+<md:shortName>δ13C alk std e</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col27.ds14797388.param516558.term39079" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>alkenone</md:name>
+</md:term>
+<md:term endOffset="14" fragment="2" id="col27.ds14797388.param516558.term1073089" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="30" fragment="3" id="col27.ds14797388.param516558.term38527" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard error</md:name>
+<md:optionalName>std e</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_error</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds14797388.method6378">
+<md:name>Gas chromatography - Isotope ratio mass spectrometer (GC-IRMS)</md:name>
+<md:term id="col27.ds14797388.method6378.term68027" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Chromatographs &amp; spectrometers</md:name>
+</md:term>
+<md:term id="col27.ds14797388.method6378.term2299481" semanticURI="SDN:L05::LAB02" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>gas chromatographs</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB02/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col27.ds14797388.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:comment>Standard error of the mean</md:comment>
+<md:caption>δ13C alk std e [±] (Standard error of the mean, G...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="##0.00" id="col28.ds14797389" source="data" type="numeric">
+<md:parameter id="col28.ds14797389.param79734">
+<md:name>δ13C, particulate organic carbon</md:name>
+<md:shortName>δ13C POC</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="4" fragment="1" id="col28.ds14797389.param79734.term1073089" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col28.ds14797389.param79734.term40024" startOffset="6" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>particulate organic carbon</md:name>
+<md:optionalName>POC</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col28.ds14797389.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>δ13C POC [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="###0.00" id="col29.ds14797390" source="data" type="numeric">
+<md:parameter id="col29.ds14797390.param45230">
+<md:name>Thermodynamic temperature</md:name>
+<md:shortName>T</md:shortName>
+<md:unit>K</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Thermodynamic_temperature</md:URI>
+<md:term id="col29.ds14797390.param45230.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col29.ds14797390.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>T [K]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="###0.00" id="col30.ds14797391" source="data" type="numeric">
+<md:parameter id="col30.ds14797391.param516559">
+<md:name>Δδ13C, dissolved inorganic carbon</md:name>
+<md:shortName>Δδ13C DIC</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="33" fragment="1" id="col30.ds14797391.param516559.term40625" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>dissolved inorganic carbon</md:name>
+<md:optionalName>DIC</md:optionalName>
+</md:term>
+</md:parameter>
+<md:PI id="col30.ds14797391.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>Δδ13C DIC [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="###0.00" id="col31.ds14797392" source="data" type="numeric">
+<md:parameter id="col31.ds14797392.param79735">
+<md:name>δ13C, carbon dioxide, aquatic</md:name>
+<md:shortName>δ13C CO2 aq</md:shortName>
+<md:unit>‰</md:unit>
+<md:term endOffset="4" fragment="1" id="col31.ds14797392.param79735.term1073089" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="2" id="col31.ds14797392.param79735.term1073490" semanticURI="http://purl.obolibrary.org/obo/CHEBI_16526" startOffset="6" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>carbon dioxide</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_16526</md:URI>
+</md:term>
+<md:term endOffset="29" fragment="3" id="col31.ds14797392.param79735.term48174" startOffset="22" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>aquatic</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col31.ds14797392.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:caption>δ13C CO2 aq [‰]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="##0.00" id="col32.ds14797393" source="data" type="numeric">
+<md:parameter id="col32.ds14797393.param82865">
+<md:name>Isotopic fractionation, during photosynthis</md:name>
+<md:shortName>εp</md:shortName>
+<md:unit>‰</md:unit>
+<md:term endOffset="22" fragment="1" id="col32.ds14797393.param82865.term38543" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>isotopic fractionation</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_fractionation</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col32.ds14797393.pi50514">
+<md:lastName>Hernández-Almeida</md:lastName>
+<md:firstName>Iván</md:firstName>
+<md:eMail>ivan.hernandez@unibe.ch</md:eMail>
+<md:orcid>0000-0002-9329-8357</md:orcid>
+</md:PI>
+<md:comment>13C fractionation</md:comment>
+<md:caption>εp [‰] (13C fractionation)</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term52347" type="fromDatabase">Alkenone</md:keyword>
+<md:keyword id="keywords.term54570" type="fromDatabase">carbon isotope fractionation</md:keyword>
+<md:keyword id="keywords.term51378" type="fromDatabase">coccolithophore</md:keyword>
+<md:keyword id="keywords.term51077" type="fromDatabase">growth rate</md:keyword>
+<md:keyword id="keywords.term49236" type="fromDatabase">mid-Pleistocene transition</md:keyword>
+<md:keyword id="keywords.term43996" type="fromDatabase">North Atlantic</md:keyword>
+<md:techKeyword type="autoGenerated">author31237</md:techKeyword>
+<md:techKeyword type="autoGenerated">author50514</md:techKeyword>
+<md:techKeyword type="autoGenerated">author67010</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78584</md:techKeyword>
+<md:techKeyword type="autoGenerated">author78585</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10084</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign32842</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3375434</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397319</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397526</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign34841</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2535554</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2535555</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2535558</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2535559</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2667343</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2667344</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49486</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49487</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49492</md:techKeyword>
+<md:techKeyword type="autoGenerated">event49494</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal13626</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method250</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6378</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9645</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1667</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1668</md:techKeyword>
+<md:techKeyword type="autoGenerated">param30323</md:techKeyword>
+<md:techKeyword type="autoGenerated">param45230</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4906</md:techKeyword>
+<md:techKeyword type="autoGenerated">param505259</md:techKeyword>
+<md:techKeyword type="autoGenerated">param510679</md:techKeyword>
+<md:techKeyword type="autoGenerated">param516556</md:techKeyword>
+<md:techKeyword type="autoGenerated">param516557</md:techKeyword>
+<md:techKeyword type="autoGenerated">param516558</md:techKeyword>
+<md:techKeyword type="autoGenerated">param516559</md:techKeyword>
+<md:techKeyword type="autoGenerated">param608</md:techKeyword>
+<md:techKeyword type="autoGenerated">param655</md:techKeyword>
+<md:techKeyword type="autoGenerated">param70</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7170</md:techKeyword>
+<md:techKeyword type="autoGenerated">param718</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7631</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79734</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79735</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82865</md:techKeyword>
+<md:techKeyword type="autoGenerated">param88542</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi50514</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref116482</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045523</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047588</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073490</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1755587</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299481</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38527</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38543</md:techKeyword>
+<md:techKeyword type="autoGenerated">term39079</md:techKeyword>
+<md:techKeyword type="autoGenerated">term39087</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40024</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40625</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43972</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43996</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44034</md:techKeyword>
+<md:techKeyword type="autoGenerated">term48174</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49236</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49384</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51077</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51378</md:techKeyword>
+<md:techKeyword type="autoGenerated">term52347</md:techKeyword>
+<md:techKeyword type="autoGenerated">term54570</md:techKeyword>
+<md:techKeyword type="autoGenerated">term68027</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:19:54Z"/>
+<md:entry key="lastModified" value="2023-04-18T15:34:50"/>
+<md:entry key="filename" value="Hernndez-Almeida-etal_2022"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2023-05-02T05:30:15"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

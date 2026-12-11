@@ -1,0 +1,207 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset53146">
+<md:author id="dataset.author406">
+<md:lastName>Curry</md:lastName>
+<md:firstName>William B</md:firstName>
+<md:eMail>curry@cod.whoi.edu</md:eMail>
+</md:author>
+<md:author id="dataset.author757">
+<md:lastName>Oppo</md:lastName>
+<md:firstName>Delia W</md:firstName>
+<md:eMail>doppo@whoi.edu</md:eMail>
+<md:orcid>0000-0003-2946-5904</md:orcid>
+</md:author>
+<md:year>1997</md:year>
+<md:title>(Figure 3) Stable isotope ratio of Cibicidoides wuellerstorfi from sediment core EW9209-1JPC</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.53146</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.730044</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref902" relationType="Related to" relationTypeId="12">
+<md:author id="ref902.author406">
+<md:lastName>Curry</md:lastName>
+<md:firstName>William B</md:firstName>
+<md:eMail>curry@cod.whoi.edu</md:eMail>
+</md:author>
+<md:author id="ref902.author757">
+<md:lastName>Oppo</md:lastName>
+<md:firstName>Delia W</md:firstName>
+<md:eMail>doppo@whoi.edu</md:eMail>
+<md:orcid>0000-0003-2946-5904</md:orcid>
+</md:author>
+<md:year>1997</md:year>
+<md:title>Synchronous, high-frequency oscillations in tropical sea surface temperatures and North Atlantic Deep Water productivity during the last glacial cycle</md:title>
+<md:source id="ref902.journal12511" relatedTermIds="33974,34022,34030" type="journal">Paleoceanography</md:source>
+<md:volume>12(1)</md:volume>
+<md:URI>https://doi.org/10.1029/96PA02413</md:URI>
+<md:pages>1-14</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-44.195</md:westBoundLongitude>
+<md:eastBoundLongitude>-44.195</md:eastBoundLongitude>
+<md:southBoundLatitude>5.9067</md:southBoundLatitude>
+<md:northBoundLatitude>5.9067</md:northBoundLatitude>
+<md:meanLongitude>-44.195</md:meanLongitude>
+<md:meanLatitude>5.9067</md:meanLatitude>
+</md:geographic>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.01</md:min>
+<md:max>5.74</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:event displayTypeName="Event" id="event88156" typeName="Generic Event">
+<md:label>EW9209-1JPC</md:label>
+<md:latitude>5.9067</md:latitude>
+<md:longitude>-44.195</md:longitude>
+<md:elevation>-4056.0</md:elevation>
+<md:elevation2>0.0</md:elevation2>
+<md:method id="event88156.method10655">
+<md:name>Piston corer</md:name>
+<md:optionalName>PC</md:optionalName>
+</md:method>
+<md:attribute attid="19163" name="Recovery">6 m</md:attribute>
+</md:event>
+<md:size unit="data points">460</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="1" col="0" format="####0.00" id="col0.ds1002707" source="geocode" type="numeric">
+<md:parameter id="col0.ds1002707.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1002707.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1002707.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1002707.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1002707.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="1" format="#####0.00" id="col1.ds1002706" source="geocode" type="numeric">
+<md:parameter id="col1.ds1002706.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col1.ds1002706.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col1.ds1002706.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="##0.00" id="col2.ds156912" source="data" type="numeric">
+<md:parameter id="col2.ds156912.param116">
+<md:name>Cibicidoides wuellerstorfi, δ18O</md:name>
+<md:shortName>C. wuellerstorfi δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col2.ds156912.param116.term1045260" semanticURI="urn:lsid:marinespecies.org:taxname:112890" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides wuellerstorfi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112890</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col2.ds156912.param116.term1073093" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds156912.method223">
+<md:name>Calculated average/mean values</md:name>
+</md:method>
+<md:PI id="col2.ds156912.pi406">
+<md:lastName>Curry</md:lastName>
+<md:firstName>William B</md:firstName>
+<md:eMail>curry@cod.whoi.edu</md:eMail>
+</md:PI>
+<md:comment>averaged values of data set EW9209-1JPC.3 also versus calendar age</md:comment>
+<md:caption>C. wuellerstorfi δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="##0.00" id="col3.ds156913" source="data" type="numeric">
+<md:parameter id="col3.ds156913.param117">
+<md:name>Cibicidoides wuellerstorfi, δ13C</md:name>
+<md:shortName>C. wuellerstorfi δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col3.ds156913.param117.term1045260" semanticURI="urn:lsid:marinespecies.org:taxname:112890" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides wuellerstorfi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112890</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col3.ds156913.param117.term1073089" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds156913.method223">
+<md:name>Calculated average/mean values</md:name>
+</md:method>
+<md:PI id="col3.ds156913.pi406">
+<md:lastName>Curry</md:lastName>
+<md:firstName>William B</md:firstName>
+<md:eMail>curry@cod.whoi.edu</md:eMail>
+</md:PI>
+<md:comment>averaged values of data set EW9209-1JPC.4 also versus calendar age</md:comment>
+<md:caption>C. wuellerstorfi δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author406</md:techKeyword>
+<md:techKeyword type="autoGenerated">author757</md:techKeyword>
+<md:techKeyword type="autoGenerated">event88156</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12511</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10655</md:techKeyword>
+<md:techKeyword type="autoGenerated">method223</md:techKeyword>
+<md:techKeyword type="autoGenerated">param116</md:techKeyword>
+<md:techKeyword type="autoGenerated">param117</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi406</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref902</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045260</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T06:49:16Z"/>
+<md:entry key="lastModified" value="2010-04-21T15:35:37"/>
+<md:entry key="filename" value="EW9209-1JPC_d13C_d18O_age"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2016-01-05T14:23:38"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

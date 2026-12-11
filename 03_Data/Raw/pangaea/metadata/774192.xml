@@ -1,0 +1,626 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset774192">
+<md:author id="dataset.author29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:author>
+<md:author id="dataset.author25054">
+<md:lastName>Ravelo</md:lastName>
+<md:firstName>Ana Christina</md:firstName>
+<md:eMail>acr@ucsc.edu</md:eMail>
+<md:orcid>0000-0003-3929-677X</md:orcid>
+</md:author>
+<md:year>2006</md:year>
+<md:title>(Table T1) Stable carbon and oxygen isotopes of foraminifers from ODP Site 202-1237</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.774192</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.774197</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref35578" relationType="Related to" relationTypeId="12">
+<md:author id="ref35578.author29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:author>
+<md:author id="ref35578.author25054">
+<md:lastName>Ravelo</md:lastName>
+<md:firstName>Ana Christina</md:firstName>
+<md:eMail>acr@ucsc.edu</md:eMail>
+<md:orcid>0000-0003-3929-677X</md:orcid>
+</md:author>
+<md:year>2006</md:year>
+<md:title>Data report: Mg/Ca, Sr/Ca, Mn/Ca, and oxygen and carbon isotope records of Pliocene–Pleistocene foraminifers from ODP Leg 202 Site 1237</md:title>
+<md:type id="ref35578.reftype15">book chapter</md:type>
+<md:source>In: Tiedemann, R; Mix, AC; Richter, C; Ruddiman, WF (eds.) Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>202</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.202.206.2006</md:URI>
+<md:pages>1-19</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-76.37820999999997</md:westBoundLongitude>
+<md:eastBoundLongitude>-76.37799999999999</md:eastBoundLongitude>
+<md:southBoundLatitude>-16.00703</md:southBoundLatitude>
+<md:northBoundLatitude>-16.00701</md:northBoundLatitude>
+<md:meanLongitude>-76.37809666666664</md:meanLongitude>
+<md:meanLatitude>-16.00701666666667</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2002-04-27T03:55:00</md:minDateTime>
+<md:maxDateTime>2002-05-01T03:25:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.27</md:min>
+<md:max>112.88</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2106496" typeName="Generic Event">
+<md:label>202-1237B</md:label>
+<md:latitude>-16.00701</md:latitude>
+<md:longitude>-76.378</md:longitude>
+<md:location id="event2106496.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3212.7</md:elevation>
+<md:dateTime>2002-04-27T03:55:00</md:dateTime>
+<md:dateTime2>2002-04-29T07:24:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2106496.campaign3384341" legacyId="event2106496.campaign21714" typeName="Generic Campaign">
+<md:label>Leg202</md:label>
+<md:dateTime>2002-04-08T00:00:00</md:dateTime>
+<md:dateTime2>2002-06-07T00:00:00</md:dateTime2>
+<md:basis id="event2106496.campaign3384341.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Tiedemann, Ralf</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.202.2003</md:attribute>
+</md:campaign>
+<md:basis id="event2106496.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2106496.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2106496.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">317.4 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">331.35 m</md:attribute>
+<md:comment>34 cores; 317.4 m cored; 0 m drilled; 104.4 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2106497" typeName="Generic Event">
+<md:label>202-1237C</md:label>
+<md:latitude>-16.00703</md:latitude>
+<md:longitude>-76.37808</md:longitude>
+<md:location id="event2106497.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3211.9</md:elevation>
+<md:dateTime>2002-04-29T07:24:00</md:dateTime>
+<md:dateTime2>2002-05-01T03:25:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2106497.campaign3384341" legacyId="event2106497.campaign21714" typeName="Generic Campaign">
+<md:label>Leg202</md:label>
+<md:dateTime>2002-04-08T00:00:00</md:dateTime>
+<md:dateTime2>2002-06-07T00:00:00</md:dateTime2>
+<md:basis id="event2106497.campaign3384341.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Tiedemann, Ralf</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.202.2003</md:attribute>
+</md:campaign>
+<md:basis id="event2106497.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2106497.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2106497.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">315.3 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">323.7 m</md:attribute>
+<md:comment>33 cores; 313.3 m cored; 2 m drilled; 103.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event2106498" typeName="Generic Event">
+<md:label>202-1237D</md:label>
+<md:latitude>-16.00701</md:latitude>
+<md:longitude>-76.37821</md:longitude>
+<md:location id="event2106498.loc1.term21005">
+<md:name>South Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-3211.9</md:elevation>
+<md:dateTime>2002-05-01T03:25:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event2106498.campaign3384341" legacyId="event2106498.campaign21714" typeName="Generic Campaign">
+<md:label>Leg202</md:label>
+<md:dateTime>2002-04-08T00:00:00</md:dateTime>
+<md:dateTime2>2002-06-07T00:00:00</md:dateTime2>
+<md:basis id="event2106498.campaign3384341.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Tiedemann, Ralf</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.202.2003</md:attribute>
+</md:campaign>
+<md:basis id="event2106498.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event2106498.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event2106498.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">253 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">106.05 m</md:attribute>
+<md:comment>11 core; 104.5 m cored; 148.5 m drilled; 101.5 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">2120</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Depth (sediment) is given in mbsf. Correction of C. wuellerstorfi d18O values to 'Uvigerina' scale by adding 0.64 per mil.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1424617" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds11592640" source="data" type="string">
+<md:parameter id="col1.ds11592640.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds11592640.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds11592640.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="2" format="####0.00" id="col2.ds1424616" source="geocode" type="numeric">
+<md:parameter id="col2.ds1424616.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col2.ds1424616.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col2.ds1424616.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col2.ds1424616.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col2.ds1424616.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="####0.00" id="col3.ds11592642" source="data" type="numeric">
+<md:parameter id="col3.ds11592642.param2">
+<md:name>Depth, composite</md:name>
+<md:shortName>Depth comp</md:shortName>
+<md:unit>mcd</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds11592642.param2.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col3.ds11592642.param2.term43884" semanticURI="http://qudt.org/1.1/vocab/quantity#LuminousIntensity" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Luminous Intensity</md:name>
+<md:optionalName>J</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Luminous_intensity</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds11592642.method64">
+<md:name>Intercore correlation</md:name>
+</md:method>
+<md:PI id="col3.ds11592642.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:caption>Depth comp [mcd]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="##0.000" id="col4.ds11592643" source="data" type="numeric">
+<md:parameter id="col4.ds11592643.param121">
+<md:name>Uvigerina peregrina, δ13C</md:name>
+<md:shortName>U. peregrina δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113773</md:URI>
+<md:term endOffset="19" fragment="1" id="col4.ds11592643.param121.term1045114" semanticURI="urn:lsid:marinespecies.org:taxname:113773" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina peregrina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113773</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col4.ds11592643.param121.term1073089" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11592643.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col4.ds11592643.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-425 µm size fraction</md:comment>
+<md:caption>U. peregrina δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0.000" id="col5.ds11592644" source="data" type="numeric">
+<md:parameter id="col5.ds11592644.param120">
+<md:name>Uvigerina peregrina, δ18O</md:name>
+<md:shortName>U. peregrina δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113773</md:URI>
+<md:term endOffset="19" fragment="1" id="col5.ds11592644.param120.term1045114" semanticURI="urn:lsid:marinespecies.org:taxname:113773" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Uvigerina peregrina</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113773</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col5.ds11592644.param120.term1073093" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11592644.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col5.ds11592644.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-425 µm size fraction</md:comment>
+<md:caption>U. peregrina δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0.000" id="col6.ds11592645" source="data" type="numeric">
+<md:parameter id="col6.ds11592645.param117">
+<md:name>Cibicidoides wuellerstorfi, δ13C</md:name>
+<md:shortName>C. wuellerstorfi δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col6.ds11592645.param117.term1045260" semanticURI="urn:lsid:marinespecies.org:taxname:112890" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides wuellerstorfi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112890</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col6.ds11592645.param117.term1073089" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11592645.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col6.ds11592645.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-425 µm size fraction</md:comment>
+<md:caption>C. wuellerstorfi δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="##0.000" id="col7.ds11592646" source="data" type="numeric">
+<md:parameter id="col7.ds11592646.param116">
+<md:name>Cibicidoides wuellerstorfi, δ18O</md:name>
+<md:shortName>C. wuellerstorfi δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col7.ds11592646.param116.term1045260" semanticURI="urn:lsid:marinespecies.org:taxname:112890" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cibicidoides wuellerstorfi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=112890</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col7.ds11592646.param116.term1073093" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11592646.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col7.ds11592646.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-425 µm size fraction</md:comment>
+<md:caption>C. wuellerstorfi δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="##0.000" id="col8.ds11592647" source="data" type="numeric">
+<md:parameter id="col8.ds11592647.param1514">
+<md:name>Globigerinoides sacculifer, δ13C</md:name>
+<md:shortName>G. sacculifer δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col8.ds11592647.param1514.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col8.ds11592647.param1514.term1073089" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11592647.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col8.ds11592647.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>without sac; 250-355 µm size fraction</md:comment>
+<md:caption>G. sacculifer δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="##0.000" id="col9.ds11592648" source="data" type="numeric">
+<md:parameter id="col9.ds11592648.param1513">
+<md:name>Globigerinoides sacculifer, δ18O</md:name>
+<md:shortName>G. sacculifer δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="26" fragment="1" id="col9.ds11592648.param1513.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term endOffset="32" fragment="2" id="col9.ds11592648.param1513.term1073093" startOffset="28" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11592648.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col9.ds11592648.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>without sac; 250-355 µm size fraction</md:comment>
+<md:caption>G. sacculifer δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="##0.000" id="col10.ds11592649" source="data" type="numeric">
+<md:parameter id="col10.ds11592649.param50004">
+<md:name>Globigerinoides ruber, δ13C</md:name>
+<md:shortName>G. ruber δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="21" fragment="1" id="col10.ds11592649.param50004.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col10.ds11592649.param50004.term1073089" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11592649.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col10.ds11592649.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-355 µm size fraction</md:comment>
+<md:caption>G. ruber δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="##0.000" id="col11.ds11592650" source="data" type="numeric">
+<md:parameter id="col11.ds11592650.param50005">
+<md:name>Globigerinoides ruber, δ18O</md:name>
+<md:shortName>G. ruber δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="21" fragment="1" id="col11.ds11592650.param50005.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col11.ds11592650.param50005.term1073093" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11592650.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col11.ds11592650.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-355 µm size fraction</md:comment>
+<md:caption>G. ruber δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="##0.000" id="col12.ds11592651" source="data" type="numeric">
+<md:parameter id="col12.ds11592651.param145">
+<md:name>Globigerina bulloides, δ13C</md:name>
+<md:shortName>G. bulloides δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+<md:term endOffset="21" fragment="1" id="col12.ds11592651.param145.term1047579" semanticURI="urn:lsid:marinespecies.org:taxname:113434" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col12.ds11592651.param145.term1073089" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11592651.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col12.ds11592651.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-355 µm size fraction</md:comment>
+<md:caption>G. bulloides δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="##0.000" id="col13.ds11592652" source="data" type="numeric">
+<md:parameter id="col13.ds11592652.param144">
+<md:name>Globigerina bulloides, δ18O</md:name>
+<md:shortName>G. bulloides δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+<md:term endOffset="21" fragment="1" id="col13.ds11592652.param144.term1047579" semanticURI="urn:lsid:marinespecies.org:taxname:113434" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col13.ds11592652.param144.term1073093" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11592652.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col13.ds11592652.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>250-355 µm size fraction</md:comment>
+<md:caption>G. bulloides δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="##0.000" id="col14.ds11592653" source="data" type="numeric">
+<md:parameter id="col14.ds11592653.param2170">
+<md:name>Globorotalia tumida, δ13C</md:name>
+<md:shortName>G. tumida δ13C</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="19" fragment="1" id="col14.ds11592653.param2170.term1047583" semanticURI="urn:lsid:marinespecies.org:taxname:418114" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia tumida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418114</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col14.ds11592653.param2170.term1073089" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ13C</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11592653.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col14.ds11592653.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>355-425 µm size fraction</md:comment>
+<md:caption>G. tumida δ13C [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="##0.000" id="col15.ds11592654" source="data" type="numeric">
+<md:parameter id="col15.ds11592654.param2169">
+<md:name>Globorotalia tumida, δ18O</md:name>
+<md:shortName>G. tumida δ18O</md:shortName>
+<md:unit>‰ PDB</md:unit>
+<md:term endOffset="19" fragment="1" id="col15.ds11592654.param2169.term1047583" semanticURI="urn:lsid:marinespecies.org:taxname:418114" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia tumida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418114</md:URI>
+</md:term>
+<md:term endOffset="25" fragment="2" id="col15.ds11592654.param2169.term1073093" startOffset="21" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>δ18O</md:name>
+<md:URI>http://en.wikipedia.org/wiki/List_of_elements_by_stability_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds11592654.method250">
+<md:name>Isotope ratio mass spectrometry</md:name>
+<md:URI>https://en.wikipedia.org/wiki/Isotope_ratio_mass_spectrometry</md:URI>
+</md:method>
+<md:PI id="col15.ds11592654.pi29627">
+<md:lastName>Wara</md:lastName>
+<md:firstName>Michael W</md:firstName>
+</md:PI>
+<md:comment>355-425 µm size fraction</md:comment>
+<md:caption>G. tumida δ18O [‰ PDB]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author25054</md:techKeyword>
+<md:techKeyword type="autoGenerated">author29627</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign21714</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3384341</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2106496</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2106497</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2106498</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method250</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method64</md:techKeyword>
+<md:techKeyword type="autoGenerated">param116</md:techKeyword>
+<md:techKeyword type="autoGenerated">param117</md:techKeyword>
+<md:techKeyword type="autoGenerated">param120</md:techKeyword>
+<md:techKeyword type="autoGenerated">param121</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144</md:techKeyword>
+<md:techKeyword type="autoGenerated">param145</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1513</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1514</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2169</md:techKeyword>
+<md:techKeyword type="autoGenerated">param2170</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50004</md:techKeyword>
+<md:techKeyword type="autoGenerated">param50005</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi29627</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref35578</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045114</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1045260</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047579</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047583</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047599</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073089</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073093</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21005</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43884</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:37:39Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:36"/>
+<md:entry key="filename" value="202-1237_foram_isotopes"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2012-02-15T02:16:16"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

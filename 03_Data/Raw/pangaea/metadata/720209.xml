@@ -1,0 +1,677 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset720209">
+<md:author id="dataset.author34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:author>
+<md:author id="dataset.author34715">
+<md:lastName>Ingersoll</md:lastName>
+<md:firstName>Raymond V</md:firstName>
+</md:author>
+<md:year>1992</md:year>
+<md:title>(Table Raw) Point-count data and petrological parameters of sands/sandstones from DSDP Site 90-593</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.720209</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.720963</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref30144" relationType="Related to" relationTypeId="12">
+<md:author id="ref30144.author34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:author>
+<md:author id="ref30144.author34715">
+<md:lastName>Ingersoll</md:lastName>
+<md:firstName>Raymond V</md:firstName>
+</md:author>
+<md:year>1992</md:year>
+<md:title>Compositional trends in arc-related, deep-marine sand and sandstone: A reassessment of magmatic-arc provenance</md:title>
+<md:type id="ref30144.reftype1">journal article</md:type>
+<md:source id="ref30144.journal6059" relatedTermIds="33974" type="journal">Geological Society of America Bulletin</md:source>
+<md:volume>104(12)</md:volume>
+<md:URI>https://doi.org/10.1130/0016-7606(1992)104%3C1637:CTIARD%3E2.3.CO;2</md:URI>
+<md:pages>1637-1649</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>167.6745</md:westBoundLongitude>
+<md:eastBoundLongitude>167.6745</md:eastBoundLongitude>
+<md:southBoundLatitude>-40.5078</md:southBoundLatitude>
+<md:northBoundLatitude>-40.5078</md:northBoundLatitude>
+<md:meanLongitude>167.6745</md:meanLongitude>
+<md:meanLatitude>-40.5078</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1982-12-28T00:00:00</md:minDateTime>
+<md:maxDateTime>1982-12-28T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-1068.0</md:min>
+<md:max>-1068.0</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event12978" typeName="Generic Event">
+<md:label>90-593</md:label>
+<md:latitude>-40.5078</md:latitude>
+<md:longitude>167.6745</md:longitude>
+<md:location id="event12978.loc1.term20819">
+<md:name>South Pacific/Tasman Sea/PLATEAU</md:name>
+</md:location>
+<md:elevation>-1068.0</md:elevation>
+<md:dateTime>1982-12-28T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12978.campaign3374961" legacyId="event12978.campaign212" typeName="Generic Campaign">
+<md:label>Leg90</md:label>
+<md:dateTime>1982-12-02T00:00:00</md:dateTime>
+<md:dateTime2>1983-01-08T00:00:00</md:dateTime2>
+<md:basis id="event12978.campaign3374961.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>von der Borch, Christopher C</md:responsible>
+<md:responsible>Kennett, James P</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.90.1986</md:attribute>
+</md:campaign>
+<md:basis id="event12978.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12978.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12978.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">571.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">469.5 m</md:attribute>
+<md:comment>58 cores; 550.5 m cored; 19.2 m drilled; 85.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">270</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Parameters and counted parameters used in the paper:
+Qpt = Polycrystalline quartz with tectonite fabric
+Qpw = Polycrystalline quartz without tectonite fabric
+Qm = Monocrystalline quartz
+P = Plagioclase feldspar
+K = Potassium feldspar
+Lvo = Other volcanic lithic
+Lvd = Devitrified vitric volcanic lithic
+Lvv = Vitric volcanic lithic
+Lvf = Volcanic lithic with felsitic texture
+Lvmi = Volcanic lithic with microlitic texture
+Lvl = Volcanic lithic with lathwork texture
+Lvp = Pyroclastic volcanic lithic
+Lmv = Metavolcanic lithic
+Lmm = Polycrystalline mica lithic
+Lmt = Quartz-mica tectonite lithic
+Lma = Quartz-feldspar-mica aggregate lithic
+Lmp = Phyllite lithic
+Lsa = Argillite-shale lithic
+Lsc = Sedimentary carbonate lithic
+Lsch = sedimentary chert or cherty argillite lithic
+Lsi = Siltstone sedimentary lithic
+M = Phyllosilicate minerals
+D = Dense minerals
+Carb = Carbonate minerals
+Bio = Bioclastic debris (siliceous and/or carbonate)
+Misc = Miscellaneous and unidentified
+Q = Total quartzose grains
+L = Unstable lithic grains
+Lm = Metamorphic lithic grains
+Lv = Volcanic-hypabyssal (and volcaniclastic) lithic grains
+Ls = Sedimentary lithic grains
+Lvm = Volcanic-hypabyssal and metavolcanic lithic grains
+Lsm = Sedimentary and metasedimentary lithic grains
+Lst = Sedimentary and polycrystalline quartz grains
+F = Total feldspar grains
+Qp = Polycrystalline quartz grains
+Q = Qm + Qpw + Qpt
+Qp = Qpw + Qpt
+L = Lm + Lv + Ls
+Lv = Lvo + Lvv + Lvf + Lvmi + Lvl + Lvp
+Lm = Lmv + Lmm + Lmt + Lma
+Lsm = Ls + Lmm + Lmt + Lma
+Lvc = Lvf + Lvmi + Lvl
+Lv = Lvo + Lvv + Lvf + Lvmi + Lvl + Lvp
+F = P + K
+Ls = Lsa + Lsc
+Lvm = Lv + Lmv
+Lst = Ls + Qp
+QFL%Q = 100Q/(Q + F + L)
+QFL%F = 100F/(Q + F + L)
+QFL%L = 100L/(Q + F + L)
+QmKP%Qm = 100Qm/(Qm + P + K)
+QmKP%P = 100P/(Qm + P + K)
+QmKP%K = 100K/(Qm + P + K)
+LvfLvmiLvl%Lvf = 100Lvf/Lvc
+LvfLvmiLvl%Lvmi = 100Lmi/Lvc
+LmLvLs%Lm = 100Lm/L
+LmLvLs%Lv = 100Lv/L
+LmLvLs%Ls = 100Ls/L
+QpLvmLsm%Qp = 100Qp/(L + Qp)
+QpLvmLsm%Lvm = 100Lvm/(L + Qp)
+QpLvmLsm%Lsm = 100Lsm/(L + Qp)
+LvfLvmiLvl%Lvl = 100Lvl/Lvc</md:comment>
+<md:matrixColumn col="0" id="col0.ds10808125" source="data" type="string">
+<md:parameter id="col0.ds10808125.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds10808125.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds10808125.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds10808126" source="data" type="string">
+<md:parameter id="col1.ds10808126.param7359">
+<md:name>Sample, optional label/labor no</md:name>
+<md:shortName>Lab no</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds10808126.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:caption>Lab no</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0" id="col2.ds10808127" source="data" type="numeric">
+<md:parameter id="col2.ds10808127.param351">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col2.ds10808127.param351.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col2.ds10808127.param351.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col2.ds10808127.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>polycrystalline with tectonite fabric</md:comment>
+<md:caption>Qz [#] (polycrystalline with tectonit...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0" id="col3.ds10808128" source="data" type="numeric">
+<md:parameter id="col3.ds10808128.param351">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col3.ds10808128.param351.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col3.ds10808128.param351.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds10808128.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>polycrystalline without tectonite fabric</md:comment>
+<md:caption>Qz [#] (polycrystalline without tecto...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds10808129" source="data" type="numeric">
+<md:parameter id="col4.ds10808129.param351">
+<md:name>Quartz</md:name>
+<md:shortName>Qz</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="6" fragment="1" id="col4.ds10808129.param351.term1073282" semanticURI="http://purl.obolibrary.org/obo/CHEBI_46727" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>quartz</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_46727</md:URI>
+</md:term>
+<md:term id="col4.ds10808129.param351.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds10808129.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>monocrystalline</md:comment>
+<md:caption>Qz [#] (monocrystalline)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0" id="col5.ds10808130" source="data" type="numeric">
+<md:parameter id="col5.ds10808130.param55218">
+<md:name>Plagioclase</md:name>
+<md:shortName>Pl</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col5.ds10808130.param55218.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds10808130.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:caption>Pl [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0" id="col6.ds10808131" source="data" type="numeric">
+<md:parameter id="col6.ds10808131.param354">
+<md:name>Feldspar</md:name>
+<md:shortName>Fsp</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="8" fragment="1" id="col6.ds10808131.param354.term1073319" semanticURI="http://purl.obolibrary.org/obo/CHEBI_48733" startOffset="0" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>feldspar</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_48733</md:URI>
+</md:term>
+<md:term id="col6.ds10808131.param354.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col6.ds10808131.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>potassium</md:comment>
+<md:caption>Fsp [#] (potassium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0" id="col7.ds10808132" source="data" type="numeric">
+<md:parameter id="col7.ds10808132.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col7.ds10808132.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds10808132.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>other volcanic lithic</md:comment>
+<md:caption>Grains [#] (other volcanic lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0" id="col8.ds10808133" source="data" type="numeric">
+<md:parameter id="col8.ds10808133.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col8.ds10808133.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds10808133.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>vitric volcanic lithic</md:comment>
+<md:caption>Grains [#] (vitric volcanic lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0" id="col9.ds10808134" source="data" type="numeric">
+<md:parameter id="col9.ds10808134.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col9.ds10808134.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds10808134.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>volcanic lithic with felsitic texture</md:comment>
+<md:caption>Grains [#] (volcanic lithic with felsitic...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0" id="col10.ds10808135" source="data" type="numeric">
+<md:parameter id="col10.ds10808135.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col10.ds10808135.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col10.ds10808135.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>volcanic lithic with microlitic texture</md:comment>
+<md:caption>Grains [#] (volcanic lithic with microlit...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0" id="col11.ds10808136" source="data" type="numeric">
+<md:parameter id="col11.ds10808136.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col11.ds10808136.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds10808136.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>volcanic lithic with lathwork texture</md:comment>
+<md:caption>Grains [#] (volcanic lithic with lathwork...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0" id="col12.ds10808137" source="data" type="numeric">
+<md:parameter id="col12.ds10808137.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col12.ds10808137.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col12.ds10808137.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>pyroclastic volcanic lithic</md:comment>
+<md:caption>Grains [#] (pyroclastic volcanic lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0" id="col13.ds10808138" source="data" type="numeric">
+<md:parameter id="col13.ds10808138.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col13.ds10808138.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col13.ds10808138.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>metavolcanic lithic</md:comment>
+<md:caption>Grains [#] (metavolcanic lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0" id="col14.ds10808139" source="data" type="numeric">
+<md:parameter id="col14.ds10808139.param357">
+<md:name>Mica</md:name>
+<md:shortName>Mica</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="4" fragment="1" id="col14.ds10808139.param357.term1029793" semanticURI="urn:lsid:itis.gov:itis_tsn:593815" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Mica</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=593815</md:URI>
+</md:term>
+<md:term id="col14.ds10808139.param357.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col14.ds10808139.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>polycrystalline lithic</md:comment>
+<md:caption>Mica [#] (polycrystalline lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0" id="col15.ds10808140" source="data" type="numeric">
+<md:parameter id="col15.ds10808140.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col15.ds10808140.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col15.ds10808140.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>quartz-mica tectonite lithic</md:comment>
+<md:caption>Grains [#] (quartz-mica tectonite lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0" id="col16.ds10808141" source="data" type="numeric">
+<md:parameter id="col16.ds10808141.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col16.ds10808141.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col16.ds10808141.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>quartz-feldspar-mica aggregate lithic</md:comment>
+<md:caption>Grains [#] (quartz-feldspar-mica aggregat...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0" id="col17.ds10808142" source="data" type="numeric">
+<md:parameter id="col17.ds10808142.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col17.ds10808142.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col17.ds10808142.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>argillite-shale lithic</md:comment>
+<md:caption>Grains [#] (argillite-shale lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0" id="col18.ds10808143" source="data" type="numeric">
+<md:parameter id="col18.ds10808143.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col18.ds10808143.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col18.ds10808143.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>sedimentary carbonate lithic</md:comment>
+<md:caption>Grains [#] (sedimentary carbonate lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0" id="col19.ds10808144" source="data" type="numeric">
+<md:parameter id="col19.ds10808144.param55544">
+<md:name>Siltstone</md:name>
+<md:shortName>Siltstone</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="9" fragment="1" id="col19.ds10808144.param55544.term1073997" semanticURI="http://purl.obolibrary.org/obo/ENVO_01000269" startOffset="0" terminologyId="15" terminologyLabel="ENVO">
+<md:name>siltstone</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_01000269</md:URI>
+</md:term>
+<md:term id="col19.ds10808144.param55544.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col19.ds10808144.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>sedimentary lithic</md:comment>
+<md:caption>Siltstone [#] (sedimentary lithic)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0" id="col20.ds10808145" source="data" type="numeric">
+<md:parameter id="col20.ds10808145.param55542">
+<md:name>Chert</md:name>
+<md:shortName>Chert</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col20.ds10808145.param55542.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col20.ds10808145.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>sedimentary or cherty argillite lithic</md:comment>
+<md:caption>Chert [#] (sedimentary or cherty argilli...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0" id="col21.ds10808146" source="data" type="numeric">
+<md:parameter id="col21.ds10808146.param372">
+<md:name>Minerals</md:name>
+<md:shortName>Minerals</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col21.ds10808146.param372.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col21.ds10808146.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>phyllosilicate</md:comment>
+<md:caption>Minerals [#] (phyllosilicate)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0" id="col22.ds10808147" source="data" type="numeric">
+<md:parameter id="col22.ds10808147.param372">
+<md:name>Minerals</md:name>
+<md:shortName>Minerals</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col22.ds10808147.param372.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col22.ds10808147.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>dense</md:comment>
+<md:caption>Minerals [#] (dense)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0" id="col23.ds10808148" source="data" type="numeric">
+<md:parameter id="col23.ds10808148.param372">
+<md:name>Minerals</md:name>
+<md:shortName>Minerals</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col23.ds10808148.param372.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col23.ds10808148.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>carbonate</md:comment>
+<md:caption>Minerals [#] (carbonate)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0" id="col24.ds10808149" source="data" type="numeric">
+<md:parameter id="col24.ds10808149.param800">
+<md:name>Grains, counted/analyzed</md:name>
+<md:shortName>Grains</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col24.ds10808149.param800.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col24.ds10808149.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>bioclastic debris (siliceous and/or carbonate)</md:comment>
+<md:caption>Grains [#] (bioclastic debris (siliceous ...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0" id="col25.ds10808150" source="data" type="numeric">
+<md:parameter id="col25.ds10808150.param57429">
+<md:name>Miscellaneous</md:name>
+<md:shortName>Misc</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col25.ds10808150.param57429.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col25.ds10808150.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:comment>and unidentified</md:comment>
+<md:caption>Misc [#] (and unidentified)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0" id="col26.ds10808151" source="data" type="numeric">
+<md:parameter id="col26.ds10808151.param81590">
+<md:name>Sum</md:name>
+<md:shortName>Sum</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="3" fragment="1" id="col26.ds10808151.param81590.term38380" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sum</md:name>
+<md:URI>http://www.oxforddictionaries.com/definition/american_english/sum</md:URI>
+</md:term>
+<md:term id="col26.ds10808151.param81590.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col26.ds10808151.pi34434">
+<md:lastName>Marsaglia</md:lastName>
+<md:firstName>Kathleen M</md:firstName>
+</md:PI>
+<md:caption>Sum [#]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author34434</md:techKeyword>
+<md:techKeyword type="autoGenerated">author34715</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign212</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374961</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12978</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal6059</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param351</md:techKeyword>
+<md:techKeyword type="autoGenerated">param354</md:techKeyword>
+<md:techKeyword type="autoGenerated">param357</md:techKeyword>
+<md:techKeyword type="autoGenerated">param372</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55218</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55542</md:techKeyword>
+<md:techKeyword type="autoGenerated">param55544</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57429</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7359</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param800</md:techKeyword>
+<md:techKeyword type="autoGenerated">param81590</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi34434</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref30144</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1029793</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073282</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073319</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073997</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20819</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38380</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T11:00:50Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:26"/>
+<md:entry key="filename" value="Marsaglia-1992_Tab_Suppl-90-593"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2009-07-14T02:33:52"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

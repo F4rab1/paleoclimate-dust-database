@@ -1,0 +1,1420 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset961743">
+<md:author id="dataset.author60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:author>
+<md:author id="dataset.author67896">
+<md:lastName>Bialik</md:lastName>
+<md:firstName>Or M</md:firstName>
+<md:eMail>obialik@uni-muenster.de</md:eMail>
+<md:orcid>0000-0003-1915-7297</md:orcid>
+</md:author>
+<md:author id="dataset.author100996">
+<md:lastName>Antoulas</md:lastName>
+<md:firstName>Mary-Elizabeth</md:firstName>
+<md:eMail>maryliz.antoulas@gmail.com</md:eMail>
+</md:author>
+<md:author id="dataset.author100997">
+<md:lastName>Vogt-Vincent</md:lastName>
+<md:firstName>Noam</md:firstName>
+<md:orcid>0000-0002-6669-0791</md:orcid>
+</md:author>
+<md:author id="dataset.author62397">
+<md:lastName>Piller</md:lastName>
+<md:firstName>Werner E</md:firstName>
+<md:eMail>werner.piller@uni-graz.at</md:eMail>
+<md:orcid>0000-0003-2808-4720</md:orcid>
+</md:author>
+<md:year>2023</md:year>
+<md:title>Nannofossil abundance of ODP Hole 117-722B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.961743</md:URI>
+<md:dateTime>2023-09-15T05:38:09</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.962198</md:parentURI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>59.7953</md:westBoundLongitude>
+<md:eastBoundLongitude>59.7953</md:eastBoundLongitude>
+<md:southBoundLatitude>16.6218</md:southBoundLatitude>
+<md:northBoundLatitude>16.6218</md:northBoundLatitude>
+<md:meanLongitude>59.7953</md:meanLongitude>
+<md:meanLatitude>16.6218</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1987-09-08T12:00:00</md:minDateTime>
+<md:maxDateTime>1987-09-13T10:15:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>276.62</md:min>
+<md:max>404.94</md:max>
+</md:elevation>
+<md:topoType id="topotype2">point</md:topoType>
+</md:extent>
+<md:award id="award2401">
+<md:funder id="award2401.funder20711" semanticURI="doi:10.13039/501100002428">
+<md:name>Austrian Science Fund</md:name>
+<md:optionalName>FWF</md:optionalName>
+<md:URI>https://www.fwf.ac.at/</md:URI>
+<md:crossrefFunderId>https://doi.org/10.13039/501100002428</md:crossrefFunderId>
+</md:funder>
+<md:number>P 36046-N</md:number>
+<md:title>MIO:TRANS - Nährstoffkreisläufe im miozänen Indischen Ozean</md:title>
+<md:URI>doi:10.55776/P36046</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event13468" typeName="Generic Event">
+<md:label>117-722B</md:label>
+<md:latitude>16.6218</md:latitude>
+<md:longitude>59.7953</md:longitude>
+<md:location id="event13468.loc1.term20612">
+<md:name>Arabian Sea</md:name>
+</md:location>
+<md:elevation>-2033.0</md:elevation>
+<md:dateTime>1987-09-08T12:00:00</md:dateTime>
+<md:dateTime2>1987-09-13T10:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event13468.campaign3397806" legacyId="event13468.campaign89" typeName="Generic Campaign">
+<md:label>Leg117</md:label>
+<md:dateTime>1987-08-19T00:00:00</md:dateTime>
+<md:dateTime2>1987-10-17T00:00:00</md:dateTime2>
+<md:basis id="event13468.campaign3397806.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Prell, Warren L</md:responsible>
+<md:responsible>Niitsuma, Nobuaki</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.117.1989</md:attribute>
+</md:campaign>
+<md:basis id="event13468.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event13468.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event13468.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">565.6 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">385.8 m</md:attribute>
+<md:comment>59 cores; 565.1 m cored; 0 m drilled; 68.3 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">3976</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:matrixColumn col="0" id="col0.ds14987422" source="data" type="string">
+<md:parameter id="col0.ds14987422.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col0.ds14987422.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col0.ds14987422.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="1" format="0.00" id="col1.ds14987423" source="geocode" type="numeric">
+<md:parameter id="col1.ds14987423.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col1.ds14987423.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col1.ds14987423.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col1.ds14987423.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col1.ds14987423.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds14987423.method9338">
+<md:name>IODP Depth Scale Terminology</md:name>
+<md:URI>hdl:10013/epic.50267.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds14987423.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>CSF-A</md:comment>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="5" col="2" format="0" id="col2.ds14987424" source="geocode" type="numeric">
+<md:parameter id="col2.ds14987424.geocode2205">
+<md:name>AGE</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>ka BP</md:unit>
+<md:URI>http://en.wikipedia.org/wiki/Kyr</md:URI>
+<md:term endOffset="3" fragment="1" id="col2.ds14987424.geocode2205.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+<md:term id="col2.ds14987424.geocode2205.term43975" semanticURI="http://qudt.org/1.1/vocab/quantity#Time" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Time</md:name>
+<md:optionalName>T</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Time</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds14987424.method15894">
+<md:name>Calculated according to Bialik et al. (2020)</md:name>
+<md:URI>https://doi.org/10.1029/2019pa003762</md:URI>
+</md:method>
+<md:PI id="col2.ds14987424.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Age [ka BP]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="0.00" id="col3.ds14987425" source="data" type="numeric">
+<md:parameter id="col3.ds14987425.param502940">
+<md:name>Age</md:name>
+<md:shortName>Age</md:shortName>
+<md:unit>Ma</md:unit>
+<md:term endOffset="3" fragment="1" id="col3.ds14987425.param502940.term1073135" semanticURI="urn:obo:pato:term:0000011" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>age</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000011</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds14987425.method15894">
+<md:name>Calculated according to Bialik et al. (2020)</md:name>
+<md:URI>https://doi.org/10.1029/2019pa003762</md:URI>
+</md:method>
+<md:PI id="col3.ds14987425.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Age [Ma]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="0.000000000" id="col4.ds14987426" source="data" type="numeric">
+<md:parameter id="col4.ds14987426.param8">
+<md:name>Accumulation rate, mass</md:name>
+<md:shortName>MAR</md:shortName>
+<md:unit>g/cm**2/ka</md:unit>
+<md:term endOffset="17" fragment="1" id="col4.ds14987426.param8.term44028" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Accumulation Rate</md:name>
+</md:term>
+<md:term endOffset="27" fragment="2" id="col4.ds14987426.param8.term38263" startOffset="19" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds14987426.method15893">
+<md:name>Calculated, based on the MAD dry bulk density</md:name>
+</md:method>
+<md:PI id="col4.ds14987426.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Based on the MAD dry bulk density</md:comment>
+<md:caption>MAR [g/cm**2/ka]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="0.00E000" id="col5.ds14987427" source="data" type="numeric">
+<md:parameter id="col5.ds14987427.param523243">
+<md:name>Biogenic fragments</md:name>
+<md:shortName>Bio fragm</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col5.ds14987427.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col5.ds14987427.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Calcareous and siliceous</md:comment>
+<md:caption>Bio fragm [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="0.00E000" id="col6.ds14987428" source="data" type="numeric">
+<md:parameter id="col6.ds14987428.param523244">
+<md:name>Nannofossils, calcareous</md:name>
+<md:shortName>Nannos calc</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="24" fragment="1" id="col6.ds14987428.param523244.term2663917" semanticURI="urn:pangaea:obo:pato:syn:0_0001447" startOffset="14" terminologyId="14" terminologyLabel="PATO">
+<md:name>calcareous</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds14987428.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col6.ds14987428.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Total counts</md:comment>
+<md:caption>Nannos calc [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="0.00E000" id="col7.ds14987429" source="data" type="numeric">
+<md:parameter id="col7.ds14987429.param523245">
+<md:name>Siliceous organisms and fragments</md:name>
+<md:shortName>Silic org fragm</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="32" fragment="1" id="col7.ds14987429.param523245.term37809" startOffset="23" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>fragment</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds14987429.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col7.ds14987429.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Silic org fragm [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="0.00E000" id="col8.ds14987430" source="data" type="numeric">
+<md:parameter id="col8.ds14987430.param501585">
+<md:name>Diatoms, total</md:name>
+<md:shortName>Diatoms</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="7" fragment="1" id="col8.ds14987430.param501585.term1049368" semanticURI="urn:lsid:marinespecies.org:taxname:149013" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Diatoma</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=149013</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds14987430.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col8.ds14987430.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Diatoms [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="0.00E000" id="col9.ds14987431" source="data" type="numeric">
+<md:parameter id="col9.ds14987431.param9288">
+<md:name>Braarudosphaera bigelowii</md:name>
+<md:shortName>B. bigelowii</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235922</md:URI>
+<md:term endOffset="25" fragment="1" id="col9.ds14987431.param9288.term1061640" semanticURI="urn:lsid:marinespecies.org:taxname:235922" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Braarudosphaera bigelowii</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235922</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds14987431.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col9.ds14987431.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>B. bigelowii [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="0.00E000" id="col10.ds14987432" source="data" type="numeric">
+<md:parameter id="col10.ds14987432.param9289">
+<md:name>Calcidiscus leptoporus</md:name>
+<md:shortName>C. leptoporus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235923</md:URI>
+<md:term endOffset="22" fragment="1" id="col10.ds14987432.param9289.term1062263" semanticURI="urn:lsid:marinespecies.org:taxname:235923" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Calcidiscus leptoporus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235923</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds14987432.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col10.ds14987432.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:comment>Calcidiscus leptoporus subsp leptoporus</md:comment>
+<md:caption>C. leptoporus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="0.00E000" id="col11.ds14987433" source="data" type="numeric">
+<md:parameter id="col11.ds14987433.param164275">
+<md:name>Calcidiscus macintyrei</md:name>
+<md:shortName>C. macintyrei</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col11.ds14987433.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col11.ds14987433.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. macintyrei [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="0.00E000" id="col12.ds14987434" source="data" type="numeric">
+<md:parameter id="col12.ds14987434.param522872">
+<md:name>Calcidiscus pataecus</md:name>
+<md:shortName>C. pataecus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col12.ds14987434.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col12.ds14987434.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. pataecus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="0.00E000" id="col13.ds14987435" source="data" type="numeric">
+<md:parameter id="col13.ds14987435.param522873">
+<md:name>Calcidiscus thiersteinii</md:name>
+<md:shortName>C. thiersteinii</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col13.ds14987435.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col13.ds14987435.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. thiersteinii [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="0.00E000" id="col14.ds14987436" source="data" type="numeric">
+<md:parameter id="col14.ds14987436.param522874">
+<md:name>Calcidiscus tropicus</md:name>
+<md:shortName>C. tropicus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col14.ds14987436.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col14.ds14987436.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. tropicus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="0.00E000" id="col15.ds14987437" source="data" type="numeric">
+<md:parameter id="col15.ds14987437.param180019">
+<md:name>Catinaster calyculus</md:name>
+<md:shortName>C. calyculus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col15.ds14987437.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col15.ds14987437.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. calyculus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="0.00E000" id="col16.ds14987438" source="data" type="numeric">
+<md:parameter id="col16.ds14987438.param180020">
+<md:name>Catinaster coalitus</md:name>
+<md:shortName>C. coalitus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="19" fragment="1" id="col16.ds14987438.param180020.term1063957" semanticURI="urn:lsid:marinespecies.org:taxname:627852" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Catinaster coalitus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627852</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds14987438.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col16.ds14987438.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. coalitus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="0.00E000" id="col17.ds14987439" source="data" type="numeric">
+<md:parameter id="col17.ds14987439.param180021">
+<md:name>Catinaster virginianus</md:name>
+<md:shortName>C. virginianus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col17.ds14987439.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col17.ds14987439.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. virginianus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="0.00E000" id="col18.ds14987440" source="data" type="numeric">
+<md:parameter id="col18.ds14987440.param180022">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:shortName>C. miopelagicus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="24" fragment="1" id="col18.ds14987440.param180022.term1062543" semanticURI="urn:lsid:marinespecies.org:taxname:577852" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus miopelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=577852</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds14987440.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col18.ds14987440.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. miopelagicus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="0.00E000" id="col19.ds14987441" source="data" type="numeric">
+<md:parameter id="col19.ds14987441.param9290">
+<md:name>Coccolithus pelagicus</md:name>
+<md:shortName>C. pelagicus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="21" fragment="1" id="col19.ds14987441.param9290.term1061613" semanticURI="urn:lsid:marinespecies.org:taxname:178600" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Coccolithus pelagicus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=178600</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds14987441.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col19.ds14987441.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. pelagicus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="0.00E000" id="col20.ds14987442" source="data" type="numeric">
+<md:parameter id="col20.ds14987442.param522875">
+<md:name>Coronocyclus baileyi</md:name>
+<md:shortName>C. baileyi</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col20.ds14987442.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col20.ds14987442.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. baileyi [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="0.00E000" id="col21.ds14987443" source="data" type="numeric">
+<md:parameter id="col21.ds14987443.param180023">
+<md:name>Coronocyclus nitescens</md:name>
+<md:shortName>C. nitescens</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col21.ds14987443.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col21.ds14987443.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. nitescens [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="0.00E000" id="col22.ds14987444" source="data" type="numeric">
+<md:parameter id="col22.ds14987444.param180024">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:shortName>C. floridanus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="27" fragment="1" id="col22.ds14987444.param180024.term1061854" semanticURI="urn:lsid:marinespecies.org:taxname:627855" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Cyclicargolithus floridanus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627855</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds14987444.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col22.ds14987444.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>C. floridanus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="0.00E000" id="col23.ds14987445" source="data" type="numeric">
+<md:parameter id="col23.ds14987445.param522876">
+<md:name>Diatoms, colonial indeterminata</md:name>
+<md:shortName>Diatom col indet</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col23.ds14987445.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col23.ds14987445.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Diatom col indet [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="0.00E000" id="col24.ds14987446" source="data" type="numeric">
+<md:parameter id="col24.ds14987446.param146554">
+<md:name>Diatoms, pennales indeterminata</md:name>
+<md:shortName>Diatom pen indet</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="17" fragment="2" id="col24.ds14987446.param146554.term1988378" semanticURI="urn:lsid:marinespecies.org:taxname:1304629" startOffset="9" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pennales</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1304629</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds14987446.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col24.ds14987446.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Diatom pen indet [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="0.00E000" id="col25.ds14987447" source="data" type="numeric">
+<md:parameter id="col25.ds14987447.param146553">
+<md:name>Diatoms, centrales indeterminata</md:name>
+<md:shortName>Diatom cen indet</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="18" fragment="2" id="col25.ds14987447.param146553.term1821161" semanticURI="urn:lsid:marinespecies.org:taxname:341285" startOffset="9" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Centrales</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=341285</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds14987447.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col25.ds14987447.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Diatom cen indet [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="0.00E000" id="col26.ds14987448" source="data" type="numeric">
+<md:parameter id="col26.ds14987448.param180025">
+<md:name>Discoaster bellus</md:name>
+<md:shortName>D. bellus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col26.ds14987448.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col26.ds14987448.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. bellus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="0.00E000" id="col27.ds14987449" source="data" type="numeric">
+<md:parameter id="col27.ds14987449.param180026">
+<md:name>Discoaster bollii</md:name>
+<md:shortName>D. bollii</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col27.ds14987449.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col27.ds14987449.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. bollii [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="0.00E000" id="col28.ds14987450" source="data" type="numeric">
+<md:parameter id="col28.ds14987450.param180027">
+<md:name>Discoaster braarudii</md:name>
+<md:shortName>D. braarudii</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col28.ds14987450.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col28.ds14987450.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. braarudii [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="0.00E000" id="col29.ds14987451" source="data" type="numeric">
+<md:parameter id="col29.ds14987451.param164279">
+<md:name>Discoaster brouweri</md:name>
+<md:shortName>D. brouweri</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627837</md:URI>
+<md:term endOffset="19" fragment="1" id="col29.ds14987451.param164279.term1181662" semanticURI="urn:lsid:itis.gov:itis_tsn:2274" startOffset="0" terminologyId="2" terminologyLabel="ITIS">
+<md:name>Discoaster brouweri</md:name>
+<md:URI>https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&amp;search_value=2274</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds14987451.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col29.ds14987451.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. brouweri [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="0.00E000" id="col30.ds14987452" source="data" type="numeric">
+<md:parameter id="col30.ds14987452.param180028">
+<md:name>Discoaster calcaris</md:name>
+<md:shortName>D. calcaris</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col30.ds14987452.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col30.ds14987452.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. calcaris [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="0.00E000" id="col31.ds14987453" source="data" type="numeric">
+<md:parameter id="col31.ds14987453.param180029">
+<md:name>Discoaster challengeri</md:name>
+<md:shortName>D. challengeri</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col31.ds14987453.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col31.ds14987453.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. challengeri [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="0.00E000" id="col32.ds14987454" source="data" type="numeric">
+<md:parameter id="col32.ds14987454.param180030">
+<md:name>Discoaster deflandrei</md:name>
+<md:shortName>D. deflandrei</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col32.ds14987454.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col32.ds14987454.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. deflandrei [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="0.00E000" id="col33.ds14987455" source="data" type="numeric">
+<md:parameter id="col33.ds14987455.param180031">
+<md:name>Discoaster exilis</md:name>
+<md:shortName>D. exilis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col33.ds14987455.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col33.ds14987455.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. exilis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="0.00E000" id="col34.ds14987456" source="data" type="numeric">
+<md:parameter id="col34.ds14987456.param180032">
+<md:name>Discoaster hamatus</md:name>
+<md:shortName>D. hamatus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col34.ds14987456.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col34.ds14987456.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. hamatus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="0.00E000" id="col35.ds14987457" source="data" type="numeric">
+<md:parameter id="col35.ds14987457.param180033">
+<md:name>Discoaster kugleri</md:name>
+<md:shortName>D. kugleri</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col35.ds14987457.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col35.ds14987457.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. kugleri [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="0.00E000" id="col36.ds14987458" source="data" type="numeric">
+<md:parameter id="col36.ds14987458.param164280">
+<md:name>Discoaster pentaradiatus</md:name>
+<md:shortName>D. pentaradiatus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627838</md:URI>
+</md:parameter>
+<md:method id="col36.ds14987458.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col36.ds14987458.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. pentaradiatus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="0.00E000" id="col37.ds14987459" source="data" type="numeric">
+<md:parameter id="col37.ds14987459.param180034">
+<md:name>Discoaster prepentaradiatus</md:name>
+<md:shortName>D. prepentaradiatus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col37.ds14987459.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col37.ds14987459.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. prepentaradiatus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="0.00E000" id="col38.ds14987460" source="data" type="numeric">
+<md:parameter id="col38.ds14987460.param522877">
+<md:name>Discoaster sp.</md:name>
+<md:shortName>Discoaster sp.</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="10" fragment="1" id="col38.ds14987460.param522877.term1061670" semanticURI="urn:lsid:marinespecies.org:taxname:603376" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Discoaster</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=603376</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds14987460.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col38.ds14987460.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Discoaster sp. [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="0.00E000" id="col39.ds14987461" source="data" type="numeric">
+<md:parameter id="col39.ds14987461.param164281">
+<md:name>Discoaster surculus</md:name>
+<md:shortName>D. surculus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627839</md:URI>
+</md:parameter>
+<md:method id="col39.ds14987461.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col39.ds14987461.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. surculus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="0.00E000" id="col40.ds14987462" source="data" type="numeric">
+<md:parameter id="col40.ds14987462.param180035">
+<md:name>Discoaster variabilis</md:name>
+<md:shortName>D. variabilis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col40.ds14987462.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col40.ds14987462.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>D. variabilis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="0.00E000" id="col41.ds14987463" source="data" type="numeric">
+<md:parameter id="col41.ds14987463.param180036">
+<md:name>Helicosphaera ampliaperta</md:name>
+<md:shortName>H. ampliaperta</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col41.ds14987463.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col41.ds14987463.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>H. ampliaperta [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="0.00E000" id="col42.ds14987464" source="data" type="numeric">
+<md:parameter id="col42.ds14987464.param522878">
+<md:name>Helicosphaera intermedia</md:name>
+<md:shortName>H. intermedia</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col42.ds14987464.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col42.ds14987464.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>H. intermedia [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="0.00E000" id="col43.ds14987465" source="data" type="numeric">
+<md:parameter id="col43.ds14987465.param9292">
+<md:name>Helicosphaera carteri</md:name>
+<md:shortName>H. carteri</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+<md:term endOffset="21" fragment="1" id="col43.ds14987465.param9292.term1061692" semanticURI="urn:lsid:marinespecies.org:taxname:615435" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Helicosphaera carteri</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=615435</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds14987465.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col43.ds14987465.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>H. carteri [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="0.00E000" id="col44.ds14987466" source="data" type="numeric">
+<md:parameter id="col44.ds14987466.param9296">
+<md:name>Pontosphaera discopora</md:name>
+<md:shortName>P. discopora</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="22" fragment="1" id="col44.ds14987466.param9296.term1061718" semanticURI="urn:lsid:marinespecies.org:taxname:235970" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pontosphaera discopora</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235970</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds14987466.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col44.ds14987466.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>P. discopora [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="0.00E000" id="col45.ds14987467" source="data" type="numeric">
+<md:parameter id="col45.ds14987467.param522879">
+<md:name>Pontosphaera multipora</md:name>
+<md:shortName>P. multipora</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col45.ds14987467.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col45.ds14987467.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>P. multipora [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="0.00E000" id="col46.ds14987468" source="data" type="numeric">
+<md:parameter id="col46.ds14987468.param522880">
+<md:name>Reticulofenestra antarctica</md:name>
+<md:shortName>R. antarctica</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col46.ds14987468.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col46.ds14987468.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>R. antarctica [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="0.00E000" id="col47.ds14987469" source="data" type="numeric">
+<md:parameter id="col47.ds14987469.param522881">
+<md:name>Reticulofenestra haqii</md:name>
+<md:shortName>R. haqii</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col47.ds14987469.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col47.ds14987469.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>R. haqii [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="0.00E000" id="col48.ds14987470" source="data" type="numeric">
+<md:parameter id="col48.ds14987470.param522882">
+<md:name>Reticulofenestra minuta</md:name>
+<md:shortName>R. minuta</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col48.ds14987470.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col48.ds14987470.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>R. minuta [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="0.00E000" id="col49.ds14987471" source="data" type="numeric">
+<md:parameter id="col49.ds14987471.param522883">
+<md:name>Reticulofenestra pseudoumbilicus</md:name>
+<md:shortName>R. pseudoumbilicus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col49.ds14987471.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col49.ds14987471.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>R. pseudoumbilicus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="0.00E000" id="col50.ds14987472" source="data" type="numeric">
+<md:parameter id="col50.ds14987472.param522884">
+<md:name>Rhabdosphaera sp.</md:name>
+<md:shortName>Rhabdosphaera sp.</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="13" fragment="1" id="col50.ds14987472.param522884.term1062272" semanticURI="urn:lsid:marinespecies.org:taxname:235966" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Rhabdosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235966</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds14987472.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col50.ds14987472.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Rhabdosphaera sp. [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="0.00E000" id="col51.ds14987473" source="data" type="numeric">
+<md:parameter id="col51.ds14987473.param522885">
+<md:name>Silicoflagellates</md:name>
+<md:shortName>Silicoflagellates</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col51.ds14987473.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col51.ds14987473.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Silicoflagellates [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="0.00E000" id="col52.ds14987474" source="data" type="numeric">
+<md:parameter id="col52.ds14987474.param180037">
+<md:name>Sphenolithus heteromorphus</md:name>
+<md:shortName>S. heteromorphus</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="26" fragment="1" id="col52.ds14987474.param180037.term1062841" semanticURI="urn:lsid:marinespecies.org:taxname:627854" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphenolithus heteromorphus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=627854</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds14987474.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col52.ds14987474.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>S. heteromorphus [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="0.00E000" id="col53.ds14987475" source="data" type="numeric">
+<md:parameter id="col53.ds14987475.param522886">
+<md:name>Sphenolithus moriformis</md:name>
+<md:shortName>S. moriformis</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col53.ds14987475.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col53.ds14987475.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>S. moriformis [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="0.00E000" id="col54.ds14987476" source="data" type="numeric">
+<md:parameter id="col54.ds14987476.param9311">
+<md:name>Syracosphaera sp.</md:name>
+<md:shortName>Syracosphaera sp.</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115084</md:URI>
+<md:term endOffset="13" fragment="1" id="col54.ds14987476.param9311.term1061776" semanticURI="urn:lsid:marinespecies.org:taxname:115084" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Syracosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=115084</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds14987476.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col54.ds14987476.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Syracosphaera sp. [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="0.00E000" id="col55.ds14987477" source="data" type="numeric">
+<md:parameter id="col55.ds14987477.param522887">
+<md:name>Umbellosphaera sp.</md:name>
+<md:shortName>Umbellosphaera sp.</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+<md:term endOffset="14" fragment="1" id="col55.ds14987477.param522887.term1062275" semanticURI="urn:lsid:marinespecies.org:taxname:235937" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Umbellosphaera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=235937</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds14987477.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col55.ds14987477.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>Umbellosphaera sp. [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="0.00E000" id="col56.ds14987478" source="data" type="numeric">
+<md:parameter id="col56.ds14987478.param522888">
+<md:name>Umbilicosphaera jafari</md:name>
+<md:shortName>U. jafari</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col56.ds14987478.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col56.ds14987478.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>U. jafari [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="0.00E000" id="col57.ds14987479" source="data" type="numeric">
+<md:parameter id="col57.ds14987479.param522889">
+<md:name>Umbilicosphaera rotula</md:name>
+<md:shortName>U. rotula</md:shortName>
+<md:unit>10**6 #/g</md:unit>
+</md:parameter>
+<md:method id="col57.ds14987479.method13067">
+<md:name>After Bordiga et al. (2015)</md:name>
+<md:URI>https://doi.org/10.1016/j.revmic.2015.05.002</md:URI>
+</md:method>
+<md:PI id="col57.ds14987479.pi60785">
+<md:lastName>Auer</md:lastName>
+<md:firstName>Gerald</md:firstName>
+<md:eMail>gerald.auer@uni-graz.at</md:eMail>
+<md:orcid>0000-0002-2574-0027</md:orcid>
+</md:PI>
+<md:caption>U. rotula [10**6 #/g]</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term51409" type="fromDatabase">Arabian Sea</md:keyword>
+<md:keyword id="keywords.term485" type="fromDatabase">Miocene</md:keyword>
+<md:keyword id="keywords.term47679" type="fromDatabase">Monsoon</md:keyword>
+<md:keyword id="keywords.term38847" type="fromDatabase">Upwelling</md:keyword>
+<md:techKeyword type="autoGenerated">author100996</md:techKeyword>
+<md:techKeyword type="autoGenerated">author100997</md:techKeyword>
+<md:techKeyword type="autoGenerated">author60785</md:techKeyword>
+<md:techKeyword type="autoGenerated">author62397</md:techKeyword>
+<md:techKeyword type="autoGenerated">author67896</md:techKeyword>
+<md:techKeyword type="autoGenerated">award2401</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3397806</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign89</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event13468</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20711</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode2205</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method13067</md:techKeyword>
+<md:techKeyword type="autoGenerated">method15893</md:techKeyword>
+<md:techKeyword type="autoGenerated">method15894</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9338</md:techKeyword>
+<md:techKeyword type="autoGenerated">param146553</md:techKeyword>
+<md:techKeyword type="autoGenerated">param146554</md:techKeyword>
+<md:techKeyword type="autoGenerated">param164275</md:techKeyword>
+<md:techKeyword type="autoGenerated">param164279</md:techKeyword>
+<md:techKeyword type="autoGenerated">param164280</md:techKeyword>
+<md:techKeyword type="autoGenerated">param164281</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180019</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180020</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180021</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180022</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180023</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180024</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180025</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180026</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180027</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180028</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180029</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180030</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180031</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180032</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180033</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180034</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180035</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180036</md:techKeyword>
+<md:techKeyword type="autoGenerated">param180037</md:techKeyword>
+<md:techKeyword type="autoGenerated">param501585</md:techKeyword>
+<md:techKeyword type="autoGenerated">param502940</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522872</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522873</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522874</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522875</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522876</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522877</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522878</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522879</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522880</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522881</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522882</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522883</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522884</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522885</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522886</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522887</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522888</md:techKeyword>
+<md:techKeyword type="autoGenerated">param522889</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523243</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523244</md:techKeyword>
+<md:techKeyword type="autoGenerated">param523245</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9288</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9289</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9290</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9292</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9296</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9311</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi60785</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1049368</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061613</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061640</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061670</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061692</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061718</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1061854</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062272</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062275</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062543</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1062841</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1063957</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073135</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1181662</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1821161</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1988378</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2663917</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37809</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38847</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43975</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44028</md:techKeyword>
+<md:techKeyword type="autoGenerated">term47679</md:techKeyword>
+<md:techKeyword type="autoGenerated">term485</md:techKeyword>
+<md:techKeyword type="autoGenerated">term51409</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype2</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T09:40:56Z"/>
+<md:entry key="lastModified" value="2023-09-15T05:38:09"/>
+<md:entry key="filename" value="117-722B_nannos"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2023-10-14T06:12:16"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

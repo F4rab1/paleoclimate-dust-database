@@ -1,0 +1,1490 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset807376">
+<md:author id="dataset.author28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:author>
+<md:year>1995</md:year>
+<md:title>(Appendix A) Planktonic foraminifera abundances in ODP Site 130-806B</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.807376</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.807382</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref39279" relationType="Related to" relationTypeId="12">
+<md:author id="ref39279.author28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:author>
+<md:year>1995</md:year>
+<md:title>Planktonic foraminiferal assemblages and paleoceanographic change in the trans-tropical Pacific Ocean: A comparison of West (Leg 130) and East (Leg 138), latest Miocene to Pleistocene</md:title>
+<md:type id="ref39279.reftype15">book chapter</md:type>
+<md:source>In: Pisias, NG; Mayer, LA; Janecek, TR; Palmer-Julson, A; van Andel, TH (eds.), Proceedings of the Ocean Drilling Program, Scientific Results, College Station, TX (Ocean Drilling Program)</md:source>
+<md:volume>138</md:volume>
+<md:URI>https://doi.org/10.2973/odp.proc.sr.138.129.1995</md:URI>
+<md:pages>555-597</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>159.361</md:westBoundLongitude>
+<md:eastBoundLongitude>159.361</md:eastBoundLongitude>
+<md:southBoundLatitude>0.3185</md:southBoundLatitude>
+<md:northBoundLatitude>0.3185</md:northBoundLatitude>
+<md:meanLongitude>159.361</md:meanLongitude>
+<md:meanLatitude>0.3185</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1990-02-18T21:00:00</md:minDateTime>
+<md:maxDateTime>1990-02-23T01:30:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-2519.9</md:min>
+<md:max>-2519.9</md:max>
+</md:elevation>
+</md:extent>
+<md:project id="project3" type="International">
+<md:label>ODP</md:label>
+<md:name>Ocean Drilling Program</md:name>
+<md:URI>https://www-odp.tamu.edu:443/</md:URI>
+<md:institution id="project3.inst34">
+<md:name>Ocean Drilling Program, Texas A&amp;M University</md:name>
+<md:optionalName>ODP</md:optionalName>
+<md:URI>http://www-odp.tamu.edu/</md:URI>
+<md:ROR>https://ror.org/01f5ytq51</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event31145" typeName="Generic Event">
+<md:label>130-806B</md:label>
+<md:latitude>0.3185</md:latitude>
+<md:longitude>159.361</md:longitude>
+<md:location id="event31145.loc1.term23838">
+<md:name>North Pacific Ocean</md:name>
+</md:location>
+<md:elevation>-2519.9</md:elevation>
+<md:dateTime>1990-02-18T21:00:00</md:dateTime>
+<md:dateTime2>1990-02-23T01:30:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event31145.campaign3383392" legacyId="event31145.campaign102" typeName="Generic Campaign">
+<md:label>Leg130</md:label>
+<md:dateTime>1990-01-18T00:00:00</md:dateTime>
+<md:dateTime2>1990-03-26T00:00:00</md:dateTime2>
+<md:basis id="event31145.campaign3383392.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:responsible>Berger, Wolfgang H</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/odp.proc.ir.130.1991</md:attribute>
+</md:campaign>
+<md:basis id="event31145.basis5">
+<md:name>Joides Resolution</md:name>
+<md:URI>https://www-odp.tamu.edu:443/resolutn.html</md:URI>
+</md:basis>
+<md:method id="event31145.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event31145.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">743.1 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">666.36 m</md:attribute>
+<md:comment>78 cores; 743.1 m cored; 0 m drilled; 89.7 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">1320</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>DEPTH, sediment is given in mbsf.</md:comment>
+<md:matrixColumn col="0" id="col0.ds11999718" source="data" type="string">
+<md:parameter id="col0.ds11999718.param57648">
+<md:name>Planktic foraminifera zone</md:name>
+<md:shortName>Plank foram zone</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds11999718.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>Plank foram zone</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds11999719" source="data" type="string">
+<md:parameter id="col1.ds11999719.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:method id="col1.ds11999719.method5059">
+<md:name>DSDP/ODP/IODP sample designation</md:name>
+<md:URI>hdl:10013/epic.27914.d001</md:URI>
+</md:method>
+<md:PI id="col1.ds11999719.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0" id="col2.ds11999720" source="data" type="numeric">
+<md:parameter id="col2.ds11999720.param108739">
+<md:name>Streptochilus spp.</md:name>
+<md:shortName>Streptochilus spp.</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="13" fragment="1" id="col2.ds11999720.param108739.term1047662" semanticURI="urn:lsid:marinespecies.org:taxname:558998" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Streptochilus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=558998</md:URI>
+</md:term>
+<md:term id="col2.ds11999720.param108739.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds11999720.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col2.ds11999720.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>Streptochilus spp. [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0" id="col3.ds11999721" source="data" type="numeric">
+<md:parameter id="col3.ds11999721.param7403">
+<md:name>Globigerina quinqueloba</md:name>
+<md:shortName>G. quinqueloba</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col3.ds11999721.param7403.term1047697" semanticURI="urn:lsid:marinespecies.org:taxname:221248" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina quinqueloba</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221248</md:URI>
+</md:term>
+<md:term id="col3.ds11999721.param7403.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds11999721.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col3.ds11999721.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. quinqueloba [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0" id="col4.ds11999722" source="data" type="numeric">
+<md:parameter id="col4.ds11999722.param7398">
+<md:name>Globigerina bulloides</md:name>
+<md:shortName>G. bulloides</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+<md:term endOffset="21" fragment="1" id="col4.ds11999722.param7398.term1047579" semanticURI="urn:lsid:marinespecies.org:taxname:113434" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina bulloides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113434</md:URI>
+</md:term>
+<md:term id="col4.ds11999722.param7398.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds11999722.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col4.ds11999722.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. bulloides [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="##0" id="col5.ds11999723" source="data" type="numeric">
+<md:parameter id="col5.ds11999723.param57157">
+<md:name>Globigerina woodi</md:name>
+<md:shortName>G. woodi</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="17" fragment="1" id="col5.ds11999723.param57157.term1047536" semanticURI="urn:lsid:marinespecies.org:taxname:735137" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina woodi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735137</md:URI>
+</md:term>
+<md:term id="col5.ds11999723.param57157.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds11999723.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col5.ds11999723.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. woodi [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="##0" id="col6.ds11999724" source="data" type="numeric">
+<md:parameter id="col6.ds11999724.param79160">
+<md:name>Globigerina apertura</md:name>
+<md:shortName>G. apertura</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="20" fragment="1" id="col6.ds11999724.param79160.term1047687" semanticURI="urn:lsid:marinespecies.org:taxname:735112" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina apertura</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735112</md:URI>
+</md:term>
+<md:term id="col6.ds11999724.param79160.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11999724.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col6.ds11999724.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. apertura [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0" id="col7.ds11999725" source="data" type="numeric">
+<md:parameter id="col7.ds11999725.param76147">
+<md:name>Globigerina nepenthes</md:name>
+<md:shortName>G. nepenthes</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col7.ds11999725.param76147.term1047731" semanticURI="urn:lsid:marinespecies.org:taxname:735126" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina nepenthes</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735126</md:URI>
+</md:term>
+<md:term id="col7.ds11999725.param76147.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11999725.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col7.ds11999725.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. nepenthes [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0" id="col8.ds11999726" source="data" type="numeric">
+<md:parameter id="col8.ds11999726.param7401">
+<md:name>Globigerina rubescens</md:name>
+<md:shortName>G. rubescens</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col8.ds11999726.param7401.term1047669" semanticURI="urn:lsid:marinespecies.org:taxname:418105" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerina rubescens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418105</md:URI>
+</md:term>
+<md:term id="col8.ds11999726.param7401.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11999726.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col8.ds11999726.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. rubescens [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0" id="col9.ds11999727" source="data" type="numeric">
+<md:parameter id="col9.ds11999727.param59840">
+<md:name>Globigerinoides obliquus</md:name>
+<md:shortName>G. obliquus</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="24" fragment="1" id="col9.ds11999727.param59840.term1047689" semanticURI="urn:lsid:marinespecies.org:taxname:735144" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides obliqua</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735144</md:URI>
+</md:term>
+<md:term id="col9.ds11999727.param59840.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11999727.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col9.ds11999727.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. obliquus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0" id="col10.ds11999728" source="data" type="numeric">
+<md:parameter id="col10.ds11999728.param78411">
+<md:name>Globigerinoides extremus</md:name>
+<md:shortName>G. extremus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col10.ds11999728.param78411.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11999728.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col10.ds11999728.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. extremus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0" id="col11.ds11999729" source="data" type="numeric">
+<md:parameter id="col11.ds11999729.param7390">
+<md:name>Globigerinoides conglobatus</md:name>
+<md:shortName>G. conglobatus</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113441</md:URI>
+<md:term endOffset="27" fragment="1" id="col11.ds11999729.param7390.term1047598" semanticURI="urn:lsid:marinespecies.org:taxname:113441" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides conglobatus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113441</md:URI>
+</md:term>
+<md:term id="col11.ds11999729.param7390.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11999729.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col11.ds11999729.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. conglobatus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0" id="col12.ds11999730" source="data" type="numeric">
+<md:parameter id="col12.ds11999730.param18983">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:shortName>G. sacculifer</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="26" fragment="1" id="col12.ds11999730.param18983.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term id="col12.ds11999730.param18983.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11999730.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col12.ds11999730.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. sacculifer [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0" id="col13.ds11999731" source="data" type="numeric">
+<md:parameter id="col13.ds11999731.param6862">
+<md:name>Globigerinoides sacculifer wo sac</md:name>
+<md:shortName>G. sacculifer wo sac</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="26" fragment="1" id="col13.ds11999731.param6862.term1047601" semanticURI="urn:lsid:marinespecies.org:taxname:113445" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides sacculifer</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113445</md:URI>
+</md:term>
+<md:term id="col13.ds11999731.param6862.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11999731.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col13.ds11999731.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. sacculifer wo sac [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0" id="col14.ds11999732" source="data" type="numeric">
+<md:parameter id="col14.ds11999732.param78412">
+<md:name>Globigerinoides fistulosus</md:name>
+<md:shortName>G. fistulosus</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col14.ds11999732.param78412.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds11999732.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col14.ds11999732.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. fistulosus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0" id="col15.ds11999733" source="data" type="numeric">
+<md:parameter id="col15.ds11999733.param7392">
+<md:name>Globigerinoides ruber</md:name>
+<md:shortName>G. ruber</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+<md:term endOffset="21" fragment="1" id="col15.ds11999733.param7392.term1047599" semanticURI="urn:lsid:marinespecies.org:taxname:113444" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides ruber</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113444</md:URI>
+</md:term>
+<md:term id="col15.ds11999733.param7392.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds11999733.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col15.ds11999733.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. ruber [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0" id="col16.ds11999734" source="data" type="numeric">
+<md:parameter id="col16.ds11999734.param7393">
+<md:name>Globigerinoides tenellus</md:name>
+<md:shortName>G. tenellus</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418107</md:URI>
+<md:term endOffset="24" fragment="1" id="col16.ds11999734.param7393.term1047667" semanticURI="urn:lsid:marinespecies.org:taxname:418107" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinoides tenellus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418107</md:URI>
+</md:term>
+<md:term id="col16.ds11999734.param7393.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds11999734.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col16.ds11999734.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. tenellus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0" id="col17.ds11999735" source="data" type="numeric">
+<md:parameter id="col17.ds11999735.param7389">
+<md:name>Orbulina universa</md:name>
+<md:shortName>O. universa</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113460</md:URI>
+<md:term endOffset="17" fragment="1" id="col17.ds11999735.param7389.term1047597" semanticURI="urn:lsid:marinespecies.org:taxname:113460" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Orbulina universa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113460</md:URI>
+</md:term>
+<md:term id="col17.ds11999735.param7389.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds11999735.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col17.ds11999735.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>O. universa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0" id="col18.ds11999736" source="data" type="numeric">
+<md:parameter id="col18.ds11999736.param54450">
+<md:name>Globorotalia menardii dextral</md:name>
+<md:shortName>G. menardii d</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113450</md:URI>
+<md:term id="col18.ds11999736.param54450.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds11999736.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col18.ds11999736.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. menardii d [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0" id="col19.ds11999737" source="data" type="numeric">
+<md:parameter id="col19.ds11999737.param54451">
+<md:name>Globorotalia menardii sinistral</md:name>
+<md:shortName>G. menardii s</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113450</md:URI>
+<md:term id="col19.ds11999737.param54451.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds11999737.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col19.ds11999737.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. menardii s [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0" id="col20.ds11999738" source="data" type="numeric">
+<md:parameter id="col20.ds11999738.param78420">
+<md:name>Globorotalia limbata</md:name>
+<md:shortName>G. limbata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col20.ds11999738.param78420.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds11999738.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col20.ds11999738.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. limbata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="21" format="#0" id="col21.ds11999739" source="data" type="numeric">
+<md:parameter id="col21.ds11999739.param6865">
+<md:name>Globorotalia scitula</md:name>
+<md:shortName>G. scitula</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+<md:term endOffset="20" fragment="1" id="col21.ds11999739.param6865.term1047612" semanticURI="urn:lsid:marinespecies.org:taxname:113452" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia scitula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113452</md:URI>
+</md:term>
+<md:term id="col21.ds11999739.param6865.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col21.ds11999739.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col21.ds11999739.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. scitula [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="22" format="#0" id="col22.ds11999740" source="data" type="numeric">
+<md:parameter id="col22.ds11999740.param116536">
+<md:name>Globorotalia juanai</md:name>
+<md:shortName>G. juanai</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col22.ds11999740.param116536.term1047759" semanticURI="urn:lsid:marinespecies.org:taxname:735189" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia juanai</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735189</md:URI>
+</md:term>
+<md:term id="col22.ds11999740.param116536.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col22.ds11999740.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col22.ds11999740.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. juanai [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="23" format="#0" id="col23.ds11999741" source="data" type="numeric">
+<md:parameter id="col23.ds11999741.param79167">
+<md:name>Globorotalia cibaoensis</md:name>
+<md:shortName>G. cibaoensis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col23.ds11999741.param79167.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col23.ds11999741.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col23.ds11999741.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. cibaoensis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="24" format="#0" id="col24.ds11999742" source="data" type="numeric">
+<md:parameter id="col24.ds11999742.param59843">
+<md:name>Globorotalia margaritae</md:name>
+<md:shortName>G. margaritae</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col24.ds11999742.param59843.term1047582" semanticURI="urn:lsid:marinespecies.org:taxname:735191" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia margaritae</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735191</md:URI>
+</md:term>
+<md:term id="col24.ds11999742.param59843.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col24.ds11999742.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col24.ds11999742.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. margaritae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="25" format="#0" id="col25.ds11999743" source="data" type="numeric">
+<md:parameter id="col25.ds11999743.param6864">
+<md:name>Globorotalia crassaformis</md:name>
+<md:shortName>G. crassaformis</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418113</md:URI>
+<md:term endOffset="25" fragment="1" id="col25.ds11999743.param6864.term1047673" semanticURI="urn:lsid:marinespecies.org:taxname:418113" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia crassaformis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418113</md:URI>
+</md:term>
+<md:term id="col25.ds11999743.param6864.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col25.ds11999743.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col25.ds11999743.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. crassaformis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="26" format="#0" id="col26.ds11999744" source="data" type="numeric">
+<md:parameter id="col26.ds11999744.param78428">
+<md:name>Globorotalia tosaensis</md:name>
+<md:shortName>G. tosaensis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="22" fragment="1" id="col26.ds11999744.param78428.term1047522" semanticURI="urn:lsid:marinespecies.org:taxname:735209" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia tosaensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735209</md:URI>
+</md:term>
+<md:term id="col26.ds11999744.param78428.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col26.ds11999744.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col26.ds11999744.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. tosaensis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="27" format="#0" id="col27.ds11999745" source="data" type="numeric">
+<md:parameter id="col27.ds11999745.param9184">
+<md:name>Globorotalia truncatulinoides</md:name>
+<md:shortName>G. truncatulinoides</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113453</md:URI>
+<md:term endOffset="29" fragment="1" id="col27.ds11999745.param9184.term1047698" semanticURI="urn:lsid:marinespecies.org:taxname:113453" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia truncatulinoides</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113453</md:URI>
+</md:term>
+<md:term id="col27.ds11999745.param9184.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col27.ds11999745.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col27.ds11999745.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. truncatulinoides [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="28" format="#0" id="col28.ds11999746" source="data" type="numeric">
+<md:parameter id="col28.ds11999746.param100379">
+<md:name>Globorotalia merotumida</md:name>
+<md:shortName>G. merotumida</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col28.ds11999746.param100379.term2664539" semanticURI="urn:lsid:marinespecies.org:taxname:910825" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia merotumida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=910825</md:URI>
+</md:term>
+<md:term id="col28.ds11999746.param100379.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col28.ds11999746.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col28.ds11999746.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. merotumida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="29" format="#0" id="col29.ds11999747" source="data" type="numeric">
+<md:parameter id="col29.ds11999747.param78426">
+<md:name>Globorotalia plesiotumida</md:name>
+<md:shortName>G. plesiotumida</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col29.ds11999747.param78426.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col29.ds11999747.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col29.ds11999747.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. plesiotumida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="30" format="#0" id="col30.ds11999748" source="data" type="numeric">
+<md:parameter id="col30.ds11999748.param7413">
+<md:name>Globorotalia tumida</md:name>
+<md:shortName>G. tumida</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col30.ds11999748.param7413.term1047583" semanticURI="urn:lsid:marinespecies.org:taxname:418114" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia tumida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418114</md:URI>
+</md:term>
+<md:term id="col30.ds11999748.param7413.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col30.ds11999748.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col30.ds11999748.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. tumida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="31" format="#0" id="col31.ds11999749" source="data" type="numeric">
+<md:parameter id="col31.ds11999749.param19010">
+<md:name>Globorotalia ungulata</md:name>
+<md:shortName>G. ungulata</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col31.ds11999749.param19010.term1047664" semanticURI="urn:lsid:marinespecies.org:taxname:418115" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia ungulata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418115</md:URI>
+</md:term>
+<md:term id="col31.ds11999749.param19010.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col31.ds11999749.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col31.ds11999749.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. ungulata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="32" format="#0" id="col32.ds11999750" source="data" type="numeric">
+<md:parameter id="col32.ds11999750.param7412">
+<md:name>Globorotalia anfracta</md:name>
+<md:shortName>G. anfracta</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col32.ds11999750.param7412.term1047701" semanticURI="urn:lsid:marinespecies.org:taxname:113447" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotalia anfracta</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113447</md:URI>
+</md:term>
+<md:term id="col32.ds11999750.param7412.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col32.ds11999750.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col32.ds11999750.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. anfracta [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="33" format="#0" id="col33.ds11999751" source="data" type="numeric">
+<md:parameter id="col33.ds11999751.param18577">
+<md:name>Turborotalita humilis</md:name>
+<md:shortName>T. humilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="21" fragment="1" id="col33.ds11999751.param18577.term1047532" semanticURI="urn:lsid:marinespecies.org:taxname:113461" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Turborotalita humilis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113461</md:URI>
+</md:term>
+<md:term id="col33.ds11999751.param18577.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col33.ds11999751.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col33.ds11999751.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>T. humilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="34" format="#0" id="col34.ds11999752" source="data" type="numeric">
+<md:parameter id="col34.ds11999752.param76130">
+<md:name>Globoquadrina venezuelana</md:name>
+<md:shortName>G. venezuelana</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col34.ds11999752.param76130.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col34.ds11999752.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col34.ds11999752.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. venezuelana [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="35" format="#0" id="col35.ds11999753" source="data" type="numeric">
+<md:parameter id="col35.ds11999753.param57415">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:shortName>G. dehiscens</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col35.ds11999753.param57415.term1047776" semanticURI="urn:lsid:marinespecies.org:taxname:735166" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globoquadrina dehiscens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735166</md:URI>
+</md:term>
+<md:term id="col35.ds11999753.param57415.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col35.ds11999753.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col35.ds11999753.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. dehiscens [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="36" format="#0" id="col36.ds11999754" source="data" type="numeric">
+<md:parameter id="col36.ds11999754.param76129">
+<md:name>Globoquadrina baroemoenensis</md:name>
+<md:shortName>G. baroemoenensis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col36.ds11999754.param76129.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col36.ds11999754.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col36.ds11999754.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. baroemoenensis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="37" format="#0" id="col37.ds11999755" source="data" type="numeric">
+<md:parameter id="col37.ds11999755.param7405">
+<md:name>Globoquadrina conglomerata</md:name>
+<md:shortName>G. conglomerata</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="26" fragment="1" id="col37.ds11999755.param7405.term1047610" semanticURI="urn:lsid:marinespecies.org:taxname:558969" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globoquadrina conglomerata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=558969</md:URI>
+</md:term>
+<md:term id="col37.ds11999755.param7405.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col37.ds11999755.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col37.ds11999755.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. conglomerata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="38" format="#0" id="col38.ds11999756" source="data" type="numeric">
+<md:parameter id="col38.ds11999756.param116502">
+<md:name>Dentoglobigerina altispira</md:name>
+<md:shortName>D. altispira</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col38.ds11999756.param116502.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col38.ds11999756.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col38.ds11999756.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>D. altispira [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="39" format="#0" id="col39.ds11999757" source="data" type="numeric">
+<md:parameter id="col39.ds11999757.param59844">
+<md:name>Neogloboquadrina acostaensis</md:name>
+<md:shortName>N. acostaensis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="28" fragment="1" id="col39.ds11999757.param59844.term1047648" semanticURI="urn:lsid:marinespecies.org:taxname:735211" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina acostaensis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735211</md:URI>
+</md:term>
+<md:term id="col39.ds11999757.param59844.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col39.ds11999757.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col39.ds11999757.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>N. acostaensis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="40" format="#0" id="col40.ds11999758" source="data" type="numeric">
+<md:parameter id="col40.ds11999758.param79184">
+<md:name>Neogloboquadrina humerosa</md:name>
+<md:shortName>N. humerosa</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="25" fragment="1" id="col40.ds11999758.param79184.term1047695" semanticURI="urn:lsid:marinespecies.org:taxname:735212" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina humerosa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735212</md:URI>
+</md:term>
+<md:term id="col40.ds11999758.param79184.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col40.ds11999758.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col40.ds11999758.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>N. humerosa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="41" format="#0" id="col41.ds11999759" source="data" type="numeric">
+<md:parameter id="col41.ds11999759.param6863">
+<md:name>Neogloboquadrina dutertrei</md:name>
+<md:shortName>N. dutertrei</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113473</md:URI>
+<md:term endOffset="26" fragment="1" id="col41.ds11999759.param6863.term1047609" semanticURI="urn:lsid:marinespecies.org:taxname:113473" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Neogloboquadrina dutertrei</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113473</md:URI>
+</md:term>
+<md:term id="col41.ds11999759.param6863.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col41.ds11999759.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col41.ds11999759.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>N. dutertrei [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="42" format="#0" id="col42.ds11999760" source="data" type="numeric">
+<md:parameter id="col42.ds11999760.param122948">
+<md:name>Pulleniatina primalis sinistral</md:name>
+<md:shortName>P. primalis s</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col42.ds11999760.param122948.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col42.ds11999760.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col42.ds11999760.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>P. primalis s [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="43" format="#0" id="col43.ds11999761" source="data" type="numeric">
+<md:parameter id="col43.ds11999761.param122949">
+<md:name>Pulleniatina primalis dextral</md:name>
+<md:shortName>P. primalis d</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col43.ds11999761.param122949.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col43.ds11999761.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col43.ds11999761.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>P. primalis d [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="44" format="#0" id="col44.ds11999762" source="data" type="numeric">
+<md:parameter id="col44.ds11999762.param78436">
+<md:name>Pulleniatina spectabilis</md:name>
+<md:shortName>P. spectabilis</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col44.ds11999762.param78436.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col44.ds11999762.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col44.ds11999762.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>P. spectabilis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="45" format="#0" id="col45.ds11999763" source="data" type="numeric">
+<md:parameter id="col45.ds11999763.param7407">
+<md:name>Pulleniatina obliquiloculata</md:name>
+<md:shortName>P. obliquiloculata</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="28" fragment="1" id="col45.ds11999763.param7407.term1047611" semanticURI="urn:lsid:marinespecies.org:taxname:221331" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Pulleniatina obliquiloculata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=221331</md:URI>
+</md:term>
+<md:term id="col45.ds11999763.param7407.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col45.ds11999763.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col45.ds11999763.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>P. obliquiloculata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="46" format="#0" id="col46.ds11999764" source="data" type="numeric">
+<md:parameter id="col46.ds11999764.param78438">
+<md:name>Sphaeroidinellopsis seminulina</md:name>
+<md:shortName>S. seminulina</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col46.ds11999764.param78438.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col46.ds11999764.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col46.ds11999764.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>S. seminulina [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="47" format="#0" id="col47.ds11999765" source="data" type="numeric">
+<md:parameter id="col47.ds11999765.param78437">
+<md:name>Sphaeroidinellopsis kochi</md:name>
+<md:shortName>S. kochi</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="25" fragment="1" id="col47.ds11999765.param78437.term1047586" semanticURI="urn:lsid:marinespecies.org:taxname:735154" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphaeroidinellopsis kochi</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735154</md:URI>
+</md:term>
+<md:term id="col47.ds11999765.param78437.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col47.ds11999765.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col47.ds11999765.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>S. kochi [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="48" format="#0" id="col48.ds11999766" source="data" type="numeric">
+<md:parameter id="col48.ds11999766.param100387">
+<md:name>Sphaeroidinellopsis paenedehiscens</md:name>
+<md:shortName>S. paenedehiscens</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="34" fragment="1" id="col48.ds11999766.param100387.term1047535" semanticURI="urn:lsid:marinespecies.org:taxname:735155" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphaeroidinellopsis paenedehiscens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735155</md:URI>
+</md:term>
+<md:term id="col48.ds11999766.param100387.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col48.ds11999766.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col48.ds11999766.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>S. paenedehiscens [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="49" format="#0" id="col49.ds11999767" source="data" type="numeric">
+<md:parameter id="col49.ds11999767.param7394">
+<md:name>Sphaeroidinella dehiscens</md:name>
+<md:shortName>S. dehiscens</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418108</md:URI>
+<md:term endOffset="25" fragment="1" id="col49.ds11999767.param7394.term1047602" semanticURI="urn:lsid:marinespecies.org:taxname:418108" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Sphaeroidinella dehiscens</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418108</md:URI>
+</md:term>
+<md:term id="col49.ds11999767.param7394.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col49.ds11999767.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col49.ds11999767.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>S. dehiscens [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="50" format="#0" id="col50.ds11999768" source="data" type="numeric">
+<md:parameter id="col50.ds11999768.param78405">
+<md:name>Beella praedigitata</md:name>
+<md:shortName>B. praedigitata</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col50.ds11999768.param78405.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col50.ds11999768.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col50.ds11999768.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>B. praedigitata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="51" format="#0" id="col51.ds11999769" source="data" type="numeric">
+<md:parameter id="col51.ds11999769.param122950">
+<md:name>Tenuitellidae</md:name>
+<md:shortName>Tenuitellidae</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col51.ds11999769.param122950.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col51.ds11999769.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col51.ds11999769.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>Tenuitellidae [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="52" format="#0" id="col52.ds11999770" source="data" type="numeric">
+<md:parameter id="col52.ds11999770.param18978">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:shortName>G. hexagonus</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+<md:term endOffset="25" fragment="1" id="col52.ds11999770.param18978.term1902075" semanticURI="urn:lsid:marinespecies.org:taxname:1026605" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globorotaloides hexagonus</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1026605</md:URI>
+</md:term>
+<md:term id="col52.ds11999770.param18978.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col52.ds11999770.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col52.ds11999770.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. hexagonus [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="53" format="##0" id="col53.ds11999771" source="data" type="numeric">
+<md:parameter id="col53.ds11999771.param7417">
+<md:name>Globigerinita glutinata</md:name>
+<md:shortName>G. glutinata</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="23" fragment="1" id="col53.ds11999771.param7417.term1047615" semanticURI="urn:lsid:marinespecies.org:taxname:113464" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita glutinata</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113464</md:URI>
+</md:term>
+<md:term id="col53.ds11999771.param7417.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col53.ds11999771.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col53.ds11999771.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. glutinata [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="54" format="#0" id="col54.ds11999772" source="data" type="numeric">
+<md:parameter id="col54.ds11999772.param7692">
+<md:name>Globigerinita uvula</md:name>
+<md:shortName>G. uvula</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="19" fragment="1" id="col54.ds11999772.param7692.term1047494" semanticURI="urn:lsid:marinespecies.org:taxname:113465" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinita uvula</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113465</md:URI>
+</md:term>
+<md:term id="col54.ds11999772.param7692.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col54.ds11999772.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col54.ds11999772.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. uvula [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="55" format="#0" id="col55.ds11999773" source="data" type="numeric">
+<md:parameter id="col55.ds11999773.param7416">
+<md:name>Candeina nitida</md:name>
+<md:shortName>C. nitida</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418110</md:URI>
+<md:term endOffset="15" fragment="1" id="col55.ds11999773.param7416.term1047614" semanticURI="urn:lsid:marinespecies.org:taxname:418110" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Candeina nitida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418110</md:URI>
+</md:term>
+<md:term id="col55.ds11999773.param7416.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col55.ds11999773.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col55.ds11999773.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>C. nitida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="56" format="#0" id="col56.ds11999774" source="data" type="numeric">
+<md:parameter id="col56.ds11999774.param7396">
+<md:name>Globigerinella aequilateralis</md:name>
+<md:shortName>G. aequilateralis</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="29" fragment="1" id="col56.ds11999774.param7396.term1047604" semanticURI="urn:lsid:marinespecies.org:taxname:113439" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinella aequilateralis</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=113439</md:URI>
+</md:term>
+<md:term id="col56.ds11999774.param7396.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col56.ds11999774.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col56.ds11999774.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. aequilateralis [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="57" format="#0" id="col57.ds11999775" source="data" type="numeric">
+<md:parameter id="col57.ds11999775.param76123">
+<md:name>Globigerinella obesa</md:name>
+<md:shortName>G. obesa</md:shortName>
+<md:unit>#</md:unit>
+<md:term endOffset="20" fragment="1" id="col57.ds11999775.param76123.term1047725" semanticURI="urn:lsid:marinespecies.org:taxname:735139" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinella obesa</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=735139</md:URI>
+</md:term>
+<md:term id="col57.ds11999775.param76123.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col57.ds11999775.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col57.ds11999775.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. obesa [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="58" format="#0" id="col58.ds11999776" source="data" type="numeric">
+<md:parameter id="col58.ds11999776.param7397">
+<md:name>Globigerinella calida</md:name>
+<md:shortName>G. calida</md:shortName>
+<md:unit>#</md:unit>
+<md:URI>http://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418106</md:URI>
+<md:term endOffset="21" fragment="1" id="col58.ds11999776.param7397.term1047606" semanticURI="urn:lsid:marinespecies.org:taxname:418106" startOffset="0" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Globigerinella calida</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=418106</md:URI>
+</md:term>
+<md:term id="col58.ds11999776.param7397.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+</md:parameter>
+<md:method id="col58.ds11999776.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col58.ds11999776.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>G. calida [#]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="59" format="##0" id="col59.ds11999777" source="data" type="numeric">
+<md:parameter id="col59.ds11999777.param751">
+<md:name>Foraminifera, planktic</md:name>
+<md:shortName>Foram plankt</md:shortName>
+<md:unit>#</md:unit>
+<md:term id="col59.ds11999777.param751.term44025" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Abundance or Count</md:name>
+</md:term>
+<md:term id="col59.ds11999777.param751.term1755587" semanticURI="urn:lsid:marinespecies.org:taxname:1410" terminologyId="1" terminologyLabel="WORMS">
+<md:name>Foraminifera</md:name>
+<md:URI>https://www.marinespecies.org/aphia.php?p=taxdetails&amp;id=1410</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col59.ds11999777.method61">
+<md:name>Counting &gt;125 µm fraction</md:name>
+</md:method>
+<md:PI id="col59.ds11999777.pi28969">
+<md:lastName>Chaisson</md:lastName>
+<md:firstName>William P</md:firstName>
+</md:PI>
+<md:caption>Foram plankt [#]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author28969</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis5</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign102</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3383392</md:techKeyword>
+<md:techKeyword type="autoGenerated">event31145</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst34</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method5059</md:techKeyword>
+<md:techKeyword type="autoGenerated">method61</md:techKeyword>
+<md:techKeyword type="autoGenerated">param100379</md:techKeyword>
+<md:techKeyword type="autoGenerated">param100387</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108739</md:techKeyword>
+<md:techKeyword type="autoGenerated">param116502</md:techKeyword>
+<md:techKeyword type="autoGenerated">param116536</md:techKeyword>
+<md:techKeyword type="autoGenerated">param122948</md:techKeyword>
+<md:techKeyword type="autoGenerated">param122949</md:techKeyword>
+<md:techKeyword type="autoGenerated">param122950</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18577</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18978</md:techKeyword>
+<md:techKeyword type="autoGenerated">param18983</md:techKeyword>
+<md:techKeyword type="autoGenerated">param19010</md:techKeyword>
+<md:techKeyword type="autoGenerated">param54450</md:techKeyword>
+<md:techKeyword type="autoGenerated">param54451</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57157</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57415</md:techKeyword>
+<md:techKeyword type="autoGenerated">param57648</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59840</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59843</md:techKeyword>
+<md:techKeyword type="autoGenerated">param59844</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6862</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6863</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6864</md:techKeyword>
+<md:techKeyword type="autoGenerated">param6865</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7389</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7390</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7392</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7393</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7394</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7396</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7397</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7398</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7401</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7403</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7405</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7407</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7412</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7413</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7416</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7417</md:techKeyword>
+<md:techKeyword type="autoGenerated">param751</md:techKeyword>
+<md:techKeyword type="autoGenerated">param76123</md:techKeyword>
+<md:techKeyword type="autoGenerated">param76129</md:techKeyword>
+<md:techKeyword type="autoGenerated">param76130</md:techKeyword>
+<md:techKeyword type="autoGenerated">param76147</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7692</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78405</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78411</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78412</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78420</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78426</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78428</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78436</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78437</md:techKeyword>
+<md:techKeyword type="autoGenerated">param78438</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79160</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79167</md:techKeyword>
+<md:techKeyword type="autoGenerated">param79184</md:techKeyword>
+<md:techKeyword type="autoGenerated">param9184</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi28969</md:techKeyword>
+<md:techKeyword type="autoGenerated">project3</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref39279</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047494</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047522</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047532</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047535</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047536</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047579</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047582</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047583</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047586</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047597</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047598</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047599</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047601</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047602</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047604</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047606</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047609</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047610</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047611</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047612</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047614</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047615</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047648</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047662</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047664</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047667</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047669</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047673</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047687</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047689</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047695</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047697</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047698</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047701</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047725</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047731</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047759</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1047776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1755587</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1902075</md:techKeyword>
+<md:techKeyword type="autoGenerated">term23838</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2664539</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term44025</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:43:30Z"/>
+<md:entry key="lastModified" value="2015-10-16T16:27:43"/>
+<md:entry key="filename" value="130-806B_plank_foram"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2013-03-15T03:11:08"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,610 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset716866">
+<md:author id="dataset.author20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:author>
+<md:year>2009</md:year>
+<md:title>Longer half-life nuclides of sediment core 12930-025</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.716866</md:URI>
+<md:dateTime>2009-06-02T12:48:07</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.859217</md:parentURI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-16.56200027</md:westBoundLongitude>
+<md:eastBoundLongitude>-16.56200027</md:eastBoundLongitude>
+<md:southBoundLatitude>48.92499924</md:southBoundLatitude>
+<md:northBoundLatitude>48.92499924</md:northBoundLatitude>
+<md:meanLongitude>-16.56200027</md:meanLongitude>
+<md:meanLatitude>48.92499924</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1996-09-04T07:50:00</md:minDateTime>
+<md:maxDateTime>1996-09-04T07:50:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0025</md:min>
+<md:max>0.135</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project85" type="EU">
+<md:label>BENGAL</md:label>
+<md:name>Benthic Biology and Geochemistry of a North-eastern Atlantic Abyssal Locality</md:name>
+<md:URI>https://en.wikipedia.org/wiki/BENGAL_(project)</md:URI>
+<md:institution id="project85.inst64">
+<md:name>National Oceanography Centre, Southampton</md:name>
+<md:optionalName>NOCS</md:optionalName>
+<md:URI>http://www.soc.soton.ac.uk/</md:URI>
+<md:ROR>https://ror.org/00874hx02</md:ROR>
+</md:institution>
+</md:project>
+<md:award id="award88">
+<md:funder id="award88.funder20652" semanticURI="doi:10.13039/100011105">
+<md:name>Fourth Framework Programme</md:name>
+<md:optionalName>FP4</md:optionalName>
+<md:crossrefFunderId>https://doi.org/10.13039/100011105</md:crossrefFunderId>
+</md:funder>
+<md:number>MAS3950018</md:number>
+<md:title>Benthic Biology and Geochemistry of a North-eastern Atlantic Abyssal Locality</md:title>
+<md:URI>https://cordis.europa.eu/project/id/MAS3950018</md:URI>
+</md:award>
+<md:event displayTypeName="Event" id="event2040546" typeName="Generic Event">
+<md:label>12930-025</md:label>
+<md:latitude>48.92499924</md:latitude>
+<md:longitude>-16.56200027</md:longitude>
+<md:elevation>-4839.0</md:elevation>
+<md:dateTime>1996-09-04T07:50:00</md:dateTime>
+<md:latitude2>48.92499924</md:latitude2>
+<md:longitude2>-16.56200027</md:longitude2>
+<md:dateTime2>1996-09-04T07:50:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2040546.campaign3382911" legacyId="event2040546.campaign3532" typeName="Generic Campaign">
+<md:label>D222/2</md:label>
+<md:name warning="deprecated">D222/2</md:name>
+<md:dateTime>1996-08-29T00:00:00</md:dateTime>
+<md:start warning="deprecated">1996-08-29</md:start>
+<md:dateTime2>1996-09-24T00:00:00</md:dateTime2>
+<md:end warning="deprecated">1996-09-24</md:end>
+<md:basis id="event2040546.campaign3382911.basis42">
+<md:name>Discovery (1962)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RRS_Discovery_(1962)</md:URI>
+</md:basis>
+<md:responsible>Rice, Anthony Leonard</md:responsible>
+<md:chiefScientist warning="deprecated">Rice, Anthony Leonard</md:chiefScientist>
+<md:comment>also cruise for BENGAL</md:comment>
+</md:campaign>
+<md:basis id="event2040546.basis42">
+<md:name>Discovery (1962)</md:name>
+<md:URI>https://en.wikipedia.org/wiki/RRS_Discovery_(1962)</md:URI>
+</md:basis>
+<md:method id="event2040546.method11274">
+<md:name>MegaCorer</md:name>
+<md:optionalName>MEGAC</md:optionalName>
+</md:method>
+<md:comment>No good cores</md:comment>
+</md:event>
+<md:size unit="data points">234</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Subcore 2</md:comment>
+<md:matrixColumn behaviour="1" col="0" format="#0.0000" id="col0.ds1366471" source="geocode" type="numeric">
+<md:parameter id="col0.ds1366471.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds1366471.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds1366471.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds1366471.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds1366471.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.0" id="col1.ds10781546" source="data" type="numeric">
+<md:parameter id="col1.ds10781546.param82418">
+<md:name>Thorium-234 excess</md:name>
+<md:shortName>234Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col1.ds10781546.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col1.ds10781546.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>234Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" format="#0.0" id="col2.ds10781547" source="data" type="numeric">
+<md:parameter id="col2.ds10781547.param82419">
+<md:name>Thorium-234 excess, standard deviation</md:name>
+<md:shortName>234Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="1" id="col2.ds10781547.param82419.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col2.ds10781547.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col2.ds10781547.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>234Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" format="#0.00" id="col3.ds10781548" source="data" type="numeric">
+<md:parameter id="col3.ds10781548.param107">
+<md:name>Lead-210</md:name>
+<md:shortName>210Pb</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="8" fragment="1" id="col3.ds10781548.param107.term40018" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-210</md:name>
+<md:optionalName>210Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col3.ds10781548.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col3.ds10781548.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>210Pb [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.00" id="col4.ds10781549" source="data" type="numeric">
+<md:parameter id="col4.ds10781549.param108">
+<md:name>Lead-210, standard deviation</md:name>
+<md:shortName>210Pb std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="8" fragment="1" id="col4.ds10781549.param108.term40018" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>lead-210</md:name>
+<md:optionalName>210Pb</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_lead#List_of_isotopes</md:URI>
+</md:term>
+<md:term endOffset="28" fragment="2" id="col4.ds10781549.param108.term37764" startOffset="10" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds10781549.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col4.ds10781549.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>210Pb std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.00" id="col5.ds10781550" source="data" type="numeric">
+<md:parameter id="col5.ds10781550.param105">
+<md:name>Radium-226</md:name>
+<md:shortName>226Ra</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col5.ds10781550.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col5.ds10781550.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>226Ra [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds10781551" source="data" type="numeric">
+<md:parameter id="col6.ds10781551.param20715">
+<md:name>Radium-226, standard deviation</md:name>
+<md:shortName>226Ra std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="30" fragment="2" id="col6.ds10781551.param20715.term37764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds10781551.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col6.ds10781551.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>226Ra std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.00" id="col7.ds10781552" source="data" type="numeric">
+<md:parameter id="col7.ds10781552.param52767">
+<md:name>Lead-210 excess</md:name>
+<md:shortName>210Pb xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col7.ds10781552.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col7.ds10781552.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>210Pb xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds10781553" source="data" type="numeric">
+<md:parameter id="col8.ds10781553.param31371">
+<md:name>Lead-210 excess, standard deviation</md:name>
+<md:shortName>210Pb xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="35" fragment="1" id="col8.ds10781553.param31371.term37764" startOffset="17" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds10781553.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col8.ds10781553.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>210Pb xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds10781554" source="data" type="numeric">
+<md:parameter id="col9.ds10781554.param26640">
+<md:name>Thorium-228</md:name>
+<md:shortName>228Th</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds10781554.param26640.term40027" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-228</md:name>
+<md:optionalName>228Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-228</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds10781554.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col9.ds10781554.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>228Th [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.00" id="col10.ds10781555" source="data" type="numeric">
+<md:parameter id="col10.ds10781555.param4954">
+<md:name>Thorium-228, standard deviation</md:name>
+<md:shortName>228Th std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds10781555.param4954.term40027" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>thorium-228</md:name>
+<md:optionalName>228Th</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_thorium#Thorium-228</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col10.ds10781555.param4954.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds10781555.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col10.ds10781555.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>228Th std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.00" id="col11.ds10781556" source="data" type="numeric">
+<md:parameter id="col11.ds10781556.param82420">
+<md:name>Radium-228</md:name>
+<md:shortName>228Ra</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col11.ds10781556.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col11.ds10781556.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>228Ra [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.00" id="col12.ds10781557" source="data" type="numeric">
+<md:parameter id="col12.ds10781557.param5160">
+<md:name>Radium-228, standard deviation</md:name>
+<md:shortName>228Ra std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="30" fragment="2" id="col12.ds10781557.param5160.term37764" startOffset="12" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds10781557.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col12.ds10781557.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>228Ra std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.00" id="col13.ds10781558" source="data" type="numeric">
+<md:parameter id="col13.ds10781558.param82421">
+<md:name>Thorium-228 excess</md:name>
+<md:shortName>228Th xs</md:shortName>
+<md:unit>dpm/g</md:unit>
+</md:parameter>
+<md:method id="col13.ds10781558.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col13.ds10781558.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>228Th xs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="14" format="#0.00" id="col14.ds10781559" source="data" type="numeric">
+<md:parameter id="col14.ds10781559.param82422">
+<md:name>Thorium-228 excess, standard deviation</md:name>
+<md:shortName>228Th xs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="38" fragment="1" id="col14.ds10781559.param82422.term37764" startOffset="20" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col14.ds10781559.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col14.ds10781559.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>228Th xs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="15" format="#0.00" id="col15.ds10781560" source="data" type="numeric">
+<md:parameter id="col15.ds10781560.param103">
+<md:name>Uranium-238</md:name>
+<md:shortName>238U</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col15.ds10781560.param103.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col15.ds10781560.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col15.ds10781560.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>238U [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="16" format="#0.00" id="col16.ds10781561" source="data" type="numeric">
+<md:parameter id="col16.ds10781561.param104">
+<md:name>Uranium-238, standard deviation</md:name>
+<md:shortName>238U std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col16.ds10781561.param104.term40744" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>uranium-238</md:name>
+<md:optionalName>238U</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Isotopes_of_uranium</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col16.ds10781561.param104.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col16.ds10781561.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col16.ds10781561.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>238U std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="17" format="#0.00" id="col17.ds10781562" source="data" type="numeric">
+<md:parameter id="col17.ds10781562.param82441">
+<md:name>Potassium-40</md:name>
+<md:shortName>40K</md:shortName>
+<md:unit>%</md:unit>
+<md:term id="col17.ds10781562.param82441.term43794" semanticURI="http://qudt.org/1.1/vocab/quantity#DimensionlessRatio" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Dimensionless Ratio</md:name>
+<md:optionalName>ψ</md:optionalName>
+</md:term>
+</md:parameter>
+<md:method id="col17.ds10781562.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col17.ds10781562.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>40K [%]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="18" format="#0.00" id="col18.ds10781563" source="data" type="numeric">
+<md:parameter id="col18.ds10781563.param82442">
+<md:name>Potassium-40, standard deviation</md:name>
+<md:shortName>40K std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="32" fragment="2" id="col18.ds10781563.param82442.term37764" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col18.ds10781563.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col18.ds10781563.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>40K std dev [±]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="19" format="#0.000" id="col19.ds10781564" source="data" type="numeric">
+<md:parameter id="col19.ds10781564.param52768">
+<md:name>Caesium-137</md:name>
+<md:shortName>137Cs</md:shortName>
+<md:unit>dpm/g</md:unit>
+<md:term endOffset="11" fragment="1" id="col19.ds10781564.param52768.term40019" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>caesium-137</md:name>
+<md:optionalName>137Cs</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Caesium-137</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col19.ds10781564.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col19.ds10781564.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:comment>mean</md:comment>
+<md:caption>137Cs [dpm/g]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="20" format="#0.000" id="col20.ds10781565" source="data" type="numeric">
+<md:parameter id="col20.ds10781565.param4586">
+<md:name>Caesium-137, standard deviation</md:name>
+<md:shortName>137Cs std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col20.ds10781565.param4586.term40019" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>caesium-137</md:name>
+<md:optionalName>137Cs</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Caesium-137</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col20.ds10781565.param4586.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col20.ds10781565.method6442">
+<md:name>Ultra-low gamma-ray spectrometry</md:name>
+</md:method>
+<md:PI id="col20.ds10781565.pi20254">
+<md:lastName>Reyss</md:lastName>
+<md:firstName>Jean-Louis</md:firstName>
+<md:eMail>Jean-Louis.Reyss@lsce.cnrs-gif.fr</md:eMail>
+</md:PI>
+<md:caption>137Cs std dev [±]</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author20254</md:techKeyword>
+<md:techKeyword type="autoGenerated">award88</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis42</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3382911</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3532</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2040546</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20652</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst64</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11274</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6442</md:techKeyword>
+<md:techKeyword type="autoGenerated">param103</md:techKeyword>
+<md:techKeyword type="autoGenerated">param104</md:techKeyword>
+<md:techKeyword type="autoGenerated">param105</md:techKeyword>
+<md:techKeyword type="autoGenerated">param107</md:techKeyword>
+<md:techKeyword type="autoGenerated">param108</md:techKeyword>
+<md:techKeyword type="autoGenerated">param20715</md:techKeyword>
+<md:techKeyword type="autoGenerated">param26640</md:techKeyword>
+<md:techKeyword type="autoGenerated">param31371</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4586</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4954</md:techKeyword>
+<md:techKeyword type="autoGenerated">param5160</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52767</md:techKeyword>
+<md:techKeyword type="autoGenerated">param52768</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82418</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82419</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82420</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82421</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82422</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82441</md:techKeyword>
+<md:techKeyword type="autoGenerated">param82442</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi20254</md:techKeyword>
+<md:techKeyword type="autoGenerated">project85</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40018</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40019</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40027</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40744</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43794</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-05-01T04:22:46Z"/>
+<md:entry key="lastModified" value="2015-04-10T10:38:14"/>
+<md:entry key="filename" value="12930-025_nuclides"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2009-06-30T01:08:58"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

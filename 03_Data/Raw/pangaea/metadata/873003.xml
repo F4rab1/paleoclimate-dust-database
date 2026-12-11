@@ -1,0 +1,755 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset873003">
+<md:author id="dataset.author150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:author>
+<md:author id="dataset.author209">
+<md:lastName>Rosendahl</md:lastName>
+<md:firstName>Bruce R</md:firstName>
+</md:author>
+<md:author id="dataset.author198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>Annotated record of the detailed examination of Mn deposits from DSDP Leg 54 (Holes 419, 420, 421, 424, 424A, 424B, 424C, 425, 427, 428, 428A)</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.873003</md:URI>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.873006</md:parentURI>
+</md:citation>
+<md:reference dataciteRelType="References" group="210" id="ref89939" relationType="Related to" relationTypeId="12">
+<md:author id="ref89939.author150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:author>
+<md:author id="ref89939.author209">
+<md:lastName>Rosendahl</md:lastName>
+<md:firstName>Bruce R</md:firstName>
+</md:author>
+<md:author id="ref89939.author198">
+<md:lastName>Natland</md:lastName>
+<md:firstName>James H</md:firstName>
+</md:author>
+<md:year>1980</md:year>
+<md:title>Ocean Crust Geothermal Processes: A Perspective from the Vantage of Leg 54 Drilling</md:title>
+<md:type id="ref89939.reftype15">book chapter</md:type>
+<md:source>In: Rosendahl, B.R.; Hekinian, R.; et al., Initial Reports of the Deep Sea Drilling Project, U.S. Government Printing Office</md:source>
+<md:volume>VIV</md:volume>
+<md:URI>https://doi.org/10.2973/dsdp.proc.54.115.1980</md:URI>
+<md:pages>267-294</md:pages>
+</md:reference>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-106.1128</md:westBoundLongitude>
+<md:eastBoundLongitude>-86.0703</md:eastBoundLongitude>
+<md:southBoundLatitude>0.5888</md:southBoundLatitude>
+<md:northBoundLatitude>9.0462</md:northBoundLatitude>
+<md:meanLongitude>-96.72080909090909</md:meanLongitude>
+<md:meanLatitude>5.176054545454545</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1977-05-08T00:00:00</md:minDateTime>
+<md:maxDateTime>1977-06-06T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>0.0</md:min>
+<md:max>152.0</md:max>
+</md:elevation>
+<md:topoType id="topotype1">not specified</md:topoType>
+</md:extent>
+<md:project id="project4" type="International">
+<md:label>DSDP</md:label>
+<md:name>Deep Sea Drilling Project</md:name>
+<md:URI>https://www.deepseadrilling.org/</md:URI>
+<md:institution id="project4.inst41">
+<md:name>Deep Sea Drilling Project</md:name>
+<md:optionalName>DSDP</md:optionalName>
+</md:institution>
+</md:project>
+<md:project id="project4198" type="International">
+<md:label>NOAA-MMS</md:label>
+<md:name>NOAA and MMS Marine Minerals Geochemical Database</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/NOAA-MMS</md:URI>
+</md:project>
+<md:event displayTypeName="Event" id="event12597" typeName="Generic Event">
+<md:label>54-419</md:label>
+<md:latitude>8.9327</md:latitude>
+<md:longitude>-105.6862</md:longitude>
+<md:location id="event12597.loc1.term20796">
+<md:name>North Pacific/SEDIMENT POND</md:name>
+</md:location>
+<md:elevation>-3274.0</md:elevation>
+<md:dateTime>1977-05-08T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12597.campaign3374900" legacyId="event12597.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12597.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12597.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12597.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12597.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">35 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">21.6 m</md:attribute>
+<md:comment>5 cores; 35 m cored; 0 m drilled; 61.7 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12599" typeName="Generic Event">
+<md:label>54-420</md:label>
+<md:latitude>9.0017</md:latitude>
+<md:longitude>-106.1128</md:longitude>
+<md:location id="event12599.loc1.term20796">
+<md:name>North Pacific/SEDIMENT POND</md:name>
+</md:location>
+<md:elevation>-3381.0</md:elevation>
+<md:dateTime>1977-05-10T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12599.campaign3374900" legacyId="event12599.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12599.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12599.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12599.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12599.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">147 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">82.2 m</md:attribute>
+<md:comment>15 cores; 123.2 m cored; 0 m drilled; 66.7 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12601" typeName="Generic Event">
+<md:label>54-421</md:label>
+<md:latitude>9.0235</md:latitude>
+<md:longitude>-106.0613</md:longitude>
+<md:location id="event12601.loc1.term20691">
+<md:name>North Pacific/CONT RISE</md:name>
+</md:location>
+<md:elevation>-3339.0</md:elevation>
+<md:dateTime>1977-05-12T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12601.campaign3374900" legacyId="event12601.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12601.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12601.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12601.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12601.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">114 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">11.2 m</md:attribute>
+<md:comment>4 cores; 38 m cored; 114 m drilled; 29.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12604" typeName="Generic Event">
+<md:label>54-424</md:label>
+<md:latitude>0.5938</md:latitude>
+<md:longitude>-86.1303</md:longitude>
+<md:location id="event12604.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2685.0</md:elevation>
+<md:dateTime>1977-05-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12604.campaign3374900" legacyId="event12604.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12604.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12604.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12604.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12604.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">76 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">36.4 m</md:attribute>
+<md:comment>7 cores; 66.5 m cored; 9.5 m drilled; 54.8 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12605" typeName="Generic Event">
+<md:label>54-424A</md:label>
+<md:latitude>0.5888</md:latitude>
+<md:longitude>-86.1302</md:longitude>
+<md:location id="event12605.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2708.0</md:elevation>
+<md:dateTime>1977-05-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12605.campaign3374900" legacyId="event12605.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12605.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12605.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12605.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12605.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">34 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">13.8 m</md:attribute>
+<md:comment>4 cores; 34 m cored; 0 m drilled; 40.5 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12606" typeName="Generic Event">
+<md:label>54-424B</md:label>
+<md:latitude>0.597</md:latitude>
+<md:longitude>-86.1303</md:longitude>
+<md:location id="event12606.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2705.0</md:elevation>
+<md:dateTime>1977-05-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12606.campaign3374900" legacyId="event12606.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12606.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12606.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12606.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12606.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">46.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">30.3 m</md:attribute>
+<md:comment>6 cores; 46.5 m cored; 0 m drilled; 65.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12607" typeName="Generic Event">
+<md:label>54-424C</md:label>
+<md:latitude>0.5988</md:latitude>
+<md:longitude>-86.1303</md:longitude>
+<md:location id="event12607.loc1.term20797">
+<md:name>North Pacific/MOUND</md:name>
+</md:location>
+<md:elevation>-2699.0</md:elevation>
+<md:dateTime>1977-05-23T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12607.campaign3374900" legacyId="event12607.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12607.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12607.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12607.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12607.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">34.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">7.8 m</md:attribute>
+<md:comment>3 cores; 16.5 m cored; 0 m drilled; 47.3 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12608" typeName="Generic Event">
+<md:label>54-425</md:label>
+<md:latitude>1.3947</md:latitude>
+<md:longitude>-86.0703</md:longitude>
+<md:location id="event12608.loc1.term20796">
+<md:name>North Pacific/SEDIMENT POND</md:name>
+</md:location>
+<md:elevation>-2850.0</md:elevation>
+<md:dateTime>1977-05-26T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12608.campaign3374900" legacyId="event12608.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12608.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12608.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12608.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12608.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">110 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">43.3 m</md:attribute>
+<md:comment>9 cores; 81.5 m cored; 0 m drilled; 53.2 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12610" typeName="Generic Event">
+<md:label>54-427</md:label>
+<md:latitude>8.1132</md:latitude>
+<md:longitude>-104.6058</md:longitude>
+<md:location id="event12610.loc1.term20776">
+<md:name>North Pacific/TROUGH</md:name>
+</md:location>
+<md:elevation>-3834.0</md:elevation>
+<md:dateTime>1977-06-04T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12610.campaign3374900" legacyId="event12610.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12610.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12610.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12610.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12610.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">174.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">57.3 m</md:attribute>
+<md:comment>11 cores; 98.5 m cored; 0 m drilled; 58.1 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12611" typeName="Generic Event">
+<md:label>54-428</md:label>
+<md:latitude>9.0462</md:latitude>
+<md:longitude>-105.4357</md:longitude>
+<md:location id="event12611.loc1.term20688">
+<md:name>North Pacific/RIDGE</md:name>
+</md:location>
+<md:elevation>-3295.0</md:elevation>
+<md:dateTime>1977-06-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12611.campaign3374900" legacyId="event12611.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12611.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12611.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12611.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12611.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">76.5 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">36.3 m</md:attribute>
+<md:comment>6 cores; 54.5 m cored; 0 m drilled; 66.7 % recovery</md:comment>
+</md:event>
+<md:event displayTypeName="Event" id="event12612" typeName="Generic Event">
+<md:label>54-428A</md:label>
+<md:latitude>9.0462</md:latitude>
+<md:longitude>-105.4357</md:longitude>
+<md:location id="event12612.loc1.term20688">
+<md:name>North Pacific/RIDGE</md:name>
+</md:location>
+<md:elevation>-3358.0</md:elevation>
+<md:dateTime>1977-06-06T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event12612.campaign3374900" legacyId="event12612.campaign176" typeName="Generic Campaign">
+<md:label>Leg54</md:label>
+<md:dateTime>1977-04-30T00:00:00</md:dateTime>
+<md:dateTime2>1977-06-18T00:00:00</md:dateTime2>
+<md:basis id="event12612.campaign3374900.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:responsible>Hekinian, Roger</md:responsible>
+<md:responsible>Rosendahl, Bruce R</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2973/dsdp.proc.54.1980</md:attribute>
+</md:campaign>
+<md:basis id="event12612.basis12">
+<md:name>Glomar Challenger</md:name>
+<md:URI>https://www-odp.tamu.edu:443/glomar.html</md:URI>
+</md:basis>
+<md:method id="event12612.method10974">
+<md:name>Drilling/drill rig</md:name>
+<md:optionalName>DRILL</md:optionalName>
+<md:term id="event12612.method10974.term4101720" semanticURI="SDN:L06::16" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>offshore structure</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L06/current/16/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">115 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">16.4 m</md:attribute>
+<md:comment>7 cores; 52.5 m cored; 0 m drilled; 31.2 % recovery</md:comment>
+</md:event>
+<md:size unit="data points">346</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>From 1983 until 1989 NOAA-NCEI compiled the NOAA-MMS Marine Minerals Geochemical Database from journal articles, technical reports and unpublished sources from other institutions. At the time it was the most extended data compilation on ferromanganese deposits world wide. Initially published in a proprietary format incompatible with present day standards it was jointly decided by AWI and NOAA to transcribe this legacy data into PANGAEA. This transfer is augmented by a careful checking of the original sources when available and the encoding of ancillary information (sample description, method of analysis...) not present in the NOAA-MMS database.</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds13113094" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:PI id="col0.ds13113094.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" id="col1.ds13113095" source="data" type="string">
+<md:parameter id="col1.ds13113095.param7056">
+<md:name>Identification</md:name>
+<md:shortName>ID</md:shortName>
+</md:parameter>
+<md:PI id="col1.ds13113095.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>ID</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="2" id="col2.ds13113096" source="data" type="string">
+<md:parameter id="col2.ds13113096.param790">
+<md:name>Sample code/label</md:name>
+<md:shortName>Sample label</md:shortName>
+</md:parameter>
+<md:PI id="col2.ds13113096.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Sample label</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="3" format="###0.000" id="col3.ds13113097" source="geocode" type="numeric">
+<md:parameter id="col3.ds13113097.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col3.ds13113097.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col3.ds13113097.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col3.ds13113097.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col3.ds13113097.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col3.ds13113097.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" id="col4.ds13113098" source="data" type="string">
+<md:parameter id="col4.ds13113098.param53214">
+<md:name>Position</md:name>
+<md:shortName>Position</md:shortName>
+<md:term endOffset="8" fragment="1" id="col4.ds13113098.param53214.term1073316" semanticURI="urn:obo:pato:term:0000140" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>position</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000140</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col4.ds13113098.method268">
+<md:name>Visual description</md:name>
+</md:method>
+<md:PI id="col4.ds13113098.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Position</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" id="col5.ds13113099" source="data" type="string">
+<md:parameter id="col5.ds13113099.param144749">
+<md:name>Deposit type</md:name>
+<md:shortName>Deposit type</md:shortName>
+</md:parameter>
+<md:PI id="col5.ds13113099.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Deposit type</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" id="col6.ds13113100" source="data" type="string">
+<md:parameter id="col6.ds13113100.param144750">
+<md:name>Quantity of deposit</md:name>
+<md:shortName>Quantity</md:shortName>
+</md:parameter>
+<md:PI id="col6.ds13113100.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Quantity</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" id="col7.ds13113101" source="data" type="string">
+<md:parameter id="col7.ds13113101.param96164">
+<md:name>Size</md:name>
+<md:shortName>Size</md:shortName>
+<md:term endOffset="4" fragment="1" id="col7.ds13113101.param96164.term1073204" semanticURI="urn:obo:pato:term:0000117" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>size</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000117</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col7.ds13113101.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Size</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" id="col8.ds13113102" source="data" type="string">
+<md:parameter id="col8.ds13113102.param48490">
+<md:name>Substrate type</md:name>
+<md:shortName>Substrate</md:shortName>
+<md:term endOffset="9" fragment="1" id="col8.ds13113102.param48490.term41044" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>substrate</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col8.ds13113102.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Substrate</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" id="col9.ds13113103" source="data" type="string">
+<md:parameter id="col9.ds13113103.param88037">
+<md:name>Sediment type</md:name>
+<md:shortName>Sediment</md:shortName>
+<md:term endOffset="8" fragment="1" id="col9.ds13113103.param88037.term38263" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col9.ds13113103.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Sediment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" id="col10.ds13113104" source="data" type="string">
+<md:parameter id="col10.ds13113104.param1570">
+<md:name>Comment</md:name>
+<md:shortName>Comment</md:shortName>
+</md:parameter>
+<md:PI id="col10.ds13113104.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Comment</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" id="col11.ds13113105" source="data" type="string">
+<md:parameter id="col11.ds13113105.param7055">
+<md:name>Description</md:name>
+<md:shortName>Description</md:shortName>
+<md:term endOffset="11" fragment="1" id="col11.ds13113105.param7055.term40710" startOffset="0" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>description</md:name>
+</md:term>
+</md:parameter>
+<md:PI id="col11.ds13113105.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>Description</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" id="col12.ds13113106" source="data" type="string">
+<md:parameter id="col12.ds13113106.param25541">
+<md:name>File name</md:name>
+<md:shortName>File name</md:shortName>
+</md:parameter>
+<md:PI id="col12.ds13113106.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>File name</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" id="col13.ds13113107" source="data" type="uri">
+<md:parameter id="col13.ds13113107.param54243">
+<md:name>Uniform resource locator/link to image</md:name>
+<md:shortName>URL image</md:shortName>
+</md:parameter>
+<md:PI id="col13.ds13113107.pi150">
+<md:lastName>Hekinian</md:lastName>
+<md:firstName>Roger</md:firstName>
+</md:PI>
+<md:caption>URL image</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author150</md:techKeyword>
+<md:techKeyword type="autoGenerated">author198</md:techKeyword>
+<md:techKeyword type="autoGenerated">author209</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis12</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign176</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3374900</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12597</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12599</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12601</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12604</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12605</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12606</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12607</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12608</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12610</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12611</md:techKeyword>
+<md:techKeyword type="autoGenerated">event12612</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst41</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10974</md:techKeyword>
+<md:techKeyword type="autoGenerated">method268</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144749</md:techKeyword>
+<md:techKeyword type="autoGenerated">param144750</md:techKeyword>
+<md:techKeyword type="autoGenerated">param1570</md:techKeyword>
+<md:techKeyword type="autoGenerated">param25541</md:techKeyword>
+<md:techKeyword type="autoGenerated">param48490</md:techKeyword>
+<md:techKeyword type="autoGenerated">param53214</md:techKeyword>
+<md:techKeyword type="autoGenerated">param54243</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7055</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7056</md:techKeyword>
+<md:techKeyword type="autoGenerated">param790</md:techKeyword>
+<md:techKeyword type="autoGenerated">param88037</md:techKeyword>
+<md:techKeyword type="autoGenerated">param96164</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi150</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4198</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref89939</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073204</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073316</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20688</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20691</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20776</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20796</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20797</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term40710</md:techKeyword>
+<md:techKeyword type="autoGenerated">term4101720</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41044</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype1</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-02T10:09:06Z"/>
+<md:entry key="lastModified" value="2023-08-28T08:13:07"/>
+<md:entry key="filename" value="Hekinian_1980_Mn-deposits"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2017-03-27T03:03:41"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

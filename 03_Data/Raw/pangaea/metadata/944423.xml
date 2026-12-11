@@ -1,0 +1,192 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset944423">
+<md:author id="dataset.author67811">
+<md:lastName>Zhou</md:lastName>
+<md:firstName>Yuxin</md:firstName>
+<md:eMail>xiaoxin.yo@gmail.com</md:eMail>
+<md:orcid>0000-0002-3523-8524</md:orcid>
+</md:author>
+<md:author id="dataset.author28159">
+<md:lastName>McManus</md:lastName>
+<md:firstName>Jerry F</md:firstName>
+<md:eMail>jmcmanus@ldeo.columbia.edu</md:eMail>
+<md:orcid>0000-0002-7365-1600</md:orcid>
+</md:author>
+<md:year>2022</md:year>
+<md:title>Red/Green color data of sediment core EW9303-37JPC</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.944423</md:URI>
+<md:dateTime>2022-05-20T09:27:01</md:dateTime>
+<md:parentURI>https://doi.org/10.1594/PANGAEA.944426</md:parentURI>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-46.28</md:westBoundLongitude>
+<md:eastBoundLongitude>-46.28</md:eastBoundLongitude>
+<md:southBoundLatitude>43.68</md:southBoundLatitude>
+<md:northBoundLatitude>43.68</md:northBoundLatitude>
+<md:meanLongitude>-46.28</md:meanLongitude>
+<md:meanLatitude>43.68</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1993-07-13T00:00:00</md:minDateTime>
+<md:maxDateTime>1993-07-13T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1" name="DEPTH, sediment/rock" unit="m">
+<md:min>10.80671</md:min>
+<md:max>12.33071</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:award id="award1345">
+<md:funder id="award1345.funder20211" semanticURI="http://doi.org/10.13039/100000001">
+<md:name>National Science Foundation</md:name>
+<md:optionalName>NSF</md:optionalName>
+<md:crossrefFunderId>https://doi.org/10.13039/100000001</md:crossrefFunderId>
+</md:funder>
+<md:number>16-35019</md:number>
+<md:title>Heinrich Event Iceberg Flux, Melting, and Ocean Circulation in the North Atlantic</md:title>
+</md:award>
+<md:event displayTypeName="Event" id="event2924161" typeName="Generic Event">
+<md:label>EW9303-37JPC</md:label>
+<md:latitude>43.68</md:latitude>
+<md:longitude>-46.28</md:longitude>
+<md:elevation>-3981.0</md:elevation>
+<md:dateTime>1993-07-13T00:00:00</md:dateTime>
+<md:method id="event2924161.method10655">
+<md:name>Piston corer</md:name>
+<md:optionalName>PC</md:optionalName>
+</md:method>
+</md:event>
+<md:size unit="data points">763</md:size>
+<md:license id="license21">
+<md:label>CC-BY-4.0</md:label>
+<md:name>Creative Commons Attribution 4.0 International</md:name>
+<md:URI>https://creativecommons.org/licenses/by/4.0/</md:URI>
+</md:license>
+<md:comment>Using an X-ray fluorescence (XRF) core scanner (ITRAX, Cox Ltd., Sweden) at LDEO with an RGB optical camera attached, core EW37JPC was scanned over the interval 1080-1233 cm. The digital image RGB channels were utilized to produce red/green ratios. The scanning was done at 2-mm resolution. The original scan was conducted on May 27th, 2016. The software analysis on the RGB data was done on May 3rd, 2019.</md:comment>
+<md:matrixColumn behaviour="1" col="0" format="##0.000" id="col0.ds14525534" source="geocode" type="numeric">
+<md:parameter id="col0.ds14525534.geocode1">
+<md:name>DEPTH, sediment/rock</md:name>
+<md:shortName>Depth sed</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col0.ds14525534.geocode1.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="15" fragment="2" id="col0.ds14525534.geocode1.term38263" startOffset="7" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>sediment</md:name>
+<md:URI>http://purl.obolibrary.org/obo/ENVO_00002007</md:URI>
+</md:term>
+<md:term endOffset="20" fragment="3" id="col0.ds14525534.geocode1.term41056" startOffset="16" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>rock</md:name>
+</md:term>
+<md:term id="col0.ds14525534.geocode1.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col0.ds14525534.pi67811">
+<md:lastName>Zhou</md:lastName>
+<md:firstName>Yuxin</md:firstName>
+<md:eMail>xiaoxin.yo@gmail.com</md:eMail>
+<md:orcid>0000-0002-3523-8524</md:orcid>
+</md:PI>
+<md:caption>Depth sed [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="1" format="#0.000000000" id="col1.ds14525535" source="data" type="numeric">
+<md:parameter id="col1.ds14525535.param511754">
+<md:name>Color, red/green</md:name>
+<md:shortName>Red/Green</md:shortName>
+<md:term endOffset="5" fragment="1" id="col1.ds14525535.param511754.term1073573" semanticURI="urn:obo:pato:term:0000014" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>color</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000014</md:URI>
+</md:term>
+<md:term endOffset="10" fragment="2" id="col1.ds14525535.param511754.term1074168" semanticURI="urn:obo:pato:term:0000322" startOffset="7" terminologyId="14" terminologyLabel="PATO">
+<md:name>red</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000322</md:URI>
+</md:term>
+<md:term endOffset="16" fragment="3" id="col1.ds14525535.param511754.term1073823" semanticURI="urn:obo:pato:term:0000320" startOffset="11" terminologyId="14" terminologyLabel="PATO">
+<md:name>green</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0000320</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col1.ds14525535.method6967">
+<md:name>X-ray fluorescence ITRAX core scanner</md:name>
+<md:URI>https://doi.org/10.1144/GSL.SP.2006.267.01.04</md:URI>
+<md:term id="col1.ds14525535.method6967.term67649" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>Optical tools &amp; radiometric sensors</md:name>
+</md:term>
+<md:term id="col1.ds14525535.method6967.term2299416" semanticURI="SDN:L05::LAB25" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>X-ray fluorescence analysers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/LAB25/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col1.ds14525535.pi67811">
+<md:lastName>Zhou</md:lastName>
+<md:firstName>Yuxin</md:firstName>
+<md:eMail>xiaoxin.yo@gmail.com</md:eMail>
+<md:orcid>0000-0002-3523-8524</md:orcid>
+</md:PI>
+<md:caption>Red/Green</md:caption>
+</md:matrixColumn>
+<md:status>
+<md:curationLevel id="curlevel30">
+<md:label>CurationLevelC</md:label>
+<md:name>Enhanced curation</md:name>
+<md:URI>https://wiki.pangaea.de/wiki/Curation_levels</md:URI>
+</md:curationLevel>
+</md:status>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:keyword id="keywords.term60687" type="fromDatabase">benthic d18O</md:keyword>
+<md:keyword id="keywords.term528" type="fromDatabase">COLOR</md:keyword>
+<md:keyword id="keywords.term49538" type="fromDatabase">iron</md:keyword>
+<md:keyword id="keywords.term70835" type="fromDatabase">NAMOC</md:keyword>
+<md:techKeyword type="autoGenerated">author28159</md:techKeyword>
+<md:techKeyword type="autoGenerated">author67811</md:techKeyword>
+<md:techKeyword type="autoGenerated">award1345</md:techKeyword>
+<md:techKeyword type="autoGenerated">curlevel30</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2924161</md:techKeyword>
+<md:techKeyword type="autoGenerated">funder20211</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">license21</md:techKeyword>
+<md:techKeyword type="autoGenerated">method10655</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6967</md:techKeyword>
+<md:techKeyword type="autoGenerated">param511754</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi67811</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073573</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073823</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1074168</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299416</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38263</md:techKeyword>
+<md:techKeyword type="autoGenerated">term41056</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term49538</md:techKeyword>
+<md:techKeyword type="autoGenerated">term528</md:techKeyword>
+<md:techKeyword type="autoGenerated">term60687</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67649</md:techKeyword>
+<md:techKeyword type="autoGenerated">term70835</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-04-30T21:33:35Z"/>
+<md:entry key="lastModified" value="2022-05-25T06:22:49"/>
+<md:entry key="filename" value="EW9303-37JPC_color"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2022-06-23T01:06:41"/>
+<md:entry key="hierarchyLevel" value="child"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

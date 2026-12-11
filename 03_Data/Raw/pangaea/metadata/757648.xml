@@ -1,0 +1,394 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset757648">
+<md:author id="dataset.author35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:author>
+<md:author id="dataset.author37983">
+<md:lastName>Savenko</md:lastName>
+<md:firstName>Vitaly S</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>(Table 2) Comparative growth rates of upper and lower parts of Fe-Mn nodules from the Pacific Ocean</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.757648</md:URI>
+<md:supplementTo id="ref33750">
+<md:author id="ref33750.author35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:author>
+<md:author id="ref33750.author37983">
+<md:lastName>Savenko</md:lastName>
+<md:firstName>Vitaly S</md:firstName>
+</md:author>
+<md:year>1989</md:year>
+<md:title>Growth rates of deep-water iron-manganese nodules</md:title>
+<md:type id="ref33750.reftype1">journal article</md:type>
+<md:source id="ref33750.journal12199" relatedTermIds="34022" type="journal">Oceanology</md:source>
+<md:volume>29(3)</md:volume>
+<md:pages>334-342</md:pages>
+</md:supplementTo>
+</md:citation>
+<md:abstract>Dates and growth rates of iron-manganese nodules obtained by various direct and indirect methods, including radiometric, micropaleontological, geological and experimental, are discussed. Validity of assumptions, on which the radiometric dating of nodules is based and reliability of results are discussed. The problem of "buoyancy" of slow-growing nodules resting on the surface of faster-accumulating sediments is considered: It may be caused by action of deep-water fauna, bottom currents, or plastic properties of sediments.</md:abstract>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-151.19</md:westBoundLongitude>
+<md:eastBoundLongitude>-67.25</md:eastBoundLongitude>
+<md:southBoundLatitude>-60.0333333333333</md:southBoundLatitude>
+<md:northBoundLatitude>9.03833333333333</md:northBoundLatitude>
+<md:meanLongitude>-125.76416666666651</md:meanLongitude>
+<md:meanLatitude>-21.00708333333332</md:meanLatitude>
+</md:geographic>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project4026" type="International">
+<md:label>ARCOD</md:label>
+<md:name>Archive of Ocean Data</md:name>
+<md:institution id="project4026.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2624451" typeName="Generic Event">
+<md:label>BS-A47-16-4</md:label>
+<md:latitude>9.0383333333333</md:latitude>
+<md:longitude>-151.19</md:longitude>
+<md:location id="event2624451.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+</md:event>
+<md:event displayTypeName="Event" id="event2624449" typeName="Generic Event">
+<md:label>BS-E5-4</md:label>
+<md:latitude>-60.033333333333</md:latitude>
+<md:longitude>-67.25</md:longitude>
+<md:location id="event2624449.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+</md:event>
+<md:event displayTypeName="Event" id="event2624452" typeName="Generic Event">
+<md:label>BS-FT5</md:label>
+<md:latitude>-19.883333333333</md:latitude>
+<md:longitude>-135.58333333333</md:longitude>
+<md:location id="event2624452.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+</md:event>
+<md:event displayTypeName="Event" id="event2624450" typeName="Generic Event">
+<md:label>BS-OC</md:label>
+<md:latitude>-13.15</md:latitude>
+<md:longitude>-149.03333333333</md:longitude>
+<md:location id="event2624450.loc1.term20898">
+<md:name>Pacific Ocean</md:name>
+</md:location>
+</md:event>
+<md:size unit="data points">95</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1414509" source="event" type="string">
+<md:parameter>
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="1" format="##0.000" id="col1.ds1414509" source="event" type="numeric">
+<md:parameter id="col1.ds1414509.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="2" format="###0.000" id="col2.ds1414509" source="event" type="numeric">
+<md:parameter id="col2.ds1414509.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="3" id="col3.ds11414888" source="data" type="string">
+<md:parameter id="col3.ds11414888.param7059">
+<md:name>Sample type</md:name>
+<md:shortName>Samp type</md:shortName>
+</md:parameter>
+<md:PI id="col3.ds11414888.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:caption>Samp type</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="4" format="#0.0000000" id="col4.ds11414889" source="data" type="numeric">
+<md:parameter id="col4.ds11414889.param3">
+<md:name>Depth, top/min</md:name>
+<md:shortName>Depth top</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col4.ds11414889.param3.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term id="col4.ds11414889.param3.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col4.ds11414889.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:caption>Depth top [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="5" format="#0.000000" id="col5.ds11414890" source="data" type="numeric">
+<md:parameter id="col5.ds11414890.param4">
+<md:name>Depth, bottom/max</md:name>
+<md:shortName>Depth bot</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds11414890.param4.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="17" fragment="2" id="col5.ds11414890.param4.term38561" startOffset="14" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>maximal</md:name>
+<md:optionalName>max</md:optionalName>
+</md:term>
+<md:term id="col5.ds11414890.param4.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:PI id="col5.ds11414890.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:caption>Depth bot [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="#0.00" id="col6.ds11414891" source="data" type="numeric">
+<md:parameter id="col6.ds11414891.param8913">
+<md:name>Growth rate</md:name>
+<md:shortName>µ</md:shortName>
+<md:unit>mm/Ma</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds11414891.param8913.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11414891.method6813">
+<md:name>Age, 230Thorium</md:name>
+</md:method>
+<md:PI id="col6.ds11414891.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>230Th</md:comment>
+<md:caption>µ [mm/Ma] (230Th, Age, 230Thorium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="#0.0" id="col7.ds11414892" source="data" type="numeric">
+<md:parameter id="col7.ds11414892.param8914">
+<md:name>Growth rate, standard deviation</md:name>
+<md:shortName>µ std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col7.ds11414892.param8914.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col7.ds11414892.param8914.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11414892.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col7.ds11414892.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>230Th</md:comment>
+<md:caption>µ std dev [±] (230Th, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="8" format="#0.00" id="col8.ds11414893" source="data" type="numeric">
+<md:parameter id="col8.ds11414893.param8913">
+<md:name>Growth rate</md:name>
+<md:shortName>µ</md:shortName>
+<md:unit>mm/Ma</md:unit>
+<md:term endOffset="11" fragment="1" id="col8.ds11414893.param8913.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col8.ds11414893.method7107">
+<md:name>Age, 230Th/232Th Ionium-Thorium</md:name>
+</md:method>
+<md:PI id="col8.ds11414893.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>230Th/232Th</md:comment>
+<md:caption>µ [mm/Ma] (230Th/232Th, Age, 230Th/232Th...)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="9" format="#0.00" id="col9.ds11414894" source="data" type="numeric">
+<md:parameter id="col9.ds11414894.param8913">
+<md:name>Growth rate</md:name>
+<md:shortName>µ</md:shortName>
+<md:unit>mm/Ma</md:unit>
+<md:term endOffset="11" fragment="1" id="col9.ds11414894.param8913.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col9.ds11414894.method7108">
+<md:name>Age, 231Protactinium</md:name>
+</md:method>
+<md:PI id="col9.ds11414894.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>231Pa</md:comment>
+<md:caption>µ [mm/Ma] (231Pa, Age, 231Protactinium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="10" format="#0.0" id="col10.ds11414895" source="data" type="numeric">
+<md:parameter id="col10.ds11414895.param8914">
+<md:name>Growth rate, standard deviation</md:name>
+<md:shortName>µ std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col10.ds11414895.param8914.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col10.ds11414895.param8914.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col10.ds11414895.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col10.ds11414895.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>231Pa</md:comment>
+<md:caption>µ std dev [±] (231Pa, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="11" format="#0.0" id="col11.ds11414896" source="data" type="numeric">
+<md:parameter id="col11.ds11414896.param8913">
+<md:name>Growth rate</md:name>
+<md:shortName>µ</md:shortName>
+<md:unit>mm/Ma</md:unit>
+<md:term endOffset="11" fragment="1" id="col11.ds11414896.param8913.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col11.ds11414896.method7109">
+<md:name>Age, 10Beryllium</md:name>
+</md:method>
+<md:PI id="col11.ds11414896.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>10Be</md:comment>
+<md:caption>µ [mm/Ma] (10Be, Age, 10Beryllium)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="12" format="#0.0" id="col12.ds11414897" source="data" type="numeric">
+<md:parameter id="col12.ds11414897.param8914">
+<md:name>Growth rate, standard deviation</md:name>
+<md:shortName>µ std dev</md:shortName>
+<md:unit>±</md:unit>
+<md:term endOffset="11" fragment="1" id="col12.ds11414897.param8914.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+<md:term endOffset="31" fragment="2" id="col12.ds11414897.param8914.term37764" startOffset="13" terminologyId="18" terminologyLabel="PAN-MicroBio">
+<md:name>standard deviation</md:name>
+<md:optionalName>std dev</md:optionalName>
+<md:URI>https://en.wikipedia.org/wiki/Standard_deviation</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col12.ds11414897.method50">
+<md:name>Calculated</md:name>
+</md:method>
+<md:PI id="col12.ds11414897.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>10Be</md:comment>
+<md:caption>µ std dev [±] (10Be, Calculated)</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="13" format="#0.0" id="col13.ds11414898" source="data" type="numeric">
+<md:parameter id="col13.ds11414898.param8913">
+<md:name>Growth rate</md:name>
+<md:shortName>µ</md:shortName>
+<md:unit>mm/Ma</md:unit>
+<md:term endOffset="11" fragment="1" id="col13.ds11414898.param8913.term1073966" semanticURI="urn:obo:pato:term:0001492" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>growth rate</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001492</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col13.ds11414898.method7110">
+<md:name>Age, 10Be/9Be</md:name>
+</md:method>
+<md:PI id="col13.ds11414898.pi35002">
+<md:lastName>Baturin</md:lastName>
+<md:firstName>Gleb N</md:firstName>
+</md:PI>
+<md:comment>10Be/9Be</md:comment>
+<md:caption>µ [mm/Ma] (10Be/9Be, Age, 10Be/9Be)</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">supplement</md:techKeyword>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author35002</md:techKeyword>
+<md:techKeyword type="autoGenerated">author37983</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2624449</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2624450</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2624451</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2624452</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">journal12199</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method50</md:techKeyword>
+<md:techKeyword type="autoGenerated">method6813</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7107</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7108</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7109</md:techKeyword>
+<md:techKeyword type="autoGenerated">method7110</md:techKeyword>
+<md:techKeyword type="autoGenerated">param3</md:techKeyword>
+<md:techKeyword type="autoGenerated">param4</md:techKeyword>
+<md:techKeyword type="autoGenerated">param7059</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8913</md:techKeyword>
+<md:techKeyword type="autoGenerated">param8914</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi35002</md:techKeyword>
+<md:techKeyword type="autoGenerated">project4026</md:techKeyword>
+<md:techKeyword type="autoGenerated">ref33750</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073966</md:techKeyword>
+<md:techKeyword type="autoGenerated">term20898</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37764</md:techKeyword>
+<md:techKeyword type="autoGenerated">term38561</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-07-15T20:25:33Z"/>
+<md:entry key="lastModified" value="2015-04-12T19:44:37"/>
+<md:entry key="filename" value="Baturin-Savenko_1989_Tab2"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2011-03-22T02:12:52"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>

@@ -1,0 +1,142 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-08-17">
+<md:citation id="dataset396953">
+<md:author id="dataset.author9">
+<md:lastName>Grobe</md:lastName>
+<md:firstName>Hannes</md:firstName>
+<md:eMail>hannes.grobe@awi.de</md:eMail>
+<md:URI>https://www.awi.de/en/about-us/organisation/staff/single-view/hannes-grobe.html</md:URI>
+<md:orcid>0000-0002-4133-2218</md:orcid>
+</md:author>
+<md:year>2006</md:year>
+<md:title>Raw data files of X-ray diffraction analysis of the clay fraction from sediment core PS1170-3</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:source id="dataset.sourceinst32" semanticURI="https://ror.org/032e6b942" type="institution">Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:source>
+<md:URI>https://doi.org/10.1594/PANGAEA.396953</md:URI>
+<md:dateTime>2006-03-07T08:19:44</md:dateTime>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-44.53333</md:westBoundLongitude>
+<md:eastBoundLongitude>-44.53333</md:eastBoundLongitude>
+<md:southBoundLatitude>-63.50666</md:southBoundLatitude>
+<md:northBoundLatitude>-63.50666</md:northBoundLatitude>
+<md:meanLongitude>-44.53333</md:meanLongitude>
+<md:meanLatitude>-63.50666</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>1983-12-12T00:00:00</md:minDateTime>
+<md:maxDateTime>1983-12-12T00:00:00</md:maxDateTime>
+</md:temporal>
+<md:elevation name="Elevation" unit="m">
+<md:min>-3745.0</md:min>
+<md:max>-3745.0</md:max>
+</md:elevation>
+<md:topoType id="topotype3">vertical profile</md:topoType>
+</md:extent>
+<md:project id="project1" type="National institution">
+<md:label>AWI_Paleo</md:label>
+<md:name>Paleoenvironmental Reconstructions from Marine Sediments @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geology.html</md:URI>
+<md:institution id="project1.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event242" typeName="Generic Event">
+<md:label>PS1170-3</md:label>
+<md:optionalLabel>PS04/257</md:optionalLabel>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS1170-stationcard.pdf</md:URI>
+<md:latitude>-63.50666</md:latitude>
+<md:longitude>-44.53333</md:longitude>
+<md:location id="event242.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3745.0</md:elevation>
+<md:dateTime>1983-12-12T00:00:00</md:dateTime>
+<md:campaign displayTypeName="Campaign" id="event242.campaign3391022" legacyId="event242.campaign1" typeName="Generic Campaign">
+<md:label>ANT-II/3</md:label>
+<md:optionalLabel>PS04</md:optionalLabel>
+<md:location id="event242.campaign3391022.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>1983-11-22T00:00:00</md:dateTime>
+<md:location2 id="event242.campaign3391022.loc2.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location2>
+<md:dateTime2>1983-12-27T00:00:00</md:dateTime2>
+<md:basis id="event242.campaign3391022.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Fütterer, Dieter K</md:responsible>
+<md:attribute attid="76863" name="Report">doi:10.2312/BzP_0018_1984</md:attribute>
+<md:attribute attid="2055" name="BSH ID">19950036</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37186.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-II-3.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">https://epic.awi.de/id/eprint/41274/1/ANT-II_3_WR.pdf</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.867211</md:attribute>
+</md:campaign>
+<md:basis id="event242.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event242.method11108">
+<md:name>Gravity corer (Kiel type)</md:name>
+<md:optionalName>SL</md:optionalName>
+<md:term id="event242.method11108.term2299596" semanticURI="SDN:L05::51" terminologyId="21" terminologyLabel="NERC-L05-L06-L22">
+<md:name>unconsolidated sediment corers</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/51/</md:URI>
+</md:term>
+</md:method>
+<md:attribute attid="19162" name="Penetration">12 m</md:attribute>
+<md:attribute attid="19163" name="Recovery">7.48 m</md:attribute>
+<md:comment>8 core sections: 0-0.83, 0.83-1.7, 1.7-2.72, 2.72-3.72, 3.72-4.72, 4.72-5.72, 5.72-6.49, 6.49-7.38 m</md:comment>
+</md:event>
+<md:size unit="MBytes">1.2</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>Format of files is text, two tab-delimited columns: 1. Angle of goniometer, 2. Counts. Samples were measured with a Cobalt K-alpha bulb in goniometer steps of 0.02 degree. File names consist of core label and depth of sample in six digits cm with leading zeros separated by an underline and ending with _clay.txt. All raw data files are stored in one zip-archive, linked to this metadescription. Clay fraction less than 2 micron was quantitatively separated by Atterberg method (settling tube), washed, dried and milled. Clay was resuspended and texturized on sample holder for analysis.</md:comment>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword type="autoGenerated">author9</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3391022</md:techKeyword>
+<md:techKeyword type="autoGenerated">event242</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method11108</md:techKeyword>
+<md:techKeyword type="autoGenerated">project1</md:techKeyword>
+<md:techKeyword type="autoGenerated">sourceinst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299596</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26982</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype3</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-11-06T14:27:59Z"/>
+<md:entry key="lastModified" value="2023-02-21T16:03:10"/>
+<md:entry key="mimeType" value="application/zip"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2006-04-04T01:40:55"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+<md:entry key="staticURL" value="https://hs.pangaea.de/Raw/PS/xrd/PS1170-3_xrd.zip"/>
+</md:technicalInfo>
+</md:MetaData>

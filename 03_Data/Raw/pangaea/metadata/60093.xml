@@ -1,0 +1,997 @@
+<md:MetaData xmlns:md="http://www.pangaea.de/MetaData" version="2026-04-13">
+<md:citation id="dataset60093">
+<md:author id="dataset.author7">
+<md:lastName>Kuhn</md:lastName>
+<md:firstName>Gerhard</md:firstName>
+<md:eMail>ge_ku@uni-bremen.de</md:eMail>
+<md:orcid>0000-0001-6069-7485</md:orcid>
+</md:author>
+<md:author id="dataset.author10627">
+<md:lastName>Usbeck</md:lastName>
+<md:firstName>Regina</md:firstName>
+<md:eMail>usbeck@fielax.de</md:eMail>
+</md:author>
+<md:year>2001</md:year>
+<md:title>Physical oceanography during POLARSTERN cruise ANT-XVII/4</md:title>
+<md:type id="dataset.reftype10" includeInCitation="true">dataset</md:type>
+<md:URI>https://doi.org/10.1594/PANGAEA.60093</md:URI>
+<md:dateTime>2001-09-14T14:01:00</md:dateTime>
+</md:citation>
+<md:extent>
+<md:geographic>
+<md:westBoundLongitude>-54.98</md:westBoundLongitude>
+<md:eastBoundLongitude>-11.382</md:eastBoundLongitude>
+<md:southBoundLatitude>-48.629</md:southBoundLatitude>
+<md:northBoundLatitude>51.082</md:northBoundLatitude>
+<md:meanLongitude>-37.350615384615395</md:meanLongitude>
+<md:meanLatitude>-29.65446153846154</md:meanLatitude>
+</md:geographic>
+<md:temporal>
+<md:minDateTime>2000-05-16T08:08:00</md:minDateTime>
+<md:maxDateTime>2000-06-12T02:20:00</md:maxDateTime>
+</md:temporal>
+<md:elevation geocodeId="geocode1619" name="DEPTH, water" unit="m">
+<md:min>1.0</md:min>
+<md:max>5747.0</md:max>
+</md:elevation>
+<md:topoType id="topotype5">profile series</md:topoType>
+</md:extent>
+<md:project id="project1" type="National institution">
+<md:label>AWI_Paleo</md:label>
+<md:name>Paleoenvironmental Reconstructions from Marine Sediments @ AWI</md:name>
+<md:URI>https://www.awi.de/en/science/geosciences/marine-geology.html</md:URI>
+<md:institution id="project1.inst32">
+<md:name>Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research, Bremerhaven</md:name>
+<md:optionalName>AWI</md:optionalName>
+<md:URI>https://www.awi.de/</md:URI>
+<md:ROR>https://ror.org/032e6b942</md:ROR>
+</md:institution>
+</md:project>
+<md:event displayTypeName="Event" id="event2034211" typeName="Generic Event">
+<md:label>PS56/200-2a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_200-stationcard.pdf</md:URI>
+<md:latitude>-48.629</md:latitude>
+<md:longitude>-54.98</md:longitude>
+<md:location id="event2034211.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-2153.0</md:elevation>
+<md:dateTime>2000-05-16T08:08:00</md:dateTime>
+<md:dateTime2>2000-05-16T08:53:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034211.campaign3390927" legacyId="event2034211.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034211.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034211.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034211.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034211.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034211.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034211.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034211.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034214" typeName="Generic Event">
+<md:label>PS56/201-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_201-stationcard.pdf</md:URI>
+<md:latitude>-48.5</md:latitude>
+<md:longitude>-54.915</md:longitude>
+<md:location id="event2034214.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-3579.0</md:elevation>
+<md:dateTime>2000-05-16T12:54:00</md:dateTime>
+<md:dateTime2>2000-05-16T14:00:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034214.campaign3390927" legacyId="event2034214.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034214.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034214.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034214.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034214.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034214.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034214.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034214.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034217" typeName="Generic Event">
+<md:label>PS56/202-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_202-stationcard.pdf</md:URI>
+<md:latitude>-48.385</md:latitude>
+<md:longitude>-54.867</md:longitude>
+<md:location id="event2034217.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4787.0</md:elevation>
+<md:dateTime>2000-05-16T19:40:00</md:dateTime>
+<md:dateTime2>2000-05-16T21:10:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034217.campaign3390927" legacyId="event2034217.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034217.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034217.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034217.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034217.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034217.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034217.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034217.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034220" typeName="Generic Event">
+<md:label>PS56/203-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_203-stationcard.pdf</md:URI>
+<md:latitude>-47.667</md:latitude>
+<md:longitude>-54.607</md:longitude>
+<md:location id="event2034220.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-5755.0</md:elevation>
+<md:dateTime>2000-05-17T06:26:00</md:dateTime>
+<md:dateTime2>2000-05-17T08:04:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034220.campaign3390927" legacyId="event2034220.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034220.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034220.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034220.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034220.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034220.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034220.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034220.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+<md:attribute attid="19163" name="Recovery">0.26 m</md:attribute>
+</md:event>
+<md:event displayTypeName="Event" id="event2034227" typeName="Generic Event">
+<md:label>PS56/206-2a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_206-stationcard.pdf</md:URI>
+<md:latitude>-44.695</md:latitude>
+<md:longitude>-46.664</md:longitude>
+<md:location id="event2034227.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-5122.0</md:elevation>
+<md:dateTime>2000-05-19T09:20:00</md:dateTime>
+<md:dateTime2>2000-05-19T10:37:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034227.campaign3390927" legacyId="event2034227.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034227.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034227.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034227.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034227.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034227.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034227.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034227.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034229" typeName="Generic Event">
+<md:label>PS56/207-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_207-stationcard.pdf</md:URI>
+<md:latitude>-42.186</md:latitude>
+<md:longitude>-44.016</md:longitude>
+<md:location id="event2034229.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-5160.0</md:elevation>
+<md:dateTime>2000-05-20T08:42:00</md:dateTime>
+<md:dateTime2>2000-05-20T09:54:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034229.campaign3390927" legacyId="event2034229.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034229.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034229.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034229.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034229.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034229.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034229.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034229.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034235" typeName="Generic Event">
+<md:label>PS56/210-2a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_210-stationcard.pdf</md:URI>
+<md:latitude>-42.55</md:latitude>
+<md:longitude>-38.595</md:longitude>
+<md:location id="event2034235.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-5108.0</md:elevation>
+<md:dateTime>2000-05-21T14:35:00</md:dateTime>
+<md:dateTime2>2000-05-21T15:39:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034235.campaign3390927" legacyId="event2034235.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034235.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034235.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034235.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034235.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034235.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034235.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034235.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034237" typeName="Generic Event">
+<md:label>PS56/211-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_211-stationcard.pdf</md:URI>
+<md:latitude>-43.036</md:latitude>
+<md:longitude>-31.809</md:longitude>
+<md:location id="event2034237.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4818.0</md:elevation>
+<md:dateTime>2000-05-22T16:39:00</md:dateTime>
+<md:dateTime2>2000-05-22T17:36:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034237.campaign3390927" legacyId="event2034237.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034237.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034237.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034237.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034237.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034237.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034237.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034237.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034241" typeName="Generic Event">
+<md:label>PS56/212-2a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_212-stationcard.pdf</md:URI>
+<md:latitude>-43.004</md:latitude>
+<md:longitude>-27.477</md:longitude>
+<md:location id="event2034241.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4466.0</md:elevation>
+<md:dateTime>2000-05-23T16:56:00</md:dateTime>
+<md:dateTime2>2000-05-23T17:50:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034241.campaign3390927" legacyId="event2034241.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034241.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034241.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034241.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034241.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034241.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034241.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034241.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034243" typeName="Generic Event">
+<md:label>PS56/213-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_213-stationcard.pdf</md:URI>
+<md:latitude>-40.644</md:latitude>
+<md:longitude>-27.023</md:longitude>
+<md:location id="event2034243.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4388.0</md:elevation>
+<md:dateTime>2000-05-24T08:13:00</md:dateTime>
+<md:dateTime2>2000-05-24T09:02:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034243.campaign3390927" legacyId="event2034243.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034243.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034243.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034243.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034243.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034243.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034243.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034243.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034247" typeName="Generic Event">
+<md:label>PS56/214-2a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_214-stationcard.pdf</md:URI>
+<md:latitude>-37.776</md:latitude>
+<md:longitude>-27.5</md:longitude>
+<md:location id="event2034247.loc1.term22475">
+<md:name>South Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-4065.0</md:elevation>
+<md:dateTime>2000-05-25T09:13:00</md:dateTime>
+<md:dateTime2>2000-05-25T10:10:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034247.campaign3390927" legacyId="event2034247.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034247.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034247.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034247.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034247.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034247.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034247.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034247.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034252" typeName="Generic Event">
+<md:label>PS56/218-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_218-stationcard.pdf</md:URI>
+<md:latitude>50.482</md:latitude>
+<md:longitude>-11.382</md:longitude>
+<md:location id="event2034252.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1276.0</md:elevation>
+<md:dateTime>2000-06-11T20:48:00</md:dateTime>
+<md:dateTime2>2000-06-11T21:15:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034252.campaign3390927" legacyId="event2034252.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034252.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034252.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034252.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034252.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034252.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034252.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034252.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:event displayTypeName="Event" id="event2034255" typeName="Generic Event">
+<md:label>PS56/220-1a</md:label>
+<md:URI>https://store.pangaea.de/Images/Cores/PS-stationcard/PS56_220-stationcard.pdf</md:URI>
+<md:latitude>51.082</md:latitude>
+<md:longitude>-11.723</md:longitude>
+<md:location id="event2034255.loc1.term21434">
+<md:name>North Atlantic Ocean</md:name>
+</md:location>
+<md:elevation>-1401.0</md:elevation>
+<md:dateTime>2000-06-12T01:58:00</md:dateTime>
+<md:dateTime2>2000-06-12T02:20:00</md:dateTime2>
+<md:campaign displayTypeName="Campaign" id="event2034255.campaign3390927" legacyId="event2034255.campaign10558" typeName="Generic Campaign">
+<md:label>ANT-XVII/4</md:label>
+<md:name warning="deprecated">ANT-XVII/4</md:name>
+<md:optionalLabel>PS56</md:optionalLabel>
+<md:optionalName warning="deprecated">PS56</md:optionalName>
+<md:location id="event2034255.campaign3390927.loc1.term26982">
+<md:name>Punta Arenas, Chile</md:name>
+</md:location>
+<md:dateTime>2000-05-13T00:00:00</md:dateTime>
+<md:start warning="deprecated">2000-05-13</md:start>
+<md:location2 id="event2034255.campaign3390927.loc2.term22636">
+<md:name>Bremerhaven, Germany</md:name>
+</md:location2>
+<md:dateTime2>2000-06-19T00:00:00</md:dateTime2>
+<md:end warning="deprecated">2000-06-19</md:end>
+<md:basis id="event2034255.campaign3390927.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:responsible>Kuhn, Gerhard</md:responsible>
+<md:chiefScientist warning="deprecated">Kuhn, Gerhard</md:chiefScientist>
+<md:attribute attid="2055" name="BSH ID">20030109</md:attribute>
+<md:attribute attid="51659" name="Expedition Program">hdl:10013/epic.37238.d001</md:attribute>
+<md:attribute attid="51660" name="Expedition Map">http://www.awi.de/fileadmin/user_upload/MET/PolarsternExpeditionMaps/ANT-XVII-4.png</md:attribute>
+<md:attribute attid="51658" name="Weekly Reports">hdl:10013/epic.44697.d001</md:attribute>
+<md:attribute attid="51657" name="Mastertrack">doi:10.1594/PANGAEA.855981</md:attribute>
+</md:campaign>
+<md:basis id="event2034255.basis1">
+<md:name>Polarstern</md:name>
+<md:URI>https://doi.org/10.17815/jlsrf-3-163</md:URI>
+<md:callSign>DBLK</md:callSign>
+<md:IMOnumber>8013132</md:IMOnumber>
+</md:basis>
+<md:method id="event2034255.method437">
+<md:name>CTD, memory</md:name>
+<md:optionalName>CTD-M</md:optionalName>
+<md:term id="event2034255.method437.term2299371" semanticURI="SDN:L05::130" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L05/current/130/</md:URI>
+</md:term>
+<md:term id="event2034255.method437.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+</md:method>
+</md:event>
+<md:size unit="data points">75104</md:size>
+<md:license id="license101">
+<md:label>CC-BY-3.0</md:label>
+<md:name>Creative Commons Attribution 3.0 Unported</md:name>
+<md:URI>https://creativecommons.org/licenses/by/3.0/</md:URI>
+</md:license>
+<md:comment>No re-calibration with bottle data</md:comment>
+<md:matrixColumn behaviour="7" col="0" id="col0.ds1008307" source="event" type="string">
+<md:parameter id="col0.ds1008307.geocode500000">
+<md:name>Event label</md:name>
+<md:shortName>Event</md:shortName>
+</md:parameter>
+<md:caption>Event</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="4" col="1" format="yyyy-MM-dd'T'HH:mm" id="col1.ds1008307" source="event" type="datetime">
+<md:parameter id="col1.ds1008307.geocode1599">
+<md:name>Date/Time of event</md:name>
+<md:shortName>Date/Time</md:shortName>
+</md:parameter>
+<md:caption>Date/Time</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="2" col="2" format="###0.0000" id="col2.ds1008307" source="event" type="numeric">
+<md:parameter id="col2.ds1008307.geocode1600">
+<md:name>Latitude of event</md:name>
+<md:shortName>Latitude</md:shortName>
+</md:parameter>
+<md:caption>Latitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="3" col="3" format="###0.0000" id="col3.ds1008307" source="event" type="numeric">
+<md:parameter id="col3.ds1008307.geocode1601">
+<md:name>Longitude of event</md:name>
+<md:shortName>Longitude</md:shortName>
+</md:parameter>
+<md:caption>Longitude</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="4" format="###0" id="col4.ds1008307" source="event" type="numeric">
+<md:parameter id="col4.ds1008307.geocode8128">
+<md:name>Elevation of event</md:name>
+<md:shortName>Elevation</md:shortName>
+<md:unit>m</md:unit>
+</md:parameter>
+<md:caption>Elevation [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn behaviour="1" col="5" format="###0" id="col5.ds1008306" source="geocode" type="numeric">
+<md:parameter id="col5.ds1008306.geocode1619">
+<md:name>DEPTH, water</md:name>
+<md:shortName>Depth water</md:shortName>
+<md:unit>m</md:unit>
+<md:term endOffset="5" fragment="1" id="col5.ds1008306.geocode1619.term1073131" semanticURI="urn:obo:pato:term:0001595" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>depth</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0001595</md:URI>
+</md:term>
+<md:term endOffset="12" fragment="2" id="col5.ds1008306.geocode1619.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="7" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+<md:term id="col5.ds1008306.geocode1619.term43863" semanticURI="http://qudt.org/1.1/vocab/quantity#Length" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Length</md:name>
+<md:optionalName>L</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Length</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col5.ds1008306.method8900">
+<md:name>Computed</md:name>
+</md:method>
+<md:caption>Depth water [m]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="6" format="###0.0000" id="col6.ds11448912" source="data" type="numeric">
+<md:parameter id="col6.ds11448912.param717">
+<md:name>Temperature, water</md:name>
+<md:shortName>Temp</md:shortName>
+<md:unit>°C</md:unit>
+<md:term endOffset="11" fragment="1" id="col6.ds11448912.param717.term43972" semanticURI="http://qudt.org/1.1/vocab/quantity#ThermodynamicTemperature" startOffset="0" terminologyId="13" terminologyLabel="PAN-Quantity">
+<md:name>Temperature</md:name>
+<md:optionalName>Θ</md:optionalName>
+<md:URI>http://dbpedia.org/resource/Temperature</md:URI>
+</md:term>
+<md:term endOffset="18" fragment="2" id="col6.ds11448912.param717.term2606205" semanticURI="http://purl.obolibrary.org/obo/CHEBI_15377" startOffset="13" terminologyId="16" terminologyLabel="ChEBI">
+<md:name>water</md:name>
+<md:URI>http://purl.obolibrary.org/obo/CHEBI_15377</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col6.ds11448912.method9174">
+<md:name>SBE19 self recording CTD</md:name>
+<md:term id="col6.ds11448912.method9174.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="col6.ds11448912.method9174.term2300619" semanticURI="SDN:L22::TOOL0042" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>Sea-Bird SBE 19 SEACAT CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0042/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col6.ds11448912.pi7">
+<md:lastName>Kuhn</md:lastName>
+<md:firstName>Gerhard</md:firstName>
+<md:eMail>ge_ku@uni-bremen.de</md:eMail>
+<md:orcid>0000-0001-6069-7485</md:orcid>
+</md:PI>
+<md:caption>Temp [°C]</md:caption>
+</md:matrixColumn>
+<md:matrixColumn col="7" format="###0.0000" id="col7.ds11448913" source="data" type="numeric">
+<md:parameter id="col7.ds11448913.param716">
+<md:name>Salinity</md:name>
+<md:shortName>Sal</md:shortName>
+<md:term endOffset="8" fragment="1" id="col7.ds11448913.param716.term2698012" semanticURI="urn:obo:pato:term:0085001" startOffset="0" terminologyId="14" terminologyLabel="PATO">
+<md:name>salinity</md:name>
+<md:URI>http://purl.obolibrary.org/obo/PATO_0085001</md:URI>
+</md:term>
+</md:parameter>
+<md:method id="col7.ds11448913.method9174">
+<md:name>SBE19 self recording CTD</md:name>
+<md:term id="col7.ds11448913.method9174.term67626" terminologyId="3" terminologyLabel="PAN-M&amp;D">
+<md:name>CTD &amp; XBT</md:name>
+</md:term>
+<md:term id="col7.ds11448913.method9174.term2300619" semanticURI="SDN:L22::TOOL0042" terminologyId="21" terminologyLabel="NERC-L05-L22">
+<md:name>Sea-Bird SBE 19 SEACAT CTD</md:name>
+<md:URI>http://vocab.nerc.ac.uk/collection/L22/current/TOOL0042/</md:URI>
+</md:term>
+</md:method>
+<md:PI id="col7.ds11448913.pi7">
+<md:lastName>Kuhn</md:lastName>
+<md:firstName>Gerhard</md:firstName>
+<md:eMail>ge_ku@uni-bremen.de</md:eMail>
+<md:orcid>0000-0001-6069-7485</md:orcid>
+</md:PI>
+<md:comment>PSU</md:comment>
+<md:caption>Sal</md:caption>
+</md:matrixColumn>
+<md:keywords>
+<md:techKeyword type="autoGenerated">citable</md:techKeyword>
+<md:techKeyword id="keywords.term37766" type="fromDatabase">PSctd</md:techKeyword>
+<md:techKeyword type="autoGenerated">author10627</md:techKeyword>
+<md:techKeyword type="autoGenerated">author7</md:techKeyword>
+<md:techKeyword type="autoGenerated">basis1</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign10558</md:techKeyword>
+<md:techKeyword type="autoGenerated">campaign3390927</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034211</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034214</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034217</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034220</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034227</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034229</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034235</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034237</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034241</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034243</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034247</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034252</md:techKeyword>
+<md:techKeyword type="autoGenerated">event2034255</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1599</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1600</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1601</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode1619</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode500000</md:techKeyword>
+<md:techKeyword type="autoGenerated">geocode8128</md:techKeyword>
+<md:techKeyword type="autoGenerated">inst32</md:techKeyword>
+<md:techKeyword type="autoGenerated">license101</md:techKeyword>
+<md:techKeyword type="autoGenerated">method437</md:techKeyword>
+<md:techKeyword type="autoGenerated">method8900</md:techKeyword>
+<md:techKeyword type="autoGenerated">method9174</md:techKeyword>
+<md:techKeyword type="autoGenerated">param716</md:techKeyword>
+<md:techKeyword type="autoGenerated">param717</md:techKeyword>
+<md:techKeyword type="autoGenerated">pi7</md:techKeyword>
+<md:techKeyword type="autoGenerated">project1</md:techKeyword>
+<md:techKeyword type="autoGenerated">term1073131</md:techKeyword>
+<md:techKeyword type="autoGenerated">term21434</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22475</md:techKeyword>
+<md:techKeyword type="autoGenerated">term22636</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2299371</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2300619</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2606205</md:techKeyword>
+<md:techKeyword type="autoGenerated">term2698012</md:techKeyword>
+<md:techKeyword type="autoGenerated">term26982</md:techKeyword>
+<md:techKeyword type="autoGenerated">term37766</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43863</md:techKeyword>
+<md:techKeyword type="autoGenerated">term43972</md:techKeyword>
+<md:techKeyword type="autoGenerated">term67626</md:techKeyword>
+<md:techKeyword type="autoGenerated">topotype5</md:techKeyword>
+</md:keywords>
+<md:technicalInfo>
+<md:entry key="xmlLastModified" value="2026-06-17T14:11:08Z"/>
+<md:entry key="lastModified" value="2022-03-22T10:00:29"/>
+<md:entry key="filename" value="ANT-XVII_4_phys_oce"/>
+<md:entry key="mimeType" value="text/tab-separated-values"/>
+<md:entry key="status" value="published"/>
+<md:entry key="status_num" value="4"/>
+<md:entry key="DOIRegistryStatus" value="registered"/>
+<md:entry key="DOIRegistryStatus_num" value="4"/>
+<md:entry key="DOIRegistrationDate" value="2005-04-06T03:36:44"/>
+<md:entry key="loginOption" value="unrestricted"/>
+<md:entry key="loginOption_num" value="1"/>
+</md:technicalInfo>
+</md:MetaData>
